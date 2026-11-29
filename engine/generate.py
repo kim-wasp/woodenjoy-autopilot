@@ -457,7 +457,9 @@ def build_prompt(site, topic, notes, view=None):
             p.append("[쿠팡 파트너스 링크 — 아래 주소만 그대로 사용, 다른 쇼핑 링크 금지. "
                      "대가성 문구는 프로그램이 글 맨 위에 한 번 넣으니 본문·링크 옆에는 쓰지 마세요. "
                      "링크는 문장 안에 [상품 이름](주소)로만 넣으면 프로그램이 상품 이미지 카드로 바꿔요]\n"
-                     + "\n".join(f"- {i['name']} ({i.get('note', '')}): {i['url']}" for i in cp))
+                     + "\n".join(f"- {i['name']} ({i.get('note', '')})" + (" [로켓배송]" if i.get("rocket") else "")
+                                 + (f" [조회 때 가격 {int(i['price']):,}원]" if str(i.get("price") or "").isdigit() else "") + f": {i['url']}" for i in cp)
+                     + "\n(로켓배송 표시가 있는 상품은 비교표 '대략 가격대' 옆에 '로켓배송'이라고 써도 돼요. 가격은 바뀌니 '조회 시점 기준 ○천 원대'처럼 범위로만)")
     exp = experiences(site)
     if exp:
         p.append("[운영자 경험 — 사장님이 확인한 것만, 필요할 때 이 범위 안에서]\n" + exp)
@@ -1131,6 +1133,12 @@ def keyword_pool(site, n_seeds=15, keep=12):
         sg, shg = {}, {}
     for x in band:
         x["trend"], x["shop_trend"] = sg.get(x["kw"]), shg.get(x["kw"])
+    if site.get("_mix_turn") == "buy":  # 구매 가이드: 상위 8개만 계절 최고 달 확인 (1개당 1회 호출)
+        try:
+            for x in band[:8]:
+                x["season"] = dl.season_peak(x["kw"])
+        except Exception:  # noqa: BLE001
+            pass
     for x in band:
         d = x.get("docs")
         x["ratio"] = round(x["vol"] / d, 2) if d else None
@@ -1150,6 +1158,10 @@ def keyword_pool(site, n_seeds=15, keep=12):
         st = x.get("shop_trend")
         if st is not None and st > 20:
             x["score"] += 0.15
+        if site.get("_mix_turn") == "buy" and x.get("season"):  # 다음 달이 이번 달보다 더 찾는 품목 = 지금 쓰면 성수기에 상위
+            se = x["season"]
+            if (se.get("next_pct") or 0) >= (se.get("now_pct") or 0) and (se.get("now_pct") or 0) >= 40:
+                x["score"] += 0.3
         if site.get("_mix_turn") == "buy":  # 구매 가이드 차례: 사기 직전 검색어(추천·비교·고르는 법)와 쇼핑 클릭 오르는 것을 크게 앞으로
             if keyword_intent(x["kw"]) == "구매형" or re.search(r"(고르는|종류|차이)", x["kw"]):
                 x["score"] += 0.6
@@ -1188,7 +1200,8 @@ def keyword_pool_block(pool):
     # 네이버 검색 API 결과(블로그 글 수·상위 글 제목)는 약관상 AI 에 넣지 않아요. 검색광고 키워드 도구 + 데이터랩 값만
     rows = "\n".join(f"- {x['kw']} [{x.get('intent', '')}]: 월 검색 {x['vol']:,}회"
                       + (f", 최근 2주 검색 {dl.label(x['trend'])}(데이터랩)" if x.get("trend") is not None else "")
-                      + (f", 쇼핑 클릭 {dl.label(x['shop_trend'])}" if x.get("shop_trend") is not None else "") for x in pool)
+                      + (f", 쇼핑 클릭 {dl.label(x['shop_trend'])}" if x.get("shop_trend") is not None else "")
+                      + (f", 가장 많이 찾는 달 {x['season']['peak_month']}월(지금 최고치의 {x['season']['now_pct']}%)" if x.get("season") else "") for x in pool)
     return ("[이번 글 메인 키워드 후보 — 네이버 검색광고 키워드 도구 실제 값, 위에서부터 유리한 순]\n" + rows + "\n"
             "규칙: 이 중 하나를 keywords.main 으로 정하고 그 검색어로 찾는 사람의 궁금증에 답하는 글을 쓰세요. "
             "사이트 주제와 안 맞거나 최근 글과 겹치면 다음 후보로. 제목 앞쪽에 메인 키워드를 그대로(띄어쓰기는 자연스럽게). "
