@@ -27,3 +27,8 @@ jobs:
       - name: 사용량 기록 저장
         if: always()
         run: bash tools/save_usage.sh
+      - name: 실패 알림 (휴대폰)
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: bash tools/notify_fail.sh "forsmartlife 주간 독감 페이지"

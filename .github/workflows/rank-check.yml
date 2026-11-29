@@ -21,3 +21,8 @@ jobs:
       - run: |
           git config user.name studio-bot; git config user.email bot@users.noreply.github.com
           for i in 1 2 3; do git add status/ranks.json && git commit -qm "순위 확인 $(date +%F)" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+      - name: 실패 알림 (휴대폰)
+        if: failure()
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: bash tools/notify_fail.sh "순위 확인"
