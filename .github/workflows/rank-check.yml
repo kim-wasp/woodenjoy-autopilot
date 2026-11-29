@@ -18,9 +18,13 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -q requests && python3 tools/rank_check.py
         env: { UPLIKA_RESEARCH_KEY: "${{ secrets.UPLIKA_RESEARCH_KEY }}", UPLIKA_API_KEY: "${{ secrets.UPLIKA_API_KEY }}", NAVER_CLIENT_ID: "${{ secrets.NAVER_CLIENT_ID }}", NAVER_CLIENT_SECRET: "${{ secrets.NAVER_CLIENT_SECRET }}", NAVER_HUB_ID: "${{ secrets.NAVER_HUB_ID }}", NAVER_HUB_KEY: "${{ secrets.NAVER_HUB_KEY }}", RANK_API_ONLY: "${{ inputs.api_only }}" }
+      - name: 쿠팡 파트너스 실적 (최근 30일, Claude 안 씀)
+        continue-on-error: true
+        env: { COUPANG_ACCESS_KEY: "${{ secrets.COUPANG_ACCESS_KEY }}", COUPANG_SECRET_KEY: "${{ secrets.COUPANG_SECRET_KEY }}" }
+        run: python3 tools/coupang_report.py
       - run: |
           git config user.name studio-bot; git config user.email bot@users.noreply.github.com
-          for i in 1 2 3; do git add status/ranks.json && git commit -qm "순위 확인 $(date +%F)" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+          for i in 1 2 3; do git add status/ranks.json; [ -f status/coupang_report.json ] && git add status/coupang_report.json; git commit -qm "순위 확인 $(date +%F)" || break; git pull -q --rebase && git push -q && break; sleep 5; done
       - name: 실패 알림 (휴대폰)
         if: failure()
         env:
