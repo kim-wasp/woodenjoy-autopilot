@@ -58,13 +58,20 @@ def check(args):
 def api_rank(t):
     """네이버 검색 공식 API로 순위 (개발자센터 NAVER_CLIENT_ID/SECRET). 못 읽으면 None, 100위 밖이면 0"""
     cid, sec = os.environ.get("NAVER_CLIENT_ID"), os.environ.get("NAVER_CLIENT_SECRET")
-    if not (cid and sec):
-        return None
+    hid, hkey = os.environ.get("NAVER_HUB_ID"), os.environ.get("NAVER_HUB_KEY")
     naver = "blog.naver.com" in t["url"]
     kind = "blog" if naver else "webkr"
-    r = requests.get(f"https://openapi.naver.com/v1/search/{kind}.json", params={"query": t["keyword"], "display": 100, "sort": "sim"},
-                     headers={"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": sec}, timeout=20)
+    params = {"query": t["keyword"], "display": 100, "sort": "sim"}
+    if cid and sec:
+        r = requests.get(f"https://openapi.naver.com/v1/search/{kind}.json", params=params,
+                         headers={"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": sec}, timeout=20)
+    elif hid and hkey:  # NAVER API HUB (같은 검색 API)
+        r = requests.get(f"https://naverapihub.apigw.ntruss.com/search/v1/{kind}", params=params,
+                         headers={"X-NCP-APIGW-API-KEY-ID": hid, "X-NCP-APIGW-API-KEY": hkey}, timeout=20)
+    else:
+        return None
     if not r.ok:
+        print(f"  API {kind} {r.status_code}")
         return None
     host = urlparse(t["url"]).netloc.replace("www.", "")
     log_no = t["url"].rstrip("/").split("/")[-1]
@@ -163,7 +170,7 @@ def main():
             print(f"  {t['site']} {t['keyword']}: {rank or '10위 밖'} ({t['day']}일째)")
             done.add(t["url"])
     rest = [t for t in todo if t["url"] not in done]
-    if offline and rest:  # PC(확장)가 꺼져 있어도 순위 기록이 끊기지 않게 공식 API로 대신
+    if rest:  # 확장이 꺼졌거나 결과를 못 받은 글  # PC(확장)가 꺼져 있어도 순위 기록이 끊기지 않게 공식 API로 대신
         n = by_api(data, rest)
         print(f"공식 API로 {n}개 확인")
         if n:
