@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "43 1,5,9,13 * * *"   # 한국 10:43, 14:43, 18:43, 22:43
   workflow_dispatch:
+    inputs:
+      api_only: { description: "1 이면 uplika 없이 네이버 검색 API로만 (시험용)", required: false, default: "" }
 permissions:
   contents: write
 concurrency: rank-check
@@ -15,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q requests && python3 tools/rank_check.py
-        env: { UPLIKA_RESEARCH_KEY: "${{ secrets.UPLIKA_RESEARCH_KEY }}", UPLIKA_API_KEY: "${{ secrets.UPLIKA_API_KEY }}", NAVER_CLIENT_ID: "${{ secrets.NAVER_CLIENT_ID }}", NAVER_CLIENT_SECRET: "${{ secrets.NAVER_CLIENT_SECRET }}", NAVER_HUB_ID: "${{ secrets.NAVER_HUB_ID }}", NAVER_HUB_KEY: "${{ secrets.NAVER_HUB_KEY }}" }
+        env: { UPLIKA_RESEARCH_KEY: "${{ secrets.UPLIKA_RESEARCH_KEY }}", UPLIKA_API_KEY: "${{ secrets.UPLIKA_API_KEY }}", NAVER_CLIENT_ID: "${{ secrets.NAVER_CLIENT_ID }}", NAVER_CLIENT_SECRET: "${{ secrets.NAVER_CLIENT_SECRET }}", NAVER_HUB_ID: "${{ secrets.NAVER_HUB_ID }}", NAVER_HUB_KEY: "${{ secrets.NAVER_HUB_KEY }}", RANK_API_ONLY: "${{ inputs.api_only }}" }
       - run: |
           git config user.name studio-bot; git config user.email bot@users.noreply.github.com
           for i in 1 2 3; do git add status/ranks.json && git commit -qm "순위 확인 $(date +%F)" || break; git pull -q --rebase && git push -q && break; sleep 5; done

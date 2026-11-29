@@ -116,7 +116,16 @@ def targets(data):
         due = [d for d in CHECK_DAYS if last < d <= max(age, 0)]
         if age >= 1 and due:
             out.append({"url": url, "keyword": kw, "title": p.get("title", ""), "site": p.get("site") or f.parts[-3], "age": age, "day": due[-1]})
-    return out[:MAX_KEYWORDS]
+    # 사이트마다 고르게 (이름순으로 자르면 우드엔조이가 늘 빠졌어요): 사이트별로 번갈아 담기
+    by = {}
+    for t in out:
+        by.setdefault(t["site"], []).append(t)
+    mixed = []
+    while any(by.values()):
+        for k in sorted(by, key=lambda k: k != "woodenjoy"):  # 수익이 나는 우드엔조이 먼저
+            if by[k]:
+                mixed.append(by[k].pop(0))
+    return mixed[:MAX_KEYWORDS]
 
 
 def main():
@@ -126,7 +135,7 @@ def main():
     if not todo:
         return
     data.pop("last_error", None)
-    offline = not (os.environ.get("UPLIKA_RESEARCH_KEY") or os.environ.get("UPLIKA_API_KEY"))
+    offline = os.environ.get("RANK_API_ONLY") == "1" or not (os.environ.get("UPLIKA_RESEARCH_KEY") or os.environ.get("UPLIKA_API_KEY"))
     done = set()
     for i in range(0 if not offline else len(todo), len(todo), 10):
         batch = todo[i:i + 10]
