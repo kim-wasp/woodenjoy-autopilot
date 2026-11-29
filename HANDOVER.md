@@ -128,5 +128,5 @@
 ## 11/29 밤 네이버 키우기 (4가지 진행)
 - 서이추: 예약 작업 '네이버 키우기 (매일 저녁)' trig_01KxknjsAH3j6qnfEfcywdkR, 매일 20:43 KST, 클라우드, 자동 승인. GROW.md 순서. 사장님 결정: 육아·살림·대형 블로그 포함, 하루 10곳 자동 신청, 고정 문구(site.json neighbors.message). 업체·광고·체험단만 제외. 기록 status/neighbors.json, 관리화면 '네이버 키우기'.
 - 구매 가이드 역링크: tools/buy_backlinks.py (rank-check 에서 실행) → status/backlinks.json. 첫 1건은 관리화면 승인, 이후 자동(site.json backlinks.auto). 실제 수정은 예약 작업이 uplika update_post 로 원본(source)+sourceVersion 받아 끝에 한 줄만.
-- 네이버 클립: engine/publish.py publish_clip, 릴스 올린 뒤 같은 영상을 클립에(콘텐츠 링크=블로그 글). 사장님이 클립 프로필 만들고 uplika 연결해야 함. 연결 후 site.json naver_clip.category 채우기(지금 비어서 자동 건너뜀).
-- 경험: E002·E003 사장님 확인 대기 중. 현장 사진은 스튜디오 '만들기'의 사진으로 글쓰기.
+- 네이버 클립: engine/publish.py publish_clip, 릴스 올린 뒤 같은 영상을 클립(woodenjoy00, 리빙·홈 › 인테리어·DIY id 109)에, 콘텐츠 링크=블로그 글. 11/29 연결 완료, 켜짐.
+- 경험: E002·E003 사장님 확인 대기 중. 현장 사진은 당분간 없음(11/29 사장님): 생성 이미지로 발행, AI 표시 유지.
