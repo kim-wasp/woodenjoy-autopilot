@@ -1,0 +1,192 @@
+{
+  "id": "forsmartlife/2026-11-30-standing-up-dizziness-orthostatic-hypotension-warn",
+  "site": "forsmartlife",
+  "title": "일어설 때 어지럼증, 눈앞이 캄캄해지면 걷지 말고 먼저 앉으세요",
+  "status": "draft",
+  "created_at": "2026-11-30T01:18+09:00",
+  "requested_topic": "일어설 때 핑 도는 어지럼증, 그냥 두면 위험할 수 있습니다\n카테고리: 증상 관리\n이 글이 답할 질문: 자세를 바꿀 때 생기는 어지럼증의 흔한 원인과 집에서 확인할 점, 병원 갈 신호는 무엇인가?\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 7,640회, 11월 시기 주제, 네이버 검색 최근 2주 -4%(데이터랩)",
+  "keywords": {
+    "main": "일어설 때 어지럼증",
+    "sub": [
+      "일어날 때 어지러움",
+      "기립성 저혈압",
+      "앉았다 일어나면 핑",
+      "이석증 구분",
+      "어지럼증 응급실",
+      "아침에 일어날 때 어지러움"
+    ]
+  },
+  "brief": {
+    "reader": "누웠다 앉았다 일어설 때 눈앞이 캄캄해지거나 머리가 핑 도는 일이 잦은 30~60대와 부모님 증상이 걱정되는 가족",
+    "question": "자세를 바꿀 때 생기는 어지럼증의 흔한 원인과 집에서 확인할 점, 병원 갈 신호는 무엇인가?",
+    "answer": "일어설 때만 잠깐 핑 돌고 앉으면 가라앉는다면 기립 저혈압에서 흔한 모습이라 천천히 일어나는 습관으로 관리하되, 말이 어눌하거나 물체가 둘로 보이거나 혼자 설 수 없으면 바로 응급실로 가요.",
+    "out_of_scope": "약물 치료법·약 이름 추천, 이석정복술 자가 시행법, 한방 치료, 진단",
+    "next_action": "다음 날 아침부터 침대에 걸터앉아 잠시 숨을 고른 뒤 일어서기, 반복되면 증상 기록을 들고 진료 예약"
+  },
+  "why_this_topic": "네이버 월간 검색 7,640회, 11월 시기 주제, 네이버 검색 최근 2주 -4%(데이터랩)",
+  "title_candidates": [
+    {
+      "title": "일어설 때 어지럼증, 눈앞이 캄캄해지면 걷지 말고 먼저 앉으세요",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "일어설 때 어지럼증, 빙글 돌면 혈압 말고 이석증일 수도",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "일어설 때 어지럼증, 위 혈압 20 떨어지면 기립 저혈압",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "일어설 때 어지럼증, 십수 분 넘게 가면 지켜보지 마세요",
+      "pattern": "실수·손해",
+      "score": 8
+    },
+    {
+      "title": "일어설 때 어지럼증: 핑 도는 기립 저혈압 vs 빙글 도는 이석증",
+      "pattern": "비교",
+      "score": 7
+    }
+  ],
+  "title_research": "상위 제목들은 '일어설 때 핑, 기립성 저혈압 원인·증상 A to Z'처럼 병명 설명으로 끝나요 / 우리는 핑 도는 그 순간 할 일, 1분·3분 혈압 기준, 이석증과 구분하는 표, 응급실 갈 신호를 제목과 본문에 담아요",
+  "meta_description": "일어선 지 1분·3분에 위 혈압이 20mmHg 이상 떨어지면 기립 저혈압이에요. 핑 돌 때 바로 할 일 5단계, 이석증 구분표, 응급실 가야 할 신호를 공식 자료로 정리했어요.",
+  "hero_prompt": "Candid photo of a Korean adult in a cozy Korean living room steadying themselves with one hand on a sofa armrest after getting up, slightly bent forward, winter morning light through the window, natural colors, face not in close-up, no text in the image",
+  "thumb_text": "",
+  "category": "증상 관리",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "아침에 침대 가장자리에 걸터앉아 일어서기 전 잠시 쉬는 중년 여성",
+      "prompt": "Candid smartphone snapshot of a Korean middle-aged woman sitting on the edge of a bed in a lived-in Korean apartment bedroom in early winter morning, one hand resting on the mattress, pausing before standing up, taken casually by a family member; natural uneven window light, slightly off-center framing, real lived-in surroundings, not a stock photo, no glossy CGI look, face not in close-up, no text, no medical gore, no pills or products as the main subject"
+    },
+    {
+      "file": "photo2.jpg",
+      "alt": "병원 대기실에서 증상을 적은 수첩을 들고 진료를 기다리는 노년 남성",
+      "prompt": "Candid smartphone snapshot of a Korean older man sitting on a chair in a Korean clinic waiting room, holding a small handwritten notebook on his knee, winter coat beside him, taken casually by a family member; natural uneven fluorescent light, slightly off-center framing, real lived-in surroundings, not a stock photo, no glossy CGI look, face not in close-up, no text, no medical gore, no pills or products as the main subject"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "질병관리청 국가건강정보포털 - 저혈압",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5259"
+    },
+    {
+      "title": "질병관리청 국가건강정보포털 - 어지럼",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6550"
+    },
+    {
+      "title": "질병관리청 국가건강정보포털 - 노인 어지럼증",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6766"
+    },
+    {
+      "title": "국민건강보험공단 - 생활 속 필요한 자가건강관리 방법과 증상별 행동 지침",
+      "url": "https://www.nhis.or.kr/static/html/wbha/c/wbhacd28000m01_01.pdf"
+    },
+    {
+      "title": "분당서울대학교병원 어지럼증센터 - 양성돌발성두위현훈",
+      "url": "https://www.snubh.org/dh/main/index.do?DP_CD=DZC&MENU_ID=005003"
+    }
+  ],
+  "platforms": [
+    "blog"
+  ],
+  "blog_platform": "wordpress",
+  "instagram": null,
+  "threads": null,
+  "revision": 2,
+  "signature": {
+    "myth_check": [
+      {
+        "myth": "일어날 때 핑 도는 건 다 빈혈 때문이다",
+        "fact": "기립 저혈압은 일어선 뒤 1분·3분 혈압에서 위 혈압 20mmHg 이상 하락 등으로 진단해요",
+        "source": "질병관리청 국가건강정보포털 저혈압"
+      },
+      {
+        "myth": "어지러우면 일단 응급실부터 가야 한다",
+        "fact": "가만히 있어 수분 내 사라지면 응급실은 필요 없지만, 한쪽 마비·발음장애가 같이 오면 즉시 가야 해요",
+        "source": "국민건강보험공단 생활 속 자가건강관리 방법(어지럼증)"
+      },
+      {
+        "myth": "자세 바꿀 때 어지러운 건 모두 혈압 탓이다",
+        "fact": "이석이 제자리를 벗어나는 이석증도 자세 변화 때 어지럽고 지속시간은 대체로 1분 미만이에요",
+        "source": "질병관리청 국가건강정보포털 어지럼"
+      },
+      {
+        "myth": "어지럼이 좀 오래가도 누워 있으면 된다",
+        "fact": "어지럼이 매우 심하고 십수 분 이상 지속되면 응급실로 가야 하는 경우예요",
+        "source": "질병관리청 국가건강정보포털 어지럼"
+      }
+    ]
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 근거 없는 과장 표현 '100%'"
+    ],
+    "at": "2026-11-30T01:18+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-11-30T01:17+09:00",
+      "kind": "블로그: 근거 없는 과장 표현 'N%'",
+      "text": "블로그: 근거 없는 과장 표현 '100%'"
+    },
+    {
+      "at": "2026-11-30T01:17+09:00",
+      "kind": "블로그: 근거 없는 과장 표현 'N%'",
+      "text": "블로그: 근거 없는 과장 표현 '100%'"
+    },
+    {
+      "at": "2026-11-30T01:18+09:00",
+      "kind": "블로그: 근거 없는 과장 표현 'N%'",
+      "text": "블로그: 근거 없는 과장 표현 '100%'"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 9528,
+        "output_tokens": 6576,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0042
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 204715,
+        "output_tokens": 27106,
+        "web_searches": 5,
+        "calls": 3,
+        "usd": 1.411
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 1519,
+        "output_tokens": 336,
+        "web_searches": 0,
+        "calls": 3,
+        "usd": 0.0064
+      }
+    },
+    "images": {
+      "gemini-3-pro-image": {
+        "count": 3,
+        "usd": 0.402
+      }
+    },
+    "usd": 1.8236,
+    "claude_usd": 1.0729,
+    "google_usd": 0.402,
+    "other_usd": 0.0,
+    "google_krw": 563,
+    "total_usd": 1.8236,
+    "total_krw": 2550,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
