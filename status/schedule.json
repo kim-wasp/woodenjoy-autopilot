@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:37+09:00",
+  "updated": "2026-11-30T08:27+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1767,8 +1767,9 @@
       "dir": "content/woodenjoy/2026-11-26-tv-wall-mount-bracket-anchor-drywall",
       "title": "벽걸이TV 거치대 석고벽에 피스만 박으면 빠져나와요, 앙카는 콘크리트까지",
       "platform": "blog",
-      "at": "2026-11-30T08:00+09:00",
-      "state": "planned"
+      "at": "2026-11-30T08:27:35+09:00",
+      "state": "done",
+      "url": "https://blog.naver.com/cafe_peanut/224497737190"
     },
     {
       "site": "sisibibi",
@@ -1849,6 +1850,15 @@
       "title": "벽걸이TV 거치대 석고벽에 피스만 박으면 빠져나와요, 앙카는 콘크리트까지",
       "platform": "instagram",
       "at": "2026-12-01T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "forsmartlife",
+      "site_name": "건강 (forsmartlife.com)",
+      "dir": "content/forsmartlife/2026-11-30-standing-up-dizziness-orthostatic-hypotension-warn",
+      "title": "일어설 때 어지럼증, 눈앞이 캄캄해지면 걷지 말고 먼저 앉으세요",
+      "platform": "blog",
+      "at": "2026-12-02T07:00+09:00",
       "state": "planned"
     },
     {
