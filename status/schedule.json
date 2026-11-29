@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:03+09:00",
+  "updated": "2026-11-29T20:45+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1760,10 +1760,37 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-11-29-front-door-condensation-gap-check",
+      "title": "아침마다 현관문 결로 줄줄? 습기보다 문틀 틈부터 보세요",
+      "platform": "blog",
+      "at": "2026-12-01T08:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-11-29-front-door-condensation-gap-check",
+      "title": "아침마다 현관문 결로 줄줄? 습기보다 문틀 틈부터 보세요",
+      "platform": "threads",
+      "at": "2026-12-01T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-11-26-tv-wall-mount-bracket-anchor-drywall",
       "title": "벽걸이TV 거치대 석고벽에 피스만 박으면 빠져나와요, 앙카는 콘크리트까지",
       "platform": "instagram",
       "at": "2026-12-01T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-11-29-front-door-condensation-gap-check",
+      "title": "아침마다 현관문 결로 줄줄? 습기보다 문틀 틈부터 보세요",
+      "platform": "instagram",
+      "at": "2026-12-02T21:00+09:00",
       "state": "planned"
     }
   ]
