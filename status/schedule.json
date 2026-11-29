@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T11:54+09:00",
+  "updated": "2026-11-29T12:02+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1684,15 +1684,6 @@
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-29-issue-1139",
-      "title": "⚡ 철도노조 준법투쟁 첫 주말: 수도권 전철 105대 지연, 노조 요구와 코레일·국토부 입장",
-      "platform": "threads",
-      "at": "2026-11-29T11:54+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
       "dir": "content/sisibibi/2026-11-29-issue-0755",
       "title": "⚡ 예산안 시한 D-3, 미래대응기금 104조 쌓을까 빚부터 갚을까",
       "platform": "threads",
@@ -1706,8 +1697,19 @@
       "dir": "content/sisibibi/2026-11-28-jaechohwan-meaning-bundang-8-sites-repeal-stalled",
       "title": "재초환 뜻, 안 판 집에 2.2억 고지서…폐지법은 왜 2년째 멈췄나",
       "platform": "blog",
-      "at": "2026-11-29T12:00+09:00",
-      "state": "planned"
+      "at": "2026-11-29T12:02:07+09:00",
+      "state": "done",
+      "url": "https://sisibibinote.kr/posts/jaechohwan-meaning-bundang-8-sites-repeal-stalled/"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-11-29-issue-1139",
+      "title": "⚡ 철도노조 준법투쟁 첫 주말: 수도권 전철 105대 지연, 노조 요구와 코레일·국토부 입장",
+      "platform": "threads",
+      "at": "2026-11-29T12:02:42+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "forsmartlife",
