@@ -79,8 +79,9 @@
   },
   "approval": true,
   "llm": {
-    "model": "claude-opus-5-5",
-    "web_search": true
+    "model": "claude-sonnet-5-5",
+    "web_search": true,
+    "model_note": "2026-11-29 사장님 결정: 커먼센스는 애드센스 신청이 가장 늦어서 본문도 Sonnet (Max 크레딧 안에 맞추기)"
   },
   "images": {
     "hero": {
