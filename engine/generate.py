@@ -317,6 +317,34 @@ COUPANG_GUIDE = """[쿠팡 상품 넣는 법 — 광고 글처럼 보이지 않�
 - 상품을 칭찬하지 말고 고르는 기준으로 말해요. 써 보지 않은 상품의 사용 후기처럼 쓰지 않아요.
 """
 
+# 네이버 유입 → 쿠팡 수익 구조 (2026-11-29 사장님 지시: 네이버 블로그·쿠팡 파트너스에 집중)
+# 문제: 최근 정규 글 12편 중 11편에 쿠팡 링크 → 블로그 전체가 광고 블로그로 보일 위험(업계 경험칙: 광고성 글 30~50% 이하).
+# 구조: 정보형 글(문제 해결)은 유입·신뢰를 쌓고 '구매 가이드' 글로 내부 링크 → 구매 가이드 글이 쿠팡 수익을 내요.
+BUY_GUIDE = """[이번 글은 '구매 가이드' — 이 블로그에서 쿠팡 수익을 내는 글]
+- 메인 검색어는 사기 직전 사람의 말(○○ 추천, ○○ 비교, ○○ 고르는 법, ○○ 종류, 가성비 ○○)에서 골라요. 데이터랩 쇼핑 클릭이 오르는 것 우선.
+- 제목: 메인 검색어 + 상황·기준 숫자. 예) '문풍지 추천, 틈 5mm 넘으면 모헤어 말고 이거' / '실리콘건 고르는 법, 1만원대면 충분한 집 vs 아닌 집'.
+  '내돈내산', '직접 써 봤더니' 같은 경험 표현은 운영자 경험 목록에 있을 때만.
+- 구성(이 순서): 첫 문단 결론(이런 집은 A, 이런 집은 B — 상품 링크 없이 종류로) → 고르는 기준 2~3가지(규격, 사용 상황, 흔한 실수) →
+  '어떤 걸 살까' 비교표 + 쿠팡 상품 2~3개(이 글에서는 두 번째~세 번째 소제목 자리) → 설치·사용 순서 짧게 → 이런 경우는 사지 말고 업체(한계) → 자주 묻는 질문.
+- 비교표 행마다 '이런 집에 맞음'을 구체적으로(틈 크기, 문 재질, 예산). 상품 칭찬 문구·최저가·지금 구매 같은 판매 문구 금지.
+- 이 글 끝에 관련 정보형 글 1~2개를 내부 링크로(문제 해결은 여기 정리)."""
+INFO_FUNNEL = """[정보형 글의 쿠팡 규칙 — 블로그가 광고 블로그로 보이지 않게]
+- 이 글은 쿠팡 링크 없이 문제 해결로 끝내는 게 기본이에요. coupang_wish 는 비워 두세요.
+- 무언가를 사야 해결되는 주제면, '어떤 걸 살까' 자리에 아래 [우리 구매 가이드 글] 중 맞는 글을 '뭘 살지는 여기 정리해 뒀어요' 한 줄로 내부 링크.
+- 맞는 구매 가이드 글이 아직 없고 꼭 사야 하는 부품이면 쿠팡 상품은 1개만(비교표 없이 규격 한 줄 + 링크)."""
+
+
+def buy_guides(site):
+    """이 블로그에 올라간 구매 가이드 글 (정보형 글에서 내부 링크로 보내는 곳)"""
+    out = []
+    for d in post_dirs(site["id"]):
+        p = load_json(d / "post.json", {}) or {}
+        url = (p.get("published") or {}).get("blog_url")
+        if p.get("kind") == "buy" and url:
+            out.append(f"- {p.get('title', '')}: {url}")
+    return out[-15:]
+
+
 TITLE_GUIDE = """[제목 정하기 — 본문만큼 중요해요]
 1. 먼저 메인 키워드로 웹 검색해서 지금 상위에 있는 글 제목 3~5개를 보고, 그 제목들이 빠뜨린 것(구체적 숫자, 기준, 대상, 상황, 결론)을 찾아요. title_research 에 '상위 제목들의 공통점 / 우리가 다르게 갈 점'을 한 줄로.
 2. 서로 다른 패턴으로 후보 5개: 결론 먼저(답을 제목에), 숫자·기준(금액, 개수, mm, 기간), 실수·손해 피하기, 짜증 장면(독자가 겪는 그 순간), 반전(다들 믿는 것과 다른 사실), 대상·상황 특정, 비교(A vs B).
@@ -415,8 +443,16 @@ def build_prompt(site, topic, notes, view=None):
         if m.get("internal_links", True) and links:
             p.append("[내부 링크 후보 — 관련 있는 글만 본문에 2~3개 자연스럽게 [제목](주소)로]\n" + "\n".join(f"- {x['title']}: {x['url']}" for x in links))
         cp = coupang_items(site)
-        if (m.get("coupang") or {}).get("enabled") and m.get("stage") != "pre_adsense":
+        funnel = (m.get("coupang") or {}).get("funnel") and "buy" in (site.get("topic_mix") or {})
+        if funnel and not topic and site.get("_mix_turn") != "buy":
+            cp = []  # 정보형 차례: 쿠팡 목록을 주지 않아요 (구매 가이드 글로 보내기)
+            p.append(INFO_FUNNEL)
+            g = buy_guides(site)
+            p.append("[우리 구매 가이드 글]\n" + ("\n".join(g) if g else "(아직 없음 → 꼭 사야 하면 쿠팡 1개만)"))
+        elif (m.get("coupang") or {}).get("enabled") and m.get("stage") != "pre_adsense":
             p.append(COUPANG_GUIDE)
+            if funnel and site.get("_mix_turn") == "buy":
+                p.append(BUY_GUIDE)
         if cp:
             p.append("[쿠팡 파트너스 링크 — 아래 주소만 그대로 사용, 다른 쇼핑 링크 금지. "
                      "대가성 문구는 프로그램이 글 맨 위에 한 번 넣으니 본문·링크 옆에는 쓰지 마세요. "
@@ -1114,6 +1150,11 @@ def keyword_pool(site, n_seeds=15, keep=12):
         st = x.get("shop_trend")
         if st is not None and st > 20:
             x["score"] += 0.15
+        if site.get("_mix_turn") == "buy":  # 구매 가이드 차례: 사기 직전 검색어(추천·비교·고르는 법)와 쇼핑 클릭 오르는 것을 크게 앞으로
+            if keyword_intent(x["kw"]) == "구매형" or re.search(r"(고르는|종류|차이)", x["kw"]):
+                x["score"] += 0.6
+            if st is not None:
+                x["score"] += max(-0.3, min(0.5, st / 100))
     band.sort(key=lambda x: -x["score"])
     out = band[:keep]
     for x in out:

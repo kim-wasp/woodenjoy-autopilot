@@ -100,3 +100,10 @@ def fill(items, today):
         })
         n += 1
     return n
+
+
+def report(kind, start, end):
+    """쿠팡 파트너스 실적 리포트 (kind: clicks / orders / cancels / commission). start·end 는 YYYYMMDD.
+    글 단위가 아니라 날짜 단위 합계예요. 실패하면 None"""
+    q = urllib.parse.urlencode({"startDate": start, "endDate": end})
+    return _call("GET", f"{BASE}/reports/{kind}?{q}")
