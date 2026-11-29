@@ -14,7 +14,9 @@
     "via": "uplika",
     "category": "인테리어·DIY 자료",
     "account_id": "conn_a60a9493d7cf850d",
-    "review_open_type": "private"
+    "review_open_type": "private",
+    "search_api_analysis": false,
+    "_search_api_설명": "2026-11-29: 네이버 검색 API(블로그·웹문서 등)는 API HUB 특약상 결과를 보여주는 용도만 허용(AI 입력·저장·가공·수익화 금지). 그래서 글감 고르기에는 쓰지 않음(false). 순위 확인 대체용으로만 쓰고 21일 지나면 지움. 분석에는 데이터랩(검색어 트렌드·쇼핑인사이트)을 씀"
   },
   "social_via": "meta",
   "_social_via_설명": "meta: 인스타·스레드는 Meta 공식 API로 직접 (기본) / uplika: 인스타·스레드도 uplika로 (uplika 월 한도에 같이 잡힘)",

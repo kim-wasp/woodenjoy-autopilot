@@ -184,6 +184,10 @@ def main():
         print(f"공식 API로 {n}개 확인")
         if n:
             data["last_error"] = (data.get("last_error", "") + " → 네이버 검색 API(블로그/웹문서 순위)로 대신 확인").strip(" →")
+    # 네이버 검색 API 로 얻은 순위는 API HUB 특약상 오래 보관하지 않아요 (서버 이력 조회 목적 최대 21일) → 21일 지난 api 기록은 지움
+    cutoff = (NOW - timedelta(days=21)).isoformat()
+    for rec in data["posts"].values():
+        rec["checks"] = [c for c in rec.get("checks", []) if c.get("method") != "api" or (c.get("at") or "") >= cutoff]
     data["updated"] = NOW.isoformat(timespec="minutes")
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 

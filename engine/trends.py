@@ -261,7 +261,7 @@ def ranks_block(site_id):
         return ""
     lines = []
     for p in posts[-20:]:
-        c = [x for x in p["checks"] if x.get("read", True)]
+        c = [x for x in p["checks"] if x.get("read", True) and x.get("method") != "api"]  # 검색 API 로 잰 순위는 AI 에 넣지 않아요(약관)
         if not c:
             continue
         best = min([x["rank"] for x in c if x.get("rank")] or [None], key=lambda v: v or 99)
@@ -293,7 +293,13 @@ def search_demand(candidates):
     """설명형 검색어 후보들 중 사람들이 실제로 치는 것 고르기.
     점수 = 네이버 월간 검색 수 + 구글 자동완성에 그대로(또는 거의 그대로) 나오면 가산. 반환: (고른 검색어, 네이버 검색 수, 자동완성 목록)"""
     best, seen = None, {}
-    for c in [x.strip() for x in candidates if x and x.strip()][:4]:
+    cands = [x.strip() for x in candidates if x and x.strip()][:4]
+    try:  # 네이버 데이터랩: 최근 2주 검색 증가율 (한 번에 묶어서 1회 호출)
+        import naver_datalab as dl
+        growth = dl.search_growth(cands)
+    except Exception:  # noqa: BLE001
+        growth = {}
+    for c in cands:
         head = c.split()[0] if " " in c else c
         sug = seen.get(head)
         if sug is None:
@@ -301,7 +307,8 @@ def search_demand(candidates):
         norm = lambda w: re.sub(r"\s+", "", w)  # noqa: E731
         in_sug = any(norm(c) == norm(x) or norm(x).startswith(norm(c)) for x in sug)
         nv = naver_volume(c) or 0
-        score = nv + (500 if in_sug else 0)
+        g = growth.get(c)
+        score = (nv + (500 if in_sug else 0)) * (1 + max(-0.5, min(1.0, (g or 0) / 100)))
         if best is None or score > best[3]:
             best = (c, nv, sug, score, in_sug)
     if not best:

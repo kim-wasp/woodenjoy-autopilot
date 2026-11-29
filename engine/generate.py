@@ -930,12 +930,22 @@ def season_candidates(site, n=8):
         '"trend_keyword": "관련 있는 구글 트렌드 검색어(없으면 빈 문자열)", "angle": "이 글이 답할 질문 한 줄"}]}'])
     res = llm.ask_json(SYSTEM, prompt, model="claude-haiku-5-5", web_search=False, max_tokens=3000, mock_name=f"{site['id']}_ideas")
     out = []
+    try:  # 네이버 데이터랩: 최근 2주 검색 증가율 (계절 글은 '지금 오르는 중'이 핵심)
+        import naver_datalab as dl
+        sg = dl.search_growth([x.get("keyword") or "" for x in (res.get("ideas") or [])[:n]])
+    except Exception as e:  # noqa: BLE001
+        log(f"  데이터랩 건너뜀: {e}")
+        dl, sg = None, {}
     for x in (res.get("ideas") or [])[:n]:
         nv = trends.naver_volume(x.get("keyword") or "")
         t = next((t for t in tr if x.get("trend_keyword") and t["keyword"] == x["trend_keyword"]), None)
         x["metrics"] = {"naver_month": nv, "trend": t["keyword"] if t else "", "trend_label": t["traffic_label"] if t else ""}
         x["why"] = (f"네이버 월간 검색 {nv:,}회" if nv else "네이버 검색 수 확인 못 함") + (f", 구글 검색 급증 '{t['keyword']}' {t['traffic_label']}" if t else "") + f", {now.month}월 시기 주제"
-        x["score"] = (nv or 0) + (t["traffic"] if t else 0)
+        g = sg.get(x.get("keyword") or "")
+        x["metrics"]["naver_trend_2w"] = g
+        if g is not None:
+            x["why"] += f", 네이버 검색 최근 2주 {dl.label(g)}(데이터랩)"
+        x["score"] = ((nv or 0) + (t["traffic"] if t else 0)) * (1 + max(-0.5, min(1.0, (g or 0) / 100)))
         out.append(x)
     out.sort(key=lambda x: x["score"], reverse=True)
     return out
@@ -1064,11 +1074,27 @@ def keyword_pool(site, n_seeds=15, keep=12):
     band = [x for x in pool.values() if lo <= x["vol"] <= hi and (x["seed"] or related(x["kw"]))]
     band.sort(key=lambda x: (not x["seed"], -x["vol"]))
     band = band[:40]
+    # 네이버 '검색 API'(블로그 글 수)는 API HUB 특약(2026-09-20)상 결과를 보여주는 용도만 돼요 → 기본은 쓰지 않음.
+    # config/settings.json naver.search_api_analysis = true 로 켜야만 써요 (그때도 AI 프롬프트에는 넣지 않음)
+    use_search_api = ((load_json(ROOT / "config/settings.json", {}) or {}).get("naver") or {}).get("search_api_analysis") is True
     for x in band:
-        try:
-            x["docs"] = kt.blog_total(x["kw"], False)
-        except Exception:  # noqa: BLE001
-            x["docs"] = None
+        x["docs"] = None
+        if use_search_api:
+            try:
+                x["docs"] = kt.blog_total(x["kw"], False)
+            except Exception:  # noqa: BLE001
+                pass
+    # 네이버 데이터랩(약관상 분석 가능): 최근 2주 검색 증가율, 구매형이면 쇼핑 클릭 증가율
+    try:
+        import naver_datalab as dl
+        sg = dl.search_growth([x["kw"] for x in band[:20]])
+        buy = [x["kw"] for x in band[:20] if keyword_intent(x["kw"]) == "구매형" or site["id"] == "woodenjoy"]
+        shg = dl.shop_growth(buy[:10]) if buy and site.get("coupang_shop_trend", site["id"] == "woodenjoy") else {}
+    except Exception as e:  # noqa: BLE001
+        log(f"  데이터랩 건너뜀: {e}")
+        sg, shg = {}, {}
+    for x in band:
+        x["trend"], x["shop_trend"] = sg.get(x["kw"]), shg.get(x["kw"])
     for x in band:
         d = x.get("docs")
         x["ratio"] = round(x["vol"] / d, 2) if d else None
@@ -1081,18 +1107,21 @@ def keyword_pool(site, n_seeds=15, keep=12):
                 + (0.2 if len(x["kw"]) >= 7 else 0)
         else:
             x["score"] = (math.log10(x["vol"]) * min(x["ratio"], 3) if x["ratio"] is not None else mid) + (0.3 if x["seed"] else 0)
+        # 데이터랩: 지금 뜨는 검색어는 앞으로, 꺾이는 검색어는 뒤로 (최대 ±0.4)
+        t = x.get("trend")
+        if t is not None:
+            x["score"] += max(-0.4, min(0.4, t / 100))
+        st = x.get("shop_trend")
+        if st is not None and st > 20:
+            x["score"] += 0.15
     band.sort(key=lambda x: -x["score"])
     out = band[:keep]
     for x in out:
         x["intent"] = keyword_intent(x["kw"])
-    for x in out[:3]:  # 상위 후보 3개는 지금 네이버 상위 글 제목까지 (제목 정하기에 씀)
-        try:
-            r = kt.blog_search(x["kw"], display=10)
-        except Exception:  # noqa: BLE001
-            r = None
-        if r:
-            x["top_titles"] = r["titles"][:10]
-    log("  키워드 후보: " + ", ".join(f"{x['kw']}({x['vol']}" + (f"/{x['docs']}" if x.get("docs") else "") + ")" for x in out))
+    # (예전) 상위 후보의 네이버 블로그 상위 글 제목을 프롬프트에 넣었는데, 검색 API 결과를 AI 에 넣는 건 약관 위반이라 뺐어요 (2026-11-29)
+    import naver_datalab as _dl
+    log("  키워드 후보: " + ", ".join(f"{x['kw']}({x['vol']}" + (f", 검색 {_dl.label(x['trend'])}" if x.get("trend") is not None else "")
+                                    + (f", 쇼핑 {_dl.label(x['shop_trend'])}" if x.get("shop_trend") is not None else "") + ")" for x in out))
     return out
 
 
@@ -1114,15 +1143,18 @@ def keyword_intent(kw):
 def keyword_pool_block(pool):
     if not pool:
         return ""
-    rows = "\n".join(f"- {x['kw']} [{x.get('intent', '')}]: 월 검색 {x['vol']:,}회" + (f", 블로그 글 {x['docs']:,}개 (검색÷글 {x['ratio']})" if x.get("docs") else "")
-                      + (("\n  지금 네이버 상위 글 제목: " + " | ".join(x["top_titles"][:8])) if x.get("top_titles") else "") for x in pool)
+    import naver_datalab as dl
+    # 네이버 검색 API 결과(블로그 글 수·상위 글 제목)는 약관상 AI 에 넣지 않아요. 검색광고 키워드 도구 + 데이터랩 값만
+    rows = "\n".join(f"- {x['kw']} [{x.get('intent', '')}]: 월 검색 {x['vol']:,}회"
+                      + (f", 최근 2주 검색 {dl.label(x['trend'])}(데이터랩)" if x.get("trend") is not None else "")
+                      + (f", 쇼핑 클릭 {dl.label(x['shop_trend'])}" if x.get("shop_trend") is not None else "") for x in pool)
     return ("[이번 글 메인 키워드 후보 — 네이버 검색광고 키워드 도구 실제 값, 위에서부터 유리한 순]\n" + rows + "\n"
             "규칙: 이 중 하나를 keywords.main 으로 정하고 그 검색어로 찾는 사람의 궁금증에 답하는 글을 쓰세요. "
             "사이트 주제와 안 맞거나 최근 글과 겹치면 다음 후보로. 제목 앞쪽에 메인 키워드를 그대로(띄어쓰기는 자연스럽게). "
             "같은 목록의 관련 검색어 2~4개는 소제목에 하나씩 녹여 keywords.sub 에. 월 검색 100회 밑의 검색어는 메인으로 쓰지 마세요. "
-            "why_this_topic 에 고른 키워드의 검색 수(와 글 수)를 그대로 적으세요. "
+            "why_this_topic 에 고른 키워드의 검색 수(와 데이터랩 증가율)를 그대로 적으세요. 검색이 오르는 중인 검색어는 지금 쓰면 유리해요. "
             "[구매형]은 바로 살 사람의 검색어(쿠팡 링크가 자연스러운 글), [정보형]은 사기 전·문제 해결 검색어(검색 유입·애드포스트용), [지역형]은 동네 검색어예요. 사이트 수익 구조에 맞는 쪽을 고르고, 최근 글이 한쪽으로 몰리지 않게 섞어요. "
-            "네이버 상위 글 제목이 있으면 제목 정하기 1단계는 웹 검색 대신 그 제목들로 해요(문장은 베끼지 말고 패턴과 빠진 점만).")
+            "")
 
 
 def pick_topic(site):
