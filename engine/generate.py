@@ -133,6 +133,19 @@ CARD_GUIDE = """카드(인스타 캐러셀, 1080x1350) 규칙:
 - 표지에 개수를 약속했으면 안쪽 장에서 정확히 그 개수만큼 채워요(부풀리려고 빈 장 넣기 금지).
 - 마지막 장은 행동 하나만(이번 마무리 지시를 따라요). 여러 행동을 한꺼번에 요구하지 않아요."""
 
+def series_block(site):
+    """인스타 연재 번호 (2026-11-29 팔로워 늘리기): '#12' 처럼 번호가 붙으면 다음 편을 보려고 팔로우해요.
+    번호 = 이 사이트에서 인스타에 올라간 글 수 + 1. 설정: site.json instagram.series"""
+    name = (site.get("instagram") or {}).get("series")
+    if not name:
+        return ""
+    n = sum(1 for d in post_dirs(site["id"]) if ((load_json(d / "post.json", {}) or {}).get("published") or {}).get("instagram")) + 1
+    return (f"[인스타 연재 — 팔로우하면 다음 편을 보게]\n이 카드는 '{name}' #{n} 이에요.\n"
+            f"- 표지 sub 첫 줄을 정확히 '{name} #{n}' 으로 (표지 badge 는 여전히 쓰지 않아요).\n"
+            f"- 마지막 장 sub 한 줄에 '팔로우하면 #{n + 1} 이어서 봐요' 같은 다음 편 안내를 넣어요(문장은 매번 다르게, 다음 편 주제는 지어내지 않기).\n"
+            f"- 캡션 마지막 줄 바로 위에 '{name} #{n}' 한 줄.")
+
+
 PHOTO_CARD_GUIDE = """[인스타 사진 카드 모드] 카드 중 2~4장은 사진 배경 카드로 만드세요: {"title":"…","sub":"…","photo":"photo1.jpg"} (body 없이, 흰 글자가 사진 위에 올라가요).
 표지는 반드시 사진 배경 카드(photo1.jpg). 사진 파일 이름은 photo_prompts 의 번호와 맞추세요(photo1.jpg = id 1)."""
 
@@ -467,6 +480,9 @@ def build_prompt(site, topic, notes, view=None):
     if needs_cards(site):
         p.append(CARD_GUIDE)
         p.append(skills.block("instagram-kr"))
+        sb = series_block(site)
+        if sb:
+            p.append(sb)
     if site.get("threads", {}).get("enabled"):
         p.append(THREADS_GUIDE)
         p.append(THREADS_REACT)

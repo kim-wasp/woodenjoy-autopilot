@@ -32,7 +32,8 @@
   "instagram": {
     "enabled": true,
     "handle": "infobay_kr",
-    "token_secret": "IG_TOKEN_INFOBAY"
+    "token_secret": "IG_TOKEN_INFOBAY",
+    "series": "갈리는 상식"
   },
   "threads": {
     "enabled": true,

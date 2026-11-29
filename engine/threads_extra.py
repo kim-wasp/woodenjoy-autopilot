@@ -1,0 +1,142 @@
+"""링크 없는 스레드 수다 글 (2026-11-29 사장님 결정, 팔로워 늘리기).
+
+왜: 블로그 글과 묶인 스레드만 올리면 계정이 '링크 올리는 계정'으로 보여요. 사람처럼 수다 떠는 글이 섞여야
+처음 본 사람이 팔로우하고, 링크 글의 도달도 덜 깎여요.
+
+- 설정: sites/<id>/site.json "threads_extra": {"enabled": true, "times": ["21:30"]}
+- 시간이 지났고 그 시간대 글을 아직 안 올렸으면 1개 올려요 (스레드 댓글 답글 워크플로가 매시간 부름)
+- 본문 1개 + 정보 댓글 1개, 링크·해시태그 없음. 첫 줄 세기 규칙(HOOK_COMMON) 그대로
+- 승인 없이 바로 올라가요 (링크·상품 없는 짧은 글만). 점검(반말·길이·낚시 문구)에 걸리면 한 번 고치고, 그래도 걸리면 안 올려요
+- 기록: status/threads_extra.json
+
+사용:
+  python3 engine/threads_extra.py due            올릴 차례면 올리기
+  python3 engine/threads_extra.py due --dry-run  만들기만 하고 출력
+"""
+import sys
+import time
+from pathlib import Path
+
+import requests
+
+sys.path.insert(0, str(Path(__file__).parent))
+from common import ROOT, load_json, load_site, log, now_kst, save_json, secret, site_ids  # noqa: E402
+import llm  # noqa: E402
+import skills  # noqa: E402
+
+TH = "https://graph.threads.net/v1.0"
+STATE = ROOT / "status" / "threads_extra.json"
+
+KINDS = {
+    "투덜": "이 분야를 해 본 사람만 아는 짜증·민망 순간 한 장면. 정보 없이 공감만. 마지막 줄은 '너도 그래?' 류가 아니라 구체적으로 고르게 하는 질문.",
+    "고백": "흔히 하는 실수를 '나 이거 했었어'가 아니라 '이거 하는 사람 많더라' 시점으로. 지어낸 내 경험 금지.",
+    "논쟁": "이 분야에서 사람들이 실제로 갈리는 선택 하나(A vs B). 양쪽 이유 한 줄씩, 마지막에 고르게.",
+    "숫자": "확인된 숫자 하나로 놀라게(가격, 시간, 규격). 숫자는 우리 블로그 글이나 공식 자료에 있는 것만.",
+    "질문": "팔로워에게 진짜 궁금한 걸 묻는 글. 다음 블로그 글감으로 쓸 수 있게 구체적으로.",
+}
+
+
+def due_slots(site, st):
+    cfg = site.get("threads_extra") or {}
+    now = now_kst()
+    today = now.strftime("%Y-%m-%d")
+    done = set((st.get(site["id"]) or {}).get("slots_done", []))
+    out = []
+    for t in cfg.get("times", ["21:30"]):
+        hh, mm = map(int, t.split(":"))
+        if (now.hour, now.minute) >= (hh, mm) and f"{today} {t}" not in done and now.hour - hh < 3:
+            out.append(f"{today} {t}")
+    return out
+
+
+def make(site, st):
+    from generate import THREADS_GUIDE, site_profile, th_problems, threads_hook_block, published_posts
+    rec = st.get(site["id"]) or {}
+    hist = rec.get("history", [])[-12:]
+    used = [h.get("kind") for h in hist[-3:]]
+    kind = next((k for k in KINDS if k not in used), "투덜")
+    titles = [x["title"] for x in published_posts(site["id"])][-15:]
+    prompt = "\n\n".join([
+        f"[사이트]\n{site_profile(site)}", f"[지금] {now_kst():%Y-%m-%d %H:%M}",
+        THREADS_GUIDE, skills.block("threads-kr"), threads_hook_block(site),
+        f"[이번 글 종류: {kind}]\n{KINDS[kind]}",
+        "[이 글은 블로그 링크가 없는 수다 글이에요]\n- posts 는 2개만: 본문(200자 이내), 정보 댓글(반말 2~3줄). 대댓글·링크·{LINK}·해시태그 없음.\n"
+        "- 우리 블로그 최근 글 주제 안에서 고르되, 글을 요약하지 말고 그 주제를 겪는 사람의 한 장면으로.",
+        "[최근 블로그 글 제목]\n" + "\n".join(titles or ["(없음)"]),
+        "[최근 수다 글 첫 줄 — 겹치지 않게]\n" + "\n".join(h.get("first", "") for h in hist) if hist else "",
+        '출력 JSON: {"hooks": ["첫 줄 후보 3개"], "hook_scores": [8, 7, 9], "posts": ["본문", "정보 댓글"], "topic_tag": "주제 태그 1개"}'])
+    model = (site.get("llm") or {}).get("model")
+    res = llm.ask_json("너는 이 스레드 계정을 운영하는 사람이야. JSON만 출력해.", prompt, model=model, web_search=False, max_tokens=2000,
+                       mock_name="threads_extra")
+    posts = [p for p in (res.get("posts") or []) if p][:2]
+    probs = th_problems(posts, res.get("topic_tag")) + (["링크 들어감"] if any("http" in p or "{LINK}" in p for p in posts) else [])
+    if probs:
+        log("  점검 걸림 → 한 번 고치기: " + "; ".join(probs))
+        res = llm.ask_json("너는 이 스레드 계정을 운영하는 사람이야. JSON만 출력해.",
+                           prompt + "\n\n[고칠 점]\n" + "\n".join(probs), model=model, web_search=False, max_tokens=2000, mock_name="threads_extra")
+        posts = [p for p in (res.get("posts") or []) if p][:2]
+        probs = th_problems(posts, res.get("topic_tag")) + (["링크 들어감"] if any("http" in p or "{LINK}" in p for p in posts) else [])
+    return kind, posts, res.get("topic_tag", ""), probs
+
+
+def _publish(tok, text, reply_to=None, tag=None):
+    data = {"media_type": "TEXT", "text": text, "access_token": tok}
+    if reply_to:
+        data["reply_to_id"] = reply_to
+    if tag:
+        data["topic_tag"] = tag
+    c = requests.post(f"{TH}/me/threads", data=data, timeout=30)
+    if c.status_code >= 400 and tag:
+        data.pop("topic_tag")
+        c = requests.post(f"{TH}/me/threads", data=data, timeout=30)
+    if c.status_code >= 400:
+        raise RuntimeError(f"{c.status_code} {c.text[:200]}")
+    time.sleep(5)
+    p = requests.post(f"{TH}/me/threads_publish", data={"creation_id": c.json()["id"], "access_token": tok}, timeout=30)
+    if p.status_code >= 400:
+        raise RuntimeError(f"{p.status_code} {p.text[:200]}")
+    return p.json()["id"]
+
+
+def due(dry=False):
+    st = load_json(STATE, {}) or {}
+    for sid in site_ids():
+        site = load_site(sid)
+        if not site.get("enabled") or not (site.get("threads") or {}).get("enabled") or not (site.get("threads_extra") or {}).get("enabled"):
+            continue
+        slots = due_slots(site, st)
+        if not slots:
+            continue
+        slot = slots[0]
+        log(f"[{sid}] 수다 글 차례: {slot}")
+        kind, posts, tag, probs = make(site, st)
+        rec = st.setdefault(sid, {"slots_done": [], "history": []})
+        if probs or len(posts) < 1:
+            log(f"  점검을 못 넘어서 이번 차례는 건너뛰어요: {probs}")
+            rec["slots_done"].append(slot)
+            continue
+        if dry:
+            log(f"  [시험] {kind}\n" + "\n---\n".join(posts))
+            continue
+        tok = secret(site["threads"]["token_secret"])
+        ids = []
+        try:
+            ids.append(_publish(tok, posts[0], tag=tag.replace("#", "").strip()[:50] or None))
+            if len(posts) > 1:
+                time.sleep(3)
+                ids.append(_publish(tok, posts[1], reply_to=ids[0]))
+        except Exception as e:  # noqa: BLE001
+            log(f"  올리기 실패: {e}")
+        rec["slots_done"] = (rec["slots_done"] + [slot])[-60:]
+        if ids:
+            rec["history"] = (rec["history"] + [{"at": now_kst().isoformat(timespec="minutes"), "kind": kind, "ids": ids,
+                                                  "first": posts[0].split("\n")[0][:60], "text": posts[0][:200]}])[-60:]
+            log(f"  올림: {posts[0].splitlines()[0]}")
+    if not dry:
+        st["updated"] = now_kst().isoformat(timespec="minutes")
+        save_json(STATE, st)
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "due":
+        due(dry="--dry-run" in sys.argv)
