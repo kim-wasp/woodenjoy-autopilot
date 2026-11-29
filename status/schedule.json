@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:45+09:00",
+  "updated": "2026-11-29T20:47+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1731,6 +1731,15 @@
       "state": "planned"
     },
     {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-11-29-year-end-greeting-suko-boss-2026",
+      "title": "연말인사말 상사에게 '수고하셨습니다' 써도 될까?",
+      "platform": "blog",
+      "at": "2026-11-30T07:00+09:00",
+      "state": "planned"
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-11-26-tv-wall-mount-bracket-anchor-drywall",
@@ -1740,12 +1749,30 @@
       "state": "planned"
     },
     {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-11-29-year-end-greeting-suko-boss-2026",
+      "title": "연말인사말 상사에게 '수고하셨습니다' 써도 될까?",
+      "platform": "threads",
+      "at": "2026-11-30T12:30+09:00",
+      "state": "planned"
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-11-26-tv-wall-mount-bracket-anchor-drywall",
       "title": "벽걸이TV 거치대 석고벽에 피스만 박으면 빠져나와요, 앙카는 콘크리트까지",
       "platform": "threads",
       "at": "2026-11-30T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-11-29-year-end-greeting-suko-boss-2026",
+      "title": "연말인사말 상사에게 '수고하셨습니다' 써도 될까?",
+      "platform": "instagram",
+      "at": "2026-11-30T21:00+09:00",
       "state": "planned"
     },
     {
