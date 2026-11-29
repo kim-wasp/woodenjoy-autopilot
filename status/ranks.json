@@ -438,6 +438,14 @@
      "read": true,
      "briefing": false,
      "cited": false
+    },
+    {
+     "day": 14,
+     "at": "2026-11-29T15:13+09:00",
+     "rank": null,
+     "area": "블로그 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -454,6 +462,14 @@
      "read": true,
      "briefing": true,
      "cited": false
+    },
+    {
+     "day": 14,
+     "at": "2026-11-29T15:13+09:00",
+     "rank": 79,
+     "area": "블로그 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -824,7 +840,128 @@
      "cited": false
     }
    ]
+  },
+  "https://sisibibinote.kr/posts/cheonghae-unit-dispatch-national-assembly-consent-/": {
+   "title": "청해부대 파병, 대통령 혼자 못 보낸다…오만 남방 2배·395명",
+   "keyword": "청해부대 파병",
+   "site": "sisibibi",
+   "checks": [
+    {
+     "day": 1,
+     "at": "2026-11-29T15:13+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
+  },
+  "https://sisibibinote.kr/posts/equal-pay-equal-work-law-labor-business-oppose/": {
+   "title": "동일노동 동일임금, 월급 194만원 차이인데 노사 둘 다 난색인 이유",
+   "keyword": "동일노동 동일임금",
+   "site": "sisibibi",
+   "checks": [
+    {
+     "day": 1,
+     "at": "2026-11-29T15:13+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
+  },
+  "https://blog.naver.com/cafe_peanut/224481547026": {
+   "title": "실리콘 쏘는법, 초산·비초산·수성 잘못 고르면 다시 뜯어요",
+   "keyword": "실리콘 쏘는법",
+   "site": "woodenjoy",
+   "checks": [
+    {
+     "day": 7,
+     "at": "2026-11-29T15:13+09:00",
+     "rank": 80,
+     "area": "블로그 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
+  },
+  "https://blog.naver.com/cafe_peanut/224483099714": {
+   "title": "벽구멍 메우기, 퍼티 한 번에 두껍게 바르면 갈라져요… 1mm씩 2번",
+   "keyword": "벽구멍 메우기",
+   "site": "woodenjoy",
+   "checks": [
+    {
+     "day": 7,
+     "at": "2026-11-29T15:13+09:00",
+     "rank": 84,
+     "area": "블로그 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
+  },
+  "https://blog.naver.com/cafe_peanut/224488091234": {
+   "title": "현관문 도어락 교체, 사 놓고 구멍 안 맞는 집은 3곳을 안 쟀어요",
+   "keyword": "현관문 도어락 교체",
+   "site": "woodenjoy",
+   "checks": [
+    {
+     "day": 3,
+     "at": "2026-11-29T15:13+09:00",
+     "rank": null,
+     "area": "블로그 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
+  },
+  "https://blog.naver.com/cafe_peanut/224489460480": {
+   "title": "창문 결로방지 테이프 붙였는데 유리는 그대로? 습도 60%부터 보세요",
+   "keyword": "창문결로방지",
+   "site": "woodenjoy",
+   "checks": [
+    {
+     "day": 3,
+     "at": "2026-11-29T15:13+09:00",
+     "rank": null,
+     "area": "블로그 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
+  },
+  "https://blog.naver.com/cafe_peanut/224490950843": {
+   "title": "모헤어 문풍지 붙였더니 창문 뻑뻑? 털이 틈보다 길면 그래요",
+   "keyword": "모헤어문풍지",
+   "site": "woodenjoy",
+   "checks": [
+    {
+     "day": 3,
+     "at": "2026-11-29T15:13+09:00",
+     "rank": 52,
+     "area": "블로그 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
+  },
+  "https://blog.naver.com/cafe_peanut/224492549368": {
+   "title": "도어락 건전지 교체했는데 또 삐삐? 충전지 1.2V면 그래요",
+   "keyword": "도어락 건전지 교체",
+   "site": "woodenjoy",
+   "checks": [
+    {
+     "day": 3,
+     "at": "2026-11-29T15:13+09:00",
+     "rank": null,
+     "area": "블로그 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
   }
  },
- "updated": "2026-11-29T13:06+09:00"
+ "updated": "2026-11-29T15:13+09:00",
+ "last_error": "네이버 검색 API(블로그/웹문서 순위)로 대신 확인"
 }
