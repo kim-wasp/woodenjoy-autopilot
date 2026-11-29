@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:48+09:00",
+  "updated": "2026-11-29T20:49+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1728,6 +1728,16 @@
       "title": "⚡ 집 줬더니 연락 끊겨도 등기 끝나면 못 돌려받는다는 보도",
       "platform": "threads",
       "at": "2026-11-29T20:48:07+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-11-29-issue-1332",
+      "title": "⚡ 이윤진 반셀프 인테리어 화제, 셀프 범위와 확인할 것 정리",
+      "platform": "threads",
+      "at": "2026-11-29T20:49:20+09:00",
       "state": "done",
       "url": null
     },
