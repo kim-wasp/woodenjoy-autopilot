@@ -124,3 +124,9 @@
 - Cloudflare 요청 수는 대부분 해외 봇이라 성과 지표로 못 씀 → Web Analytics(실제 방문) 화면으로 볼 것.
 - Claude 실제 청구: 11/16~22 하루 $8.43(일괄 정리 포함) → 11/24~28 하루 $3.58. 한 달 약 $107, Max 크레딧 $100 근처. 캐시는 순절약(Opus 캐시 저장 $5.63, 읽기 $0.38).
 - 11/29 진행: (1) 시시비비 지난 이슈 글 맨 위 '이 이슈 최신 상황' 안내 + 검색 설명을 최신 상황으로, 새 글 검색 설명은 앞 40자에 결론과 숫자. (2) 순위 확인: 사이트별로 고르게(우드엔조이 먼저), uplika 확장이 꺼지면 네이버 검색 API(블로그/웹문서 순위)로 대신 → NAVER API HUB 키(NAVER_HUB_ID/NAVER_HUB_KEY, 블로그·웹문서 구독) 11/29 등록 완료, API 순위 확인 정상. 블로그 탭 정확도순 순위라 통합검색 순위와 다름(method: api). 이 키가 없어서 키워드 고르기의 '블로그 글 수'가 그동안 비어 있었는데 이제 채워짐. 첫 API 확인: 우드엔조이 모헤어문풍지 52위, 방문경첩 79위, 실리콘 80위, 벽구멍 84위, 나머지 100위 밖. (3) 실패 알림: 글 만들기·업로드·주간 페이지·순위 확인 실패 시 ntfy 휴대폰 알림.
+
+## 11/29 밤 네이버 키우기 (4가지 진행)
+- 서이추: 예약 작업 '네이버 키우기 (매일 저녁)' trig_01KxknjsAH3j6qnfEfcywdkR, 매일 20:43 KST, 클라우드, 자동 승인. GROW.md 순서. 사장님 결정: 육아·살림·대형 블로그 포함, 하루 10곳 자동 신청, 고정 문구(site.json neighbors.message). 업체·광고·체험단만 제외. 기록 status/neighbors.json, 관리화면 '네이버 키우기'.
+- 구매 가이드 역링크: tools/buy_backlinks.py (rank-check 에서 실행) → status/backlinks.json. 첫 1건은 관리화면 승인, 이후 자동(site.json backlinks.auto). 실제 수정은 예약 작업이 uplika update_post 로 원본(source)+sourceVersion 받아 끝에 한 줄만.
+- 네이버 클립: engine/publish.py publish_clip, 릴스 올린 뒤 같은 영상을 클립에(콘텐츠 링크=블로그 글). 사장님이 클립 프로필 만들고 uplika 연결해야 함. 연결 후 site.json naver_clip.category 채우기(지금 비어서 자동 건너뜀).
+- 경험: E002·E003 사장님 확인 대기 중. 현장 사진은 스튜디오 '만들기'의 사진으로 글쓰기.
