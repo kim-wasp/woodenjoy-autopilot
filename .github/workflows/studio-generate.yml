@@ -73,6 +73,8 @@ jobs:
           COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
           NAVER_HUB_KEY: ${{ secrets.NAVER_HUB_KEY }}
+          NAVER_DATALAB_ID: ${{ secrets.NAVER_DATALAB_ID }}
+          NAVER_DATALAB_KEY: ${{ secrets.NAVER_DATALAB_KEY }}
           GH_TOKEN: ${{ github.token }}
           TOPIC: ${{ github.event.inputs.topic }}
           NOTES: ${{ github.event.inputs.notes }}

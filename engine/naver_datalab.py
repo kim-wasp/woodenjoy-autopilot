@@ -23,6 +23,10 @@ _OFF = {"search": False, "shop": False}
 
 
 def _keys():
+    """데이터랩 전용 Application 을 따로 만들었으면 NAVER_DATALAB_ID/KEY, 아니면 검색 API 와 같은 NAVER_HUB_ID/KEY"""
+    did, dkey = secret("NAVER_DATALAB_ID", required=False), secret("NAVER_DATALAB_KEY", required=False)
+    if did and dkey:
+        return did, dkey
     return secret("NAVER_HUB_ID", required=False), secret("NAVER_HUB_KEY", required=False)
 
 
