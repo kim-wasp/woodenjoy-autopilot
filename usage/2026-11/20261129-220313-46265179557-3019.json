@@ -1,0 +1,29 @@
+{
+"workflow": "스튜디오 글 만들기",
+"event": "workflow_dispatch",
+"run_id": "46265179557",
+"argv": [
+"engine/generate.py",
+"sisibibi",
+"--topic",
+"당원권 정지 뜻: 최민희 '2년 정지' 뒤 민주당 의원 152명 성명, 빠진 사람은?"
+],
+"entries": [
+{
+"t": "2026-11-29T22:03:13+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "글 쓰기(본문·SNS)",
+"where": "generate.generate",
+"model": "claude-opus-5-5",
+"input": 10,
+"cache_write": 74172,
+"cache_read": 138701,
+"output": 13015,
+"web_searches": 4,
+"sec": 117.7,
+"usd": 0.72668
+}
+]
+}
