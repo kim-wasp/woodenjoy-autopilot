@@ -1,0 +1,250 @@
+{
+  "id": "woodenjoy/2026-11-29-front-door-condensation-gap-check",
+  "site": "woodenjoy",
+  "title": "아침마다 현관문 결로 줄줄? 습기보다 문틀 틈부터 보세요",
+  "status": "draft",
+  "created_at": "2026-11-29T20:23+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "현관문 결로",
+    "sub": [
+      "결로방지",
+      "현관문 문풍지",
+      "외풍차단",
+      "현관문 고무패킹"
+    ]
+  },
+  "brief": {
+    "reader": "아침마다 현관 철문과 문틀이 젖어서 수건으로 닦고 있는 아파트·빌라 거주자",
+    "question": "현관문 결로는 닦아도 왜 또 생기고, 무엇부터 손봐야 하나?",
+    "answer": "문틀과 문 사이 틈부터 찾아서 갈라진 고무패킹을 바꾸고, 그다음 실내 습도를 40~60%로 맞춰요.",
+    "out_of_scope": "창문 유리 결로, 방풍비닐, 현관문 전체 교체 시공 방법",
+    "next_action": "오늘 밤 향 하나로 현관문 둘레 네 면을 돌며 틈 위치를 표시하기"
+  },
+  "why_this_topic": "메인 키워드 후보 1순위 '현관문결로'는 월 검색 590회에 데이터랩 최근 2주 +142%이고, 급등 연관어에서도 590회(7일 전 370회, +59%)로 올랐어요. 연관어 '결로방지'도 월 3,960회(+31%)예요. 최근 결로 글은 창문(결로방지 테이프, 물방울, 창틀 곰팡이)만 다뤄서 현관문은 겹치지 않아요. 한국건설기술연구원 답변처럼 근거가 확실한 자료가 있어서 사실만으로 쓸 수 있는 주제예요.",
+  "title_candidates": [
+    {
+      "title": "아침마다 현관문 결로 줄줄? 습기보다 문틀 틈부터 보세요",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "닦아도 또 젖는 현관문 결로, 1순위 원인은 문틀 틈이에요",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "매일 닦는 현관문 결로, 제습기보다 고무패킹 틈 먼저",
+      "pattern": "비교",
+      "score": 8
+    },
+    {
+      "title": "복도식 아파트 현관문 결로, 향 연기로 틈 4곳 찾기",
+      "pattern": "대상·상황",
+      "score": 7
+    },
+    {
+      "title": "현관문 결로 줄이는 순서 3단계, 습도는 40~60%",
+      "pattern": "숫자·기준",
+      "score": 7
+    }
+  ],
+  "title_research": "상위 글들은 '현관문 결로 원인과 해결 방법'처럼 습도·환기·단열을 한꺼번에 늘어놓고 끝나요 / 우리는 한국건설기술연구원이 먼저 보라고 한 문틀 틈 → 고무패킹 → 습도 순서와, 셀프로 할 일과 업체에 맡길 일의 경계를 제목과 본문에 담아요",
+  "meta_description": "현관 철문이 아침마다 젖는다면 습기보다 문틀 틈부터 보세요. 향 연기로 틈 찾는 4곳, 고무패킹과 문풍지 고르는 기준, 습도 40~60%, 업체에 맡길 문 4가지를 정리했어요.",
+  "hero_prompt": "Casual smartphone photo inside a Korean apartment entryway in winter, the inside face of a gray steel front door and its metal frame with water droplets and wet streaks running down the edge near the hinge side and pooling on the metal threshold, faint rust spots on the threshold, a pair of sneakers and a shoe rack edge at the frame border, mixed warm indoor light and cool light, slightly tilted framing, center of the door surface left fairly plain, realistic and a little messy, no people, no text",
+  "thumb_text": "매일 닦는 현관문\n범인은 문틀 틈?",
+  "category": "",
+  "kind": "main",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "한국건설기술연구원 묻고답하기: 복도식 아파트 현관문 결로현상 문의",
+      "url": "https://www.kict.re.kr/board.es?mid=a10504000000&bid=askanswr&act=view&list_no=3262&nPage=315"
+    },
+    {
+      "title": "정책브리핑: 실내생활 늘어나는 겨울철, 공기질 관리 어떻게?",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148909591"
+    },
+    {
+      "title": "국제뉴스: 겨울철 실내 환기 방법 어떻게?",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3740156"
+    },
+    {
+      "title": "케이파크 인포: 현관문 고무패킹 교체 가이드",
+      "url": "https://info.kpark.co.kr/p/front-door-rubber-packing-replacement-guide"
+    },
+    {
+      "title": "빌라 아파트 현관문 외풍차단 고무패킹 셀프 교체",
+      "url": "https://dinos.site/216"
+    },
+    {
+      "title": "클리앙: 신축 아파트 현관문에 결로가 생깁니다",
+      "url": "https://www.clien.net/service/board/kin/17844852"
+    },
+    {
+      "title": "데일리시큐: 뿌리는 뽁뽁이 단열스프레이 출시",
+      "url": "https://www.dailysecu.com/news/articleView.html?idxno=90279"
+    },
+    {
+      "title": "전자신문: 유리창 결로방지 단열스프레이",
+      "url": "https://www.etnews.com/20141202001969"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "순서형",
+    "ending": "의견",
+    "cover_hooks": [
+      "현관문 결로, 3단계로 줄여요",
+      "닦아도 또 젖는 현관문, 습기보다 틈 먼저",
+      "매일 닦는 현관문, 범인은 문틀 틈?"
+    ],
+    "caption": "현관 철문 손잡이 옆, 아침마다 축축하지 않아요?\n\n닦아도 다음 날 또 젖는다면 습기보다 문틀 틈을 먼저 봐야 해요.\n한국건설기술연구원 답변도 시공 후 문과 문틀 사이에 생긴 틈을 가장 큰 원인으로 꼽았어요.\n틈을 막은 뒤엔 거실 습도를 40~60%에 맞춰 보세요.\n\n현관문 결로, 문 위쪽이 먼저 젖어요 아니면 문지방 쪽이 먼저 젖어요?\n\n집수리 노트 13번째\n#셀프인테리어 #현관문결로 #결로방지 #현관문문풍지 #고무패킹"
+  },
+  "threads": {
+    "style": "손해 경고",
+    "hooks": [
+      "신축인데 문지방에 벌써 녹이래",
+      "제습기 돌려도 현관문은 줄줄",
+      "매일 수건질, 범인은 문틀 틈 하나"
+    ],
+    "posts": [
+      "신축인데 문지방에 벌써 녹이래.\n현관문 위쪽에 틈이 살짝 있고 거기로 바람이 샌다는 커뮤니티 글이었어.\n아침마다 수건으로 닦아도 다음 날 또 젖고, 녹은 수건으로 안 지워지거든.\n너네 현관문, 아침에 문틀 만지면 젖어 있어 말라 있어?",
+      "현관문 결로는 이 순서로 봐.\n1. 문 닫고 향 연기를 문 위쪽, 경첩 쪽, 손잡이 쪽, 문 아래에 대 봐. 흔들리는 데가 틈이야.\n2. 건설기술연구원 답변 보면 시공 후 문틀이랑 문 사이에 생긴 틈이 가장 큰 원인이래. 고무패킹이 갈라졌으면 교체부터 해.\n3. 거실 습도는 40~60%, 환기는 하루 3번 맞통풍으로 30분 이상이 국립환경과학원 권장이야.\n4. 방화문 가스켓은 방화 성능까지 따져야 해서 업체 상담이 안전해.",
+      "향으로 틈 찾는 순서랑 업체에 맡길 문 4가지는 블로그 글에 표로 있어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "coupang_wish": [
+    {
+      "name": "현관문 고무패킹",
+      "search": "현관문 고무패킹 방풍 가스켓",
+      "why": "패킹이 갈라지거나 눌려서 납작해진 현관문",
+      "after": "현관문 둘레를 잰 뒤 고무패킹을 고르세요"
+    }
+  ],
+  "checks": {
+    "ok": false,
+    "issues": [
+      "카드: 4장: '막는 재료' 칩과 줄에 '중문 닫기'가 들어가 있는데, 중문 닫기는 틈을 막는 재료가 아니라 습도 관리 요령이에요. 블로그 글도 이 내용을 습도 항목에 넣었어요.",
+      "카드: 4장·5장: '중문 닫기/중문 닫아 두기 – 철문에 온기 덜 닿게'가 같은 문구로 두 장에 반복돼요."
+    ],
+    "at": "2026-11-29T20:23+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-11-29T20:21+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3276자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-11-29T20:21+09:00",
+      "kind": "인스타: 해시태그 N개 (N개 이하)",
+      "text": "인스타: 해시태그 6개 (5개 이하)"
+    },
+    {
+      "at": "2026-11-29T20:21+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 5장: 아래 빈 공간 큼 (321px)"
+    },
+    {
+      "at": "2026-11-29T20:21+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 7장: 아래 빈 공간 큼 (657px)"
+    },
+    {
+      "at": "2026-11-29T20:22+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 2874자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-11-29T20:22+09:00",
+      "kind": "카드: N장: 계정명 자리 침범: \"N\"",
+      "text": "카드: 5장: 계정명 자리 침범: \"4\""
+    },
+    {
+      "at": "2026-11-29T20:22+09:00",
+      "kind": "카드: N장: 계정명 자리 침범: \"N% 넘으면 결로 다시 생겨요\"",
+      "text": "카드: 5장: 계정명 자리 침범: \"60% 넘으면 결로 다시 생겨요\""
+    },
+    {
+      "at": "2026-11-29T20:22+09:00",
+      "kind": "카드: N장: 본문이 계정명 자리까지 내려옴",
+      "text": "카드: 5장: 본문이 계정명 자리까지 내려옴"
+    },
+    {
+      "at": "2026-11-29T20:22+09:00",
+      "kind": "카드: N장: 계정명 자리 침범: \"N\"",
+      "text": "카드: 7장: 계정명 자리 침범: \"4\""
+    },
+    {
+      "at": "2026-11-29T20:22+09:00",
+      "kind": "카드: N장: 계정명 자리 침범: \"관리사무소에 문의\"",
+      "text": "카드: 7장: 계정명 자리 침범: \"관리사무소에 문의\""
+    },
+    {
+      "at": "2026-11-29T20:22+09:00",
+      "kind": "카드: N장: 본문이 계정명 자리까지 내려옴",
+      "text": "카드: 7장: 본문이 계정명 자리까지 내려옴"
+    },
+    {
+      "at": "2026-11-29T20:23+09:00",
+      "kind": "카드: N장: '막는 재료' 칩과 줄에 '중문 닫기'가 들어가 있는데, 중문 닫기는 틈을 막는 재료가 아니라 습도 관리 요령이에요. 블로그 글도 이 내용을 습도 항목에 넣었어요.",
+      "text": "카드: 4장: '막는 재료' 칩과 줄에 '중문 닫기'가 들어가 있는데, 중문 닫기는 틈을 막는 재료가 아니라 습도 관리 요령이에요. 블로그 글도 이 내용을 습도 항목에 넣었어요."
+    },
+    {
+      "at": "2026-11-29T20:23+09:00",
+      "kind": "카드: N장·N장: '중문 닫기/중문 닫아 두기 – 철문에 온기 덜 닿게'가 같은 문구로 두 장에 반복돼요.",
+      "text": "카드: 4장·5장: '중문 닫기/중문 닫아 두기 – 철문에 온기 덜 닿게'가 같은 문구로 두 장에 반복돼요."
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 9802,
+        "output_tokens": 3463,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0027
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 287572,
+        "output_tokens": 35361,
+        "web_searches": 5,
+        "calls": 3,
+        "usd": 1.9075
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 10836,
+        "output_tokens": 1488,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0366
+      }
+    },
+    "images": {
+      "gemini-3-pro-image": {
+        "count": 1,
+        "usd": 0.134
+      }
+    },
+    "usd": 2.0808,
+    "claude_usd": 1.3727,
+    "google_usd": 0.134,
+    "other_usd": 0.0,
+    "google_krw": 188,
+    "total_usd": 2.0808,
+    "total_krw": 2910,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
