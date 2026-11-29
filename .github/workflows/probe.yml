@@ -32,6 +32,10 @@ jobs:
           COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NAVER_HUB_ID: ${{ secrets.NAVER_HUB_ID }}
+          NAVER_HUB_KEY: ${{ secrets.NAVER_HUB_KEY }}
+          NAVER_DATALAB_ID: ${{ secrets.NAVER_DATALAB_ID }}
+          NAVER_DATALAB_KEY: ${{ secrets.NAVER_DATALAB_KEY }}
           GH_TOKEN: ${{ github.token }}
       - name: 사용량 기록 저장
         if: always()
