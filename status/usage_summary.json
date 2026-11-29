@@ -1,36 +1,36 @@
 {
- "updated": "2026-11-29T20:23+09:00",
+ "updated": "2026-11-29T20:53+09:00",
  "ledger_start": "2026-11-23T20:09:58+09:00",
  "usd_krw": 1400,
  "note": "Claude 는 달러(크레딧에서 빠지는 단위), Google AI Studio 는 원화로 따로 보여 줘요. 비용은 engine/prices.json 단가로 계산한 추정치예요. 실제 청구액은 Claude Console(사용량·비용)과 Google AI Studio(결제) 기준. 2026-11-23 20:09 이전은 글마다 남긴 합계만 있어서 용도별 세부가 없어요.",
  "months": {
   "2026-11": {
    "total": {
-    "usd": 59.3449,
-    "claude_usd": 48.7589,
+    "usd": 59.6459,
+    "claude_usd": 49.0599,
     "google_usd": 10.586,
     "other_usd": 0,
-    "input": 2551346,
+    "input": 2578324,
     "cache_write": 2665218,
     "cache_read": 3148834,
-    "output": 1665474,
+    "output": 1675126,
     "web_searches": 377,
-    "calls": 450,
+    "calls": 452,
     "images": 79,
     "google_krw": 14820
    },
    "by_site": {
     "정치 (시시비비노트)": {
-     "usd": 19.4232,
-     "claude_usd": 16.4752,
+     "usd": 19.7242,
+     "claude_usd": 16.7762,
      "google_usd": 2.948,
      "other_usd": 0,
-     "input": 785832,
+     "input": 812810,
      "cache_write": 1086590,
      "cache_read": 1278735,
-     "output": 465659,
+     "output": 475311,
      "web_searches": 159,
-     "calls": 107,
+     "calls": 109,
      "images": 22,
      "google_krw": 4127
     },
@@ -135,16 +135,16 @@
      "google_krw": 0
     },
     "글감 추천": {
-     "usd": 1.0714,
-     "claude_usd": 1.0714,
+     "usd": 1.3724,
+     "claude_usd": 1.3724,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 80928,
+     "input": 107906,
      "cache_write": 54134,
      "cache_read": 36881,
-     "output": 29451,
+     "output": 39103,
      "web_searches": 4,
-     "calls": 7,
+     "calls": 9,
      "images": 0,
      "google_krw": 0
     },
@@ -249,16 +249,16 @@
      "google_krw": 0
     },
     "글감 추천": {
-     "usd": 0.8646,
-     "claude_usd": 0.8646,
+     "usd": 1.1656,
+     "claude_usd": 1.1656,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 80920,
+     "input": 107898,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 27047,
+     "output": 36699,
      "web_searches": 0,
-     "calls": 6,
+     "calls": 8,
      "images": 0,
      "google_krw": 0
     },
@@ -419,16 +419,16 @@
    },
    "by_model": {
     "claude-opus-5-5": {
-     "usd": 40.1196,
-     "claude_usd": 40.1196,
+     "usd": 40.4205,
+     "claude_usd": 40.4205,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 1411933,
+     "input": 1438911,
      "cache_write": 1216497,
      "cache_read": 2069819,
-     "output": 1238580,
+     "output": 1248232,
      "web_searches": 279,
-     "calls": 161,
+     "calls": 163,
      "images": 0,
      "google_krw": 0
     },
@@ -617,16 +617,16 @@
      "google_krw": 0
     },
     "정치 (시시비비노트) / 글감 추천": {
-     "usd": 1.0714,
-     "claude_usd": 1.0714,
+     "usd": 1.3724,
+     "claude_usd": 1.3724,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 80928,
+     "input": 107906,
      "cache_write": 54134,
      "cache_read": 36881,
-     "output": 29451,
+     "output": 39103,
      "web_searches": 4,
-     "calls": 7,
+     "calls": 9,
      "images": 0,
      "google_krw": 0
     },
@@ -1039,16 +1039,16 @@
      "google_krw": 188
     },
     "2026-11-29": {
-     "usd": 4.2243,
-     "claude_usd": 3.8223,
+     "usd": 4.5253,
+     "claude_usd": 4.1233,
      "google_usd": 0.402,
      "other_usd": 0,
-     "input": 132620,
+     "input": 159598,
      "cache_write": 511835,
      "cache_read": 583083,
-     "output": 153403,
+     "output": 163055,
      "web_searches": 34,
-     "calls": 40,
+     "calls": 42,
      "images": 3,
      "google_krw": 563
     }
@@ -1056,6 +1056,20 @@
   }
  },
  "recent_runs": [
+  {
+   "file": "20261129-205319-46259249385-3028.json",
+   "workflow": "스튜디오 글 만들기",
+   "event": "workflow_dispatch",
+   "t": "2026-11-29T20:52:14+09:00",
+   "task": "글감 추천",
+   "site": "sisibibi",
+   "calls": 2,
+   "images": 0,
+   "usd": 0.301,
+   "claude_usd": 0.301,
+   "google_krw": 0,
+   "other_usd": 0
+  },
   {
    "file": "20261129-202330-46255578359-3585.json",
    "workflow": "스튜디오 글 만들기",
