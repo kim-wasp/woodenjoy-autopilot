@@ -37,9 +37,14 @@ def main():
     e = date.today() - timedelta(days=1)
     s = e - timedelta(days=29)
     a, b = s.strftime("%Y%m%d"), e.strftime("%Y%m%d")
-    com = coupang.report("commission", a, b) or []
-    orders = coupang.report("orders", a, b) or []
-    clicks = coupang.report("clicks", a, b) or []
+    # 집계에서 빼는 것 (사장님 11/29: 그때까지 실적은 집에서 필요한 걸 산 것이라 블로그 성과가 아님)
+    cfg = ((json.loads((ROOT / "config/settings.json").read_text(encoding="utf-8")).get("affiliate") or {}).get("coupang") or {})
+    until = str(cfg.get("exclude_until", "")).replace("-", "")
+    skip_ids = {str(x) for x in cfg.get("exclude_order_ids", [])}
+    keep = lambda r: str(r.get("date", "")) > until  # noqa: E731
+    com = [r for r in (coupang.report("commission", a, b) or []) if keep(r)]
+    orders = [r for r in (coupang.report("orders", a, b) or []) if keep(r) and str(r.get("orderId")) not in skip_ids]
+    clicks = [r for r in (coupang.report("clicks", a, b) or []) if keep(r)]
     ours = our_products()
     by_post = {}
     for c in clicks:
@@ -58,7 +63,8 @@ def main():
             "orders": [{"date": o.get("date"), "product": (o.get("productName") or "")[:60], "qty": o.get("quantity"),
                         "commission": o.get("commission"), "ours": bool(ours.get(str(o.get("productId"))))} for o in orders][-40:],
             "by_post": by_post,
-            "note": "주문은 클릭 뒤 24시간 안에 산 모든 상품이라 우리 글 상품이 아닌 것도 있어요(ours=false)."}
+            "excluded_until": until,
+            "note": "집에서 산 실적은 빼요(settings affiliate.coupang.exclude_until / exclude_order_ids). 주문은 클릭 뒤 24시간 안에 산 모든 상품이라 우리 글 상품이 아닌 것도 있어요(ours=false)."}
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"30일: 클릭 {total['click']}, 주문 {total['order']}, 수수료 {int(total['commission']):,}원, 글별 {len(by_post)}개")
 

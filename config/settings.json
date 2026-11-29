@@ -66,7 +66,10 @@
       "platforms": [
         "naver"
       ],
-      "_platforms_설명": "지금은 네이버만. 인스타(댓글→DM)·스레드·myinfobay는 시험 결과를 보고 추가해요"
+      "_platforms_설명": "지금은 네이버만. 인스타(댓글→DM)·스레드·myinfobay는 시험 결과를 보고 추가해요",
+      "exclude_until": "2026-11-29",
+      "exclude_order_ids": [],
+      "_exclude_설명": "2026-11-29 사장님: 그때까지 쿠팡 실적은 집에서 필요한 걸 산 것 → 블로그 성과 집계에서 뺌. 이후에도 집에서 산 주문은 주문번호를 exclude_order_ids 에 넣어요"
     }
   }
 }
