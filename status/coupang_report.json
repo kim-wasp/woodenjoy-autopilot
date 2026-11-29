@@ -1,0 +1,16 @@
+{
+ "updated": "2026-11-29",
+ "period": "2026-10-30 ~ 2026-11-28",
+ "total_30d": {
+  "click": 0,
+  "order": 0,
+  "cancel": 0,
+  "commission": 0,
+  "gmv": 0
+ },
+ "daily": [],
+ "orders": [],
+ "by_post": {},
+ "excluded_until": "20261129",
+ "note": "집에서 산 실적은 빼요(settings affiliate.coupang.exclude_until / exclude_order_ids). 주문은 클릭 뒤 24시간 안에 산 모든 상품이라 우리 글 상품이 아닌 것도 있어요(ours=false)."
+}
