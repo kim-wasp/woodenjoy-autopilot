@@ -5,6 +5,8 @@
 - 네이버 블로그 글은 블로그 아이디로, 다른 사이트 글은 주소(도메인)로 결과 목록에서 찾아요
 - 결과: status/ranks.json (스튜디오 '순위' 화면, 다음 글감 고르기에 참고)
 - 구글 순위는 서치콘솔 연결(구글 클라우드)이 필요해서 아직 없어요
+- 확장이 꺼져 있으면(PC 꺼짐) 네이버 검색 공식 API로 대신 재요 (2026-11-29): 블로그 글은 '블로그' 검색 순위,
+  다른 사이트 글은 '웹문서' 검색 순위 (상위 100개 안). 통합검색 화면 순위와는 달라서 method 로 구분해요
 """
 import json
 import os
@@ -53,6 +55,43 @@ def check(args):
     return res
 
 
+def api_rank(t):
+    """네이버 검색 공식 API로 순위 (개발자센터 NAVER_CLIENT_ID/SECRET). 못 읽으면 None, 100위 밖이면 0"""
+    cid, sec = os.environ.get("NAVER_CLIENT_ID"), os.environ.get("NAVER_CLIENT_SECRET")
+    if not (cid and sec):
+        return None
+    naver = "blog.naver.com" in t["url"]
+    kind = "blog" if naver else "webkr"
+    r = requests.get(f"https://openapi.naver.com/v1/search/{kind}.json", params={"query": t["keyword"], "display": 100, "sort": "sim"},
+                     headers={"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": sec}, timeout=20)
+    if not r.ok:
+        return None
+    host = urlparse(t["url"]).netloc.replace("www.", "")
+    log_no = t["url"].rstrip("/").split("/")[-1]
+    for i, it in enumerate(r.json().get("items", []), 1):
+        link = it.get("link", "")
+        if (naver and log_no in link) or (not naver and (link.rstrip("/") == t["url"].rstrip("/") or (host in link and urlparse(t["url"]).path.strip("/") in link))):
+            return i
+    return 0
+
+
+def by_api(data, todo):
+    n = 0
+    for t in todo:
+        try:
+            rank = api_rank(t)
+        except Exception as e:  # noqa: BLE001
+            print("  API 실패:", e); rank = None
+        if rank is None:
+            continue
+        rec = data["posts"].setdefault(t["url"], {"title": t["title"], "keyword": t["keyword"], "site": t["site"], "checks": []})
+        rec["checks"].append({"day": t["day"], "at": NOW.isoformat(timespec="minutes"), "rank": rank or None,
+                              "area": "블로그 검색" if "blog.naver.com" in t["url"] else "웹문서 검색", "method": "api", "read": True})
+        print(f"  [API] {t['site']} {t['keyword']}: {rank or '100위 밖'} ({t['day']}일째)")
+        n += 1
+    return n
+
+
 def targets(data):
     out = []
     for f in sorted((ROOT / "content").glob("*/*/post.json")):
@@ -75,14 +114,14 @@ def targets(data):
 
 def main():
     data = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"posts": {}}
-    if not (os.environ.get("UPLIKA_RESEARCH_KEY") or os.environ.get("UPLIKA_API_KEY")):
-        print("uplika 키가 없어서 건너뜀"); return
     todo = targets(data)
     print(f"확인할 글 {len(todo)}개")
     if not todo:
         return
     data.pop("last_error", None)
-    for i in range(0, len(todo), 10):
+    offline = not (os.environ.get("UPLIKA_RESEARCH_KEY") or os.environ.get("UPLIKA_API_KEY"))
+    done = set()
+    for i in range(0 if not offline else len(todo), len(todo), 10):
         batch = todo[i:i + 10]
         naver = [t for t in batch if "blog.naver.com" in t["url"]]
         blog = urlparse(naver[0]["url"]).path.strip("/").split("/")[0] if naver else None
@@ -97,6 +136,7 @@ def main():
                 msg = "uplika 확장이 켜진 브라우저가 없어서 다음 시간에 다시 시도"
             print("순위 확인 실패:", msg)
             data["last_error"] = msg[:300]
+            offline = True
             break
         if res.get("partial") and res.get("pending"):
             print("확장이 아직 읽는 중인 검색어:", res["pending"])
@@ -121,6 +161,13 @@ def main():
             rec["checks"].append({"day": t["day"], "at": r.get("checkedAt"), "rank": rank, "area": area,
                                   "read": r.get("organicRead", True), "briefing": bool(r.get("briefing")), "cited": bool(v.get("cited"))})
             print(f"  {t['site']} {t['keyword']}: {rank or '10위 밖'} ({t['day']}일째)")
+            done.add(t["url"])
+    rest = [t for t in todo if t["url"] not in done]
+    if offline and rest:  # PC(확장)가 꺼져 있어도 순위 기록이 끊기지 않게 공식 API로 대신
+        n = by_api(data, rest)
+        print(f"공식 API로 {n}개 확인")
+        if n:
+            data["last_error"] = (data.get("last_error", "") + " → 네이버 검색 API(블로그/웹문서 순위)로 대신 확인").strip(" →")
     data["updated"] = NOW.isoformat(timespec="minutes")
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
