@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:47+09:00",
+  "updated": "2026-11-29T20:48+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1718,6 +1718,16 @@
       "title": "재초환 뜻, 안 판 집에 2.2억 고지서…폐지법은 왜 2년째 멈췄나",
       "platform": "threads",
       "at": "2026-11-29T20:02:51+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-11-29-issue-1619",
+      "title": "⚡ 집 줬더니 연락 끊겨도 등기 끝나면 못 돌려받는다는 보도",
+      "platform": "threads",
+      "at": "2026-11-29T20:48:07+09:00",
       "state": "done",
       "url": null
     },
