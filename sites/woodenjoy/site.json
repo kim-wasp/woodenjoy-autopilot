@@ -203,5 +203,33 @@
       "21:00"
     ],
     "note": "2026-11-29 팔로워 늘리기: 링크 없는 수다 글 하루 2개 (engine/threads_extra.py)"
+  },
+  "backlinks": {
+    "enabled": true,
+    "auto": true,
+    "per_guide": 3,
+    "_note": "구매 가이드가 올라가면 예전 정보 글 끝에 한 줄 링크. 첫 1건은 관리화면 승인, 그 뒤 자동"
+  },
+  "neighbors": {
+    "enabled": true,
+    "queries": [
+      "셀프 집수리",
+      "셀프 인테리어",
+      "셀프 수리",
+      "문풍지 붙이기",
+      "결로 방지",
+      "도어클로저 조절",
+      "실리콘 셀프 시공",
+      "원목 가구 DIY"
+    ],
+    "days": 14,
+    "daily_max": 10,
+    "exclude_neighbors_over": 5000,
+    "_note": "업체·시공 광고·체험단 위주 블로그 제외. 사장님이 관리화면에서 체크한 곳만 신청"
+  },
+  "naver_clip": {
+    "enabled": true,
+    "category": "",
+    "_note": "릴스 영상을 네이버 클립에도. uplika에 클립이 연결되기 전엔 자동으로 건너뜀. category는 연결 후 클립 카테고리 이름(대›소)으로 채움"
   }
 }

@@ -8,6 +8,7 @@
 - 결과는 post.json 의 published 에 기록돼요
 """
 import base64
+import json
 import os
 import re
 import sys
@@ -415,7 +416,67 @@ def publish_reel(site, d, post, tok, dry):
         except RuntimeError as e:
             if "오래" not in str(e):
                 raise
-    return {"instagram": _post(dry, f"{IG}/me/media_publish", {"creation_id": c["id"], "access_token": tok})["id"], "instagram_format": "reels"}
+    out = {"instagram": _post(dry, f"{IG}/me/media_publish", {"creation_id": c["id"], "access_token": tok})["id"], "instagram_format": "reels"}
+    out.update(publish_clip(site, d, post))
+    return out
+
+
+def publish_clip(site, d, post):
+    """릴스 영상을 네이버 클립에도 올려요 (uplika 크롬 확장). 블로그 글 링크를 '콘텐츠 링크'로 붙여요.
+    site.json naver_clip.enabled 이고 uplika 에 네이버 클립이 연결돼 있을 때만. 실패해도 인스타는 그대로 둬요."""
+    cfg = site.get("naver_clip") or {}
+    reel = d / "cards" / "reel.mp4"
+    if not cfg.get("enabled") or not reel.exists() or (post.get("published") or {}).get("naver_clip"):
+        return {}
+    if not (cfg.get("category") or cfg.get("categoryId")):
+        log("  네이버 클립: 카테고리가 아직 없어 건너뜀 (클립 연결 후 site.json naver_clip.category 채우기)")
+        return {}
+    try:
+        os.environ.setdefault("UPLIKA_API_KEY", secret("UPLIKA_API_KEY"))
+        from publish_naver import Uplika
+        api = Uplika(False)
+        accs = api.call("GET", "/v1/accounts")
+        accs = accs if isinstance(accs, list) else (accs.get("data") or accs.get("accounts") or [])
+        clip = next((a for a in (accs or []) if isinstance(a, dict) and a.get("platform") == "naver_clip" and a.get("status") == "active"), None)
+        if not clip:
+            log("  네이버 클립: uplika 에 연결된 클립이 없어 건너뜀")
+            return {}
+        data = reel.read_bytes()
+        pre = api.call("POST", "/v1/media/presign", {"fileName": "reel.mp4", "contentType": "video/mp4", "bytes": len(data), "aiGenerated": True})
+        requests.put(pre["uploadUrl"], data=data, headers={"content-type": pre.get("contentType", "video/mp4")}, timeout=300).raise_for_status()
+        for i in range(8):
+            try:
+                api.call("POST", f"/v1/media/{pre['id']}/complete", {})
+                break
+            except RuntimeError as e:
+                if "media_not_uploaded" not in str(e) or i == 7:
+                    raise
+                time.sleep(4 * (i + 1))
+        cap = (post.get("instagram") or {}).get("caption", "") or post.get("title", "")
+        first = [x.strip() for x in cap.split("\n") if x.strip() and not x.strip().startswith("#")]
+        desc = (first[0] if first else post.get("title", ""))[:200]
+        if len(desc) < 10:
+            desc = post.get("title", "")[:200]
+        kw = post.get("keywords") or {}
+        tags = [t.replace(" ", "") for t in [kw.get("main", "")] + list(kw.get("sub") or []) if t][:5]
+        opts = {"category": cfg.get("category", ""), "tags": tags, "aiGenerated": True}
+        if cfg.get("categoryId"):
+            opts = {**opts, "categoryId": cfg["categoryId"]}
+            opts.pop("category")
+        url = (post.get("published") or {}).get("blog_url")
+        if url:
+            opts["contentLink"] = url
+        res = api.call("POST", "/v1/posts", {"content": desc, "accountIds": [clip["id"]], "mediaIds": [pre["id"]],
+                                              "options": {"naver_clip": opts}, "wait": True})
+        t = (res.get("targets") or [{}])[0]
+        if res.get("status") == "failed" or t.get("status") == "failed":
+            log(f"  네이버 클립 실패: {json.dumps(t, ensure_ascii=False)[:300]}")
+            return {}
+        log(f"  네이버 클립 올림: {t.get('permalink') or res.get('id')}")
+        return {"naver_clip": res.get("id"), "naver_clip_url": t.get("permalink")}
+    except Exception as e:  # noqa: BLE001
+        log(f"  네이버 클립 건너뜀: {str(e)[:300]}")
+        return {}
 
 
 def ig_caption(d, post):

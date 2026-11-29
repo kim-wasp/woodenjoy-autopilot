@@ -41,7 +41,7 @@ function renderLogin() {
 }
 
 // ---------- 틀 ----------
-const NAV = [['home', '홈'], ['review', '승인 대기'], ['create', '만들기'], ['ideas', '글감'], ['trends', '트렌드·순위'], ['schedule', '일정'], ['cards', '앱 카드'], ['coupang', '쿠팡 링크'], ['sites', '사이트'], ['usage', '사용량'], ['guide', '연결 가이드']];
+const NAV = [['home', '홈'], ['review', '승인 대기'], ['create', '만들기'], ['ideas', '글감'], ['trends', '트렌드·순위'], ['schedule', '일정'], ['cards', '앱 카드'], ['coupang', '쿠팡 링크'], ['grow', '네이버 키우기'], ['sites', '사이트'], ['usage', '사용량'], ['guide', '연결 가이드']];
 function shell(active, inner) {
   app.innerHTML = `<header class="top"><div class="in"><div class="logo">콘텐츠 스튜디오</div>
     <nav class="tabs">${NAV.map(([k, v]) => `<a href="#/${k}" class="${k === active ? 'on' : ''}">${v}</a>`).join('')}</nav>
@@ -434,6 +434,31 @@ async function viewCoupang() {
   $('#add').onclick = () => post({ action: 'add', name: $('#nn').value.trim(), url: $('#nu').value.trim() });
 }
 
+// ---------- 네이버 키우기: 서이추 후보 + 구매 가이드 링크 ----------
+async function viewGrow() {
+  shell('grow', loading());
+  const { neighbors: nb, backlinks: bl } = await api('grow');
+  const cand = (nb.candidates || []).filter((x) => x.status === '후보');
+  const wait = (nb.candidates || []).filter((x) => x.status === '신청 대기');
+  const hist = (nb.history || []).slice(-15).reverse();
+  const links = (bl.items || []).filter((x) => x.status === '확인 대기');
+  const ldone = (bl.items || []).filter((x) => x.status !== '확인 대기').slice(-10).reverse();
+  $('#main').innerHTML = `<div class="page-h"><h1>네이버 키우기</h1></div>
+  <p class="muted small">매일 저녁 예약 작업이 서로이웃 후보를 뽑고, 여기서 체크한 블로그만 다음 예약 때 한 곳씩 신청해요. 기준: 최근 2주 안에 셀프 집수리·인테리어·목공 글을 쓴 개인 블로그, 업체·시공 광고·체험단 위주·이웃 5천 명 넘는 블로그 제외, 하루 10곳까지. ${nb.updated ? '후보 갱신 ' + esc(nb.updated) : ''}</p>
+  <div class="card"><h2>서이추 후보 (${cand.length})</h2><div class="list">${cand.map((x) => `<div class="item" style="align-items:flex-start;flex-wrap:wrap"><label style="display:flex;gap:8px;align-items:flex-start;flex:1"><input type="checkbox" data-pick="${esc(x.blog)}" checked><span class="t"><b><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name || x.blog)}</a></b><span class="small muted">${esc(x.why || '')} · 마지막 글 ${esc(x.lastPostDate || '')}</span>${(x.posts || []).slice(0, 2).map((p) => `<span class="small"><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></span>`).join('')}</span></label>
+    <textarea data-msg="${esc(x.blog)}" rows="2" maxlength="400" style="width:100%;margin-top:6px">${esc(x.message || '')}</textarea><button class="ghost small" data-skip="${esc(x.blog)}">건너뛰기</button></div>`).join('') || '<p class="muted small">오늘 후보가 아직 없어요 (매일 저녁 갱신)</p>'}</div>
+    ${cand.length ? '<div class="btns" style="margin-top:12px"><button class="btn primary" id="pick">체크한 곳 신청 대기로</button></div>' : ''}</div>
+  <div class="card" style="margin-top:14px"><h2>신청 대기 (${wait.length}) · 최근 결과</h2><div class="list">${wait.map((x) => `<div class="item"><div class="t"><b>${esc(x.name || x.blog)}</b><span class="small muted">다음 예약 때 보내요</span></div></div>`).join('')}${hist.map((x) => `<div class="item"><div class="t"><b>${esc(x.name || x.blog)}</b><span class="small muted">${esc(x.at || '')} · ${esc(x.result || '')}</span></div></div>`).join('') || (wait.length ? '' : '<p class="muted small">아직 보낸 신청이 없어요</p>')}</div></div>
+  <div class="card" style="margin-top:14px"><h2>예전 글에 구매 가이드 링크 (${links.length})</h2><p class="muted small">구매 가이드 글이 올라가면, 같은 품목을 다룬 예전 정보 글 끝에 한 줄을 넣어 손님을 보내요. 처음 한 건은 꼭 여기서 확인해 주세요. 그 뒤로는 자동으로 넣어요(사이트 설정의 자동 여부 따름).</p><div class="list">${links.map((x) => `<div class="item" style="align-items:flex-start;flex-wrap:wrap"><div class="t"><b><a href="${esc(x.from_url)}" target="_blank" rel="noopener">${esc(x.from_title)}</a></b><span class="small muted">→ ${esc(x.buy_title)}</span></div>
+    <input data-line="${esc(x.id)}" value="${esc(x.line)}" style="width:100%;margin-top:6px"><div class="btns" style="margin-top:6px"><button class="btn primary small" data-ok="${esc(x.id)}">이대로 넣기</button><button class="ghost small" data-no="${esc(x.id)}">안 넣기</button></div></div>`).join('') || '<p class="muted small">확인할 항목이 없어요</p>'}${ldone.map((x) => `<div class="item"><div class="t"><b>${esc(x.from_title)}</b><span class="small muted">${esc(x.status)} ${esc(x.done_at || '')}</span></div></div>`).join('')}</div></div>`;
+  const post = async (b) => { try { const r = await api('grow', { method: 'POST', body: b }); toast(r.message || '저장했어요'); setTimeout(viewGrow, 1200); } catch (e) { if (e.message !== 'login') toast(e.message); } };
+  const pk = $('#pick');
+  if (pk) pk.onclick = () => post({ action: 'pick', picks: [...$('#main').querySelectorAll('[data-pick]:checked')].map((c) => ({ blog: c.dataset.pick, message: $(`textarea[data-msg="${c.dataset.pick}"]`).value })) });
+  $('#main').querySelectorAll('[data-skip]').forEach((b) => { b.onclick = () => post({ action: 'skip', blog: b.dataset.skip }); });
+  $('#main').querySelectorAll('[data-ok]').forEach((b) => { b.onclick = () => post({ action: 'approve_link', id: b.dataset.ok, message: $(`input[data-line="${b.dataset.ok}"]`).value }); });
+  $('#main').querySelectorAll('[data-no]').forEach((b) => { b.onclick = () => post({ action: 'reject_link', id: b.dataset.no }); });
+}
+
 // ---------- 앱 카드 (커먼센스) ----------
 async function viewCards(siteId) {
   shell('cards', loading());
@@ -493,6 +518,7 @@ async function route() {
     if (page === 'schedule') return viewSchedule();
     if (page === 'cards') return viewCards(arg);
     if (page === 'coupang') return viewCoupang();
+    if (page === 'grow') return viewGrow();
     if (page === 'sites') return arg ? viewSite(arg) : viewSites();
     if (page === 'usage') return viewUsage(arg);
     if (page === 'guide') return viewGuide();

@@ -22,9 +22,12 @@ jobs:
         continue-on-error: true
         env: { COUPANG_ACCESS_KEY: "${{ secrets.COUPANG_ACCESS_KEY }}", COUPANG_SECRET_KEY: "${{ secrets.COUPANG_SECRET_KEY }}" }
         run: python3 tools/coupang_report.py
+      - name: 구매 가이드 링크 후보
+        continue-on-error: true
+        run: python3 tools/buy_backlinks.py
       - run: |
           git config user.name studio-bot; git config user.email bot@users.noreply.github.com
-          for i in 1 2 3; do git add status/ranks.json; [ -f status/coupang_report.json ] && git add status/coupang_report.json; git commit -qm "순위 확인 $(date +%F)" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+          for i in 1 2 3; do git add status/ranks.json; [ -f status/coupang_report.json ] && git add status/coupang_report.json; [ -f status/backlinks.json ] && git add status/backlinks.json; git commit -qm "순위 확인 $(date +%F)" || break; git pull -q --rebase && git push -q && break; sleep 5; done
       - name: 실패 알림 (휴대폰)
         if: failure()
         env:

@@ -1,0 +1,44 @@
+// 네이버 키우기: 서이추 후보 고르기 + 예전 글에 구매 가이드 링크 달기 승인
+// 후보와 링크 목록은 매일 저녁 Claude 예약 작업이 채우고, 사장님이 고른 것만 다음 예약 때 실제로 보내요
+const { guard, send, body, readJson, writeFile } = require('./_lib');
+
+const NB = 'status/neighbors.json';
+const BL = 'status/backlinks.json';
+
+module.exports = guard(async (req, res) => {
+  const nb = (await readJson(NB)) || { candidates: [], history: [] };
+  const bl = (await readJson(BL)) || { items: [] };
+  if (req.method === 'GET') return send(res, 200, { neighbors: nb, backlinks: bl });
+  const { action, blog, message, picks = [], id } = await body(req);
+  const now = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');
+  if (action === 'pick') {
+    // picks: [{blog, message}] 체크한 블로그만 '신청 대기'로
+    let n = 0;
+    for (const p of picks) {
+      const c = (nb.candidates || []).find((x) => x.blog === p.blog);
+      if (!c || c.status !== '후보') continue;
+      const msg = String(p.message || c.message || '').trim().slice(0, 400);
+      if (!msg) continue;
+      c.message = msg; c.status = '신청 대기'; c.picked_at = now; n++;
+    }
+    await writeFile(NB, JSON.stringify(nb, null, 2) + '\n', `서이추 ${n}곳 신청 대기`);
+    return send(res, 200, { ok: true, message: `${n}곳을 신청 대기로 올렸어요. 오늘 저녁 예약 작업 때 한 곳씩 보내요` });
+  }
+  if (action === 'skip') {
+    const c = (nb.candidates || []).find((x) => x.blog === blog);
+    if (c) c.status = '건너뜀';
+    await writeFile(NB, JSON.stringify(nb, null, 2) + '\n', '서이추 후보 건너뜀');
+    return send(res, 200, { ok: true });
+  }
+  if (action === 'approve_link' || action === 'reject_link') {
+    const it = (bl.items || []).find((x) => x.id === id);
+    if (!it) return send(res, 404, { error: '항목을 못 찾았어요' });
+    if (action === 'approve_link') {
+      it.status = '승인'; it.approved_at = now;
+      if (message) it.line = String(message).trim().slice(0, 200);
+    } else it.status = '안 함';
+    await writeFile(BL, JSON.stringify(bl, null, 2) + '\n', `구매 가이드 링크 ${it.status}`);
+    return send(res, 200, { ok: true, message: action === 'approve_link' ? '승인했어요. 다음 예약 작업 때 그 글에 한 줄을 넣어요' : '이 글은 건드리지 않을게요' });
+  }
+  send(res, 400, { error: '알 수 없는 요청' });
+});
