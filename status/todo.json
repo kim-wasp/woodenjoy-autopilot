@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-30T22:09+09:00",
+  "updated": "2026-12-01T07:02+09:00",
   "items": [
+    {
+      "id": "followback",
+      "title": "스레드 반하리 우드엔조이 7명",
+      "how": "관리화면 네이버 키우기 → 반하리 명단 → 앱에서 팔로우·하트 → 완료",
+      "link": "#/grow",
+      "urgent": true
+    },
     {
       "id": "m:del-anthropic-secret",
       "title": "GitHub 비밀키 ANTHROPIC_API_KEY 삭제",
