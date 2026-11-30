@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T20:33+09:00",
+  "updated": "2026-11-30T20:35+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1838,6 +1838,16 @@
       "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
       "platform": "threads",
       "at": "2026-11-30T20:03:05+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-11-30-issue-1454",
+      "title": "⚡ 엄마 손님 축의금, 누구 몫? 결혼 앞둔 모녀 갈등 사연",
+      "platform": "threads",
+      "at": "2026-11-30T20:35:12+09:00",
       "state": "done",
       "url": null
     },
