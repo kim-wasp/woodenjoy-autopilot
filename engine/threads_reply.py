@@ -109,6 +109,10 @@ def post_reply(tok, reply_to, text):
     return p.json()["id"]
 
 
+SHARI_REPLIES = ["반하리 갈게! 고마워", "오 와줘서 고마워, 반하리 바로 갈게", "스하리 고마워! 나도 갈게", "반하리 간다 ㅎㅎ 자주 보자",
+                 "고마워! 반하리 꼭 갈게", "와줘서 반가워, 반하리 갈게!"]
+
+
 def main(dry=False):
     st = load_json(STATE, {}) or {}
     total = 0
@@ -127,6 +131,26 @@ def main(dry=False):
             continue
         if not items:
             log(f"[{sid}] 새 댓글 없음")
+            continue
+        # 스하리 모집 글(engine/threads_shari.py)에 달린 댓글: Claude 없이 '반하리 갈게' 답글 + 반하리 명단 (2026-11-30)
+        # '완료'가 아니라 '갈게'로 써요. 실제 반하리는 시시비비는 밤 자동 작업, 나머지는 사장님이 명단 보고 해요
+        shari_ids = {str(h.get("id")) for h in ((load_json(ROOT / "status" / "threads_shari.json", {}) or {}).get(sid) or {}).get("history", [])}
+        sh = [x for x in items if str(x["post_id"]) in shari_ids]
+        items = [x for x in items if str(x["post_id"]) not in shari_ids]
+        for k, x in enumerate(sh):
+            text = SHARI_REPLIES[(len(rec["replied"]) + k) % len(SHARI_REPLIES)]
+            rec.setdefault("follow_back", {})[x["user"]] = now_kst().isoformat(timespec="minutes")
+            if dry:
+                log(f"  [시험] 스하리 댓글 @{x['user']} → {text}")
+                continue
+            try:
+                rid = post_reply(tok, x["id"], text)
+                rec["replied"][x["id"]] = {"at": now_kst().isoformat(timespec="minutes"), "reply": rid, "text": text, "shari": True}
+                total += 1
+                time.sleep(8)
+            except Exception as e:  # noqa: BLE001
+                log(f"  스하리 답글 실패 @{x['user']}: {e}")
+        if not items:
             continue
         log(f"[{sid}] 답할 댓글 {len(items)}개")
         plan = write_replies(site, items)
