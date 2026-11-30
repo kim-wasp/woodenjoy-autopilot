@@ -499,12 +499,24 @@ function viewGuide() {
   <div class="card"><h2>2. 이미지 API 키 (대표 사진)</h2><ol><li><b>OpenAI</b>: platform.openai.com → Billing 등록 → API keys → 비밀키 이름 <code>OPENAI_API_KEY</code></li><li>또는 <b>Gemini</b>: aistudio.google.com → Get API key → 비밀키 이름 <code>GEMINI_API_KEY</code></li><li>사이트 설정 → 글·이미지 엔진에서 고르기</li></ol></div>
   <div class="card"><h2>3. 워드프레스 연결</h2><ol><li>워드프레스 관리자 → <b>사용자 → 프로필</b> 맨 아래 <b>애플리케이션 비밀번호</b></li><li>이름에 <code>studio</code> 입력 → <b>새 애플리케이션 비밀번호 추가</b> → 나온 비밀번호 복사 (띄어쓰기 포함 그대로)</li><li>GitHub 비밀키 이름 예: <code>WP_FORSMARTLIFE_PASS</code></li><li>사이트 설정 → 블로그: 종류 워드프레스, 사용자명(로그인 아이디), 비밀키 이름 적기</li></ol><p class="small muted">보안 플러그인이 REST API를 막으면 연결이 안 돼요. 그때 화면을 캡처해 주세요.</p></div>
   <div class="card"><h2>4. 인스타 토큰 (계정마다)</h2><ol><li>developers.facebook.com → 내 앱 → 인스타용 앱 → <b>앱 역할 → 역할</b> → <b>Instagram 테스터</b>로 계정 추가</li><li>instagram.com 그 계정 로그인 → 설정 → 앱 및 웹사이트 → 테스터 초대 수락</li><li>앱 → Instagram API 설정 → <b>계정 추가</b> → <b>토큰 생성</b> → 복사</li><li>GitHub 비밀키 이름 예: <code>IG_TOKEN_INFOBAY</code> (사이트 설정의 이름과 같게)</li></ol></div>
-  <div class="card"><h2>5. 스레드 토큰 (계정마다)</h2><ol><li>스레드용 앱 → 앱 역할 → <b>Threads 테스터</b>로 계정 추가 → threads.com 설정 → 웹사이트 권한 → 초대 수락</li><li>GitHub Actions → <b>스레드 토큰 발급</b> 순서대로 (code 붙여넣기)</li><li>계정이 여러 개면 비밀키 이름을 계정별로: 예 <code>THREADS_TOKEN_INFOBAY</code></li></ol><p class="small muted">토큰은 60일마다 자동 연장돼요 (토큰 연장 작업)</p></div>
+  <div class="card"><h2>5. 스레드 토큰 (계정마다)</h2><ol><li>스레드용 앱 → 앱 역할 → <b>Threads 테스터</b>로 계정 추가 → threads.com 설정 → 웹사이트 권한 → 초대 수락</li><li>GitHub Actions → <b>스레드 토큰 발급</b> 순서대로 (code 붙여넣기)</li><li>계정이 여러 개면 비밀키 이름을 계정별로: 예 <code>THREADS_TOKEN_INFOBAY</code></li></ol><p class="small muted">토큰은 60일마다 자동 연장돼요 (토큰 연장 작업)</p>
+    <h3 style="margin-top:12px">스레드 로그인 주소 만들기</h3><p class="small muted">Meta 개발자 앱 → 사용 사례 → Threads API 액세스 → 설정에 있는 <b>Threads 앱 ID</b>(숫자)를 넣으면 성과 보기 권한까지 들어간 로그인 주소가 열려요. 먼저 threads.com에 연결할 계정으로 로그인해 두세요.</p>
+    <div style="display:flex;gap:6px"><input id="thapp" placeholder="Threads 앱 ID" style="flex:1"><button class="btn primary small" id="thgo">로그인 주소 열기</button></div></div>
   <div class="card"><h2>6. 네이버 블로그 (uplika)</h2><ol><li>uplika.com → 연결 → Naver Blog → 크롬 확장 설치</li><li>API 키 → GitHub 비밀키 <code>UPLIKA_API_KEY</code></li><li>네이버 글은 크롬이 켜져 있을 때 올라가요</li></ol></div>
   <div class="card"><h2>7. 이 관리화면 (Vercel)</h2><ol><li>vercel.com → <b>Add New → Project</b> → GitHub 저장소 선택</li><li><b>Root Directory</b>를 <code>studio</code>로</li><li><b>Environment Variables</b>: <code>ADMIN_PASSWORD</code>(로그인 비밀번호), <code>GITHUB_TOKEN</code>(저장소 권한 토큰), <code>GITHUB_REPO</code></li><li>Deploy</li></ol></div>
   <div class="card"><h2>9. 커먼센스 앱 DB (카드 늘리기)</h2><ol><li>supabase.com → 커먼센스 프로젝트 → <b>Project Settings → API</b></li><li><b>Project URL</b> → GitHub 비밀키 <code>SUPABASE_URL</code></li><li><b>service_role</b> 키 → 비밀키 <code>SUPABASE_SERVICE_KEY</code> (이 키는 절대 다른 곳에 붙여넣지 마세요)</li></ol></div>
   <div class="card"><h2>8. GitHub 설정 한 가지</h2><ol><li>저장소 → Settings → Actions → General</li><li>맨 아래 <b>Workflow permissions</b> → <b>Allow GitHub Actions to create and approve pull requests</b> 체크 → Save</li></ol><p class="small muted">이게 꺼져 있으면 '승인 대기'가 만들어지지 않아요</p></div>
   </div>`);
+  const ta = $('#thapp'), tg = $('#thgo');
+  if (ta && tg) {
+    try { ta.value = localStorage.getItem('thapp') || ''; } catch (e) { /* 저장 안 돼도 괜찮아요 */ }
+    tg.onclick = () => {
+      const id = ta.value.trim();
+      if (!/^\d{6,}$/.test(id)) return toast('숫자로 된 Threads 앱 ID를 넣어 주세요');
+      try { localStorage.setItem('thapp', id); } catch (e) { /* 무시 */ }
+      window.open(`https://threads.net/oauth/authorize?client_id=${id}&redirect_uri=${encodeURIComponent('https://example.com/')}&scope=threads_basic,threads_content_publish,threads_read_replies,threads_manage_replies,threads_manage_insights&response_type=code`, '_blank', 'noopener');
+    };
+  }
 }
 
 // ---------- 라우터 ----------
