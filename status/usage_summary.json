@@ -1,21 +1,21 @@
 {
- "updated": "2026-11-30T12:02+09:00",
+ "updated": "2026-11-30T12:33+09:00",
  "ledger_start": "2026-11-23T20:09:58+09:00",
  "usd_krw": 1400,
  "note": "Claude 는 달러(크레딧에서 빠지는 단위), Google AI Studio 는 원화로 따로 보여 줘요. 비용은 engine/prices.json 단가로 계산한 추정치예요. 실제 청구액은 Claude Console(사용량·비용)과 Google AI Studio(결제) 기준. 2026-11-23 20:09 이전은 글마다 남긴 합계만 있어서 용도별 세부가 없어요.",
  "months": {
   "2026-11": {
    "total": {
-    "usd": 63.5761,
-    "claude_usd": 52.3201,
+    "usd": 63.6048,
+    "claude_usd": 52.3488,
     "google_usd": 11.256,
     "other_usd": 0,
-    "input": 2651385,
+    "input": 2655342,
     "cache_write": 3010250,
     "cache_read": 3706416,
-    "output": 1757411,
+    "output": 1759483,
     "web_searches": 399,
-    "calls": 475,
+    "calls": 476,
     "images": 84,
     "google_krw": 15758
    },
@@ -77,16 +77,16 @@
      "google_krw": 3377
     },
     "공통": {
-     "usd": 0.3249,
-     "claude_usd": 0.3249,
+     "usd": 0.3535,
+     "claude_usd": 0.3535,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 33167,
+     "input": 37124,
      "cache_write": 33553,
      "cache_read": 26800,
-     "output": 13928,
+     "output": 16000,
      "web_searches": 3,
-     "calls": 4,
+     "calls": 5,
      "images": 0,
      "google_krw": 0
     }
@@ -205,16 +205,16 @@
      "google_krw": 188
     },
     "threads_reply": {
-     "usd": 0.0305,
-     "claude_usd": 0.0305,
+     "usd": 0.0591,
+     "claude_usd": 0.0591,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 3881,
+     "input": 7838,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 2272,
+     "output": 4344,
      "web_searches": 0,
-     "calls": 1,
+     "calls": 2,
      "images": 0,
      "google_krw": 0
     }
@@ -403,16 +403,16 @@
      "google_krw": 0
     },
     "write_replies": {
-     "usd": 0.0305,
-     "claude_usd": 0.0305,
+     "usd": 0.0591,
+     "claude_usd": 0.0591,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 3881,
+     "input": 7838,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 2272,
+     "output": 4344,
      "web_searches": 0,
-     "calls": 1,
+     "calls": 2,
      "images": 0,
      "google_krw": 0
     },
@@ -489,16 +489,16 @@
      "google_krw": 15758
     },
     "claude-sonnet-5-5": {
-     "usd": 8.9786,
-     "claude_usd": 8.9786,
+     "usd": 9.0072,
+     "claude_usd": 9.0072,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 539401,
+     "input": 543358,
      "cache_write": 1549551,
      "cache_read": 1144640,
-     "output": 269634,
+     "output": 271706,
      "web_searches": 105,
-     "calls": 139,
+     "calls": 140,
      "images": 0,
      "google_krw": 0
     },
@@ -743,16 +743,16 @@
      "google_krw": 188
     },
     "공통 / threads_reply": {
-     "usd": 0.0305,
-     "claude_usd": 0.0305,
+     "usd": 0.0591,
+     "claude_usd": 0.0591,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 3881,
+     "input": 7838,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 2272,
+     "output": 4344,
      "web_searches": 0,
-     "calls": 1,
+     "calls": 2,
      "images": 0,
      "google_krw": 0
     }
@@ -1123,16 +1123,16 @@
      "google_krw": 563
     },
     "2026-11-30": {
-     "usd": 3.2036,
-     "claude_usd": 2.5336,
+     "usd": 3.2322,
+     "claude_usd": 2.5622,
      "google_usd": 0.67,
      "other_usd": 0,
-     "input": 73051,
+     "input": 77008,
      "cache_write": 270860,
      "cache_read": 418881,
-     "output": 69270,
+     "output": 71342,
      "web_searches": 18,
-     "calls": 22,
+     "calls": 23,
      "images": 5,
      "google_krw": 938
     }
@@ -1140,6 +1140,20 @@
   }
  },
  "recent_runs": [
+  {
+   "file": "20261130-123322-46347490816-2409.json",
+   "workflow": "스레드 댓글 답글",
+   "event": "schedule",
+   "t": "2026-11-30T12:30:59+09:00",
+   "task": "threads_reply",
+   "site": "공통",
+   "calls": 1,
+   "images": 0,
+   "usd": 0.0286,
+   "claude_usd": 0.0286,
+   "google_krw": 0,
+   "other_usd": 0
+  },
   {
    "file": "20261130-120228-46344451251-3280.json",
    "workflow": "스튜디오 업로드",
