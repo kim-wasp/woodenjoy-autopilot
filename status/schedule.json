@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T16:37+09:00",
+  "updated": "2026-11-30T20:03+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1832,6 +1832,16 @@
       "url": null
     },
     {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-11-29-party-membership-suspension-meaning-choi-min-hee-1",
+      "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
+      "platform": "threads",
+      "at": "2026-11-30T20:03:05+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-11-29-year-end-greeting-suko-boss-2026",
@@ -1879,8 +1889,8 @@
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-29-party-membership-suspension-meaning-choi-min-hee-1",
-      "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
+      "dir": "content/sisibibi/2026-11-30-real-estate-bomb-passing-meaning-public-purchase",
+      "title": "부동산 폭탄 돌리기 뜻, 집값 급락 땐 정부가 산다? 매입 기준은 미정",
       "platform": "threads",
       "at": "2026-12-01T19:30+09:00",
       "state": "planned"
@@ -1901,15 +1911,6 @@
       "title": "일어설 때 어지럼증, 눈앞이 캄캄해지면 걷지 말고 먼저 앉으세요",
       "platform": "blog",
       "at": "2026-12-02T07:00+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-30-real-estate-bomb-passing-meaning-public-purchase",
-      "title": "부동산 폭탄 돌리기 뜻, 집값 급락 땐 정부가 산다? 매입 기준은 미정",
-      "platform": "threads",
-      "at": "2026-12-02T19:30+09:00",
       "state": "planned"
     },
     {
