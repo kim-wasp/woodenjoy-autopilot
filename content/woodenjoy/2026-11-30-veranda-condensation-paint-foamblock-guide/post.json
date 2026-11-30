@@ -1,0 +1,239 @@
+{
+  "id": "woodenjoy/2026-11-30-veranda-condensation-paint-foamblock-guide",
+  "site": "woodenjoy",
+  "title": "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터",
+  "status": "draft",
+  "created_at": "2026-11-30T20:13+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "베란다결로방지",
+    "sub": [
+      "베란다결로",
+      "베란다단열",
+      "결로방지 페인트",
+      "폼블럭"
+    ]
+  },
+  "brief": {
+    "reader": "베란다 벽에 결로방지 페인트를 칠했거나 사려는데, 겨울마다 물방울과 검은 점이 다시 생기는 아파트 거주자",
+    "question": "우리 집 베란다 벽에는 결로방지 페인트, 단열형 페인트, 폼블럭 중 무엇을 사야 하나?",
+    "answer": "곰팡이 없고 결로가 가벼우면 규조토(흡습형) 페인트, 손에 차가운 벽은 단열형 페인트나 폼블럭, 곰팡이가 있으면 무엇을 사든 제거와 건조가 먼저예요.",
+    "out_of_scope": "창문 유리 결로(결로방지 테이프·뽁뽁이), 누수 원인 진단, 업체 단열 시공 비용",
+    "next_action": "습도계를 베란다 쪽에 두고 이틀 재 본 뒤 체크리스트 칸 수로 자재를 고른다"
+  },
+  "why_this_topic": "메인 키워드 '베란다결로방지' 월 검색 1,290회, 최근 2주 검색 +74%(데이터랩), 쇼핑 클릭 +148%로 후보 중 구매 의도가 가장 강하게 오르는 중이고 가장 많이 찾는 달이 12월(지금 최고치의 61%)이라 한두 주 앞당겨 쓰기 좋음. 관련어 '베란다결로' 2주 +243%, '베란다단열' +54%. 최근 글은 창문 유리 결로(테이프)·창틀 곰팡이·현관문 결로였고 베란다 벽 자재 구매 가이드는 아직 없음. 검색해 보니 결로방지 페인트가 흡습형과 단열형으로 나뉘고, 흡습형은 벽 온도를 올리지 않는다는 점, 곰팡이 위에 단열벽지·폼블럭을 붙이면 악화될 수 있다는 점이 확인돼 고르는 기준으로 쓸 수 있음.",
+  "title_candidates": [
+    {
+      "title": "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "베란다 결로방지 페인트, 규조토는 벽을 데우지 않아요",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "베란다 결로방지 폼블럭, 곰팡이 위에 붙이면 더 번져요",
+      "pattern": "실수·손해",
+      "score": 8
+    },
+    {
+      "title": "베란다 결로방지 추천, 습도 60% 넘는 집은 페인트만으론 부족",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "베란다 결로방지, 페인트 vs 폼블럭 vs 단열재 벽 상태로 고르기",
+      "pattern": "비교",
+      "score": 7
+    }
+  ],
+  "title_research": "상위 제목들은 '베란다 결로 원인과 해결책', '결로현상 방지하는 7가지 방법'처럼 방법을 나열하고, 페인트 회사 글은 자기 제품만 다룸 / 우리 글은 '칠했는데 또 젖는' 짜증 장면에서 시작해 흡습형·단열형·폼블럭 중 어떤 벽에 무엇을 쓰는지 벽 온도·곰팡이·습도 60% 세 기준으로 고르게 함",
+  "meta_description": "규조토 결로방지 페인트는 맺힌 물을 빨아들이는 흡습형이라 벽 온도는 못 올려요. 벽 온도·곰팡이·습도 60% 세 가지로 페인트, 폼블럭, 업체 단열 중 고르는 기준과 칠하는 4단계를 정리했어요.",
+  "hero_prompt": "A casual smartphone snapshot of a corner of an unheated Korean apartment balcony in winter: a white-painted concrete wall near the floor with small black mold spots, fine water droplets on the cold wall surface, and a few patches of peeling paint. Slightly tilted framing, mixed dull daylight from a balcony window and warm indoor light, the edge of a metal laundry drying rack and a plastic basket barely visible at the frame edges, a bit of dust on the floor tiles. Center of the frame relatively plain wall area for text overlay. Realistic, unpolished, no people, no text, no logos, no HDR, no showroom styling.",
+  "thumb_text": "결로방지 페인트\n칠해도 또 젖는 벽",
+  "category": "",
+  "kind": "buy",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "아파트 베란다 결로방지 페인트 칠하기 (흡습형·단열형 구분)",
+      "url": "https://blogger.pe.kr/910/"
+    },
+    {
+      "title": "베란다 결로 페인트 떨어짐 해결 순서 (도막 제거·프라이머·2~3회 도포·4~6시간 건조, 흡습 원리 한계)",
+      "url": "https://cozymake.kr/veranda-condensation-paint-peeling-fix/"
+    },
+    {
+      "title": "FAM타임스: 손쉽게 시공하는 단열벽지 (곰팡이 부위 시공 금지, 시공 후 2~3일 환기)",
+      "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=45415"
+    },
+    {
+      "title": "베란다 단열 시공 자재별 특징 (단열 페인트 성능은 벽지·보드보다 낮을 수 있음)",
+      "url": "https://www.ib612.com/2025/10/veranda-insulation-guide-winter-condensation-prevention.html"
+    },
+    {
+      "title": "다음 뉴스: 베란다 결로 현상 해결 (환기, 린스 효과 없음)",
+      "url": "https://v.daum.net/v/GFjyAiMVsZ"
+    },
+    {
+      "title": "결로 방지 베란다 환기법 (습도 60% 초과, 벽과 물건 10cm 간격)",
+      "url": "https://www.apure.kr/2026/02/veranda-condensation-prevention.html"
+    },
+    {
+      "title": "베란다 결로 곰팡이 잡는 법 (빨래 건조 시 습도 상승, 제습기)",
+      "url": "https://www.mungori.com/moon/content/veranda-condensation-mold.php"
+    },
+    {
+      "title": "KCC나라 곰팡이/결로/단열페인트 (KCC숲으로 규조토 페인트 0.9L·3.78L 판매가)",
+      "url": "https://kccnara.com/category/%EA%B3%B0%ED%8C%A1%EC%9D%B4%EA%B2%B0%EB%A1%9C%EB%8B%A8%EC%97%B4%ED%8E%98%EC%9D%B8%ED%8A%B8/62/"
+    },
+    {
+      "title": "G마켓 결로방지페인트 검색 결과 (상품명 표기 확인)",
+      "url": "https://www.gmarket.co.kr/n/search?keyword=%EA%B2%B0%EB%A1%9C%EB%B0%A9%EC%A7%80%ED%8E%98%EC%9D%B8%ED%8A%B8"
+    },
+    {
+      "title": "오늘의집 폼블럭 검색 결과 (접착식 단열 폼블럭 상품명 표기 확인)",
+      "url": "https://m.ohou.se/productions/feed?query=%ED%8F%BC%EB%B8%94%EB%9F%AD&search_affect_type=Related&input_source=productions"
+    },
+    {
+      "title": "오늘의집 커뮤니티: 폼블럭과 단열벽지의 장단점 (두꺼운 단열벽지 들뜸)",
+      "url": "https://contents.ohou.se/community/posts/%ED%8F%BC%EB%B8%94%EB%9F%AD%EA%B3%BC-%EB%8B%A8%EC%97%B4%EB%B2%BD%EC%A7%80%EC%9D%98-%EC%9E%A5%EB%8B%A8%EC%A0%90%EC%9D%B4-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94-300000000037762?mainCategory=interior"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "자가진단형",
+    "ending": "보내기",
+    "cover_hooks": [
+      "이거 해당되면\n페인트만으론 부족",
+      "규조토 페인트는\n벽을 데우지 않아요",
+      "곰팡이 위 폼블럭\n더 번질 수 있어요"
+    ],
+    "caption": "결로방지 페인트 칠한 벽에 또 물방울, 페인트 탓일까요?\n\n규조토 결로방지 페인트는 맺힌 물을 머금었다 내보내는 흡습형이라 차가운 벽 온도까지 올려 주지는 않아요.\n손에 차가운 벽은 단열형 페인트나 폼블럭, 곰팡이가 있는 벽은 제거하고 말리는 게 먼저예요.\n습도가 60%를 넘는 집이면 자재보다 환기와 제습부터 챙기세요.\n\n겨울에도 베란다에 빨래 너는 가족에게 이 카드 보내 주세요.\n집수리 노트 #13\n#셀프인테리어 #베란다결로 #결로방지페인트 #베란다곰팡이"
+  },
+  "threads": {
+    "style": "공감 투덜",
+    "hooks": [
+      "작년에 칠한 베란다 벽, 또 까매짐",
+      "결로방지 페인트 샀는데 벽은 또 줄줄",
+      "베란다 벽 페인트, 해마다 덧칠 중이야?"
+    ],
+    "posts": [
+      "작년에 칠한 베란다 벽, 또 까매짐\n통에 결로방지라고 크게 써 있어서 믿고 칠했는데 겨울 오니까 벽에 물방울 송골송골이야\n근데 그 벽 앞에 빨래 건조대 펴 놓지 않았어?\n너네 베란다엔 지금 빨래 걸려 있어, 없어?",
+      "규조토 결로방지 페인트는 물을 빨아들였다 내보내는 흡습형이라 차가운 벽 온도 자체는 못 올려.\n1. 습도계가 60% 넘으면 환기랑 제습부터 해\n2. 검은 곰팡이 있으면 긁고 제거하고 완전히 말린 다음 칠해\n3. 벽이 손에 차가울 정도면 단열형 페인트나 폼블럭 쪽을 봐. 해마다 같은 자리가 젖으면 업체 단열 상담이 맞아",
+      "체크리스트 몇 칸 나오는지, 칠하는 4단계까지 블로그에 정리했어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "coupang_wish": [
+    {
+      "name": "규조토 결로방지 페인트",
+      "search": "결로방지 페인트 규조토 베란다",
+      "why": "곰팡이 없고 결로가 가벼운 베란다 페인트 벽에 칠로 끝내려는 사람",
+      "after": "벽 상태에 맞는 쪽 하나만 골라 보세요"
+    },
+    {
+      "name": "세라믹 단열 결로방지 페인트",
+      "search": "세라믹 단열페인트 결로방지 베란다",
+      "why": "손에 차가운 외벽인데 붙이는 자재 없이 칠로 해결하고 싶은 사람",
+      "after": "벽 상태에 맞는 쪽 하나만 골라 보세요"
+    },
+    {
+      "name": "접착식 단열 폼블럭",
+      "search": "접착식 단열 폼블럭 결로방지",
+      "why": "곰팡이 없는 차가운 벽에 붙이기만 해서 단열하고 싶은 사람",
+      "after": "벽 상태에 맞는 쪽 하나만 골라 보세요"
+    }
+  ],
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 글자 수 3050자 (기준 1,200~2,800자)",
+      "카드: 6장: 'ㅤ겨울에도 베란다에 빨래 너는 가족' 문구가 '가' / '족'으로 갈라져 한 글자가 다음 줄로 넘어감. 의도하지 않은 줄바꿈이라 문구를 줄이거나 폭을 조정해야 함"
+    ],
+    "at": "2026-11-30T20:13+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-11-30T20:11+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3939자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-11-30T20:12+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3141자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-11-30T20:12+09:00",
+      "kind": "카드: N장: 제목은 '칠하기 전 N단계'인데 N번 항목이 '결로방지 페인트'를 칠하는 단계라서 제목과 내용이 맞지 않음 (예: '칠하는 순서 N단계'로 수정)",
+      "text": "카드: 5장: 제목은 '칠하기 전 4단계'인데 4번 항목이 '결로방지 페인트'를 칠하는 단계라서 제목과 내용이 맞지 않음 (예: '칠하는 순서 4단계'로 수정)"
+    },
+    {
+      "at": "2026-11-30T20:12+09:00",
+      "kind": "카드: N장: '겨울에도 베란다에 너는 가족'에서 '빨래'가 빠져 무엇을 너는지 알 수 없음. 같은 장 칩과 캡션에는 '베란다 빨래'로 되어 있음",
+      "text": "카드: 6장: '겨울에도 베란다에 너는 가족'에서 '빨래'가 빠져 무엇을 너는지 알 수 없음. 같은 장 칩과 캡션에는 '베란다 빨래'로 되어 있음"
+    },
+    {
+      "at": "2026-11-30T20:13+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3050자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-11-30T20:13+09:00",
+      "kind": "카드: N장: 'ㅤ겨울에도 베란다에 빨래 너는 가족' 문구가 '가' / '족'으로 갈라져 한 글자가 다음 줄로 넘어감. 의도하지 않은 줄바꿈이라 문구를 줄이거나 폭을 조정해야 함",
+      "text": "카드: 6장: 'ㅤ겨울에도 베란다에 빨래 너는 가족' 문구가 '가' / '족'으로 갈라져 한 글자가 다음 줄로 넘어감. 의도하지 않은 줄바꿈이라 문구를 줄이거나 폭을 조정해야 함"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 10088,
+        "output_tokens": 3094,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0026
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 306883,
+        "output_tokens": 31370,
+        "web_searches": 5,
+        "calls": 3,
+        "usd": 1.9049
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 31614,
+        "output_tokens": 4759,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.1108
+      }
+    },
+    "images": {
+      "gemini-3-pro-image": {
+        "count": 1,
+        "usd": 0.134
+      }
+    },
+    "usd": 2.1523,
+    "claude_usd": 1.409,
+    "google_usd": 0.134,
+    "other_usd": 0.0,
+    "google_krw": 188,
+    "total_usd": 2.1523,
+    "total_krw": 3010,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
