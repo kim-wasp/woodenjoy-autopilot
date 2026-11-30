@@ -1,5 +1,247 @@
 {
-  "updated": null,
-  "candidates": [],
-  "history": []
+  "updated": "2026-11-30T20:50:00+09:00",
+  "candidates": [
+    {
+      "blog": "kirkepick",
+      "name": "아코랑 애찌가 사는집",
+      "url": "https://blog.naver.com/kirkepick",
+      "lastPostDate": "2026-11-30",
+      "posts": [
+        {
+          "title": "알루미늄 블라인드 슬랫 교체, 15,000원으로 셀프 수리부터 리폼까지",
+          "url": "https://blog.naver.com/kirkepick/224498565515"
+        }
+      ],
+      "why": "블라인드를 직접 고치고 리폼한 개인 생활 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-11-30T20:50:00+09:00",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "qudgk812",
+      "name": "연년생 아빠의 Reminote",
+      "url": "https://blog.naver.com/qudgk812",
+      "lastPostDate": "2026-11-30",
+      "posts": [
+        {
+          "title": "힘펠 HIMPEL 환풍기 딸깍거림 고장, 교체 없이 셀프로 자가 수리하기",
+          "url": "https://blog.naver.com/qudgk812/224498451249"
+        }
+      ],
+      "why": "육아 아빠가 환풍기를 직접 수리한 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-11-30T20:50:00+09:00",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "funkydnaum_00",
+      "name": "집구석 수리공 후후맘의 집 기록",
+      "url": "https://blog.naver.com/funkydnaum_00",
+      "lastPostDate": "2026-11-30",
+      "posts": [
+        {
+          "title": "35평 구축 아파트 인테리어｜2베이 확장부터 주방 재배치·안방 공간",
+          "url": "https://blog.naver.com/funkydnaum_00/224498061437"
+        }
+      ],
+      "why": "구축 아파트를 손보는 개인 집 기록 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-11-30T20:50:00+09:00",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "souhohoho",
+      "name": "송마담의 설레는 하루도감",
+      "url": "https://blog.naver.com/souhohoho",
+      "lastPostDate": "2026-11-30",
+      "posts": [
+        {
+          "title": "11월 말 겨울 한파 대비 수도계량기 동파 보온재 셀프 시공 5천 원 완",
+          "url": "https://blog.naver.com/souhohoho/224496272473"
+        }
+      ],
+      "why": "동파 보온재를 직접 붙인 생활 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-11-30T20:50:00+09:00",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "pdosa338",
+      "name": "보나네 살림육아 | 집꾸미기·생활정보 기록",
+      "url": "https://blog.naver.com/pdosa338",
+      "lastPostDate": "2026-11-30",
+      "posts": [
+        {
+          "title": "정수기 코크 및 필터 교체주기! 물때 막는 셀프 위생 관리법",
+          "url": "https://blog.naver.com/pdosa338/224498661188"
+        }
+      ],
+      "why": "살림육아 집꾸미기 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-11-30T20:50:00+09:00",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "ggam2vly",
+      "name": "전국구 칼잡이",
+      "url": "https://blog.naver.com/ggam2vly",
+      "lastPostDate": "2026-11-30",
+      "posts": [
+        {
+          "title": "[구축 셀프인테리어] 39년 된 재건축 아파트 세탁실 문 철거! 120만 원",
+          "url": "https://blog.naver.com/ggam2vly/224498466209"
+        }
+      ],
+      "why": "오래된 아파트를 셀프인테리어하는 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-11-30T20:50:00+09:00",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "hy_holic_",
+      "name": "DEAR BON BON",
+      "url": "https://blog.naver.com/hy_holic_",
+      "lastPostDate": "2026-11-30",
+      "posts": [
+        {
+          "title": "24평 구축 신혼집 인테리어 ① 디아망 회벽 크림화이트 벽지 시공",
+          "url": "https://blog.naver.com/hy_holic_/224498685599"
+        }
+      ],
+      "why": "구축 신혼집 꾸미기 기록 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-11-30T20:50:00+09:00",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "from_rent",
+      "name": "구축 월세 신혼부부의 생존기",
+      "url": "https://blog.naver.com/from_rent",
+      "lastPostDate": "2026-11-30",
+      "posts": [
+        {
+          "title": "판매대란 다이소 꿀템, 주방에서 사용하니",
+          "url": "https://blog.naver.com/from_rent/224498702903"
+        }
+      ],
+      "why": "구축 월세집 살림 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-11-30T20:50:00+09:00",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "salimking371",
+      "name": "살림킹",
+      "url": "https://blog.naver.com/salimking371",
+      "lastPostDate": "2026-11-30",
+      "posts": [
+        {
+          "title": "마루바닥 스크래치 페인트",
+          "url": "https://blog.naver.com/salimking371/224498467451"
+        }
+      ],
+      "why": "마루 스크래치를 직접 손본 살림 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-11-30T20:50:00+09:00",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "jw911019",
+      "name": "와니워니의 외장하드",
+      "url": "https://blog.naver.com/jw911019",
+      "lastPostDate": "2026-11-30",
+      "posts": [
+        {
+          "title": "바숨 곰팡이페인트 셀프인테리어 후기",
+          "url": "https://blog.naver.com/jw911019/224498638237"
+        }
+      ],
+      "why": "곰팡이 페인트 셀프인테리어 후기 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-11-30T20:50:00+09:00",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    }
+  ],
+  "history": [
+    {
+      "blog": "kirkepick",
+      "name": "아코랑 애찌가 사는집",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "qudgk812",
+      "name": "연년생 아빠의 Reminote",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "funkydnaum_00",
+      "name": "집구석 수리공 후후맘의 집 기록",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "souhohoho",
+      "name": "송마담의 설레는 하루도감",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "pdosa338",
+      "name": "보나네 살림육아 | 집꾸미기·생활정보 기록",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "ggam2vly",
+      "name": "전국구 칼잡이",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "hy_holic_",
+      "name": "DEAR BON BON",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "from_rent",
+      "name": "구축 월세 신혼부부의 생존기",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "salimking371",
+      "name": "살림킹",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "jw911019",
+      "name": "와니워니의 외장하드",
+      "at": "2026-11-30T20:50:00+09:00",
+      "result": "pending"
+    }
+  ]
 }
