@@ -4,6 +4,16 @@
 python3 - <<'PY'
 import os, json, time, requests, re
 TH = "https://graph.threads.net/v1.0"
+import glob
+ISSUE = {}
+for f in glob.glob("content/*/*/post.json"):
+    p = json.load(open(f)); ids = (p.get("published") or {}).get("threads") or []
+    if isinstance(ids, str): ids = [ids]
+    k = "속보" if "-issue-" in f else ("구매가이드" if p.get("kind") == "buy" else "글 홍보")
+    for i in ids[:1]: ISSUE[str(i)] = k
+for f in glob.glob("status/threads_extra*.json"):
+    for v in (json.load(open(f)).get("posted") or []):
+        if isinstance(v, dict) and v.get("id"): ISSUE[str(v["id"])] = "수다"
 since = int(time.time()) - 30 * 86400
 for name, sec in [("woodenjoy", "THREADS_TOKEN"), ("infobay", "THREADS_TOKEN_INFOBAY"), ("sisibibi", "THREADS_TOKEN_SISIBIBI")]:
     tok = os.environ.get(sec)
@@ -23,7 +33,7 @@ for name, sec in [("woodenjoy", "THREADS_TOKEN"), ("infobay", "THREADS_TOKEN_INF
     for x in r.get("data", []):
         if x.get("media_type") == "REPOST_FACADE": continue
         t = x.get("text") or ""
-        kind = "속보" if t.startswith("⚡") else "일반"
+        kind = ISSUE.get(x["id"], "일반")
         m = g(f"{TH}/{x['id']}/insights", metric="views,likes,replies,reposts")
         mm = {d["name"]: (d.get("values") or [{}])[0].get("value", 0) for d in m.get("data", [])}
         groups.setdefault(kind, []).append((mm.get("views", 0), mm.get("likes", 0), mm.get("reposts", 0), t[:28].replace("\n", " ")))
