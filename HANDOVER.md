@@ -137,3 +137,7 @@
 - 스하리 모집 글: engine/threads_shari.py (Claude 안 씀), 월·목 20:17, threads-reply 워크플로에서. 팔로워 1000 넘으면 멈춤. 반하리 명단은 관리화면 '네이버 키우기'(status/threads_replied.json follow_back), 사장님이 앱에서 직접.
 - 권한 다시 연결: Actions '스레드 토큰 발급'에 code 칸에 주소 라고 쓰면 로그인 주소(성과 권한 포함)를 휴대폰으로 보냄 → 그 계정으로 로그인·허용 → code 붙여 다시 실행(target THREADS_TOKEN_INFOBAY / THREADS_TOKEN_SISIBIBI).
 - 11/30 ntfy: 사장님 휴대폰 앱 설치, 새 주제로 NTFY_TOPIC 교체, 시험 알림 수신 확인. 그 전(11/29~11/30 오후) 실패 알림은 휴대폰에 안 갔음.
+
+## 11/30 인용 코드 섞임, 점검 실패 줄이기
+- 웹 검색 인용 태그(cite)가 본문에 그대로 올라간 글 5편 정리: 인포베이 연말인사말(11/29), 시시비비 11/04·11/12(재발행 완료), 시시비비 11/30 부동산(아직 안 올라감, 정리됨), 인포베이 11/05(내부 메모만). 막는 곳 3군데: engine/llm.py clean_citations(모든 응답), engine/checks.py 점검 항목, mdhtml/naver_markdown 변환 때 제거.
+- 점검 실패 35편 집계: 카드 41건(계정명 자리 침범 13, 빈 공간 4, 내용 어긋남·반복 등), 과장 '100%' 6, 스레드 첫 줄 길이 4. 대응: tools/render_cards.js FIT(넘치면 간격·칸·그림 높이부터 줄이고, 아래 비면 고르게 채움, 글자 크기는 그대로) → 예전 실패 카드 6개 중 5개 통과 확인. CARD_GUIDE 에 자주 떨어진 8가지 추가.
