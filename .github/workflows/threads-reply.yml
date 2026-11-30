@@ -12,6 +12,7 @@ on:
       dry: { description: "1 이면 답글을 달지 않고 무엇을 달지만 보기", required: false, default: "" }
 permissions:
   contents: write
+  pull-requests: read
   id-token: write  # Claude WIF (키 없이 단기 토큰)
 concurrency: { group: threads-reply, cancel-in-progress: false }
 jobs:
@@ -33,6 +34,7 @@ jobs:
           THREADS_TOKEN_FORSMARTLIFE: ${{ secrets.THREADS_TOKEN_FORSMARTLIFE }}
           DRY: ${{ inputs.dry == '1' && '--dry-run' || '' }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name studio-bot; git config user.email bot@users.noreply.github.com
           for round in 1 2 3 4 5 6; do
@@ -43,7 +45,8 @@ jobs:
               python3 engine/threads_extra.py due $DRY || echo "::warning::수다 글 실패"
               python3 engine/threads_shari.py due $DRY || echo "::warning::스하리 글 실패"
               [ -z "$DRY" ] && { python3 tools/notify_followback.py || echo "::warning::반하리 알림 실패"; }
-              for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_shari.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+              [ -z "$DRY" ] && { python3 tools/todo.py --notify || echo "::warning::할 일 정리 실패"; }
+              for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_shari.json status/todo.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
             fi
             [ -n "$DRY" ] && break
             [ $round -lt 6 ] && sleep 3540

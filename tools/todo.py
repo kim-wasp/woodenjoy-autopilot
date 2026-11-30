@@ -1,0 +1,103 @@
+"""사장님 할 일 모으기 + 리마인드 알림 (2026-11-30 사장님 요청: 할 일이 많아져서 잊어버림)
+
+status/todo.json 을 만들어요. 관리화면 홈 '내가 할 일'이 이 파일을 보여줘요.
+- 자동으로 생기는 일: 반하리 명단, 승인 대기 글, 쿠팡 링크 필요, 구매 가이드 링크 확인, 경험 기록 확인, 시시비비 자동 반하리 멈춤
+- 한 번짜리 일: config/todo_manual.json (완료 누르면 빠짐)
+- 매일 하는 일: 밤 8시 40분~9시 15분 컴퓨터·크롬·Claude 앱 켜 두기
+
+알림(ntfy): 아침(8시 이후 첫 실행) 할 일 요약 1번, 저녁(8시 이후 첫 실행) '컴퓨터 켜 두기' + 남은 일 1번. 하루 같은 알림은 한 번만.
+사용: python3 tools/todo.py [--notify]
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "status/todo.json"
+STUDIO = "https://woodenjoy-autopilot-studio.vercel.app"
+now = datetime.now(timezone(timedelta(hours=9)))
+
+
+def j(p, d=None):
+    try:
+        return json.loads((ROOT / p).read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return d
+
+
+def items():
+    out = []
+    tr = j("status/threads_replied.json", {}) or {}
+    names = {"infobay": "인포베이", "woodenjoy": "우드엔조이"}
+    fb = {k: len((tr.get(k) or {}).get("follow_back") or {}) for k in names}
+    if sum(fb.values()):
+        out.append({"id": "followback", "title": "스레드 반하리 " + ", ".join(f"{names[k]} {v}명" for k, v in fb.items() if v),
+                    "how": "관리화면 네이버 키우기 → 반하리 명단 → 앱에서 팔로우·하트 → 완료", "link": "#/grow", "urgent": True})
+    n = 0
+    try:  # 관리화면 승인 대기와 같은 기준: 열린 승인 요청(PR) 중 studio/ 가지
+        r = subprocess.run(["gh", "api", "repos/" + os.environ.get("GITHUB_REPOSITORY", "kim-wasp/woodenjoy-autopilot") + "/pulls?state=open&per_page=100",
+                            "-q", '[.[]|select(.head.ref|startswith("studio/"))]|length'], cwd=ROOT, capture_output=True, text=True, timeout=30)
+        n = int(r.stdout.strip() or 0)
+    except Exception:  # noqa: BLE001
+        n = 0
+    if n:
+        out.append({"id": "review", "title": f"승인 대기 글 {n}편", "how": "관리화면 승인 대기에서 보고 승인", "link": "#/review"})
+    cp = [x for x in (j("topics/coupang_links.json", {}) or {}).get("items", []) if not x.get("url")]
+    if cp:
+        out.append({"id": "coupang", "title": f"쿠팡 링크 {len(cp)}개 필요", "how": "관리화면 쿠팡 링크에서 파트너스 링크 넣기", "link": "#/coupang"})
+    bl = [x for x in (j("status/backlinks.json", {}) or {}).get("items", []) if x.get("status") == "확인 대기"]
+    if bl:
+        out.append({"id": "backlinks", "title": f"예전 글에 구매 가이드 링크 {len(bl)}건 확인", "how": "관리화면 네이버 키우기 아래에서 이대로 넣기 또는 안 넣기", "link": "#/grow"})
+    exp = (ROOT / "topics/experience.md").read_text(encoding="utf-8") if (ROOT / "topics/experience.md").exists() else ""
+    wait = re.findall(r"^## (E\d+[^\n]*)\(사장님 확인 대기\)", exp, re.M)
+    if wait:
+        out.append({"id": "experience", "title": f"경험 기록 확인 {len(wait)}건: " + ", ".join(w.strip() for w in wait[:3]), "how": "Claude 에게 맞는지만 알려 주세요"})
+    runs = (j("status/sisibibi_banhari.json", {}) or {}).get("runs") or []
+    if runs and runs[-1].get("stopped"):
+        out.append({"id": "banhari-stopped", "title": f"시시비비 자동 반하리가 멈춤: {runs[-1]['stopped']}", "how": "Claude 앱 브라우저에서 threads.com 로그인 확인 후 Claude 에게 알려 주세요", "urgent": True})
+    for m in (j("config/todo_manual.json", {}) or {}).get("items", []):
+        if not m.get("done"):
+            out.append({"id": "m:" + m["id"], "title": m["title"], "how": m.get("how", ""), "manual": True, "added": m.get("added")})
+    return out
+
+
+DAILY = [
+    {"time": "20:40", "title": "컴퓨터, 크롬, Claude 데스크톱 앱 켜 두기",
+     "how": "20:43 네이버 서이추 자동 신청(크롬 업리카 확장), 21:13 시시비비 자동 반하리(Claude 앱 브라우저)"},
+]
+
+
+def ntfy(title, msg, click=STUDIO + "/#/home", prio=3):
+    topic = (os.environ.get("NTFY_TOPIC") or "").strip()
+    if not topic:
+        return
+    body = json.dumps({"topic": topic, "title": title, "message": msg, "click": click, "priority": prio,
+                       "actions": [{"action": "view", "label": "할 일 보기", "url": click}]}, ensure_ascii=False).encode()
+    urllib.request.urlopen(urllib.request.Request("https://ntfy.sh/", data=body, headers={"Content-Type": "application/json"}), timeout=20)
+
+
+def main():
+    todo = items()
+    prev = j("status/todo.json", {}) or {}
+    sent = prev.get("sent") or {}
+    today = now.strftime("%Y-%m-%d")
+    data = {"updated": now.isoformat(timespec="minutes"), "items": todo, "daily": DAILY, "sent": sent}
+    if "--notify" in sys.argv:
+        if now.hour >= 8 and sent.get("morning") != today and todo:
+            ntfy(f"오늘 할 일 {len(todo)}개", "\n".join(f"{i + 1}. {x['title']}" for i, x in enumerate(todo[:8])))
+            sent["morning"] = today
+        if now.hour >= 20 and sent.get("evening") != today:
+            rest = f"\n남은 할 일 {len(todo)}개 (관리화면 홈)" if todo else ""
+            ntfy("밤 9시까지 컴퓨터 켜 두기", "크롬과 Claude 데스크톱 앱도 켜 두세요. 20:43 서이추, 21:13 시시비비 반하리가 돌아요." + rest, prio=4)
+            sent["evening"] = today
+    OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"할 일 {len(todo)}개")
+
+
+if __name__ == "__main__":
+    main()
