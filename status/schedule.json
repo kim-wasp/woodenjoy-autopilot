@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T07:37+09:00",
+  "updated": "2026-12-01T08:04+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1872,13 +1872,24 @@
       "url": null
     },
     {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-01-issue-0701",
+      "title": "⚡ 노후아파트 시론 속 층간소음, 윗집 발소리 시간대별 기준과 대응 순서",
+      "platform": "threads",
+      "at": "2026-12-01T08:04:26+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-11-29-front-door-condensation-gap-check",
       "title": "아침마다 현관문 결로 줄줄? 습기보다 문틀 틈부터 보세요",
       "platform": "blog",
-      "at": "2026-12-01T08:00+09:00",
-      "state": "planned"
+      "at": "2026-12-01T08:04:30+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "sisibibi",

@@ -248,5 +248,10 @@
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
   "approve_note": "사진이 너무 오래된 집 배경으로만 나오는데, 근래에 지은 집이나 아파트에도 결로는 생기기 때문에 그에 맞는 이미지를 생성하도록 하고, 그에 맞는 글을 쓰도록해.",
-  "approved_at": "2026-11-29T20:45+09:00"
+  "approved_at": "2026-11-29T20:45+09:00",
+  "published": {
+    "blog": "post_b2a0bee6261ef5d3",
+    "blog_url": null,
+    "blog_at": "2026-12-01T08:04:30+09:00"
+  }
 }
