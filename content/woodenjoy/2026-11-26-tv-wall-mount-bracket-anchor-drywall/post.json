@@ -268,5 +268,9 @@
     "blog": "post_e07f82d1681b5507",
     "blog_url": "https://blog.naver.com/cafe_peanut/224497737190",
     "blog_at": "2026-11-30T08:27:35+09:00"
+  },
+  "threads_progress": {
+    "ids": [],
+    "error": "업로드 실패 400: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 18160813537513734 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"AMuEeaY_lr6ahQzD8PcRr_G\"}}"
   }
 }
