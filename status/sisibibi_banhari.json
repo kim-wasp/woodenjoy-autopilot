@@ -1,0 +1,9 @@
+{
+  "done": {
+    "hi_my__house": {"at": "2026-11-30T21:16:05+09:00", "did": ["like"]},
+    "starbean0726": {"at": "2026-11-30T21:16:05+09:00", "did": ["like"]}
+  },
+  "runs": [
+    {"date": "2026-11-30", "follow": 0, "like": 2, "stopped": null}
+  ]
+}
