@@ -1,0 +1,217 @@
+{
+  "created": "2026-11-30T14:38+09:00",
+  "table": "cards",
+  "fields": [
+    "statement",
+    "track",
+    "category",
+    "region_scope",
+    "locale",
+    "source",
+    "correct_answer",
+    "is_event",
+    "status"
+  ],
+  "items": [
+    {
+      "row": {
+        "statement": "나이에 맞는 옷차림과 취향이 따로 있다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "40대 이상이 피해야 할 옷·브랜드·장소를 나열한 '금지 목록'이 SNS에서 퍼지며 세대 갈등 논란이 됨(11/22~29)",
+      "source": {
+        "title": "\"40대는 후드티·아이폰·성수동 금지?\"…'영포티' 조롱 갑론을박",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01725286645650640"
+      },
+      "why": "일부는 나이로 놀리는 게 더 꼰대스럽다고 하고, 다른 쪽은 가벼운 밈으로 넘기면 된다고 해서 세대별로 갈릴 수 있음",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "청첩장에 예식 시간을 실제보다 10분 일찍 적어도 된다",
+        "track": "NORM",
+        "category": "관혼상제",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "청첩장에 예식 시간을 10분 당겨 적는 관행을 두고 SNS에서 찬반 논쟁(스레드 글에 댓글 1천 개 이상)",
+      "source": {
+        "title": "[소셜＋] \"하객 늦을까봐\" 10분 일찍 적은 청첩장…\"속은 느낌\" 갑론을박",
+        "url": "https://supple.kr/news/cmwy3vhwtciqnkwp8lbchuwe2"
+      },
+      "why": "주차난·지각을 막으려는 배려라는 입장과 하객 시간을 뺏고 신뢰를 깨는 일이라는 입장이 맞서고 있음",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "육아휴직 중에 자격증 시험 공부를 해도 된다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "육아휴직 중 양가 부모 도움을 받아 세무사 시험에 합격한 수기가 퍼지며 찬반 논쟁(11/26). 노동부는 자녀 양육에 전혀 기여하지 않은 게 입증되면 정당한 육아휴직으로 보기 어렵다고 설명",
+      "source": {
+        "title": "\"육아휴직 중 공부해 세무사 붙었다\"…합격 수기에 누리꾼 갑론을박",
+        "url": "https://m.news.nate.com/view/20261126n13034"
+      },
+      "why": "휴직 기간의 자기계발로 보는 시각과 휴직 취지에 어긋난다는 시각, 동료에게 미안하다는 시각이 갈림",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "급한 일이면 퇴근한 직원을 밤늦게 다시 불러도 된다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "한 대기업 그룹이 금요일 밤 10시경 퇴근한 설계실 직원 수백 명을 소집해 논란(11/27). 회사는 설계 문제의 긴급 공유가 취지라고 설명했고, 노동부는 밤 소집만으로 괴롭힘 여부를 단정하기 어렵다고 함",
+      "source": {
+        "title": "직장갑질119 “전 직원 심야 호출은 직장 내 괴롭힘”…DL그룹 회장 사과 촉구",
+        "url": "https://www.segye.com/newsView/20261130503258"
+      },
+      "why": "안전·사고 대응처럼 긴급할 땐 불가피하다는 입장과 사실상 거부할 수 없는 지시라 휴식권 침해라는 입장이 갈림",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "회사 송년회는 근무시간 안에 하는 게 맞다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "전 직원 참석 송년회가 연장근로로 인정되는지 다룬 기사(11/28). 단순 친목 자리면 근로시간 인정이 어렵고, 업무 논의 시간은 인정될 수 있다는 설명",
+      "source": {
+        "title": "전 직원 참석하라는 회사 송년회, 연장근로 인정되나요?[직장인 완생]",
+        "url": "https://m.news.nate.com/view/20261128n02586"
+      },
+      "why": "친목 행사를 업무 시간 밖에 하는 관행과 근무시간 안에서 자율 참석으로 하자는 의견이 연령·직급별로 갈림",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "식당에 편의점 음식을 가져와 먹으면 안 된다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "식당에서 외부 음식을 먹던 손님이 제지받자 '그럼 버리냐'고 반응했다는 업주 사연이 SNS에서 화제(11/23). 기사는 음식점이 위생·영업 방침을 이유로 외부 음식 반입을 제한할 수 있다고 설명",
+      "source": {
+        "title": "식당서 편의점 음식 펼쳐놓고 '냠냠'…제지하자 \"그럼 버려요?\"",
+        "url": "https://news.nate.com/view/20261123n00056"
+      },
+      "why": "가게 규칙이니 당연하다는 입장과 아이 간식·이미 산 음식은 융통성 있게 봐줘야 한다는 입장이 갈릴 수 있음",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "무료로 받은 음식에도 솔직한 별점 후기를 남겨도 된다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "식당이 이웃을 위해 무료로 제공하는 정식을 40회 넘게 받은 손님이 배달 앱에 별점 2개와 혹평을 남겼다는 사연이 공유됨",
+      "source": {
+        "title": "[자막뉴스] 공짜로 40번 넘게 얻어먹고 \"맛없다\"…별점 2개 남긴 손님에 사장님 결국",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864562"
+      },
+      "why": "후기는 후기일 뿐이라는 입장과 호의로 받은 음식엔 감사가 먼저라는 입장이 맞섬",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "공중화장실에서 아이들이 장난으로 어지르는 걸 보면 모르는 어른도 훈계할 수 있다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "어린이 놀이터 공중화장실 거울·천장에 젖은 휴지를 던져 붙이고 간 장난이 알려지며 공분(11/29). 일부 누리꾼은 이런 장난을 볼 때마다 훈계한다고 했고, 현장을 잡아야 신고할 수 있다는 답을 들었다는 사연도 있음",
+      "source": {
+        "title": "젖은 휴지로 초토화된 공중 화장실…요즘 애들 유행",
+        "url": "https://www.hankyung.com/article/2026113077047"
+      },
+      "why": "공중도덕은 어른이 바로잡아야 한다는 입장과 남의 아이 훈육은 갈등 위험이 커 신고·관리 기관에 맡겨야 한다는 입장이 갈림",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "AI가 만든 노래도 사람 가수와 같은 순위 경쟁에 넣어도 된다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "AI 기술을 활용한 음원이 지상파 음악방송 1위에 올라 찬반 논쟁(11/29). 순위는 온라인 음원 50% 등으로 합산하는데, 이 곡은 음원 점수만으로 1위를 차지함",
+      "source": {
+        "title": "AI 음악, '인기가요' 1위 초유의 사태…\"음방에서 걸러야\" VS \"정당한 음원 1위\" 갑론을박",
+        "url": "https://m.news.nate.com/view/20261129n15454"
+      },
+      "why": "공개된 산정 기준대로라면 정당하다는 입장과 사람 가수와 같은 선상에 두는 게 맞지 않다는 입장이 맞섬",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "헤어진 연인과 나눈 사적인 대화를 폭로 목적으로 공개하면 안 된다",
+        "track": "NORM",
+        "category": "연애",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "연애 예능 출연자 간 사생활 폭로전이 이어지며 제3자 실명이 담긴 대화가 공개돼 논란. 일부는 명예훼손 소송으로 번졌고, 한 건은 2026년 대법원에서 벌금이 확정됨",
+      "source": {
+        "title": "16기 상철-영숙, 3년간 이어진 갈등의 전말",
+        "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288040"
+      },
+      "why": "사실이면 밝힐 수 있다는 입장과 사실이어도 사적 대화·제3자 정보 공개는 선을 넘는다는 입장이 갈릴 수 있음",
+      "status": "pending"
+    }
+  ]
+}
