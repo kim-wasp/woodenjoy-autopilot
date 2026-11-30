@@ -235,5 +235,15 @@
     "category": "리빙, 홈 › 인테리어, DIY",
     "_note": "11/29 uplika 클립 연결(woodenjoy00). 릴스 올린 뒤 같은 영상을 클립에, 콘텐츠 링크=블로그 글",
     "categoryId": "109"
+  },
+  "threads_shari": {
+    "enabled": true,
+    "weekdays": [
+      0,
+      3
+    ],
+    "time": "20:17",
+    "until_followers": 1000,
+    "_note": "2026-11-30 스하리 모집 글 월·목. 반하리는 사장님이 관리화면 명단 보고 직접"
   }
 }

@@ -130,10 +130,21 @@
       "특검",
       "정부 발표"
     ],
-    "max_per_day": 2,
+    "max_per_day": 1,
     "min_score": 7,
     "stance": "both",
-    "gap_hours": 3
+    "gap_hours": 3,
+    "_note": "2026-11-30 하루 1개로 줄임 (팔로워·유입 효과 없음, 성과 권한 다시 연결 후 2주 보고 재결정)"
   },
-  "signature": "verdict"
+  "signature": "verdict",
+  "threads_shari": {
+    "enabled": true,
+    "weekdays": [
+      0,
+      3
+    ],
+    "time": "20:17",
+    "until_followers": 1000,
+    "_note": "2026-11-30 스하리 모집 글 월·목. 반하리는 사장님이 관리화면 명단 보고 직접"
+  }
 }

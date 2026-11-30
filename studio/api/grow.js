@@ -4,13 +4,29 @@ const { guard, send, body, readJson, writeFile } = require('./_lib');
 
 const NB = 'status/neighbors.json';
 const BL = 'status/backlinks.json';
+const TR = 'status/threads_replied.json';
 
 module.exports = guard(async (req, res) => {
   const nb = (await readJson(NB)) || { candidates: [], history: [] };
   const bl = (await readJson(BL)) || { items: [] };
-  if (req.method === 'GET') return send(res, 200, { neighbors: nb, backlinks: bl });
-  const { action, blog, message, picks = [], id } = await body(req);
+  const tr = (await readJson(TR)) || {};
+  if (req.method === 'GET') {
+    const fb = Object.entries(tr).flatMap(([site, r]) => Object.entries((r && r.follow_back) || {}).map(([user, at]) => ({ site, user, at })));
+    return send(res, 200, { neighbors: nb, backlinks: bl, followback: fb.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
+  }
+  const { action, blog, message, picks = [], id, site, user } = await body(req);
   const now = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');
+  if (action === 'fb_done') {
+    // 반하리 끝낸 사람은 명단에서 빼고 기록만 남겨요
+    const r = tr[site] || {};
+    if (r.follow_back && r.follow_back[user]) {
+      r.followed_back = r.followed_back || {};
+      r.followed_back[user] = now;
+      delete r.follow_back[user];
+      await writeFile(TR, JSON.stringify(tr, null, 2) + '\n', `반하리 완료 @${user}`);
+    }
+    return send(res, 200, { ok: true, message: `@${user} 반하리 완료로 표시했어요` });
+  }
   if (action === 'pick') {
     // picks: [{blog, message}] 체크한 블로그만 '신청 대기'로
     let n = 0;

@@ -437,7 +437,7 @@ async function viewCoupang() {
 // ---------- 네이버 키우기: 서이추 후보 + 구매 가이드 링크 ----------
 async function viewGrow() {
   shell('grow', loading());
-  const { neighbors: nb, backlinks: bl } = await api('grow');
+  const { neighbors: nb, backlinks: bl, followback: fb = [] } = await api('grow');
   const cand = (nb.candidates || []).filter((x) => x.status === '후보');
   const wait = (nb.candidates || []).filter((x) => x.status === '신청 대기');
   const hist = (nb.history || []).slice(-15).reverse();
@@ -449,6 +449,7 @@ async function viewGrow() {
     <textarea data-msg="${esc(x.blog)}" rows="2" maxlength="400" style="width:100%;margin-top:6px">${esc(x.message || '')}</textarea><button class="ghost small" data-skip="${esc(x.blog)}">건너뛰기</button></div>`).join('') || '<p class="muted small">오늘 후보가 아직 없어요 (매일 저녁 갱신)</p>'}</div>
     ${cand.length ? '<div class="btns" style="margin-top:12px"><button class="btn primary" id="pick">체크한 곳 신청 대기로</button></div>' : ''}</div>
   <div class="card" style="margin-top:14px"><h2>신청 대기 (${wait.length}) · 최근 결과</h2><div class="list">${wait.map((x) => `<div class="item"><div class="t"><b>${esc(x.name || x.blog)}</b><span class="small muted">다음 예약 때 보내요</span></div></div>`).join('')}${hist.map((x) => `<div class="item"><div class="t"><b>${esc(x.name || x.blog)}</b><span class="small muted">${esc(x.at || '')} · ${esc(x.result || '')}</span></div></div>`).join('') || (wait.length ? '' : '<p class="muted small">아직 보낸 신청이 없어요</p>')}</div></div>
+  <div class="card" style="margin-top:14px"><h2>스레드 반하리 명단 (${fb.length})</h2><p class="muted small">월·목 저녁 스하리 모집 글에 댓글 단 사람들이에요. 이름을 눌러 앱에서 팔로우와 하트, 리포스트를 해 주고 완료를 눌러 주세요. 스레드는 프로그램으로 팔로우를 못 해서 이 부분만 직접 하셔야 해요.</p><div class="list">${fb.map((x) => `<div class="item"><div class="t"><b><a href="https://www.threads.com/@${esc(x.user)}" target="_blank" rel="noopener">@${esc(x.user)}</a></b><span class="small muted">${esc(siteName(x.site))} · ${esc(x.at)}</span></div><button class="btn small" data-fb="${esc(x.site)}|${esc(x.user)}">완료</button></div>`).join('') || '<p class="muted small">지금은 반하리할 사람이 없어요</p>'}</div></div>
   <div class="card" style="margin-top:14px"><h2>예전 글에 구매 가이드 링크 (${links.length})</h2><p class="muted small">구매 가이드 글이 올라가면, 같은 품목을 다룬 예전 정보 글 끝에 한 줄을 넣어 손님을 보내요. 처음 한 건은 꼭 여기서 확인해 주세요. 그 뒤로는 자동으로 넣어요(사이트 설정의 자동 여부 따름).</p><div class="list">${links.map((x) => `<div class="item" style="align-items:flex-start;flex-wrap:wrap"><div class="t"><b><a href="${esc(x.from_url)}" target="_blank" rel="noopener">${esc(x.from_title)}</a></b><span class="small muted">→ ${esc(x.buy_title)}</span></div>
     <input data-line="${esc(x.id)}" value="${esc(x.line)}" style="width:100%;margin-top:6px"><div class="btns" style="margin-top:6px"><button class="btn primary small" data-ok="${esc(x.id)}">이대로 넣기</button><button class="ghost small" data-no="${esc(x.id)}">안 넣기</button></div></div>`).join('') || '<p class="muted small">확인할 항목이 없어요</p>'}${ldone.map((x) => `<div class="item"><div class="t"><b>${esc(x.from_title)}</b><span class="small muted">${esc(x.status)} ${esc(x.done_at || '')}</span></div></div>`).join('')}</div></div>`;
   const post = async (b) => { try { const r = await api('grow', { method: 'POST', body: b }); toast(r.message || '저장했어요'); setTimeout(viewGrow, 1200); } catch (e) { if (e.message !== 'login') toast(e.message); } };
@@ -457,6 +458,7 @@ async function viewGrow() {
   $('#main').querySelectorAll('[data-skip]').forEach((b) => { b.onclick = () => post({ action: 'skip', blog: b.dataset.skip }); });
   $('#main').querySelectorAll('[data-ok]').forEach((b) => { b.onclick = () => post({ action: 'approve_link', id: b.dataset.ok, message: $(`input[data-line="${b.dataset.ok}"]`).value }); });
   $('#main').querySelectorAll('[data-no]').forEach((b) => { b.onclick = () => post({ action: 'reject_link', id: b.dataset.no }); });
+  $('#main').querySelectorAll('[data-fb]').forEach((b) => { b.onclick = () => { const [site, user] = b.dataset.fb.split('|'); post({ action: 'fb_done', site, user }); }; });
 }
 
 // ---------- 앱 카드 (커먼센스) ----------

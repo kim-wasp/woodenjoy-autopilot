@@ -36,11 +36,18 @@ jobs:
           THREADS_TOKEN_INFOBAY: ${{ secrets.THREADS_TOKEN_INFOBAY }}
           THREADS_TOKEN_SISIBIBI: ${{ secrets.THREADS_TOKEN_SISIBIBI }}
         run: python3 engine/threads_extra.py due ${{ inputs.dry == '1' && '--dry-run' || '' }}
+      - name: 스하리 모집 글 (월·목 저녁, Claude 안 씀)
+        if: always()
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          THREADS_TOKEN_INFOBAY: ${{ secrets.THREADS_TOKEN_INFOBAY }}
+          THREADS_TOKEN_SISIBIBI: ${{ secrets.THREADS_TOKEN_SISIBIBI }}
+        run: python3 engine/threads_shari.py due ${{ inputs.dry == '1' && '--dry-run' || '' }}
       - name: 기록 저장
         if: always()
         run: |
           git config user.name studio-bot; git config user.email bot@users.noreply.github.com
-          for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+          for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_shari.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
       - name: 사용량 기록 저장
         if: always()
         run: bash tools/save_usage.sh

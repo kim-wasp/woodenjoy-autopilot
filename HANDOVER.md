@@ -130,3 +130,9 @@
 - 구매 가이드 역링크: tools/buy_backlinks.py (rank-check 에서 실행) → status/backlinks.json. 첫 1건은 관리화면 승인, 이후 자동(site.json backlinks.auto). 실제 수정은 예약 작업이 uplika update_post 로 원본(source)+sourceVersion 받아 끝에 한 줄만.
 - 네이버 클립: engine/publish.py publish_clip, 릴스 올린 뒤 같은 영상을 클립(woodenjoy00, 리빙·홈 › 인테리어·DIY id 109)에, 콘텐츠 링크=블로그 글. 11/29 연결 완료, 켜짐.
 - 경험: E002·E003 11/29 사장님 확인 완료(글에 사용 가능). 현장 사진은 당분간 없음(11/29 사장님): 생성 이미지로 발행, AI 표시 유지.
+
+## 11/30 스레드 정리
+- 30일 수치(우드엔조이): 조회 2,845, 링크 클릭 2, 팔로워 17. 속보 글 평균 조회 164, 글 홍보 27. 인포베이·시시비비는 threads_manage_insights 권한이 없어 성과 0으로 보임(107개, 속보 54개).
+- 속보 비용 11월 5.15달러(세 계정). 인포베이·시시비비 issue_track max_per_day 2→1. 권한 다시 연결 후 2주 보고 재결정.
+- 스하리 모집 글: engine/threads_shari.py (Claude 안 씀), 월·목 20:17, threads-reply 워크플로에서. 팔로워 1000 넘으면 멈춤. 반하리 명단은 관리화면 '네이버 키우기'(status/threads_replied.json follow_back), 사장님이 앱에서 직접.
+- 권한 다시 연결: Actions '스레드 토큰 발급'에 code 칸에 주소 라고 쓰면 로그인 주소(성과 권한 포함)를 휴대폰으로 보냄 → 그 계정으로 로그인·허용 → code 붙여 다시 실행(target THREADS_TOKEN_INFOBAY / THREADS_TOKEN_SISIBIBI).

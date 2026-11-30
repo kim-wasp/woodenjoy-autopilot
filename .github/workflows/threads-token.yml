@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       code:
-        description: "주소창의 code= 뒤 값 (끝의 #_ 는 빼고)"
+        description: "주소창의 code= 뒤 값 (끝의 #_ 는 빼고). 로그인 주소가 필요하면 주소 라고만 쓰면 휴대폰 알림으로 보내요"
         required: true
       target:
         description: "저장할 비밀키 이름 (우드엔조이 THREADS_TOKEN / 상식 THREADS_TOKEN_INFOBAY / 시시비비 THREADS_TOKEN_SISIBIBI)"
@@ -25,7 +25,14 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_PAT }}
           CODE: ${{ github.event.inputs.code }}
           TARGET: ${{ github.event.inputs.target || 'THREADS_TOKEN' }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
+          if [ "$CODE" = "주소" ]; then
+            # 로그인 주소: 글 올리기, 댓글 읽기·답글, 성과 보기(threads_manage_insights) 권한까지 한 번에
+            url="https://threads.net/oauth/authorize?client_id=$APP_ID&redirect_uri=https://example.com/&scope=threads_basic,threads_content_publish,threads_read_replies,threads_manage_replies,threads_manage_insights&response_type=code"
+            python3 -c 'import json,os,sys,urllib.request;u=sys.argv[1];b=json.dumps({"topic":os.environ["NTFY_TOPIC"].strip(),"title":"스레드 로그인 주소","message":"눌러서 해당 계정으로 로그인, 허용 후 주소창 code 값을 복사해 주세요","click":u,"actions":[{"action":"view","label":"열기","url":u}]},ensure_ascii=False).encode();print("알림",urllib.request.urlopen(urllib.request.Request("https://ntfy.sh/",data=b,headers={"Content-Type":"application/json"}),timeout=20).status)' "$url"
+            exit 0
+          fi
           [ -n "$APP_ID" ] && [ -n "$APP_SECRET" ] || { echo "::error::THREADS_APP_ID / THREADS_APP_SECRET 비밀키가 없어요"; exit 1; }
           [ -n "$GH_TOKEN" ] || { echo "::error::GH_PAT 비밀키가 없어요"; exit 1; }
           CODE="${CODE%%#*}"; CODE="$(echo "$CODE" | sed 's/^.*code=//; s/&.*$//')"
