@@ -1,0 +1,74 @@
+{
+"workflow": "스튜디오 글 만들기",
+"event": "workflow_dispatch",
+"run_id": "46344142770",
+"argv": [
+"engine/generate.py",
+"sisibibi",
+"--topic",
+"대통령이 말한 '부동산 폭탄 돌리기', 집값이 급락하면 정부가 집을 산다는 뜻일까"
+],
+"entries": [
+{
+"t": "2026-11-30T12:01:51+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "글 쓰기(본문·SNS)",
+"where": "generate.generate",
+"model": "claude-opus-5-5",
+"input": 12,
+"cache_write": 95793,
+"cache_read": 235778,
+"output": 17079,
+"web_searches": 6,
+"sec": 149.6,
+"usd": 0.9749
+},
+{
+"t": "2026-11-30T12:02:06+09:00",
+"kind": "image",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 만들기",
+"where": "imagegen.generate",
+"model": "gemini-3-pro-image",
+"provider": "gemini",
+"count": 1,
+"usd": 0.134,
+"krw": 188
+},
+{
+"t": "2026-11-30T12:02:15+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 방향 검수",
+"where": "imagegen.orientation",
+"model": "claude-sonnet-5-5",
+"input": 481,
+"cache_write": 0,
+"cache_read": 0,
+"output": 75,
+"web_searches": 0,
+"sec": 8.9,
+"usd": 0.00171
+},
+{
+"t": "2026-11-30T12:02:25+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "AI 티 다듬기",
+"where": "generate.humanize",
+"model": "claude-sonnet-5-5",
+"input": 13870,
+"cache_write": 0,
+"cache_read": 0,
+"output": 1280,
+"web_searches": 0,
+"sec": 8.9,
+"usd": 0.04054
+}
+]
+}
