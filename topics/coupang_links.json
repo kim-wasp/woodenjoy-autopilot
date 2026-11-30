@@ -294,6 +294,45 @@
       "picked": "모든랩 현관문 3단 틈새막이 고무패킹 방음 방풍 가스켓 6m 블랙",
       "price": 9800.0,
       "rocket": true
+    },
+    {
+      "key": "post-8",
+      "name": "규조토 결로방지 페인트",
+      "search": "결로방지 페인트 규조토 베란다",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=5398208031&itemId=27525289772&vendorItemId=90965515640&traceid=V0-153-ebd2ea0cffe7ba5e&clickBeacon=c9fdbcb0-ecae-11f1-b286-883b5fa7fff8%7E3&requestid=20261130201128196083504408&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (11/30) 확인 전",
+      "post_dir": "content/woodenjoy/2026-11-30-veranda-condensation-paint-foamblock-guide",
+      "after": "벽 상태에 맞는 쪽 하나만 골라 보세요",
+      "site": "woodenjoy",
+      "picked": "결로방지페인트 자연숨 규조토페인트 10kg 곰팡이방지 벽지 항균 베란다 실내 단열페인트, 01.화이트, 10kg, 1개",
+      "price": 68640,
+      "rocket": true
+    },
+    {
+      "key": "post-9",
+      "name": "세라믹 단열 결로방지 페인트",
+      "search": "세라믹 단열페인트 결로방지 베란다",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=6397951130&itemId=25214944181&vendorItemId=92188227326&traceid=V0-153-3d8fc3a26bb1202b&requestid=20261130201128589172784737&token=31850C%7CGM&pt=0&slot=7",
+      "status": "API 자동 (11/30) 확인 전",
+      "post_dir": "content/woodenjoy/2026-11-30-veranda-condensation-paint-foamblock-guide",
+      "after": "벽 상태에 맞는 쪽 하나만 골라 보세요",
+      "site": "woodenjoy",
+      "picked": "이오세라믹황토 친환경 결로방지페인트 바르는천연황토벽지 11kg,17kg 단열 베란다 벽모서리 곰팡이방지 수성",
+      "price": 55960.0,
+      "rocket": false
+    },
+    {
+      "key": "post-10",
+      "name": "접착식 단열 폼블럭",
+      "search": "접착식 단열 폼블럭 결로방지",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=48426804&itemId=171312627&vendorItemId=73023855394&traceid=V0-153-842f5da5d9647232&clickBeacon=ca8da0a0-ecae-11f1-b1d4-86d2384c2ebc%7E3&requestid=20261130201129136083504536&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (11/30) 확인 전",
+      "post_dir": "content/woodenjoy/2026-11-30-veranda-condensation-paint-foamblock-guide",
+      "after": "벽 상태에 맞는 쪽 하나만 골라 보세요",
+      "site": "woodenjoy",
+      "picked": "결로억제 곰팡이 방지 보온 냉기차단 접착식 단열벽지 폼블럭 폼패널 단열재, 폼블럭_아트그레이, 1개",
+      "price": 26000,
+      "rocket": false
     }
   ]
 }
