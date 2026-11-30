@@ -1,21 +1,21 @@
 {
- "updated": "2026-11-30T13:03+09:00",
+ "updated": "2026-11-30T14:38+09:00",
  "ledger_start": "2026-11-23T20:09:58+09:00",
  "usd_krw": 1400,
  "note": "Claude 는 달러(크레딧에서 빠지는 단위), Google AI Studio 는 원화로 따로 보여 줘요. 비용은 engine/prices.json 단가로 계산한 추정치예요. 실제 청구액은 Claude Console(사용량·비용)과 Google AI Studio(결제) 기준. 2026-11-23 20:09 이전은 글마다 남긴 합계만 있어서 용도별 세부가 없어요.",
  "months": {
   "2026-11": {
    "total": {
-    "usd": 63.7603,
-    "claude_usd": 52.5043,
+    "usd": 64.1484,
+    "claude_usd": 52.8924,
     "google_usd": 11.256,
     "other_usd": 0,
-    "input": 2700529,
-    "cache_write": 3046278,
-    "cache_read": 3719031,
-    "output": 1770948,
-    "web_searches": 401,
-    "calls": 487,
+    "input": 2700537,
+    "cache_write": 3136050,
+    "cache_read": 3810378,
+    "output": 1779489,
+    "web_searches": 407,
+    "calls": 488,
     "images": 84,
     "google_krw": 15758
    },
@@ -36,7 +36,7 @@
     },
     "가구·인테리어 (우드엔조이)": {
      "usd": 16.5199,
-     "claude_usd": 14.5098,
+     "claude_usd": 14.5099,
      "google_usd": 2.01,
      "other_usd": 0,
      "input": 981923,
@@ -49,16 +49,16 @@
      "google_krw": 2814
     },
     "상식 (커먼센스 · 블로그 + infobay_kr)": {
-     "usd": 16.1283,
-     "claude_usd": 12.5103,
+     "usd": 16.5164,
+     "claude_usd": 12.8984,
      "google_usd": 3.618,
      "other_usd": 0,
-     "input": 590838,
-     "cache_write": 908789,
-     "cache_read": 834270,
-     "output": 466852,
-     "web_searches": 102,
-     "calls": 115,
+     "input": 590846,
+     "cache_write": 998561,
+     "cache_read": 925617,
+     "output": 475393,
+     "web_searches": 108,
+     "calls": 116,
      "images": 27,
      "google_krw": 5065
     },
@@ -149,16 +149,16 @@
      "google_krw": 0
     },
     "커먼센스 카드": {
-     "usd": 0.3566,
-     "claude_usd": 0.3566,
+     "usd": 0.7447,
+     "claude_usd": 0.7447,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 8,
-     "cache_write": 82515,
-     "cache_read": 91240,
-     "output": 7204,
-     "web_searches": 6,
-     "calls": 1,
+     "input": 16,
+     "cache_write": 172287,
+     "cache_read": 182587,
+     "output": 15745,
+     "web_searches": 12,
+     "calls": 2,
      "images": 0,
      "google_krw": 0
     },
@@ -290,6 +290,20 @@
      "images": 0,
      "google_krw": 0
     },
+    "collect": {
+     "usd": 0.7447,
+     "claude_usd": 0.7447,
+     "google_usd": 0,
+     "other_usd": 0,
+     "input": 16,
+     "cache_write": 172287,
+     "cache_read": 182587,
+     "output": 15745,
+     "web_searches": 12,
+     "calls": 2,
+     "images": 0,
+     "google_krw": 0
+    },
     "research_topic": {
      "usd": 0.3684,
      "claude_usd": 0.3684,
@@ -301,20 +315,6 @@
      "output": 4316,
      "web_searches": 7,
      "calls": 2,
-     "images": 0,
-     "google_krw": 0
-    },
-    "collect": {
-     "usd": 0.3566,
-     "claude_usd": 0.3566,
-     "google_usd": 0,
-     "other_usd": 0,
-     "input": 8,
-     "cache_write": 82515,
-     "cache_read": 91240,
-     "output": 7204,
-     "web_searches": 6,
-     "calls": 1,
      "images": 0,
      "google_krw": 0
     },
@@ -489,16 +489,16 @@
      "google_krw": 15758
     },
     "claude-sonnet-5-5": {
-     "usd": 9.1541,
-     "claude_usd": 9.1541,
+     "usd": 9.5423,
+     "claude_usd": 9.5423,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 543364,
-     "cache_write": 1585579,
-     "cache_read": 1157255,
-     "output": 275143,
-     "web_searches": 107,
-     "calls": 141,
+     "input": 543372,
+     "cache_write": 1675351,
+     "cache_read": 1248602,
+     "output": 283684,
+     "web_searches": 113,
+     "calls": 142,
      "images": 0,
      "google_krw": 0
     },
@@ -672,6 +672,20 @@
      "images": 0,
      "google_krw": 0
     },
+    "상식 (커먼센스 · 블로그 + infobay_kr) / 커먼센스 카드": {
+     "usd": 0.7447,
+     "claude_usd": 0.7447,
+     "google_usd": 0,
+     "other_usd": 0,
+     "input": 16,
+     "cache_write": 172287,
+     "cache_read": 182587,
+     "output": 15745,
+     "web_searches": 12,
+     "calls": 2,
+     "images": 0,
+     "google_krw": 0
+    },
     "가구·인테리어 (우드엔조이) / 속보 감지": {
      "usd": 0.6968,
      "claude_usd": 0.6968,
@@ -683,20 +697,6 @@
      "output": 63442,
      "web_searches": 11,
      "calls": 94,
-     "images": 0,
-     "google_krw": 0
-    },
-    "상식 (커먼센스 · 블로그 + infobay_kr) / 커먼센스 카드": {
-     "usd": 0.3566,
-     "claude_usd": 0.3566,
-     "google_usd": 0,
-     "other_usd": 0,
-     "input": 8,
-     "cache_write": 82515,
-     "cache_read": 91240,
-     "output": 7204,
-     "web_searches": 6,
-     "calls": 1,
      "images": 0,
      "google_krw": 0
     },
@@ -1123,16 +1123,16 @@
      "google_krw": 563
     },
     "2026-11-30": {
-     "usd": 3.3877,
-     "claude_usd": 2.7177,
+     "usd": 3.7758,
+     "claude_usd": 3.1058,
      "google_usd": 0.67,
      "other_usd": 0,
-     "input": 122195,
-     "cache_write": 306888,
-     "cache_read": 431496,
-     "output": 82807,
-     "web_searches": 20,
-     "calls": 34,
+     "input": 122203,
+     "cache_write": 396660,
+     "cache_read": 522843,
+     "output": 91348,
+     "web_searches": 26,
+     "calls": 35,
      "images": 5,
      "google_krw": 938
     }
@@ -1140,6 +1140,20 @@
   }
  },
  "recent_runs": [
+  {
+   "file": "20261130-143856-46360838075-2394.json",
+   "workflow": "스튜디오 앱 카드",
+   "event": "schedule",
+   "t": "2026-11-30T14:38:56+09:00",
+   "task": "커먼센스 카드",
+   "site": "infobay",
+   "calls": 1,
+   "images": 0,
+   "usd": 0.3881,
+   "claude_usd": 0.3881,
+   "google_krw": 0,
+   "other_usd": 0
+  },
   {
    "file": "20261130-130343-46318792612-5167.json",
    "workflow": "속보 감지",

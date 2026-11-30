@@ -1,0 +1,28 @@
+{
+"workflow": "스튜디오 앱 카드",
+"event": "schedule",
+"run_id": "46360838075",
+"argv": [
+"engine/commonsense.py",
+"infobay",
+"collect"
+],
+"entries": [
+{
+"t": "2026-11-30T14:38:56+09:00",
+"kind": "claude",
+"site": "infobay",
+"task": "커먼센스 카드",
+"purpose": "collect",
+"where": "commonsense.collect",
+"model": "claude-sonnet-5-5",
+"input": 8,
+"cache_write": 89772,
+"cache_read": 91347,
+"output": 8541,
+"web_searches": 6,
+"sec": 65.8,
+"usd": 0.38813
+}
+]
+}
