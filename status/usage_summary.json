@@ -1,21 +1,21 @@
 {
- "updated": "2026-11-30T20:13+09:00",
+ "updated": "2026-11-30T22:18+09:00",
  "ledger_start": "2026-11-23T20:09:58+09:00",
  "usd_krw": 1400,
  "note": "Claude 는 달러(크레딧에서 빠지는 단위), Google AI Studio 는 원화로 따로 보여 줘요. 비용은 engine/prices.json 단가로 계산한 추정치예요. 실제 청구액은 Claude Console(사용량·비용)과 Google AI Studio(결제) 기준. 2026-11-23 20:09 이전은 글마다 남긴 합계만 있어서 용도별 세부가 없어요.",
  "months": {
   "2026-11": {
    "total": {
-    "usd": 65.8334,
-    "claude_usd": 54.4434,
+    "usd": 65.836,
+    "claude_usd": 54.446,
     "google_usd": 11.39,
     "other_usd": 0,
-    "input": 2774809,
+    "input": 2786727,
     "cache_write": 3271401,
     "cache_read": 4018971,
-    "output": 1826132,
+    "output": 1828931,
     "web_searches": 414,
-    "calls": 505,
+    "calls": 510,
     "images": 85,
     "google_krw": 15946
    },
@@ -35,16 +35,16 @@
      "google_krw": 4502
     },
     "가구·인테리어 (우드엔조이)": {
-     "usd": 18.066,
-     "claude_usd": 15.922,
+     "usd": 18.0686,
+     "claude_usd": 15.9246,
      "google_usd": 2.144,
      "other_usd": 0,
-     "input": 1049225,
+     "input": 1061143,
      "cache_write": 602196,
      "cache_read": 967938,
-     "output": 580245,
+     "output": 583044,
      "web_searches": 80,
-     "calls": 203,
+     "calls": 208,
      "images": 16,
      "google_krw": 3002
     },
@@ -121,16 +121,16 @@
      "google_krw": 5440
     },
     "속보 감지": {
-     "usd": 5.2877,
-     "claude_usd": 5.2877,
+     "usd": 5.2903,
+     "claude_usd": 5.2903,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 561121,
+     "input": 573039,
      "cache_write": 1245962,
      "cache_read": 723257,
-     "output": 227974,
+     "output": 230773,
      "web_searches": 83,
-     "calls": 184,
+     "calls": 189,
      "images": 0,
      "google_krw": 0
     },
@@ -375,16 +375,16 @@
      "google_krw": 0
     },
     "속보 고르기": {
-     "usd": 0.116,
-     "claude_usd": 0.116,
+     "usd": 0.1186,
+     "claude_usd": 0.1186,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 557836,
+     "input": 569754,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 120415,
+     "output": 123214,
      "web_searches": 0,
-     "calls": 149,
+     "calls": 154,
      "images": 0,
      "google_krw": 0
     },
@@ -503,16 +503,16 @@
      "google_krw": 0
     },
     "claude-haiku-5-5": {
-     "usd": 0.1729,
-     "claude_usd": 0.1729,
+     "usd": 0.1755,
+     "claude_usd": 0.1755,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 737099,
+     "input": 749017,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 198412,
+     "output": 201211,
      "web_searches": 0,
-     "calls": 187,
+     "calls": 192,
      "images": 0,
      "google_krw": 0
     }
@@ -687,16 +687,16 @@
      "google_krw": 0
     },
     "가구·인테리어 (우드엔조이) / 속보 감지": {
-     "usd": 0.6999,
-     "claude_usd": 0.6999,
+     "usd": 0.7025,
+     "claude_usd": 0.7025,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 248539,
+     "input": 260457,
      "cache_write": 153825,
      "cache_read": 167801,
-     "output": 66715,
+     "output": 69514,
      "web_searches": 11,
-     "calls": 99,
+     "calls": 104,
      "images": 0,
      "google_krw": 0
     },
@@ -1123,16 +1123,16 @@
      "google_krw": 563
     },
     "2026-11-30": {
-     "usd": 5.4608,
-     "claude_usd": 4.6568,
+     "usd": 5.4634,
+     "claude_usd": 4.6594,
      "google_usd": 0.804,
      "other_usd": 0,
-     "input": 196475,
+     "input": 208393,
      "cache_write": 532011,
      "cache_read": 731436,
-     "output": 137991,
+     "output": 140790,
      "web_searches": 33,
-     "calls": 52,
+     "calls": 57,
      "images": 6,
      "google_krw": 1126
     }
@@ -1140,6 +1140,48 @@
   }
  },
  "recent_runs": [
+  {
+   "file": "20261130-221841-46353578116-6086.json",
+   "workflow": "속보 감지",
+   "event": "workflow_dispatch",
+   "t": "2026-11-30T22:18:41+09:00",
+   "task": "속보 감지",
+   "site": "woodenjoy",
+   "calls": 1,
+   "images": 0,
+   "usd": 0.0004,
+   "claude_usd": 0.0004,
+   "google_krw": 0,
+   "other_usd": 0
+  },
+  {
+   "file": "20261130-212325-46353578116-5535.json",
+   "workflow": "속보 감지",
+   "event": "workflow_dispatch",
+   "t": "2026-11-30T21:23:25+09:00",
+   "task": "속보 감지",
+   "site": "woodenjoy",
+   "calls": 1,
+   "images": 0,
+   "usd": 0.0004,
+   "claude_usd": 0.0004,
+   "google_krw": 0,
+   "other_usd": 0
+  },
+  {
+   "file": "20261130-202809-46353578116-4973.json",
+   "workflow": "속보 감지",
+   "event": "workflow_dispatch",
+   "t": "2026-11-30T20:28:09+09:00",
+   "task": "속보 감지",
+   "site": "woodenjoy",
+   "calls": 1,
+   "images": 0,
+   "usd": 0.0003,
+   "claude_usd": 0.0003,
+   "google_krw": 0,
+   "other_usd": 0
+  },
   {
    "file": "20261130-201325-46406177377-3028.json",
    "workflow": "스튜디오 글 만들기",
@@ -1152,6 +1194,34 @@
    "usd": 1.5431,
    "claude_usd": 1.4091,
    "google_krw": 188,
+   "other_usd": 0
+  },
+  {
+   "file": "20261130-193253-46353578116-3753.json",
+   "workflow": "속보 감지",
+   "event": "workflow_dispatch",
+   "t": "2026-11-30T19:32:53+09:00",
+   "task": "속보 감지",
+   "site": "woodenjoy",
+   "calls": 1,
+   "images": 0,
+   "usd": 0.0006,
+   "claude_usd": 0.0006,
+   "google_krw": 0,
+   "other_usd": 0
+  },
+  {
+   "file": "20261130-183736-46353578116-3139.json",
+   "workflow": "속보 감지",
+   "event": "workflow_dispatch",
+   "t": "2026-11-30T18:37:36+09:00",
+   "task": "속보 감지",
+   "site": "woodenjoy",
+   "calls": 1,
+   "images": 0,
+   "usd": 0.0008,
+   "claude_usd": 0.0008,
+   "google_krw": 0,
    "other_usd": 0
   },
   {
