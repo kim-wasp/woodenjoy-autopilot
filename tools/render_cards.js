@@ -62,6 +62,53 @@ function slideHtml(s, i, n) {
 </section>`;
 }
 
+
+// 자동 맞춤 (2026-11-30): 점검 실패의 절반이 '본문이 계정명 자리까지 내려옴'과 '아래 빈 공간 큼'이었어요.
+// 글을 다시 쓰게 하기 전에 간격·칸 높이를 먼저 줄이거나 넓혀서 맞춰요. 글자 크기는 건드리지 않아요(작은 글자 점검 그대로).
+const FIT = () => {
+  const FOOT_ZONE = 130;
+  document.querySelectorAll('.slide').forEach((s) => {
+    const sr = () => s.getBoundingClientRect();
+    const kids = () => Array.from(s.children).filter((k) => !k.classList.contains('foot'));
+    const over = () => kids()[kids().length - 1].getBoundingClientRect().bottom - (sr().bottom - FOOT_ZONE - 8);
+    const body = () => kids().filter((k) => !k.classList.contains('top'));
+    if (over() > 0) {
+      // 1) 블록 사이 간격 절반으로
+      body().forEach((k) => { const m = parseFloat(getComputedStyle(k).marginTop); if (m > 16) k.style.marginTop = Math.max(14, m * 0.5) + 'px'; });
+      s.querySelectorAll('.steps,.legend,.grid').forEach((g) => { g.style.gap = '12px'; });
+    }
+    if (over() > 0) {
+      // 2) 칸 안쪽 여백·높이 줄이기
+      s.querySelectorAll('.step').forEach((x) => { x.style.padding = '14px 28px'; });
+      s.querySelectorAll('.row').forEach((x) => { x.style.padding = '8px 22px'; });
+      s.querySelectorAll('.tip').forEach((x) => { x.style.padding = '18px 28px'; });
+      s.querySelectorAll('.pname').forEach((x) => { x.style.padding = '28px 32px'; });
+      s.querySelectorAll('.cell').forEach((x) => { x.style.height = Math.max(200, x.getBoundingClientRect().height - Math.ceil(over() / 2)) + 'px'; });
+    }
+    if (over() > 0) {
+      // 3) 그림 칸(card)을 넘친 만큼 줄이기 (최대 35%)
+      s.querySelectorAll('.card').forEach((c) => {
+        const h = c.getBoundingClientRect().height, o = over();
+        if (o > 0 && h > 200) {
+          const nh = Math.max(h * 0.65, h - o);
+          c.style.height = nh + 'px';
+          c.querySelectorAll('img,svg').forEach((m) => { m.style.maxHeight = nh + 'px'; m.style.height = 'auto'; m.style.width = 'auto'; m.style.maxWidth = '100%'; });
+        }
+      });
+    }
+    // 4) 아래가 너무 비면 블록 사이에 고르게 나눠서 채워요
+    if (!s.classList.contains('photo')) {
+      const gap = -over() - 8;
+      const lim = s.querySelector('h1.big') ? 380 : 260;
+      if (gap > lim) {
+        const b = body().slice(1);
+        const extra = (gap - 160) / Math.max(1, b.length);
+        b.forEach((k) => { k.style.marginTop = (parseFloat(getComputedStyle(k).marginTop) + Math.min(extra, 140)) + 'px'; });
+      }
+    }
+  });
+};
+
 const QA = () => {
   const MIN_FONT = 36, FOOT_ZONE = 130, MARGIN = 40;
   const res = [];
@@ -152,6 +199,7 @@ let CUR_DIR = '.';
   const p = await b.newPage({ viewport: { width: 1200, height: 1500 } });
   await p.setContent(html, { waitUntil: 'load' });
   await p.evaluate(() => document.fonts.ready);
+  await p.evaluate(FIT);
   const report = await p.evaluate(QA);
   const files = [];
   for (let i = 0; i < report.length; i++) {

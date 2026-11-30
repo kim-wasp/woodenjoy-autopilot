@@ -1,10 +1,15 @@
 #!/bin/bash
 # 점검용 (필요할 때 바꿔 써요)
-# 11/30: ntfy 시험 알림 (새 주제로 휴대폰에 오는지)
-[ -z "$NTFY_TOPIC" ] && { echo "NTFY_TOPIC 없음"; exit 0; }
-python3 - <<'PY'
-import json, os, urllib.request
-body = json.dumps({"topic": os.environ["NTFY_TOPIC"].strip(), "title": "콘텐츠 스튜디오 시험 알림",
-                   "message": "이 알림이 보이면 실패 알림이 정상으로 와요.", "tags": ["white_check_mark"]}, ensure_ascii=False).encode()
-print("알림", urllib.request.urlopen(urllib.request.Request("https://ntfy.sh/", data=body, headers={"Content-Type": "application/json"}), timeout=20).status)
-PY
+# 11/30: 카드 자동 맞춤 시험 — 예전에 '계정명 자리 침범/빈 공간'으로 떨어진 글 카드를 다시 그려 보기 (Claude 안 씀)
+sudo apt-get install -y -qq fonts-noto-cjk >/dev/null 2>&1
+npm install --silent >/dev/null 2>&1; npx playwright install --with-deps chromium >/dev/null 2>&1
+cd engine
+for d in infobay/2026-11-03-condolence-money-how-much-2026 infobay/2026-11-08-year-end-party-skip-company-dinner-2026 infobay/2026-11-26-wedding-flower-wreath-check-before-order-2026 woodenjoy/2026-11-15-silicone-caulking-how-to-types woodenjoy/2026-11-22-window-condensation-tape-humidity woodenjoy/2026-11-25-window-frame-mold-removal-silicone-bleach-vinegar; do
+  echo "== $d"
+  python3 -c "
+import sys; sys.path.insert(0,'.')
+from generate import render_cards
+from common import load_site, ROOT
+site=load_site('${d%%/*}'); print('결과:', render_cards(site, ROOT/'content/$d') or '통과')
+" 2>&1 | grep -E "결과|점검" | head -8
+done
