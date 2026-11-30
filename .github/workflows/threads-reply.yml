@@ -3,7 +3,10 @@
 name: 스레드 댓글 답글
 on:
   schedule:
-    - cron: "17 22,23,0-14 * * *"   # 한국 07:17 ~ 23:17 매시간
+    - cron: "17 22 * * *"   # 07:17 (6시간 반복)
+    - cron: "17 4 * * *"    # 13:17
+    - cron: "17 10 * * *"   # 19:17
+    - cron: "17 13 * * *"   # 22:17 (19:17 이 건너뛰었을 때 대비)
   workflow_dispatch:
     inputs:
       dry: { description: "1 이면 답글을 달지 않고 무엇을 달지만 보기", required: false, default: "" }
@@ -14,40 +17,35 @@ concurrency: { group: threads-reply, cancel-in-progress: false }
 jobs:
   reply:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 370
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q -r requirements.txt
-      - name: 댓글에 답글 달기
+      - name: 답글·수다 글·스하리 글 (한 번 시작하면 6시간 동안 1시간마다)
+        # GitHub 예약이 몇 시간씩 건너뛰어서(11/30 12:30~22:00 한 번도 안 돎 → 스하리 글 못 올라감) 속보 감지처럼 스스로 반복해요
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           THREADS_TOKEN_INFOBAY: ${{ secrets.THREADS_TOKEN_INFOBAY }}
           THREADS_TOKEN_SISIBIBI: ${{ secrets.THREADS_TOKEN_SISIBIBI }}
           THREADS_TOKEN_FORSMARTLIFE: ${{ secrets.THREADS_TOKEN_FORSMARTLIFE }}
-        run: python3 engine/threads_reply.py ${{ inputs.dry == '1' && '--dry-run' || '' }}
-      - name: 링크 없는 수다 글 (차례가 됐으면)
-        if: always()
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
-          THREADS_TOKEN_INFOBAY: ${{ secrets.THREADS_TOKEN_INFOBAY }}
-          THREADS_TOKEN_SISIBIBI: ${{ secrets.THREADS_TOKEN_SISIBIBI }}
-        run: python3 engine/threads_extra.py due ${{ inputs.dry == '1' && '--dry-run' || '' }}
-      - name: 스하리 모집 글 (월·목 저녁, Claude 안 씀)
-        if: always()
-        env:
-          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
-          THREADS_TOKEN_INFOBAY: ${{ secrets.THREADS_TOKEN_INFOBAY }}
-          THREADS_TOKEN_SISIBIBI: ${{ secrets.THREADS_TOKEN_SISIBIBI }}
-        run: python3 engine/threads_shari.py due ${{ inputs.dry == '1' && '--dry-run' || '' }}
-      - name: 기록 저장
-        if: always()
+          DRY: ${{ inputs.dry == '1' && '--dry-run' || '' }}
         run: |
           git config user.name studio-bot; git config user.email bot@users.noreply.github.com
-          for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_shari.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+          for round in 1 2 3 4 5 6; do
+            h=$(TZ=Asia/Seoul date +%H); h=$((10#$h))
+            if [ $h -ge 7 ] && [ $h -le 23 ]; then
+              git pull -q --rebase || true
+              python3 engine/threads_reply.py $DRY || echo "::warning::답글 실패"
+              python3 engine/threads_extra.py due $DRY || echo "::warning::수다 글 실패"
+              python3 engine/threads_shari.py due $DRY || echo "::warning::스하리 글 실패"
+              for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_shari.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+            fi
+            [ -n "$DRY" ] && break
+            [ $round -lt 6 ] && sleep 3540
+          done
       - name: 사용량 기록 저장
         if: always()
         run: bash tools/save_usage.sh

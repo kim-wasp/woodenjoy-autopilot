@@ -63,7 +63,7 @@ def due(dry=False):
         if now.weekday() not in cfg.get("weekdays", [0, 3]):
             continue
         hh, mm = map(int, cfg.get("time", "20:17").split(":"))
-        if (now.hour, now.minute) < (hh, mm) or now.hour - hh >= 3:
+        if (now.hour, now.minute) < (hh, mm):  # 그날 늦게라도 (23시까지) 한 번은 올려요
             continue
         rec = st.setdefault(sid, {"history": []})
         if any(h.get("date") == today for h in rec["history"]):
