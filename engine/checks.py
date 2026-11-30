@@ -5,6 +5,7 @@
 - 스레드: 각 500자, 링크는 마지막에만
 - 공통: 사이트 금지어, AI 티(im-not-ai 점수기, high 면 실패)
 """
+import json
 import re
 import sys
 
@@ -110,6 +111,9 @@ def check(site, post, article_md=None):
     rules = site.get("rules", {})
     banned = rules.get("banned_words", [])
     texts = {"제목": post.get("title", "")}
+    # 웹 검색 인용 태그가 글에 그대로 남으면 화면에 코드가 보여요 (2026-11-30 실제로 올라감)
+    if re.search(r"</?cite\b|antml:", (article_md or "") + json.dumps({k: post.get(k) for k in ("title", "instagram", "threads", "meta_description")}, ensure_ascii=False)):
+        issues.append("공통: 인용 코드(cite 태그)가 글에 남아 있어요 → 태그만 지우기")
 
     if site.get("blog", {}).get("platform") and site["blog"]["platform"] != "none":
         md = article_md or ""

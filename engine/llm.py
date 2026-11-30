@@ -29,10 +29,25 @@ def _add_usage(model, inp=0, out=0, searches=0):
 DEFAULT_MODEL = "claude-opus-5-5"
 
 
+CITE_RE = re.compile(r"</?cite\b[^>]*>|</?antml:cite\b[^>]*>", re.I)
+
+
+def clean_citations(o):
+    """웹 검색 인용 표시(<cite index="..">…</cite>)가 글에 그대로 섞여 나가는 일이 있었어요 (2026-11-30, 5편).
+    태그만 지우고 안의 문장은 남겨요. JSON 안의 모든 문자열에 적용."""
+    if isinstance(o, str):
+        return CITE_RE.sub("", o)
+    if isinstance(o, list):
+        return [clean_citations(x) for x in o]
+    if isinstance(o, dict):
+        return {k: clean_citations(v) for k, v in o.items()}
+    return o
+
+
 def _extract_json(text):
     m = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, re.S)
     raw = m.group(1) if m else text[text.find("{"): text.rfind("}") + 1]
-    return json.loads(raw, strict=False)  # 문자열 안 줄바꿈도 허용
+    return clean_citations(json.loads(raw, strict=False))  # 문자열 안 줄바꿈도 허용
 
 
 def _stream(body, headers):

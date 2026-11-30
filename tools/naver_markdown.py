@@ -43,6 +43,7 @@ def card_captions(post_dir):
 
 
 def convert(md, media=None, captions=None, links=None):
+    md = re.sub(r"</?cite\b[^>]*>", "", md)  # 인용 태그가 남아 있어도 화면에 안 나오게
     """media: {"card01": "med_…"} 가 주어지면 실제 id로, 없으면 {card01} 자리표시로 둔다.
     captions: {"card01": "설명"} 카드별 이미지 설명."""
     media = media or {}

@@ -16,6 +16,7 @@ def _inline(s):
 
 
 def convert(md, image_url=None):
+    md = re.sub(r"</?cite\b[^>]*>", "", md)  # 인용 태그가 남아 있어도 화면에 안 나오게
     """image_url(name) → 주소. name 은 'hero' 또는 'card:3'"""
     out, i = [], 0
     lines = md.replace("\r\n", "\n").split("\n")
