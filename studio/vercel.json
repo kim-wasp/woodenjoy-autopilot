@@ -36,5 +36,25 @@
       "path": "/api/tick?what=publish",
       "schedule": "5 12 * * *"
     }
+  ],
+  "headers": [
+    {
+      "source": "/(app.js|style.css|index.html)?",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/(app.js|style.css)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
   ]
 }
