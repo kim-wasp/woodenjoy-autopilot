@@ -237,5 +237,10 @@
     "total_krw": 2670,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-11-30T12:04+09:00"
+  "approved_at": "2026-11-30T12:04+09:00",
+  "published": {
+    "blog": "posts/2026-12-01-real-estate-bomb-passing-meaning-public-purchase",
+    "blog_url": "https://sisibibinote.kr/posts/real-estate-bomb-passing-meaning-public-purchase/",
+    "blog_at": "2026-12-01T12:02:16+09:00"
+  }
 }
