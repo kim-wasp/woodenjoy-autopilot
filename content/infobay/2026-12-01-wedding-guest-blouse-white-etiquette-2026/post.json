@@ -1,0 +1,184 @@
+{
+  "id": "infobay/2026-12-01-wedding-guest-blouse-white-etiquette-2026",
+  "site": "infobay",
+  "title": "하객블라우스 흰색 괜찮을까? 민폐 1위는 흰 원피스 25.5%",
+  "status": "ready",
+  "created_at": "2026-12-01T20:11+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "하객블라우스",
+    "sub": [
+      "결혼식하객복장",
+      "결혼식룩",
+      "하객룩"
+    ]
+  },
+  "brief": {
+    "reader": "청첩장을 받고 흰색·아이보리·검정 블라우스 중 뭘 입을지 고민하는 20~40대 직장인",
+    "question": "하객블라우스로 흰색을 입어도 될까?",
+    "answer": "흰 블라우스 한 장은 컬러나 어두운 하의와 맞추면 무난하다는 안내가 많고, 위아래가 모두 흰색으로 보이는 차림이나 아이보리·크림 전신은 피하는 쪽이 안전해요. 청첩장 안내가 있으면 그게 먼저예요.",
+    "out_of_scope": "블라우스 브랜드·가격 추천, 남성 정장, 한복, 상견례 복장",
+    "next_action": "청첩장에 드레스코드 안내가 있는지 보고, 입을 옷을 입은 채 전신 사진을 찍어 흰색이 얼마나 많이 보이는지 확인하기"
+  },
+  "why_this_topic": "'하객블라우스' 월 검색 4,210회, 최근 2주 검색 +37%(데이터랩)로 후보 중 검색량이 가장 크고 오르는 중이에요. 12월은 연말 결혼식이 많은 철이고, 최근 글(축의금, 돌잔치, 결혼화환)은 돈·화환 얘기라 하객 옷차림은 겹치지 않아요. 정보형 키워드라 애드센스 승인 전 단계에 맞아요.",
+  "title_candidates": [
+    {
+      "title": "하객블라우스 흰색 괜찮을까? 민폐 1위는 흰 원피스 25.5%",
+      "pattern": "숫자·기준",
+      "score": 9
+    },
+    {
+      "title": "하객블라우스 흰색, 상의 한 장은 되고 위아래 흰색은 안 되는 이유",
+      "pattern": "결론 먼저",
+      "score": 8
+    },
+    {
+      "title": "하객블라우스 아이보리 샀는데 흰색이라 못 입는 건 아닌지 걱정될 때",
+      "pattern": "짜증 장면",
+      "score": 7
+    },
+    {
+      "title": "하객블라우스 올블랙, 장례식 같다 vs 괜찮다 어디까지 갈릴까",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "하객블라우스 고르기 전 확인할 4가지: 청첩장 안내부터",
+      "pattern": "대상·상황",
+      "score": 6
+    }
+  ],
+  "title_research": "상위 결과는 쇼핑몰 상품 페이지와 '하객룩 블라우스 추천 5가지' 같은 코디 소개 글이 대부분이고, 흰색이 되는지 안 되는지는 '피하세요' 한 줄로 끝나요 / 우리는 흰 블라우스 한 장과 전신 흰색을 나눠 보는 기준, 설문 숫자(25.5%), 색·하의·관계별 표 3개로 갑니다.",
+  "meta_description": "듀오 설문(2019년, 380명)에서 민폐 하객 1위는 흰 원피스 25.5%였어요. 흰 블라우스 한 장, 아이보리, 검정은 어디까지 괜찮은지 표 3개로 나눴어요.",
+  "hero_prompt": "Candid smartphone snapshot of a Korean woman's hands holding a white blouse and a black blouse in front of a bedroom mirror before going to a wedding, faces not shown, slightly off-center framing, mixed natural window light, ordinary clutter, not a stock photo, no glossy CGI look, no text in the photo",
+  "thumb_text": "",
+  "category": "관혼상제",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "옷장 앞 침대 위에 흰 블라우스와 아이보리 블라우스를 나란히 올려 둔 모습",
+      "prompt": "Candid smartphone snapshot of a Korean apartment bedroom closet with a few blouses and a black blazer on hangers, one white blouse and one ivory blouse held up side by side on the bed, slightly off-center framing, mixed window and ceiling light, ordinary clutter, no faces, not a stock photo, no glossy CGI look, no text"
+    },
+    {
+      "file": "photo2.jpg",
+      "alt": "겨울 예식장 로비에 하객들의 코트가 걸려 있는 모습",
+      "prompt": "Candid smartphone snapshot of a Korean wedding hall lobby in winter, guests' coats on a rack and people chatting near the entrance, taken casually from the side, faces not in close-up, slightly off-center framing, mixed warm and fluorescent lighting, ordinary clutter, not a stock photo, no glossy CGI look, no text"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "헤럴드경제, 민폐 하객룩 논쟁(듀오 2019년 5월 설문 인용)",
+      "url": "https://biz.heraldcorp.com/article/3068661"
+    },
+    {
+      "title": "피앙세 블로그, 결혼식 민폐 복장",
+      "url": "https://fiance.co.kr/blog/103/"
+    },
+    {
+      "title": "베이미아, 결혼식 하객 복장 흰색부터 청바지까지",
+      "url": "https://veimia.co.kr/blogs/underwear-guide/wedding-guest-etiquette-czt20260912"
+    },
+    {
+      "title": "강릉웨딩페어, 결혼식 하객 드레스코드",
+      "url": "https://www.weddinggangneung.co.kr/2026/07/27/%EA%B2%B0%ED%98%BC%EC%8B%9D-%ED%95%98%EA%B0%9D-%EB%93%9C%EB%A0%88%EC%8A%A4%EC%BD%94%EB%93%9C/"
+    },
+    {
+      "title": "사노, 겨울 하객패션 코트와 패딩",
+      "url": "https://www.sano.co.kr/%EA%B2%A8%EC%9A%B8-%ED%95%98%EA%B0%9D%ED%8C%A8%EC%85%98-%EA%B3%A0%EB%AF%BC-%EB%81%9D-%EC%BD%94%ED%8A%B8%EC%99%80-%ED%8C%A8%EB%94%A9-%EC%9D%B4%EB%A0%87%EA%B2%8C-%EC%9E%85%EC%9C%BC%EB%A9%B4-%EB%90%A9"
+    },
+    {
+      "title": "아나톨, 결혼식 하객 복장과 예절",
+      "url": "https://anatole.wedding/ko/gyeolhon/hagaek/"
+    },
+    {
+      "title": "코스모폴리탄, 요즘 하객룩 반팔 블라우스",
+      "url": "https://www.cosmopolitan.co.kr/article/1903922"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "appblog",
+  "instagram": {
+    "framework": "오해와 진실형",
+    "ending": "링크",
+    "cover_hooks": [
+      "흰 블라우스 입으면 민폐 하객일까?",
+      "민폐 하객 1위는 흰 원피스 25.5%, 그럼 블라우스는?",
+      "아이보리 블라우스, 흰색 아니니까 괜찮을까?"
+    ],
+    "caption": "옷장 앞에서 흰 블라우스를 들었다 놨다 하는 분들께.\n\n듀오가 2019년 5월 미혼남녀 380명에게 물었더니 민폐 하객 1위는 흰색 원피스(25.5%)였어요.\n흰 블라우스 한 장은 컬러 하의와 맞추면 무난하다는 안내가 많고, 위아래가 다 흰색으로 보이면 피하는 쪽이에요.\n아이보리·크림은 조명 아래 흰색처럼 보일 수 있어요.\n\n색깔 판정표, 하의 조합표, 친구·직장·친척별 차림표는 프로필 링크의 블로그 글에 모아 뒀어요.\n\n갈리는 상식 #14\n#하객블라우스 #결혼식하객룩 #하객룩 #결혼식예절"
+  },
+  "threads": {
+    "style": "썰 한 장면",
+    "hooks": [
+      "아이보리 입고 갔다가 댓글 400개",
+      "흰 블라우스 사놓고 반품할까 고민 중이야?",
+      "하객 흰 블라우스, 너한텐 괜찮아 민폐야?"
+    ],
+    "posts": [
+      "아이보리 입고 갔다가 댓글 400개\n\n친구 결혼식에 아이보리 상하의로 간 유튜버 얘기야.\n비난하는 쪽이랑 반박하는 쪽이 붙어서 댓글이 400개 넘게 달렸어.\n\n흰 블라우스에 검정 하의는 괜찮다 vs 민폐다, 너는 어느 쪽이야?",
+      "듀오 2019년 설문(미혼남녀 380명)에서 민폐 하객 1위가 흰색 원피스 25.5%였어.\n흰 블라우스 + 컬러 하의는 괜찮다는 안내가 많고, 위아래 다 흰색이면 피하라는 쪽이야.\n아이보리·크림은 조명 아래 흰색처럼 보일 수 있어.",
+      "색깔별 판정표랑 하의 조합표는 여기에 정리해놨어 {LINK}"
+    ],
+    "topic_tag": "결혼식"
+  },
+  "revision": 0,
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 10,
+      "left": []
+    },
+    "sns": {
+      "스레드1": "A",
+      "스레드2": "A",
+      "스레드3": "A",
+      "인스타": "A"
+    }
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-01T20:12+09:00"
+  },
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 5412,
+        "output_tokens": 1360,
+        "web_searches": 0,
+        "calls": 1,
+        "usd": 0.0012
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 210624,
+        "output_tokens": 30161,
+        "web_searches": 4,
+        "calls": 6,
+        "usd": 0.7629
+      }
+    },
+    "images": {
+      "gemini-3-pro-image": {
+        "count": 3,
+        "usd": 0.402
+      }
+    },
+    "usd": 1.1661,
+    "claude_usd": 0.6138,
+    "google_usd": 0.402,
+    "other_usd": 0,
+    "google_krw": 563,
+    "total_usd": 1.1661,
+    "total_krw": 1630,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
