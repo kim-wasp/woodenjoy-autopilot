@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-01-front-door-gasket-gap-check",
   "site": "woodenjoy",
   "title": "현관문 패킹 새로 끼워도 바람 새는 집, 양쪽 문틈 폭부터 확인",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-01T20:18+09:00",
   "requested_topic": "",
   "keywords": {
@@ -127,7 +127,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -197,7 +197,7 @@
     "usd": 2.046,
     "claude_usd": 1.343,
     "google_usd": 0.134,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 188,
     "total_usd": 2.046,
     "total_krw": 2860,
