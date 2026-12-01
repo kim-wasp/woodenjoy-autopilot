@@ -39,7 +39,7 @@ jobs:
             echo "=== $round 번째 확인 $(TZ=Asia/Seoul date +%H:%M)"
             bash tools/issue_round.sh || true
             [ -n "$SITE" ] && break   # 수동 실행(사이트 지정)은 한 번만
-            [ $round -lt 6 ] && sleep 3300
+            if [ $round -lt 6 ]; then sleep 3300; fi  # && 로 쓰면 6번째에 실패로 끝나요
           done
       - name: 사용량 기록 저장
         if: always()

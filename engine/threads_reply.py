@@ -4,7 +4,7 @@
 
 - 대상: site.json threads.enabled 이고 threads.auto_reply 가 false 가 아닌 사이트
 - 범위: 최근 48시간 안에 올린 우리 글의 댓글 중, 우리가 아직 답하지 않은 다른 사람 댓글
-- 한 번에 사이트당 최대 12개. 욕설·광고·스하리 요청만 있는 댓글 등은 답하지 않고 건너뜀(모델이 skip 판단)
+- 한 번에 사이트당 최대 12개. 한 글에서 같은 사람에게는 답글 2번까지(그 뒤 댓글은 건너뜀). 욕설·광고·스하리 요청만 있는 댓글 등은 답하지 않고 건너뜀(모델이 skip 판단)
 - 기록: status/threads_replied.json (답한 댓글 id, 건너뛴 id)
 - 모델: Sonnet (짧은 답글이라 Opus 불필요)
 
@@ -27,6 +27,7 @@ import llm  # noqa: E402
 TH = "https://graph.threads.net/v1.0"
 STATE = ROOT / "status" / "threads_replied.json"
 MAX_PER_SITE = 12
+MAX_PER_USER = 2  # 한 글에서 같은 사람에게 다는 답글 최대 횟수
 WINDOW_H = 48
 
 GUIDE = """너는 이 스레드 계정 주인이야. 우리 글에 달린 댓글에 답글을 달아.
@@ -55,8 +56,10 @@ def _ts(s):
         return None
 
 
-def pending_comments(tok, done):
-    """최근 우리 글(본문)마다 대화를 읽어, 우리가 아직 답하지 않은 남의 댓글을 모아요"""
+def pending_comments(tok, done, capped=None):
+    """최근 우리 글(본문)마다 대화를 읽어, 우리가 아직 답하지 않은 남의 댓글을 모아요.
+    같은 사람과 이미 MAX_PER_USER 번 주고받은 댓글 id 는 capped 에 담아요(답하지 않음)"""
+    capped = [] if capped is None else capped
     since = datetime.now(timezone.utc) - timedelta(hours=WINDOW_H)
     me = _get(f"{TH}/me", {"fields": "id,username", "access_token": tok})
     posts = _get(f"{TH}/me/threads", {"fields": "id,text,timestamp,is_quote_post", "limit": 25, "access_token": tok}).get("data", [])
@@ -73,6 +76,14 @@ def pending_comments(tok, done):
             log(f"  대화 읽기 실패 {p['id']}: {e}")
             continue
         answered = {((c.get("replied_to") or {}).get("id")) for c in conv if c.get("is_reply_owned_by_me")}
+        # 같은 사람과 한 글에서 답글은 MAX_PER_USER 번까지 (2026-12-01 사장님 결정: 자동 답글끼리 끝없이 주고받던 일 막기)
+        who = {c["id"]: c.get("username", "") for c in conv}
+        talked = {}
+        for c in conv:
+            if c.get("is_reply_owned_by_me"):
+                u = who.get((c.get("replied_to") or {}).get("id"), "")
+                if u:
+                    talked[u] = talked.get(u, 0) + 1
         for c in conv:
             if c.get("is_reply_owned_by_me") or c.get("username") == me.get("username"):
                 continue
@@ -80,6 +91,11 @@ def pending_comments(tok, done):
                 continue
             if not (c.get("text") or "").strip():
                 continue
+            u = c.get("username", "")
+            if talked.get(u, 0) >= MAX_PER_USER:
+                capped.append(c["id"])
+                continue
+            talked[u] = talked.get(u, 0) + 1  # 이번에 같은 사람 댓글이 여러 개여도 한도까지만
             out.append({"id": c["id"], "post_id": p["id"], "post": (p.get("text") or "")[:400], "comment": c["text"][:400],
                         "user": c.get("username", "")})
     return out
@@ -125,10 +141,16 @@ def main(dry=False):
         done = set(rec["replied"]) | set(rec["skipped"])
         try:
             tok = secret(th["token_secret"])
-            items = pending_comments(tok, done)[:MAX_PER_SITE]
+            capped = []
+            items = pending_comments(tok, done, capped)[:MAX_PER_SITE]
         except Exception as e:  # noqa: BLE001
             log(f"[{sid}] 댓글 읽기 실패: {e}")
             continue
+        if capped:
+            log(f"[{sid}] 같은 사람과 {MAX_PER_USER}번 주고받아 답 안 함 {len(capped)}개")
+            if not dry:
+                for cid in capped:
+                    rec["skipped"][cid] = {"at": now_kst().isoformat(timespec="minutes"), "why": f"같은 사람 {MAX_PER_USER}번 한도"}
         if not items:
             log(f"[{sid}] 새 댓글 없음")
             continue

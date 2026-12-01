@@ -49,7 +49,7 @@ jobs:
               for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_shari.json status/todo.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
             fi
             [ -n "$DRY" ] && break
-            [ $round -lt 6 ] && sleep 3540
+            if [ $round -lt 6 ]; then sleep 3540; fi  # && 로 쓰면 6번째에 실패로 끝나요
           done
       - name: 사용량 기록 저장
         if: always()
