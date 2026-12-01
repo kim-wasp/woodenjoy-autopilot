@@ -159,3 +159,4 @@
   - forsmartlife 3개월: 노출 340(11/24 270), 클릭 8(6), 평균 15.9위, 11월 노출 상승. 클릭 검색어 토마토 효능, 독감 출근.
   - myinfobay 404 4개는 전부 옛 영문 주소(/en/android-emergency-contacts-setup/, /en/home/, /en/fix-smartphone-bluetooth-not-connecting/, /en/fix-slow-internet-on-smartphone/, 마지막 크롤링 6월) → 없어진 게 맞아서 그대로 둠(구글이 알아서 뺌).
   - 12/15 10:07 이 세션에서 2차 점검 예약(trig_01TajQRVie1uDReoBBAtz98A).
+- 12/1 쿠팡: 11/29 정보형 글 쿠팡 목록 비우기 때문에 12/1 현관문 패킹 글이 링크 0개 → 정보형도 '이 글에 쓴 준비물' 1~2개로 되돌림, site.json monetization.coupang.require=true 로 링크 없으면 점검 실패. 현관문 패킹 글(승인 병합 대기)에는 고무패킹·문풍지 링크 직접 추가. 11/30 베란다 결로 글이 첫 구매 가이드(kind buy).
