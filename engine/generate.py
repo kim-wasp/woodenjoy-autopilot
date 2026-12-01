@@ -337,10 +337,11 @@ BUY_GUIDE = """[이번 글은 '구매 가이드' — 이 블로그에서 쿠팡 
   '어떤 걸 살까' 비교표 + 쿠팡 상품 2~3개(이 글에서는 두 번째~세 번째 소제목 자리) → 설치·사용 순서 짧게 → 이런 경우는 사지 말고 업체(한계) → 자주 묻는 질문.
 - 비교표 행마다 '이런 집에 맞음'을 구체적으로(틈 크기, 문 재질, 예산). 상품 칭찬 문구·최저가·지금 구매 같은 판매 문구 금지.
 - 이 글 끝에 관련 정보형 글 1~2개를 내부 링크로(문제 해결은 여기 정리)."""
-INFO_FUNNEL = """[정보형 글의 쿠팡 규칙 — 블로그가 광고 블로그로 보이지 않게]
-- 이 글은 쿠팡 링크 없이 문제 해결로 끝내는 게 기본이에요. coupang_wish 는 비워 두세요.
-- 무언가를 사야 해결되는 주제면, '어떤 걸 살까' 자리에 아래 [우리 구매 가이드 글] 중 맞는 글을 '뭘 살지는 여기 정리해 뒀어요' 한 줄로 내부 링크.
-- 맞는 구매 가이드 글이 아직 없고 꼭 사야 하는 부품이면 쿠팡 상품은 1개만(비교표 없이 규격 한 줄 + 링크)."""
+INFO_FUNNEL = """[정보형 글의 쿠팡 규칙 — 수익은 내되 광고 블로그로 보이지 않게] (2026-12-01 사장님: 네이버·쿠팡만 수익원이라 링크는 꼭)
+- 이 글로 문제를 해결하려면 사야 하는 물건(부품, 테이프, 공구, 소모품)이 하나라도 있으면 쿠팡 상품을 반드시 넣어요. coupang_wish 를 비워 두지 않아요.
+- 넣는 곳은 한 곳: 방법을 다 설명한 뒤 '이 글에 쓴 준비물' 또는 '사기 전에 볼 규격' 짧은 칸. 상품 1~2개, 상품마다 규격·이런 집에 맞음 한 줄 + 링크. 큰 비교표는 구매 가이드 글에서만.
+- [우리 구매 가이드 글] 중 같은 품목 글이 있으면 그 칸 바로 아래에 '여러 제품 비교는 여기 정리해 뒀어요' 한 줄로 내부 링크도 같이.
+- 정말 살 게 없는 주제(습관, 확인 요령만)일 때만 쿠팡 없이 끝내요."""
 
 
 def buy_guides(site):
@@ -454,7 +455,7 @@ def build_prompt(site, topic, notes, view=None):
         cp = coupang_items(site)
         funnel = (m.get("coupang") or {}).get("funnel") and "buy" in (site.get("topic_mix") or {})
         if funnel and not topic and site.get("_mix_turn") != "buy":
-            cp = []  # 정보형 차례: 쿠팡 목록을 주지 않아요 (구매 가이드 글로 보내기)
+            cp = cp[:6]  # 정보형 차례도 쿠팡 목록을 줘요 (12/1: 목록을 비워서 링크 0개인 글이 나왔음). 1~2개만 쓰게 INFO_FUNNEL 로 제한
             p.append(INFO_FUNNEL)
             g = buy_guides(site)
             p.append("[우리 구매 가이드 글]\n" + ("\n".join(g) if g else "(아직 없음 → 꼭 사야 하면 쿠팡 1개만)"))
@@ -1303,6 +1304,8 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
             need.append("conclusion")
         if any("출처(sources)" in x for x in issues):
             need.append("sources")
+        if any("쿠팡 링크가 없어요" in x for x in issues):
+            need.append("coupang_wish")  # 링크는 프로그램이 넣어요: 상품 이름·검색어·넣을 문장(after)만 받기
         part = {k: res.get(k) for k in need}
         if "article_md" in need:
             part["meta_description"] = res.get("meta_description")

@@ -148,6 +148,9 @@ def check(site, post, article_md=None):
             issues.append("블로그: 광고 클릭 유도 문구 (애드센스·애드포스트 정책 위반)")
         if "link.coupang.com" in md and "쿠팡 파트너스 활동" not in md:
             issues.append("블로그: 쿠팡 링크가 있는데 대가성 문구가 없어요")
+        # 12/1 사장님: 우드엔조이는 네이버·쿠팡만 수익원 → 글마다 쿠팡 링크가 있어야 해요 (site.json monetization.coupang.require)
+        if ((site.get("monetization") or {}).get("coupang") or {}).get("require") and md.strip() and post.get("kind") != "issue" and "link.coupang.com" not in md and not post.get("coupang_wish"):
+            issues.append("블로그: 쿠팡 링크가 없어요 → 이 글에 쓴 준비물 칸에 상품 1~2개 (coupang_wish 로 요청해도 돼요)")
         kw = (post.get("keywords") or {}).get("main", "").replace(" ", "")
         if kw:
             cnt = body.replace(" ", "").count(kw)
