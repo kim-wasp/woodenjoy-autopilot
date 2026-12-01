@@ -1,0 +1,12 @@
+[상식 (커먼센스 · 블로그 + infobay_kr)] 글 만들기 시작 · 주제: 자동 선택
+  Claude 인증: WIF (키 없이 단기 토큰)
+  키워드 후보: 부산아시아드장례식장(990), 장례비용(1100), 결혼식정장대여(810), 영도구민장례식장(740), 결혼식하객복장(510, 검색 -18%), 새해인사(620), 새해인사말(590), 장례식장비용(1370, 검색 -10%), 결혼식룩(570), 하객블라우스(4210, 검색 +37%), 부산장례식장(2060, 검색 -4%), 여름하객룩(430)
+  대표 이미지 생성 (gemini)
+  대표 이미지 생성 (gemini)
+  대표 이미지 생성 (gemini)
+  카드 6장 점검 통과 → content/infobay/2026-12-01-wedding-guest-blouse-white-etiquette-2026/cards
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  비용 추정(누적): Claude $0.614 · Google AI Studio 563원
+완료: content/infobay/2026-12-01-wedding-guest-blouse-white-etiquette-2026 · 점검 통과
+::set-output-dir::content/infobay/2026-12-01-wedding-guest-blouse-white-etiquette-2026
+이번 작업 비용(추정) [infobay / 글 만들기]: Claude $0.614 · Google AI Studio 563원
