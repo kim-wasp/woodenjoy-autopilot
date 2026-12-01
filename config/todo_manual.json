@@ -1,8 +1,26 @@
 {
   "_note": "사장님이 직접 해야 하는 한 번짜리 일. Claude 가 새로 생기면 여기에 넣고, 관리화면 홈 '내가 할 일'에서 완료를 누르면 done 이 채워져요.",
   "items": [
-    {"id": "del-anthropic-secret", "title": "GitHub 비밀키 ANTHROPIC_API_KEY 삭제", "how": "GitHub 저장소 → Settings → Secrets and variables → Actions → ANTHROPIC_API_KEY 휴지통 → 본인 확인. 지금은 키 없이(WIF) 돌아가서 필요 없어요", "added": "2026-11-29", "done": null},
-    {"id": "del-console-key", "title": "Claude Console 의 API 키 woodenjoy-key-2 삭제", "how": "console.anthropic.com → API Keys → woodenjoy-key-2 → Delete", "added": "2026-11-29", "done": null},
-    {"id": "ig-uplika-connect", "title": "인스타 woodenjoy00, infobay_kr 를 업리카에 연결 (댓글 자동 DM용)", "how": "uplika.com/dashboard/connections → Instagram 연결", "added": "2026-11-29", "done": null}
+    {
+      "id": "del-anthropic-secret",
+      "title": "GitHub 비밀키 ANTHROPIC_API_KEY 삭제",
+      "how": "GitHub 저장소 → Settings → Secrets and variables → Actions → ANTHROPIC_API_KEY 휴지통 → 본인 확인. 지금은 키 없이(WIF) 돌아가서 필요 없어요",
+      "added": "2026-11-29",
+      "done": "2026-12-01 22:26"
+    },
+    {
+      "id": "del-console-key",
+      "title": "Claude Console 의 API 키 woodenjoy-key-2 삭제",
+      "how": "console.anthropic.com → API Keys → woodenjoy-key-2 → Delete",
+      "added": "2026-11-29",
+      "done": null
+    },
+    {
+      "id": "ig-uplika-connect",
+      "title": "인스타 woodenjoy00, infobay_kr 를 업리카에 연결 (댓글 자동 DM용)",
+      "how": "uplika.com/dashboard/connections → Instagram 연결",
+      "added": "2026-11-29",
+      "done": null
+    }
   ]
 }
