@@ -11,3 +11,6 @@
 - myinfobay-adsense-post (Claude 수정 2026-10-16): 줄 +107 / -0
 - woodenjoy-autopilot (Claude 수정 2026-10-23): 줄 +43 / -0
 - find-skills (Claude 수정 2026-11-03): 줄 +45 / -0
+
+## 2026-12-01
+- threads-kr (Claude 수정 2026-11-28): 줄 +3 / -0
