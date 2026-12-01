@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-02T08:07+09:00",
+  "updated": "2026-12-02T08:23+09:00",
   "items": [
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-01-interview-marriage-childbirth-question-law",
-      "title": "면접 결혼 계획 질문, 과태료 500만원? 서류와 면접은 달라요",
-      "platform": "instagram",
-      "at": "2026-11-04T21:10:15+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
@@ -1904,6 +1894,16 @@
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-02-issue-0701",
+      "title": "⚡ 빵집 꼼수상속 vs 양변기 사장, 가업상속공제 개편 논란",
+      "platform": "threads",
+      "at": "2026-12-02T08:23:07+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
       "dir": "content/sisibibi/2026-12-02-party-approval-gallup-realmeter-gap-yoo-si-min-maj",
       "title": "정당 지지율, 갤럽 민주 7%p·리얼미터 국힘 10.8%p…국힘 압승 맞나",
       "platform": "blog",
@@ -1926,15 +1926,6 @@
       "title": "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터",
       "platform": "threads",
       "at": "2026-12-02T12:30+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-02-party-approval-gallup-realmeter-gap-yoo-si-min-maj",
-      "title": "정당 지지율, 갤럽 민주 7%p·리얼미터 국힘 10.8%p…국힘 압승 맞나",
-      "platform": "threads",
-      "at": "2026-12-02T19:30+09:00",
       "state": "planned"
     },
     {
@@ -1971,6 +1962,15 @@
       "title": "현관문 패킹 새로 끼워도 바람 새는 집, 양쪽 문틈 폭부터 확인",
       "platform": "threads",
       "at": "2026-12-03T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-02-party-approval-gallup-realmeter-gap-yoo-si-min-maj",
+      "title": "정당 지지율, 갤럽 민주 7%p·리얼미터 국힘 10.8%p…국힘 압승 맞나",
+      "platform": "threads",
+      "at": "2026-12-03T19:30+09:00",
       "state": "planned"
     },
     {

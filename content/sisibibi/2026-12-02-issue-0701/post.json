@@ -1,7 +1,7 @@
 {
   "site": "sisibibi",
   "title": "⚡ 빵집 꼼수상속 vs 양변기 사장, 가업상속공제 개편 논란",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -65,5 +65,14 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-02T08:22+09:00",
+  "published": {
+    "threads": [
+      "18198844375539375",
+      "18131663389898992",
+      "18091255280333754"
+    ],
+    "threads_at": "2026-12-02T08:23:07+09:00"
   }
 }
