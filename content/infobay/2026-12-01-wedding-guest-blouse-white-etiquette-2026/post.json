@@ -2,7 +2,7 @@
   "id": "infobay/2026-12-01-wedding-guest-blouse-white-etiquette-2026",
   "site": "infobay",
   "title": "하객블라우스 흰색 괜찮을까? 민폐 1위는 흰 원피스 25.5%",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-01T20:11+09:00",
   "requested_topic": "",
   "keywords": {
@@ -134,7 +134,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -175,7 +175,7 @@
     "usd": 1.1661,
     "claude_usd": 0.6138,
     "google_usd": 0.402,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 563,
     "total_usd": 1.1661,
     "total_krw": 1630,
