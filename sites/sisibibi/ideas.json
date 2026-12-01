@@ -1,220 +1,179 @@
 {
   "ideas": [
     {
-      "title": "대통령이 말한 '부동산 폭탄 돌리기', 집값이 급락하면 정부가 집을 산다는 뜻일까",
-      "keyword": "부동산 폭탄 돌리기",
-      "facts": "이재명 대통령은 11월 29일 청와대 출입기자단과 북악산을 오르며 \"대한민국 부동산이 고평가돼 있다\"고 했고, 위험한 폭탄 돌리기라는 생각이 변함없다고 말했어요. 집값이 일정 수준 아래로 떨어지면 공공이 집을 사서 매입임대를 늘리는 방안도 내부 검토를 시켰다고 했어요. 한국부동산원에 따르면 11월 넷째 주(23일 기준) 서울 아파트 매매가격은 전주보다 0.01% 올랐어요.",
-      "sides": "대통령 측: 핵심 지역 가격이 떨어지고 매물·경매가 늘고 있어서, 급락하면 피해 총량을 줄이려고 공공매입을 준비해야 한다는 입장 / 국민의힘: 30일 논평에서 '수십억 폭락'이 어느 동네 얘기냐며, 강남 3구 얘기만 하는 비현실적 인식이라고 비판",
-      "question": "집값이 많이 떨어질 때 정부가 집을 사서 받쳐주는 것(공공매입)은 시장 충격을 줄이는 안전판일까요, 아니면 집값을 인위적으로 떠받치는 개입일까요? 사장님은 어느 쪽에 가까운지 알려 주세요.",
-      "links": [
-        {
-          "title": "李 \"부동산 고평가… '위험한 폭탄 돌리기'란 생각 변함없어\" - 세계일보",
-          "url": "https://www.segye.com/newsView/20261129509001"
-        },
-        {
-          "title": "李대통령 \"핵심지, 황당할 정도로 떨어져…집값 급락하면 공공매입\" - 파이낸셜뉴스",
-          "url": "https://fnnews.com/news/202611291829473752"
-        },
-        {
-          "title": "李대통령 \"부동산은 폭탄 돌리기\"…집값 식는데 전셋값은 버틴다 - 뉴시스(네이트뉴스)",
-          "url": "https://m.news.nate.com/view/20261129n12818"
-        },
-        {
-          "title": "野 \"李 대통령 현실 인식 참담...국정 운영 민낯 드러나\" - 파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202611300940140131"
-        },
-        {
-          "title": "李, 집값 급락 대비해 '공공매입 안전판' 검토 지시 - 한국경제TV(네이트뉴스)",
-          "url": "https://m.news.nate.com/view/20261129n12943"
-        },
-        {
-          "title": "\"핵심지역 부동산, 놀라울 정도로 하락\" - SBS",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869015"
-        }
-      ],
-      "metrics": {
-        "news_24h": 30,
-        "naver_month": 10
-      },
-      "why": "사장님 글감 · 구글 뉴스 24시간 기사 30건, 네이버 월간 검색 10회",
-      "mine": true,
-      "request": "이재명 부동산 폭탄 돌리기",
-      "used_at": "2026-11-30T12:02+09:00"
-    },
-    {
-      "title": "제명 무효 소송이란? 한동훈, 국민의힘 제명 10개월 만에 가처분까지 낸다",
-      "keyword": "한동훈 제명 무효",
-      "search_query": "가처분 신청 뜻",
+      "title": "가석방 없는 무기형 뜻, 지금 무기징역과 뭐가 다를까… 대통령 '신속 추진' 지시",
+      "keyword": "가석방 없는 무기형",
+      "search_query": "가석방 없는 무기형",
       "search_alts": [
-        "가처분 신청 뜻",
-        "정당 제명 절차"
+        "절대적 종신형 뜻",
+        "무기징역 가석방 조건"
       ],
       "trend_keyword": "",
-      "facts": "한동훈 전 대표가 국민의힘에서 제명된 지 10개월 만에 제명 징계 무효 소송과 가처분 신청을 내겠다고 밝혔어요. 그는 '정치적 해법을 기대하기 어렵다', '기획 숙청을 바로잡겠다'고 말했어요.",
-      "sides": "한동훈 측: 제명은 기획 숙청이라 법원 판단으로 바로잡아야 한다 / 국민의힘 지도부 측: 당 절차에 따라 내린 징계라는 입장(본문 작성 전 지도부 공식 반응 확인 필요)",
-      "question": "정당 안의 징계 다툼을 법원으로 가져가는 것, 어떻게 보시나요?",
+      "facts": "이재명 대통령이 흉악범을 영구 격리하는 '가석방 없는 무기형'을 신속히 추진하라고 지시했어요. 세종 글벗중 피습 사건을 애도하면서 관계성 범죄 같은 강력 범죄에 엄정 대응하라고도 했어요.",
+      "sides": "도입 찬성 측: 흉악범을 사회와 영구히 떼어 놓아 국민 안전을 지켜야 한다 / 신중론 측: 교화 가능성을 아예 막고 수용 비용·인권 문제가 생긴다",
+      "question": "가석방 없는 무기형, 흉악범 대책으로 효과가 있다고 보세요, 아니면 다른 대책이 먼저라고 보세요?",
       "metrics": {
         "news_24h": 100,
-        "news_6h": 86,
+        "news_6h": 41,
         "news_capped": true,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 10,
-        "search_query": "가처분 신청 뜻",
-        "search_naver_month": 820,
+        "naver_month": 160,
+        "search_query": "가석방 없는 무기형",
+        "search_naver_month": 160,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "가처분",
-        "가처분소득",
-        "가처분 뜻",
-        "가처분소득 뜻",
-        "가처분신청",
-        "가처분신청 뜻",
-        "가처분이란",
-        "가처분 인용 뜻"
+        "가석방",
+        "가석방 뜻",
+        "가석방 없는 무기형",
+        "가석방 심사 위원회 회의록",
+        "가석방 조건",
+        "가석방 요건",
+        "가석방 없는 무기징역",
+        "가석방 없는 종신형"
       ],
       "links": [
         {
-          "title": "한동훈 “제명 무효 소송 제기…당원게시판 글쓴 적 없다” - KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5QkE2Nk8wM0JIa0x0RnVFZkRXVnhjak52WXhfODRhckEzc1VoeHR0NTdKVWNvczlvR0tIYkJ2QmJ4UURCWUZ1Mk5obWxXZjNBZlJtaGYwRWYxY2s?oc=5"
+          "title": "이 대통령 “‘가석방 없는 무기형’ 도입 신속 추진…수감 시설 확대” - KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JTW5nRGdVWHRIR21RaDZrUHNJRE0tSnlWdkI0UnlIVE5RQnp5RXpBbzR0LXlLY3NPZGlkRi0wLTNjWGQyNFBUVG1WajlqN3k5THZLeWluYTFtTE5ja3J0b1ZvbDM0Zw?oc=5"
         },
         {
-          "title": "한동훈 \"법원에 제명 무효 소송 제기, 효력 정지 가처분 신청\" - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdThudVp4VVljNUdQNjRPcUhMcVBKTl9MQ25MRWJlUWI4RjV2bDh2QzJLNkpGYVdWb3g0cHN5X3pWd1lPSGxwY3ZXSG9mMnBhZGx2aVRMR1hRNTZWSlRJTTlxd1gyUXpkRXdQZ3hmRUtkQ2RPNUxtLVRFMGdTR00tSXJEM1Vadw?oc=5"
+          "title": "李 “가석방 없는 무기형 신속 추진⋯ 유가족에 진심 어린 위로” - 국민일보",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CbmpCaFBZWGs0a1RENFY0RG00ZHNwR0pHZnpPcTZkQ3pBQjJVQkFGQ19MSVRXSXVrckdCeGNITlJqby1qNEhjRjFNcWp5YXVJN0pydnJTamw?oc=5"
         },
         {
-          "title": "[속보] 한동훈, 국힘 제명 징계에 “무효 소송·가처분 신청할 것” - 경향신문",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOQTM2MDI4Z0hqbmFpRDdUOXp3Yi14amdfSVU2ZVI5WllBck9UMHV0Y0Zkd1gyXzUwLVJWY0pwWGdHLTZ2X19FcTF0T0RXcFhVUGpkRU01aGZTZ9IBX0FVX3lxTE9ONF9wSHM4LVVrdGc1S191ZE1uQkNpU2JuWTY2X29mS2lOX3N3THlvWENSYk1sckpUV0x1RmlZSHYzVzhqWjZtOTNsUGdWQkNyYi13UmthaEQwRGw3bHpB?oc=5"
+          "title": "'가석방 없는 무기형' 도입되나…법원 입장·교정시설 과밀 변수 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nanZnZzdPNWIwUV9QTlg5aXY4TnRJd0Rsakl3MVBiVFQyX2RnbzRhRHNLY3R4UmdkQjBxZGoxVlVSb1VnQ2YxSGVJQzd1VDFrbzFUYmFqVkRfNlXSAWBBVV95cUxNWEQ0bl9hXzhrUTBoZWUtZjEtdzlWTmxQMjFKd2Y0MUlLa1YzY3kycjRIRWtkbElFN2pyUXhUWUhrTi12WDlmTXJwMjJweEVWZWZkeDdZWm9VNEw4dW1kVko?oc=5"
         }
       ],
-      "why": "검색어 '가처분 신청 뜻' 네이버 월 820회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 86건)",
-      "score": 219.4
+      "why": "검색어 '가석방 없는 무기형' 네이버 월 160회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 41건)",
+      "score": 183.7
     },
     {
-      "title": "당원권 정지 뜻: 최민희 '2년 정지' 뒤 민주당 의원 152명 성명, 빠진 사람은?",
-      "keyword": "민주당 152명 성명",
-      "search_query": "당원권 정지 뜻",
+      "title": "국민주권의 날은 무슨 날? 12·3 비상계엄 해제 2주년, 국회 첫 기념식·특별전",
+      "keyword": "국민주권의 날",
+      "search_query": "국민주권의 날",
       "search_alts": [
-        "당원권 정지 효력",
-        "정당 징계 종류"
+        "12월 3일 무슨 날",
+        "비상계엄 해제 과정"
       ],
       "trend_keyword": "",
-      "facts": "민주당 의원 152명이 당내 갈등을 멈추고 민생에 집중하자는 공동성명을 냈어요. 당원권 2년 정지 중징계를 받은 최민희 의원은 참여했고, 김민석·정청래 의원은 빠졌어요.",
-      "sides": "성명 참여 측: 집안싸움을 멈추고 민생 법안과 예산에 힘을 모아야 한다 / 비판 측: 갈등 당사자가 빠져 실제로 봉합될지는 미지수다",
-      "question": "갈등 당사자가 빠진 단합 성명, 실제로 효과가 있다고 보시나요?",
+      "facts": "12·3 비상계엄 해제 2주년을 맞아 국회에서 첫 '국민주권의 날' 기념식이 열리고 특별전이 개막했어요. 전시장에는 그날 밤 부서진 문과 다 쓴 소화기가 나왔고, 조정식 국회의장은 '우리가 지켜낸 것은 민주주의'라고 했어요.",
+      "sides": "기념 측: 국민이 민주주의를 지켜낸 날로 기억해야 한다(국회의장) / 다른 시각: 이 날을 부르는 이름과 평가는 진영마다 다르다(반대 측 공식 입장은 헤드라인에 없어 확인 필요)",
+      "question": "12월 3일을 국가 차원에서 기념하는 것, 어떤 이름과 방식이 모두가 받아들이기 좋다고 보세요?",
       "metrics": {
-        "news_24h": 48,
+        "news_24h": 52,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "당원권 정지 뜻",
-        "search_naver_month": 1450,
+        "search_query": "국민주권의 날",
+        "search_naver_month": 10,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "당원권",
-        "당원권 정지",
-        "당원권정지뜻",
-        "당원권 뜻",
-        "당원권정지란",
-        "당원권 정지 의미",
-        "당원권 정지 1년",
-        "당원권 정지 2년"
+        "국민주권의 날",
+        "국민주권의 원리",
+        "국민주권의 원리 사례",
+        "국민주권의날 공휴일",
+        "국민주권의 날 빨간날",
+        "국민주권의날 휴무",
+        "국민주권의날 출근",
+        "국민주권의날 임시공휴일"
       ],
       "links": [
         {
-          "title": "김민석·정청래 빠진 채…민주 의원 152명 “민생 전념” 공동성명 - 한겨레",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80VUw4N1VHZ3A5RWx6UGs4b1l6WGJmQ2RLQWdJODhIYldkemVBUkVTaDA1czFHSURIeXdRN21tazBHWnlWNV9HV3ZMN083QW8zZVJ6TGk0b25rbVltLUJ4Sm1mWjdFTTNwUlE?oc=5"
+          "title": "[경인칼럼] 처음 맞는 ‘12·3국민주권의 날’ - 경인일보",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BREVRVTdaZlZsb19vWDQ1ZjlieGdITGFDY056aWlQRC1SS3FVcVFyT3F2UURFS0pzUWhsLVk0am1FS1J5ZGpVS3hVMW9ZUG15TXc?oc=5"
         },
         {
-          "title": "민주당 152명 ‘갈등 중단’ 공동성명…최민희도 참여했는데 빠진 9명은 왜? - 주간경향",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yY3VNZGo1TF9wTEpKSzhKcmktb2hUcElFcGdLcEdPNUtkNncyc0hKZWc3VklqblpubGx4eWllZHpab0FBcTViNWlIa0oyYWNKMmhpNEx1NkZWMnhhaUE?oc=5"
+          "title": "12·3 비상계엄 2년…국회서 첫 '국민주권의 날' 기념식 개최 - 스트레이트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YYi1IMHBhVVFHZEFLbjNUUTljQ0tsWmdhdXMtbnlxQWp6aXVobnNPbUpTMGlMaFN6cFNjVTE5MkR6UFhicTlEdXVWLVpzVy1oeFNWekhDYUdUQ0F0R2VleEdsYVJNbXNURXNaMV9wclp0N0HSAXdBVV95cUxOUjJxT3VJSF91dTNOSXY4ZEQ3WTlnUThrNk9PdDRnUWVtbTB4d1g2VVZpeHpXVW1GX0JhcHZSak91SUFmajYxYzdqWVBuTDNtRGlMV1paaWRiQmRhU3dHMU43N1NacEktd05LSUZHWUZpMnU4TFpUdw?oc=5"
         },
         {
-          "title": "민주당 의원 152명 “당내 갈등 딛고 민생 대전환 해야”…정청래는 불참 - KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85UW5CNU1sZGxQMmhpTUMxWUlteG12aGF2UF9KdjBjc2xDR1lTMVhBa0xCNmtGZDZNckhNZFFsNzNNUjAyb2NDR0F2TzNWTHBaTjl6SnlEeTBJZFpnUjdpOThxcjFaUQ?oc=5"
+          "title": "비상계엄 2주년 D-2…12.3 국민주권의 날 기념 전시 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xT243Q280b3BtSENWeG5zTzJxcmpxYnNkajl5X3hMVzk5RWd3cDZrWHhvcFA5NHBrU2NPeHlwY2gtTUlQeUt2SFpPYkFaZWtxTE1XTkg0VHp6VTg?oc=5"
         }
       ],
-      "why": "검색어 '당원권 정지 뜻' 네이버 월 1,450회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 48건",
-      "score": 137.0
+      "why": "검색어 '국민주권의 날' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 52건",
+      "score": 112.2
     },
     {
-      "title": "권한쟁의심판 뜻: 헌재가 '국회 원 구성' 사건을 2년 5개월 만에 각하한 이유",
-      "keyword": "원구성 권한쟁의 각하",
-      "search_query": "권한쟁의심판 뜻",
+      "title": "교부금 개편 뜻, 교사 삼보일배·시장군수까지 반대… 개편안 본회의 직행",
+      "keyword": "교부금 개편 본회의",
+      "search_query": "지방교육재정교부금",
       "search_alts": [
-        "헌재 각하 뜻",
-        "상임위원장 선출 방법"
+        "지방교육재정교부금",
+        "보통교부세 개편"
       ],
       "trend_keyword": "",
-      "facts": "헌법재판소가 국민의힘이 낸 '22대 국회 전반기 상임위원장 민주당 단독 선출' 권한쟁의 사건을 청구 2년 5개월 만에 각하했어요. 헌재는 국회가 스스로 타협해 해결하는 게 맞다고 봤고, 조한창 재판관은 이런 일이 반복되면 본안 판단이 필요하다는 의견을 냈어요.",
-      "sides": "청구한 국민의힘 측: 다수당이 상임위원장을 혼자 뽑은 건 소수당 의원의 권한 침해다 / 민주당 측: 국회 안에서 정한 절차에 따른 선출이고 헌재도 국회 자율로 풀 일이라고 봤다",
-      "question": "국회 원 구성 다툼을 헌재가 판단하지 않고 국회에 돌려보낸 결정, 맞는 선택이라고 보시나요?",
+      "facts": "정부의 교육재정 교부금 개편안이 국회 본회의에 부의돼 처리가 임박했어요. 전교조 교사 100여 명은 국회까지 삼보일배를 했고, 전국시장군수구청장협의회는 보통교부세 개편에 반대하는 결의문을 국회에 냈어요.",
+      "sides": "개편 추진 측: 정부는 교부금 구조를 바꾸는 개편안을 냈다(개편 이유는 정부 자료로 확인 필요) / 반대 측: 아이들 교육비와 지방재정이 줄어든다(전교조·교육감·기초지자체장)",
+      "question": "교육·지방 예산을 다시 나누는 개편, 필요한 조정이라고 보세요, 아니면 속도와 방식이 문제라고 보세요?",
       "metrics": {
-        "news_24h": 21,
+        "news_24h": 19,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "권한쟁의심판 뜻",
-        "search_naver_month": 100,
+        "search_query": "지방교육재정교부금",
+        "search_naver_month": 1470,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "권한쟁의심판",
-        "권한쟁의심판 뜻",
-        "권한쟁의심판 정족수",
-        "권한쟁의심판 사례",
-        "권한쟁의심판 요건",
-        "권한쟁의심판 당사자적격",
-        "권한쟁의심판 청구",
-        "권한쟁의심판이란"
+        "지방교육재정교부금",
+        "지방교육재정교부금법",
+        "지방교육재정교부금 개편",
+        "지방교육재정교부금 개편안",
+        "지방교육재정교부금법 시행령",
+        "지방교육재정교부금 뜻",
+        "지방교육재정교부금 논란",
+        "지방교육재정교부금 비율"
       ],
       "links": [
         {
-          "title": "헌재, 22대 국회 전반기 원구성 파행에 국민의힘이 낸 권한쟁의 ‘각하’···“국회 타협으로 해결해야” - 경향신문",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84SUZvLWpQOTBENmNydERXTkdfQW9waXJzSFUxYUY4ZkdmR0loSUNTR25MZnR2Z1lLMjcwakw3OTQxOUstRzh1UHhqcmxlVV9pSjlQenNiTEl2Z9IBX0FVX3lxTE4tRmc4WHAwY0JveE1CbTV5TVB1blI3WERENUVwRC1kcWJDOTRJdVVHVmlTYnFNNklNTUpqYU5XSTRVWjlBZEJnempKd2JZSHlpUlRGM3VJSUl4NU9UdjNn?oc=5"
+          "title": "교육재정 빨간불… 개편안 국회 본회의 직행 - 경남신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlTk1oWlBvRU1WMkVGSVFocWlrUkNTd2w1c3d0enpjdW5ITFh4Z3FsMm4yeXdsLWEzOFYyY2RRUTd4SmpiMmRCUm4xY1dHT1NwcWV2cnhQbl82Zw?oc=5"
         },
         {
-          "title": "'상임위원장 단독 선출' 권한쟁의심판 또 '각하'...\"자율 해결 원칙\" - YTN",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40Z1ZERS1PbU5IZ1VkTy02YTc5R2wwbWtRN05td2ZJYm1PdF91OFVGOS00NzJDQ2lVUDU3UGFwV0dtemQ4anVlTFgwdEpFRTZoVUxlUmdsNlR0YUJua2E2RzBtY1JEMEJBeUdqaDBzWmdidS1TRUE?oc=5"
+          "title": "교육계 총력전에도 막지 못한 '교부금 개편'…국회 본회의 자동 부의 - 뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SeDlKVFlua2FBWGoxckNNOFczRUN3czFkX3dBemhrc3BKTHdOTXllT1Y0Ry1aejhmZ1RUR0xnbm5WV21raDNFNnJLZTFEX3AxcEEtM2hqcUlxS3MxbHFWaNIBeEFVX3lxTE92TmVqLTJFV1BTdlA0c01CaTJ6dnNVT0xzM0N0OTFhdmVvVXdOZm51aXpnUG1NQUpVQnpGZVFaTjZRRS1IajJyNzZhR2tJZ0tRdk50MTZ4akdkT0IyOHhHaGFpcE5hNTZ4NmtLc29JQWI1UDV3dGxmSQ?oc=5"
         },
         {
-          "title": "헌재 '22대 국회 민주당 단독 원 구성' 권한쟁의심판 각하…2년 5개월 만 - 매일일보",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0dE5QM1NjR25rUGFtVVp4S1hQYnZ3cFJYajZjWGpqWWNvMmFJd1RxNkxsaEU1eUg5VmdERjdOMG9FMkZTOWhPMDgzWjVtZlpOV2NtRUw5NDNpUWFmdmdvSGZkcUo?oc=5"
+          "title": "지방교육재정교부금 개편안, 정부안·상생안 함께 부의 - 교육언론[창]",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fcEJlZnFPQlhXQ0l2MlZ5ZFM1UkM1N3JKdFlCblJJUXlra1BlbjBMUTZDdTFTUXBSc3BVbnI4SzR5RGdESVNVNFRqMlZtU2piQXFCZVlMQjNTczQ4S2hKTlkyNXA0TFlpdXdCU9IBcEFVX3lxTE5kTEhSVmEyM2UydUlBT1BfdlpyNnhpdEZ3OG4ydXdCWXNvQXdMUlVtc0dyOExzR1RPNkZyaXZpbHBzdHpfQTZXX3pBYVU3ZEo0cVJmdmIzOXREZlg5V1JQSTgzQUxaUlJhZ1hRS05YdE0?oc=5"
         }
       ],
-      "why": "검색어 '권한쟁의심판 뜻' 네이버 월 100회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 21건",
-      "score": 83.0
+      "why": "검색어 '지방교육재정교부금' 네이버 월 1,470회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 19건",
+      "score": 108.4
     }
   ],
-  "updated": "2026-11-30T11:49+09:00",
+  "updated": "2026-12-01T22:52+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 구글 트렌드",
   "cost": {
     "claude": {
-      "claude-sonnet-5-5": {
-        "input_tokens": 80144,
-        "output_tokens": 1912,
-        "web_searches": 3,
+      "claude-opus-5-5": {
+        "input_tokens": 13357,
+        "output_tokens": 4703,
+        "web_searches": 0,
         "calls": 1,
-        "usd": 0.2094
+        "usd": 0.1475
       }
     },
     "images": {},
-    "usd": 0.2094,
-    "claude_usd": 0.1616,
+    "usd": 0.1475,
+    "claude_usd": 0.1475,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.2094,
-    "total_krw": 290,
+    "total_usd": 0.1475,
+    "total_krw": 210,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
