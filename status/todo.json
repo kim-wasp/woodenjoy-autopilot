@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:57+09:00",
+  "updated": "2026-12-01T22:56+09:00",
   "items": [
     {
       "id": "followback",
@@ -7,26 +7,6 @@
       "how": "관리화면 네이버 키우기 → 반하리 명단 → 앱에서 팔로우·하트 → 완료",
       "link": "#/grow",
       "urgent": true
-    },
-    {
-      "id": "review",
-      "title": "승인 대기 글 2편",
-      "how": "관리화면 승인 대기에서 보고 승인",
-      "link": "#/review"
-    },
-    {
-      "id": "m:del-anthropic-secret",
-      "title": "GitHub 비밀키 ANTHROPIC_API_KEY 삭제",
-      "how": "GitHub 저장소 → Settings → Secrets and variables → Actions → ANTHROPIC_API_KEY 휴지통 → 본인 확인. 지금은 키 없이(WIF) 돌아가서 필요 없어요",
-      "manual": true,
-      "added": "2026-11-29"
-    },
-    {
-      "id": "m:del-console-key",
-      "title": "Claude Console 의 API 키 woodenjoy-key-2 삭제",
-      "how": "console.anthropic.com → API Keys → woodenjoy-key-2 → Delete",
-      "manual": true,
-      "added": "2026-11-29"
     },
     {
       "id": "m:ig-uplika-connect",
