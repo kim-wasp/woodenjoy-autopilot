@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T08:05+09:00",
+  "updated": "2026-12-01T10:50+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1898,6 +1898,16 @@
       "title": "⚡ 조희대 탄핵: 법관대표 91명 반대 vs 범여권 5당 공동추진 (11월 30일 기준)",
       "platform": "threads",
       "at": "2026-12-01T08:05:41+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-01-issue-1044",
+      "title": "⚡ 3000만원 빚진 친구의 축의금 7만2000원, 금액과 진심 중 뭐가 기준일까",
+      "platform": "threads",
+      "at": "2026-12-01T10:50:16+09:00",
       "state": "done",
       "url": null
     },
