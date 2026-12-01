@@ -1,0 +1,206 @@
+{
+  "id": "woodenjoy/2026-12-01-front-door-gasket-gap-check",
+  "site": "woodenjoy",
+  "title": "현관문 패킹 새로 끼워도 바람 새는 집, 양쪽 문틈 폭부터 확인",
+  "status": "draft",
+  "created_at": "2026-12-01T20:18+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "현관문패킹",
+    "sub": [
+      "외풍막이",
+      "문틈새막이",
+      "현관문 고무패킹"
+    ]
+  },
+  "brief": {
+    "reader": "겨울 외풍 때문에 현관문 고무패킹을 직접 갈려는 사람, 또는 갈았는데도 바람이 새는 사람",
+    "question": "현관문 패킹은 뭘 확인하고 사야 하고, 새로 끼웠는데 왜 바람이 계속 샐까?",
+    "answer": "기존 패킹 모양, 홈 크기, 총 길이를 재고 날개 방향은 사진으로 남겨 두세요. 새로 끼워도 바람이 새면 양쪽 문틈 폭부터 비교하면 돼요.",
+    "out_of_scope": "방화문 문짝·문틀 교체, 도어락 교체, 경첩 분해 수리",
+    "next_action": "기존 패킹 끝을 살짝 빼서 폭·높이를 자로 재고, 날개 방향을 사진으로 찍어 두기"
+  },
+  "why_this_topic": "현관문패킹 월 검색 570회, 데이터랩 최근 2주 +60%. 12월 들어 외풍 시즌이고 외풍막이(+46%)와 문틈새막이(+30%, 쇼핑 클릭 +38%)도 함께 오르고 있어요. 최근 글은 창문 문풍지·방풍비닐·현관문 결로 쪽이었고 현관문 고무패킹 교체는 아직 다룬 적이 없어요.",
+  "title_candidates": [
+    {
+      "title": "현관문 패킹 새로 끼워도 바람 새는 집, 양쪽 문틈 폭부터 확인",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "현관문 패킹 날개 방향, 자료마다 반대… 뜯기 전 사진 한 장",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "현관문 패킹 6.3m 롤 vs 2.1m 3개, 홈 mm부터 재고 사세요",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "현관문 고무패킹 O형·날개형 헷갈리면 기존 단면부터 보세요",
+      "pattern": "실수·손해",
+      "score": 7
+    },
+    {
+      "title": "현관문 패킹 사기 전 확인할 5가지, 아래쪽 홈 없는 집도 있어요",
+      "pattern": "숫자·기준",
+      "score": 7
+    }
+  ],
+  "title_research": "상위 글 제목은 대부분 「외풍 차단」「셀프 교체」「O형·날개형 비교」 같은 방법 안내예요. 우리 글은 새로 끼웠는데도 바람이 새는 순간, 홈 mm 재기, 2.1m×3개와 6.3m 롤 중 고르기, 자료마다 다른 날개 방향처럼 다른 글이 빠뜨린 내용을 다뤄요",
+  "meta_description": "현관문 고무패킹은 O형·날개형 단면과 홈 폭·높이(mm)를 재고 사야 해요. 2.1m 3개와 6.3m 롤 중 고르는 법, 자료마다 다른 날개 방향, 새로 끼워도 바람 샐 때 문틈 확인까지 정리했어요.",
+  "hero_prompt": "Close-up of an old, hardened black rubber gasket peeling out of the groove of a gray steel apartment front door frame in Korea, one section twisted and cracked, slight gap visible between door and frame, dim mixed indoor entryway lighting, shoes and a shoe cabinet corner partly visible at the edge, casual smartphone snapshot, slightly tilted framing, center area kept simple, no text, no people",
+  "thumb_text": "새 패킹 끼워도\n바람 새는 이유",
+  "category": "",
+  "kind": "main",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "다나와 DPG: 현관문 고무패킹 날개형 난연타입 후기",
+      "url": "https://dpg.danawa.com/bbs/view?boardSeq=28&listSeq=4922026&past=Y"
+    },
+    {
+      "title": "케이파크 인포: 현관문고무패킹 교체 가이드",
+      "url": "https://info.kpark.co.kr/p/front-door-rubber-packing-replacement-guide"
+    },
+    {
+      "title": "아파트 현관문 고무패킹 교체하기",
+      "url": "https://www.ihee.com/663"
+    },
+    {
+      "title": "빌라 아파트 현관문 고무패킹 셀프 교체 설치하기",
+      "url": "https://dinos.site/216"
+    },
+    {
+      "title": "도어 패킹 교체, 날개형 O형 설치 팁",
+      "url": "https://wonderful-info.com/%EB%8F%84%EC%96%B4-%ED%8C%A8%ED%82%B9-%EA%B5%90%EC%B2%B4-%EC%85%80%ED%94%84%EB%A1%9C-%EB%B9%84%EC%9A%A9-%EC%A0%88%EA%B0%90%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95%EA%B3%BC-%EB%82%A0%EA%B0%9C%ED%98%95-o/"
+    },
+    {
+      "title": "쿠팡 현관문 가스켓 검색 결과",
+      "url": "https://www.coupang.com/np/search?channel=relate&q=%ED%98%84%EA%B4%80%EB%AC%B8+%EA%B0%80%EC%8A%A4%EC%BC%93"
+    },
+    {
+      "title": "11번가 현관문 고무패킹 검색 결과",
+      "url": "https://search.11st.co.kr/pc/total-search?kwd=%ED%98%84%EA%B4%80%EB%AC%B8+%EA%B3%A0%EB%AC%B4%ED%8C%A8%ED%82%B9"
+    },
+    {
+      "title": "다나와 방화문가스켓 검색 결과",
+      "url": "https://search.danawa.com/dsearch.php?query=%EB%B0%A9%ED%99%94%EB%AC%B8%EA%B0%80%EC%8A%A4%EC%BC%93"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "모음형",
+    "ending": "한 줄 결론",
+    "cover_hooks": [
+      "현관문 패킹 사기 전 5가지",
+      "새 패킹 끼웠는데 바람 그대로?",
+      "6.3m 한 롤 vs 2.1m 3개, 뭐 살까"
+    ],
+    "caption": "현관문 패킹 주문 누르기 전에 자부터 꺼내 보세요.\n\nO형인지 날개형인지, 홈 폭과 높이가 몇 mm인지 모르고 사면 홈에 안 맞을 수 있어요.\n날개 방향은 자료마다 달라서 뜯기 전에 찍은 사진이 제일 정확해요.\n새로 끼웠는데 한쪽만 바람이 새면 양쪽 문틈 폭부터 비교해 보세요.\n\n집수리 노트 14번째\n지금 끼워진 패킹이 우리 집 문에 맞는 답이에요.\n\n#셀프집수리 #현관문패킹 #현관문고무패킹 #외풍차단 #문틈막이"
+  },
+  "threads": {
+    "style": "혼잣말 팁",
+    "hooks": [
+      "1만 원 주고 새 패킹 끼웠는데 바람 그대로야?",
+      "현관문 패킹, 뜯기 전에 사진부터 찍어",
+      "패킹 탓인 줄 알았는데 문틈이 짝짝이야"
+    ],
+    "posts": [
+      "1만 원 주고 새 패킹 끼웠는데 바람 그대로야?\n그거 패킹 탓이 아닐 수도 있어. 오래된 현관문은 경첩 쪽이랑 손잡이 쪽 틈이 다르게 벌어지거든.\n패킹 빼고 문 닫아서 양쪽 틈만 봐도 바로 보여. 이걸 왜 아무도 안 알려줬나 몰라\n너네 집은 바람이 경첩 쪽으로 들어와, 손잡이 쪽으로 들어와?",
+      "사기 전에 이것만 해 둬\n1. 기존 패킹 끝 살짝 빼서 O형인지 날개형인지 보고, 폭·높이 mm 재기\n2. 양옆 높이랑 위쪽 폭 더하기 (2.1m 3개짜리도 있고 6.3m 한 롤도 있어)\n3. 날개 방향은 뜯기 전에 사진 찍어 두고 똑같이 끼우기, 자료마다 말이 달라\n4. 한쪽 틈이 넓으면 홈에 박스테이프 말아 깔고 그 위에 끼우면 더 튀어나와",
+      "아래쪽 홈 없는 문틀 처리랑 문이 안 닫힐 때 볼 것까지 여기 정리해 놨어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 10.0,
+      "left": []
+    },
+    "sns": {
+      "스레드1": "A",
+      "스레드2": "A",
+      "스레드3": "A",
+      "인스타": "A"
+    }
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-01T20:18+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-01T20:17+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 2807자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-01T20:17+09:00",
+      "kind": "인스타: 해시태그 N개 (N개 이하)",
+      "text": "인스타: 해시태그 6개 (5개 이하)"
+    },
+    {
+      "at": "2026-12-01T20:17+09:00",
+      "kind": "카드: N장: '상품명에 자주 보이는 말'에 '끼우는'(문틀 홈에 밀어 넣음)이 O형·날개형과 같은 줄에 단면 모양 종류처럼 나란히 있는데, 블로그 글 표에는 이 용어가 없고 O형·날개형·난연만 나옵니다. 소비자 용",
+      "text": "카드: 2장: '상품명에 자주 보이는 말'에 '끼우는'(문틀 홈에 밀어 넣음)이 O형·날개형과 같은 줄에 단면 모양 종류처럼 나란히 있는데, 블로그 글 표에는 이 용어가 없고 O형·날개형·난연만 나옵니다. 소비자 용어 확인이 안 된 말이고 글과도 어긋납니다."
+    },
+    {
+      "at": "2026-12-01T20:18+09:00",
+      "kind": "카드: N장: '불에 잘 안 타는 재질(모양과 별개)' 줄이 '별 / 개)'로 어색하게 끊겨 두 글자만 다음 줄로 넘어감",
+      "text": "카드: 2장: '불에 잘 안 타는 재질(모양과 별개)' 줄이 '별 / 개)'로 어색하게 끊겨 두 글자만 다음 줄로 넘어감"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 9450,
+        "output_tokens": 3373,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0026
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 282767,
+        "output_tokens": 29363,
+        "web_searches": 5,
+        "calls": 3,
+        "usd": 1.7683
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 44401,
+        "output_tokens": 5228,
+        "web_searches": 0,
+        "calls": 5,
+        "usd": 0.1411
+      }
+    },
+    "images": {
+      "gemini-3-pro-image": {
+        "count": 1,
+        "usd": 0.134
+      }
+    },
+    "usd": 2.046,
+    "claude_usd": 1.343,
+    "google_usd": 0.134,
+    "other_usd": 0.0,
+    "google_krw": 188,
+    "total_usd": 2.046,
+    "total_krw": 2860,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
