@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:00+09:00",
+  "updated": "2026-12-02T08:59+09:00",
   "items": [
     {
       "id": "followback",
@@ -7,12 +7,6 @@
       "how": "관리화면 네이버 키우기 → 반하리 명단 → 앱에서 팔로우·하트 → 완료",
       "link": "#/grow",
       "urgent": true
-    },
-    {
-      "id": "review",
-      "title": "승인 대기 글 1편",
-      "how": "관리화면 승인 대기에서 보고 승인",
-      "link": "#/review"
     },
     {
       "id": "m:ig-uplika-connect",
