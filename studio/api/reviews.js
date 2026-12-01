@@ -50,13 +50,15 @@ module.exports = guard(async (req, res) => {
   const ref = pr.head.ref, dir = dirOfBranch(ref);
   if (action === 'approve') {
     const post = await readJson(`${dir}/post.json`, ref);
+    const already = post.status === 'ready' && !notes;  // 지난번에 승인 표시까지는 됐고 병합만 실패한 경우
     post.status = 'ready';
     if (notes) post.approve_note = notes;
-    await writeFile(`${dir}/post.json`, JSON.stringify(post, null, 2) + '\n', `승인: ${post.title}`, ref);
+    if (!already) await writeFile(`${dir}/post.json`, JSON.stringify(post, null, 2) + '\n', `승인: ${post.title}`, ref);
     // 방금 고친 내용을 GitHub가 확인하는 데 몇 초 걸려요 → 잠깐 기다렸다 다시 시도
     for (let i = 0; ; i++) {
       try { await gh('PUT', `/repos/${REPO}/pulls/${pr.number}/merge`, { merge_method: 'squash', commit_title: `승인: ${post.title}` }); break; }
-      catch (e) { if (i >= 7 || !/405|409/.test(e.message)) throw e; await new Promise((r) => setTimeout(r, 2000)); }
+      // GitHub 쪽 일시 오류(502·503 등)도 다시 시도해요 (12/1 승인 2건이 GitHub 502 로 병합만 안 됨)
+      catch (e) { if (i >= 7 || !/405|409|50\d/.test(e.message)) throw e; await new Promise((r) => setTimeout(r, 2500)); }
     }
     await gh('DELETE', `/repos/${REPO}/git/refs/heads/${ref}`).catch(() => {});
     // 다음 글 이슈 후보는 자동으로 받지 않아요 (사장님이 글감 화면에서 [새로 추천받기]를 누를 때만, 토큰 절약)
