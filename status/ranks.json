@@ -47,6 +47,14 @@
      "read": true,
      "briefing": true,
      "cited": false
+    },
+    {
+     "day": 30,
+     "at": "2026-12-01T13:13+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -758,6 +766,14 @@
      "read": true,
      "briefing": false,
      "cited": false
+    },
+    {
+     "day": 14,
+     "at": "2026-12-01T13:13+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -862,6 +878,14 @@
      "read": true,
      "briefing": false,
      "cited": false
+    },
+    {
+     "day": 7,
+     "at": "2026-12-01T13:13+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -928,6 +952,14 @@
     {
      "day": 1,
      "at": "2026-11-29T15:13+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
+    },
+    {
+     "day": 3,
+     "at": "2026-12-01T13:13+09:00",
      "rank": null,
      "area": "웹문서 검색",
      "method": "api",
@@ -1000,6 +1032,14 @@
      "area": "블로그 검색",
      "method": "api",
      "read": true
+    },
+    {
+     "day": 7,
+     "at": "2026-12-01T13:13+09:00",
+     "rank": null,
+     "area": "블로그 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -1047,8 +1087,68 @@
      "read": true
     }
    ]
+  },
+  "https://forsmartlife.com/insomnia-symptoms-10-minute-rule-when-to-see-docto/": {
+   "title": "불면증 증상, 잠 안 올 때 10분 넘게 뒤척이면 일어나세요",
+   "keyword": "불면증 증상",
+   "site": "forsmartlife",
+   "checks": [
+    {
+     "day": 1,
+     "at": "2026-12-01T13:13+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
+  },
+  "https://blog.naver.com/cafe_peanut/224497737190": {
+   "title": "벽걸이TV 거치대 석고벽에 피스만 박으면 빠져나와요, 앙카는 콘크리트까지",
+   "keyword": "벽걸이TV거치대",
+   "site": "woodenjoy",
+   "checks": [
+    {
+     "day": 1,
+     "at": "2026-12-01T13:13+09:00",
+     "rank": 82,
+     "area": "블로그 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
+  },
+  "https://myinfobay.com/blog/year-end-greeting-suko-boss-2026": {
+   "title": "연말인사말 상사에게 '수고하셨습니다' 써도 될까?",
+   "keyword": "연말인사말",
+   "site": "infobay",
+   "checks": [
+    {
+     "day": 1,
+     "at": "2026-12-01T13:13+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
+  },
+  "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/": {
+   "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
+   "keyword": "당원권 정지 뜻",
+   "site": "sisibibi",
+   "checks": [
+    {
+     "day": 1,
+     "at": "2026-12-01T13:13+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
   }
  },
- "updated": "2026-11-30T19:36+09:00",
+ "updated": "2026-12-01T13:13+09:00",
  "last_error": "네이버 검색 API(블로그/웹문서 순위)로 대신 확인"
 }

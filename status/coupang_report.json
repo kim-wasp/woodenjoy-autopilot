@@ -1,16 +1,31 @@
 {
- "updated": "2026-11-30",
- "period": "2026-10-31 ~ 2026-11-29",
+ "updated": "2026-12-01",
+ "period": "2026-11-01 ~ 2026-11-30",
  "total_30d": {
-  "click": 0,
+  "click": 1,
   "order": 0,
   "cancel": 0,
-  "commission": 0,
-  "gmv": 0
+  "commission": 0.0,
+  "gmv": 0.0
  },
- "daily": [],
+ "daily": [
+  {
+   "date": "20261130",
+   "click": 1,
+   "order": 0,
+   "cancel": 0,
+   "commission": 0.0,
+   "gmv": 0.0
+  }
+ ],
  "orders": [],
- "by_post": {},
+ "by_post": {
+  "창문 결로방지 테이프 붙였는데 유리는 그대로? 습도 60%부터 보세요": {
+   "clicks": 1,
+   "orders": 0,
+   "commission": 0
+  }
+ },
  "excluded_until": "20261129",
  "note": "집에서 산 실적은 빼요(settings affiliate.coupang.exclude_until / exclude_order_ids). 주문은 클릭 뒤 24시간 안에 산 모든 상품이라 우리 글 상품이 아닌 것도 있어요(ours=false)."
 }
