@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:02+09:00",
+  "updated": "2026-12-01T12:32+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1927,8 +1927,9 @@
       "dir": "content/woodenjoy/2026-11-29-front-door-condensation-gap-check",
       "title": "아침마다 현관문 결로 줄줄? 습기보다 문틀 틈부터 보세요",
       "platform": "threads",
-      "at": "2026-12-01T12:30+09:00",
-      "state": "planned"
+      "at": "2026-12-01T12:32:39+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "woodenjoy",
