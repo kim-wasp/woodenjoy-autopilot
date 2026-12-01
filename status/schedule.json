@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-01T22:45+09:00",
+  "updated": "2026-12-02T00:26+09:00",
   "items": [
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-01-interview-marriage-childbirth-question-law",
-      "title": "면접 결혼 계획 질문, 과태료 500만원? 서류와 면접은 달라요",
-      "platform": "threads",
-      "at": "2026-11-04T13:30:21+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-04-us-midterm-korea",
-      "title": "트럼프가 졌다고 한국이 편해질까? 아니요",
-      "platform": "blog",
-      "at": "2026-11-04T16:45:33+09:00",
-      "state": "done",
-      "url": "https://sisibibinote.kr/posts/us-midterm-korea/"
-    },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
@@ -1919,6 +1899,15 @@
       "state": "planned"
     },
     {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-02-party-approval-gallup-realmeter-gap-yoo-si-min-maj",
+      "title": "정당 지지율, 갤럽 민주 7%p·리얼미터 국힘 10.8%p…국힘 압승 맞나",
+      "platform": "blog",
+      "at": "2026-12-02T12:00+09:00",
+      "state": "planned"
+    },
+    {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-01-wedding-guest-blouse-white-etiquette-2026",
@@ -1934,6 +1923,15 @@
       "title": "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터",
       "platform": "threads",
       "at": "2026-12-02T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-02-party-approval-gallup-realmeter-gap-yoo-si-min-maj",
+      "title": "정당 지지율, 갤럽 민주 7%p·리얼미터 국힘 10.8%p…국힘 압승 맞나",
+      "platform": "threads",
+      "at": "2026-12-02T19:30+09:00",
       "state": "planned"
     },
     {
