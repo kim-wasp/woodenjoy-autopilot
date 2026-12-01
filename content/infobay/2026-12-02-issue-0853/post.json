@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 부장 승진 거절, 배부른 소리 vs 계산 끝낸 선택",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -57,5 +57,14 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-02T08:57+09:00",
+  "published": {
+    "threads": [
+      "17962276590081902",
+      "18160229269468487",
+      "17959132950032922"
+    ],
+    "threads_at": "2026-12-02T08:58:24+09:00"
   }
 }
