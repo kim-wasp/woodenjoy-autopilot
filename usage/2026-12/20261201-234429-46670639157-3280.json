@@ -1,0 +1,29 @@
+{
+"workflow": "스튜디오 글 만들기",
+"event": "workflow_dispatch",
+"run_id": "46670639157",
+"argv": [
+"engine/generate.py",
+"sisibibi",
+"--ideas",
+"--topic"
+],
+"entries": [
+{
+"t": "2026-12-01T23:44:20+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글감 추천",
+"purpose": "research_topic",
+"where": "generate.research_topic",
+"model": "claude-sonnet-5-5",
+"input": 8,
+"cache_write": 52966,
+"cache_read": 38779,
+"output": 2472,
+"web_searches": 4,
+"sec": 19.7,
+"usd": 0.20491
+}
+]
+}
