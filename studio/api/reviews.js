@@ -58,7 +58,15 @@ module.exports = guard(async (req, res) => {
     for (let i = 0; ; i++) {
       try { await gh('PUT', `/repos/${REPO}/pulls/${pr.number}/merge`, { merge_method: 'squash', commit_title: `승인: ${post.title}` }); break; }
       // GitHub 쪽 일시 오류(502·503 등)도 다시 시도해요 (12/1 승인 2건이 GitHub 502 로 병합만 안 됨)
-      catch (e) { if (i >= 7 || !/405|409|50\d/.test(e.message)) throw e; await new Promise((r) => setTimeout(r, 2500)); }
+      catch (e) {
+        if (i >= 5 || !/405|409|50\d/.test(e.message)) {
+          // 12/1: PR 병합이 'merge already in progress' 로 계속 막힘 → 가지를 main 에 바로 합치는 다른 길로
+          // (이미 같은 내용이 main 에 들어갔으면 204 로 끝나요)
+          try { await gh('POST', `/repos/${REPO}/merges`, { base: 'main', head: ref, commit_message: `승인: ${post.title}` }); break; }
+          catch (e2) { throw new Error(`승인 병합 실패: ${e.message} / 다른 길도 실패: ${e2.message}`); }
+        }
+        await new Promise((r) => setTimeout(r, 2500));
+      }
     }
     await gh('DELETE', `/repos/${REPO}/git/refs/heads/${ref}`).catch(() => {});
     // 다음 글 이슈 후보는 자동으로 받지 않아요 (사장님이 글감 화면에서 [새로 추천받기]를 누를 때만, 토큰 절약)
