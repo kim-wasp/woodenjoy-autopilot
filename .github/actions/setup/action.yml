@@ -9,7 +9,11 @@ runs:
       with: { python-version: "3.12" }
     - shell: bash
       run: |
-        sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk jq
+        # 우분투 저장소가 가끔 끊겨요(12/2 시시비비 글 실패: 글꼴 내려받기 시간 초과) → 몇 번 다시 시도
+        retry() { for i in 1 2 3 4; do "$@" && return 0; echo "다시 시도 $i: $*"; sleep $((i * 15)); done; return 1; }
+        retry sudo apt-get -o Acquire::Retries=5 update -qq
+        retry sudo apt-get -o Acquire::Retries=5 install -y -qq --no-install-recommends fonts-noto-cjk jq
         npm ci --silent || npm install --silent
-        npx playwright install --with-deps chromium
+        retry npx playwright install chromium
+        retry sudo npx playwright install-deps chromium
         pip install -q -r requirements.txt
