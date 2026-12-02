@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-02T20:52+09:00",
+  "updated": "2026-12-02T21:51+09:00",
   "items": [
-    {
-      "id": "followback",
-      "title": "스레드 반하리 우드엔조이 11명",
-      "how": "관리화면 네이버 키우기 → 반하리 명단 → 앱에서 팔로우·하트 → 완료",
-      "link": "#/grow",
-      "urgent": true
-    },
     {
       "id": "m:ig-uplika-connect",
       "title": "인스타 woodenjoy00, infobay_kr 를 업리카에 연결 (댓글 자동 DM용)",
