@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-03T07:37+09:00",
+  "updated": "2026-12-03T08:19+09:00",
   "items": [
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-11-01-windproof-vinyl-before-install-condensation-tape-e",
-      "title": "방풍비닐 치고 곰팡이 핀다? 붙이기 전 결로·테이프·대피로 확인",
-      "platform": "threads",
-      "at": "2026-11-06T12:56:38+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
@@ -1932,13 +1922,24 @@
       "url": null
     },
     {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-03-issue-0712",
+      "title": "⚡ 육아시간 쓰고 4시 퇴근, 남은 2시간치 일은 누가 맡아야 할까",
+      "platform": "threads",
+      "at": "2026-12-03T08:18:44+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-01-front-door-gasket-gap-check",
       "title": "현관문 패킹 새로 끼워도 바람 새는 집, 양쪽 문틈 폭부터 확인",
       "platform": "blog",
-      "at": "2026-12-03T08:00+09:00",
-      "state": "planned"
+      "at": "2026-12-03T08:19:22+09:00",
+      "state": "done",
+      "url": "https://blog.naver.com/cafe_peanut/224502179954"
     },
     {
       "site": "sisibibi",
