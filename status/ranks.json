@@ -830,6 +830,14 @@
      "read": true,
      "briefing": true,
      "cited": false
+    },
+    {
+     "day": 14,
+     "at": "2026-12-03T08:23+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -942,6 +950,14 @@
      "read": true,
      "briefing": false,
      "cited": false
+    },
+    {
+     "day": 7,
+     "at": "2026-12-03T08:23+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -1126,6 +1142,14 @@
      "area": "블로그 검색",
      "method": "api",
      "read": true
+    },
+    {
+     "day": 7,
+     "at": "2026-12-03T08:23+09:00",
+     "rank": null,
+     "area": "블로그 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -1141,6 +1165,14 @@
      "area": "웹문서 검색",
      "method": "api",
      "read": true
+    },
+    {
+     "day": 3,
+     "at": "2026-12-03T08:23+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -1152,6 +1184,14 @@
     {
      "day": 1,
      "at": "2026-12-01T13:13+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
+    },
+    {
+     "day": 3,
+     "at": "2026-12-03T08:23+09:00",
      "rank": null,
      "area": "웹문서 검색",
      "method": "api",
@@ -1186,6 +1226,14 @@
      "area": "웹문서 검색",
      "method": "api",
      "read": true
+    },
+    {
+     "day": 3,
+     "at": "2026-12-03T08:23+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -1203,8 +1251,53 @@
      "read": true
     }
    ]
+  },
+  "https://forsmartlife.com/standing-up-dizziness-orthostatic-hypotension-warn/": {
+   "title": "일어설 때 어지럼증, 눈앞이 캄캄해지면 걷지 말고 먼저 앉으세요",
+   "keyword": "일어설 때 어지럼증",
+   "site": "forsmartlife",
+   "checks": [
+    {
+     "day": 1,
+     "at": "2026-12-03T08:23+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
+  },
+  "https://myinfobay.com/blog/wedding-guest-blouse-white-etiquette-2026": {
+   "title": "하객블라우스 흰색 괜찮을까? 민폐 1위는 흰 원피스 25.5%",
+   "keyword": "하객블라우스",
+   "site": "infobay",
+   "checks": [
+    {
+     "day": 1,
+     "at": "2026-12-03T08:23+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
+  },
+  "https://sisibibinote.kr/posts/real-estate-bomb-passing-meaning-public-purchase/": {
+   "title": "부동산 폭탄 돌리기 뜻, 집값 급락 땐 정부가 산다? 매입 기준은 미정",
+   "keyword": "부동산 폭탄 돌리기 뜻",
+   "site": "sisibibi",
+   "checks": [
+    {
+     "day": 1,
+     "at": "2026-12-03T08:23+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
   }
  },
- "updated": "2026-12-02T09:23+09:00",
+ "updated": "2026-12-03T08:23+09:00",
  "last_error": "네이버 검색 API(블로그/웹문서 순위)로 대신 확인"
 }
