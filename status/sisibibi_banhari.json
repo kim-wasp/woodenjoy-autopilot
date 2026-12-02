@@ -31,6 +31,12 @@
       "follow": 0,
       "like": 1,
       "stopped": null
+    },
+    {
+      "date": "2026-12-02",
+      "follow": 0,
+      "like": 0,
+      "stopped": null
     }
   ]
 }
