@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-02T12:33+09:00",
+  "updated": "2026-12-02T12:40+09:00",
   "items": [
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-05-ticket-resale-face-value-law-2026",
-      "title": "티켓 양도 정가면 괜찮을까? 암표법 기준, 1장 웃돈도 걸리는 경우",
-      "platform": "blog",
-      "at": "2026-11-06T07:37:19+09:00",
-      "state": "done",
-      "url": "https://myinfobay.com/blog/ticket-resale-face-value-law-2026"
-    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1928,6 +1918,16 @@
       "title": "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터",
       "platform": "threads",
       "at": "2026-12-02T12:33:34+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-02-issue-1237",
+      "title": "⚡ 아내·애 셋은 이코노미, 남편만 일등석 승급 논란",
+      "platform": "threads",
+      "at": "2026-12-02T12:40:44+09:00",
       "state": "done",
       "url": null
     },
