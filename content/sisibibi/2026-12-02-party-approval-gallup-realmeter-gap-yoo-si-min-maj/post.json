@@ -225,5 +225,10 @@
     "total_krw": 2200,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-02T00:26+09:00"
+  "approved_at": "2026-12-02T00:26+09:00",
+  "published": {
+    "blog": "posts/2026-12-02-party-approval-gallup-realmeter-gap-yoo-si-min-maj",
+    "blog_url": "https://sisibibinote.kr/posts/party-approval-gallup-realmeter-gap-yoo-si-min-maj/",
+    "blog_at": "2026-12-02T12:02:07+09:00"
+  }
 }
