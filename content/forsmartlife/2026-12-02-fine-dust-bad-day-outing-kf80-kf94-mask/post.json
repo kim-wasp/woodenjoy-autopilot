@@ -1,0 +1,259 @@
+{
+  "id": "forsmartlife/2026-12-02-fine-dust-bad-day-outing-kf80-kf94-mask",
+  "site": "forsmartlife",
+  "title": "미세먼지 나쁨 외출에 방한 마스크? 평균 40%만 걸렀어요",
+  "status": "ready",
+  "created_at": "2026-12-02T13:22+09:00",
+  "requested_topic": "미세먼지 나쁨일 때 외출 기준과 마스크 고르는 법\n카테고리: 계절 건강\n이 글이 답할 질문: 미세먼지 농도가 나쁨일 때 외출을 어떻게 조절하고, 마스크는 어떤 기준으로 고르나?\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 836,700회, 12월 시기 주제, 네이버 검색 최근 2주 +60%(데이터랩)",
+  "keywords": {
+    "main": "미세먼지 나쁨",
+    "sub": [
+      "미세먼지 나쁨 외출",
+      "초미세먼지 나쁨 기준",
+      "KF80 KF94 차이",
+      "미세먼지 마스크",
+      "보건용 마스크",
+      "미세먼지 나쁨 운동",
+      "미세먼지 계절관리제"
+    ]
+  },
+  "brief": {
+    "reader": "미세먼지 앱에 '나쁨'이 뜬 날, 산책·출근·장보기를 앞두고 나가도 될지, 집에 있는 마스크로 충분한지 헷갈리는 30~60대",
+    "question": "미세먼지 나쁨일 때 외출을 어떻게 조절하고, 마스크는 어떤 기준으로 고르나?",
+    "answer": "초미세먼지 36㎍/㎥부터 나쁨이고, 이날 취약계층은 외출을 미루고 일반 성인은 숨이 차는 활동을 줄이며, 마스크는 '의약외품'과 KF 표시를 확인한 뒤 숨쉬기 편하고 얼굴에 밀착되는 등급으로 골라요.",
+    "out_of_scope": "실내 환기·공기청정기 선택, 특정 마스크 제품 추천, 미세먼지 관련 질환의 진단·치료",
+    "next_action": "휴대폰에 에어코리아 또는 '우리동네 대기질' 앱을 설치하고, 집에 있는 마스크 포장에서 '의약외품'과 KF 표시를 확인하기"
+  },
+  "why_this_topic": "네이버 월간 검색 836,700회, 12월 시기 주제, 네이버 검색 최근 2주 +60%(데이터랩). 연관 검색어 '미세먼지' 744,600회, '공기청정기' 97,100회. 2026년 12월 1일 제8차 미세먼지 계절관리제가 시작됐고, 12월 2일 초미세먼지 연평균 환경기준 강화 입법예고 발표가 있었음.",
+  "reader_research": {
+    "questions": [
+      "미세먼지 나쁨인 날 런닝해도 될까요?",
+      "미세먼지 나쁜 날에 운동해도 괜찮나요?",
+      "인터넷에서 일회용 미세먼지 차단 부직포 마스크를 샀는데 실제로 효과가 있나요?"
+    ],
+    "reviews": [
+      "실내 헬스장 대신 하루 6~8분씩 밖에서 달리면서 스트레스가 줄었는데, 공기 나쁜 날이 늘어 계속 뛰어도 될지 고민이라는 질문 (아하 a-ha.io 질문, 2026년 2월)",
+      "온라인에서 '미세먼지 차단' 일회용 부직포 마스크를 샀는데 효과가 있는지 모르겠다는 질문 (한국소비자원 소비자시대). 같은 조사에서 방한대·기타 마스크 15개 중 14개는 분진포집효율 평균 40%"
+    ],
+    "issue": "2026년 12월 1일부터 2027년 3월 31일까지 제8차 미세먼지 계절관리제 시행. 12월 2일 기후에너지환경부가 초미세먼지 연평균 환경기준을 15에서 12㎍/㎥로 강화하는 개정안(2030년 1월 1일 적용) 입법예고를 발표함."
+  },
+  "title_candidates": [
+    {
+      "title": "미세먼지 나쁨 외출에 방한 마스크? 평균 40%만 걸렀어요",
+      "pattern": "반전",
+      "score": 9
+    },
+    {
+      "title": "미세먼지 나쁨인데 KF94가 답답하다면: KF80 골라도 되는 기준",
+      "pattern": "짜증 장면",
+      "score": 8
+    },
+    {
+      "title": "미세먼지 나쁨 기준 36부터, 산책 나갈지 정하는 표",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "미세먼지 나쁨 마스크에 휴지 덧대면 손해: 밀착이 먼저",
+      "pattern": "실수·손해",
+      "score": 7
+    },
+    {
+      "title": "미세먼지 나쁨 날 KF80 vs KF94, 새는 공기 25%와 11% 차이",
+      "pattern": "비교",
+      "score": 7
+    }
+  ],
+  "title_research": "상위 제목들은 '나쁨인 날 운동해도 되나요?', '창문 열어야 할까?', '12월부터 달라지는 미세먼지 관리 총정리'처럼 운동 여부나 총정리에 머물러요. 나쁨 기준 숫자(36·81)와 마스크 고르는 기준(의약외품 표시, KF80·KF94 차이, 방한 마스크 실측치)은 빠져 있어서, 우리는 숫자 기준과 마스크 선택 기준을 제목과 본문 앞에 둬요.",
+  "meta_description": "초미세먼지 36㎍/㎥부터 나쁨이에요. 취약계층 외출 기준, KF80·KF94 누설률·흡기저항 비교, 방한 마스크 평균 40% 조사 결과, 휴지 덧대기 같은 실수를 공식 자료로 정리했어요.",
+  "hero_prompt": "Candid photo of a Korean apartment neighborhood under a hazy grey winter sky with reduced visibility, a few adults in winter coats and white face masks walking on the sidewalk in the distance, natural light, realistic everyday scene, not a stock photo, no text in the image",
+  "thumb_text": "",
+  "category": "계절 건강",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "미세먼지로 뿌연 날 마스크를 쓰고 큰길 대신 골목길을 걷는 중년 여성",
+      "prompt": "Candid smartphone snapshot of a Korean middle-aged woman in a winter padded coat walking on a quiet side street lined with low buildings in Korea on a hazy grey day, wearing a white disposable face mask, seen from the side at a distance, taken casually by a family member; natural uneven light, slightly off-center framing, real lived-in surroundings, not a stock photo, no glossy CGI look, faces not in close-up, no text, no medical gore, no pills or products as the main subject"
+    },
+    {
+      "file": "photo2.jpg",
+      "alt": "외출 전 현관에서 마스크 코 부분을 눌러 얼굴에 밀착하는 50대 남성",
+      "prompt": "Candid smartphone snapshot of a Korean man in his 50s standing at an apartment front door entrance in Korea, pressing the nose wire of a white face mask with both hands before going out, shoes and umbrella stand nearby, face partly turned away, taken casually by a family member; natural uneven light, slightly off-center framing, real lived-in surroundings, not a stock photo, no glossy CGI look, faces not in close-up, no text, no medical gore, no pills or products as the main subject"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "찾기쉬운 생활법령정보: 미세먼지 예보 등급별 행동요령",
+      "url": "https://easylaw.go.kr/CSP/CnpClsMainBtr.laf?popMenu=ov&csmSeq=1346&ccfNo=2&cciNo=1&cnpClsNo=2"
+    },
+    {
+      "title": "환경보건포털: 미세먼지 예보 등급을 나누는 기준",
+      "url": "https://www.ehtis.or.kr/cmn/sym/mnu/mpm/511001637/htmlCnView.do"
+    },
+    {
+      "title": "전북특별자치도 실시간 대기정보시스템: 미세먼지 경보제 발령기준",
+      "url": "https://air.jeonbuk.go.kr/warning/dust.do"
+    },
+    {
+      "title": "국가미세먼지정보센터: 미세먼지 대응요령",
+      "url": "https://www.air.go.kr/contents/view.do?contentsId=13&menuId=45"
+    },
+    {
+      "title": "서울특별시: 12월부터 제8차 미세먼지 계절관리제가 시작됩니다",
+      "url": "https://news.seoul.go.kr/env/archives/571556"
+    },
+    {
+      "title": "식품의약품안전처 의약품안전나라: 의약외품 안전사용정보(보건용 마스크)",
+      "url": "https://nedrug.mfds.go.kr/bbs/80"
+    },
+    {
+      "title": "식약처, 황사·미세먼지 대비 보건용 마스크 정보 제공(복지로)",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/6536666.html"
+    },
+    {
+      "title": "한국소비자원 소비자시대: 일상필수템, 미세먼지 마스크 선택법",
+      "url": "https://www.kca.go.kr/webzine/board/view?menuId=MENU00307&linkId=16&div=kca_1902"
+    },
+    {
+      "title": "한국경제: 미세먼지 있어도 운동하면 심혈관질환 발생 위험 낮아진다(국립보건연구원 지원 연구)",
+      "url": "https://www.hankyung.com/article/202009288316Y"
+    },
+    {
+      "title": "아주경제: 초미세먼지 연평균 기준 15→12㎍ 강화…2030년부터 적용",
+      "url": "https://www.ajunews.com/view/20261202085916021"
+    },
+    {
+      "title": "세계일보: 정부, 12월부터 미세먼지 계절관리제",
+      "url": "https://www.segye.com/newsView/20261124518407"
+    },
+    {
+      "title": "아하: 미세먼지 나쁨인 날 런닝해도 될까요?",
+      "url": "https://www.a-ha.io/questions/4187bf9029a5c7ffaa37a54f2311c51a"
+    }
+  ],
+  "platforms": [
+    "blog"
+  ],
+  "blog_platform": "wordpress",
+  "instagram": null,
+  "threads": null,
+  "revision": 2,
+  "signature": {
+    "myth_check": [
+      {
+        "myth": "방한 마스크도 두꺼우면 미세먼지 막아줘요",
+        "fact": "방한대·기타 마스크 15개 중 14개는 분진포집효율 평균 40%, KF94 보건용은 평균 98%",
+        "source": "한국소비자원 미세먼지 마스크 선택법"
+      },
+      {
+        "myth": "무조건 KF94가 KF80보다 나아요",
+        "fact": "숫자가 클수록 차단은 크지만 숨쉬기 불편할 수 있어 미세먼지 수준·호흡량 고려해 선택",
+        "source": "식약처 보건용 마스크 정보 제공(복지로)"
+      },
+      {
+        "myth": "마스크 안에 휴지 대면 더 잘 막아요",
+        "fact": "수건·휴지를 덧대면 밀착력이 줄어 미세입자 차단 효과가 떨어질 수 있음",
+        "source": "식약처 보건용 마스크 정보 제공(복지로)"
+      },
+      {
+        "myth": "미세먼지 수치가 보통이면 나쁨 아니에요",
+        "fact": "PM10과 PM2.5 등급이 다르면 더 높은 등급이 예보 등급, PM2.5는 36부터 나쁨",
+        "source": "환경보건포털 미세먼지 예보 등급 기준"
+      }
+    ]
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 근거 없는 과장 표현 '무조건'",
+      "블로그: 근거 없는 과장 표현 '100%'"
+    ],
+    "at": "2026-12-02T13:22+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-02T13:20+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 4015자 (기준 2,500~3,500자)"
+    },
+    {
+      "at": "2026-12-02T13:20+09:00",
+      "kind": "블로그: 근거 없는 과장 표현 '무조건'",
+      "text": "블로그: 근거 없는 과장 표현 '무조건'"
+    },
+    {
+      "at": "2026-12-02T13:20+09:00",
+      "kind": "블로그: 근거 없는 과장 표현 'N%'",
+      "text": "블로그: 근거 없는 과장 표현 '100%'"
+    },
+    {
+      "at": "2026-12-02T13:21+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3567자 (기준 2,500~3,500자)"
+    },
+    {
+      "at": "2026-12-02T13:21+09:00",
+      "kind": "블로그: 근거 없는 과장 표현 '무조건'",
+      "text": "블로그: 근거 없는 과장 표현 '무조건'"
+    },
+    {
+      "at": "2026-12-02T13:21+09:00",
+      "kind": "블로그: 근거 없는 과장 표현 'N%'",
+      "text": "블로그: 근거 없는 과장 표현 '100%'"
+    },
+    {
+      "at": "2026-12-02T13:22+09:00",
+      "kind": "블로그: 근거 없는 과장 표현 '무조건'",
+      "text": "블로그: 근거 없는 과장 표현 '무조건'"
+    },
+    {
+      "at": "2026-12-02T13:22+09:00",
+      "kind": "블로그: 근거 없는 과장 표현 'N%'",
+      "text": "블로그: 근거 없는 과장 표현 '100%'"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 9214,
+        "output_tokens": 7761,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0048
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 174157,
+        "output_tokens": 33490,
+        "web_searches": 6,
+        "calls": 3,
+        "usd": 1.4264
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 1519,
+        "output_tokens": 308,
+        "web_searches": 0,
+        "calls": 3,
+        "usd": 0.0061
+      }
+    },
+    "images": {
+      "gemini-3-pro-image": {
+        "count": 3,
+        "usd": 0.402
+      }
+    },
+    "usd": 1.8393,
+    "claude_usd": 1.247,
+    "google_usd": 0.402,
+    "other_usd": 0,
+    "google_krw": 563,
+    "total_usd": 1.8393,
+    "total_krw": 2580,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
