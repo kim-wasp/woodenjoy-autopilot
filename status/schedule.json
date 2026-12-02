@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-03T08:19+09:00",
+  "updated": "2026-12-03T08:21+09:00",
   "items": [
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-03-condolence-money-how-much-2026",
-      "title": "조의금 5만원 vs 10만원? 설문 1위와 성균관 권고가 다른 이유",
-      "platform": "instagram",
-      "at": "2026-11-06T21:10:17+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1944,6 +1934,16 @@
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-03-issue-0712",
+      "title": "⚡ 계엄 '안 막은 죄', 법원은 어디까지 인정했나 (12·3 2년)",
+      "platform": "threads",
+      "at": "2026-12-03T08:21:20+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
       "dir": "content/sisibibi/2026-12-02-retirement-age-65-bill-labor-talks-fail-national-a",
       "title": "정년 연장 법안, 68년생은 재고용 1년·73년생부터 65세",
       "platform": "blog",
@@ -1957,15 +1957,6 @@
       "title": "현관문 패킹 새로 끼워도 바람 새는 집, 양쪽 문틈 폭부터 확인",
       "platform": "threads",
       "at": "2026-12-03T12:30+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-02-retirement-age-65-bill-labor-talks-fail-national-a",
-      "title": "정년 연장 법안, 68년생은 재고용 1년·73년생부터 65세",
-      "platform": "threads",
-      "at": "2026-12-03T19:30+09:00",
       "state": "planned"
     },
     {
@@ -1984,6 +1975,15 @@
       "title": "미세먼지 나쁨 외출에 방한 마스크? 평균 40%만 걸렀어요",
       "platform": "blog",
       "at": "2026-12-04T07:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-02-retirement-age-65-bill-labor-talks-fail-national-a",
+      "title": "정년 연장 법안, 68년생은 재고용 1년·73년생부터 65세",
+      "platform": "threads",
+      "at": "2026-12-04T19:30+09:00",
       "state": "planned"
     },
     {
