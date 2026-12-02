@@ -124,7 +124,7 @@
   "images": {
     "hero": {
       "provider": "gemini",
-      "model": "gemini-3-pro-image",
+      "model": "gemini-3.1-flash-image",
       "realism": true,
       "thumb_text": true
     },
