@@ -6,7 +6,7 @@
       "title": "Claude API 크레딧 충전 (12/2 저녁부터 다 떨어져 글·글감·답글이 멈춤)",
       "how": "platform.claude.com/settings/billing → Buy credits. 자동 충전(auto-reload)도 켜 두기. Max 요금제 월 API 크레딧을 이 조직에 연결했는지도 확인",
       "added": "2026-12-02",
-      "done": null
+      "done": "2026-12-02 23:23"
     },
     {
       "id": "del-anthropic-secret",
