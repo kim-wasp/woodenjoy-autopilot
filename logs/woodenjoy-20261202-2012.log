@@ -1,0 +1,25 @@
+  이번 글은 '공구 사용법' 차례
+[가구·인테리어 (우드엔조이)] 글 만들기 시작 · 주제: 자동 선택
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 0): 
+  출력 한도를 3000로 늘려 다시 받아요
+  키워드 후보: 곰팡이제거스프레이(360, 검색 +108%, 쇼핑 +251%), 벽지들뜸보수(290, 검색 +41%), 외풍막이(370, 검색 +46%), 베란다단열시공(530, 검색 +42%), 온스테이곰팡이제거제(560, 검색 +78%), 문틈새막이(570, 검색 +33%, 쇼핑 +27%), 단열비닐(570, 검색 +62%, 쇼핑 -25%), 베란다외풍(120), 베란다곰팡이제거제(530, 검색 +10%), 실리콘곰팡이제거제(440), 초강력곰팡이제거제(440), 창틀곰팡이제거(470)
+  대표 이미지 생성 (gemini)
+  홈피드 썸네일 완성 (스타일 6, 색 0) 눌렀더니 울렁? / 본드 넣기 전에
+  쿠팡 링크 2개 자동으로 채웠어요 (관리화면 '쿠팡 링크'에서 확인)
+  쿠팡 링크 넣음: 벽지 보수용 접착제 50ml
+  쿠팡 링크 넣음: 벽지 보수 주사기 (접착제 주입용)
+  카드 7장 점검 통과 → content/woodenjoy/2026-12-02-wallpaper-lifting-repair-silk-seam-glue/cards
+  점검에 걸림 → 고치기:
+   - 블로그: 글자 수 3184자 (기준 1,200~2,800자)
+Traceback (most recent call last):
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/generate.py", line 1589, in <module>
+    _, iss = generate(a.site, a.topic, a.notes, a.out, a.view, a.photos)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/generate.py", line 1326, in generate
+    fix = llm.ask_json(SYSTEM, "점검에 걸린 부분만 고쳐 주세요. 사실과 후킹은 유지하세요. "
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/llm.py", line 201, in ask_json
+    raise RuntimeError("Claude API 크레딧이 다 떨어졌어요 → console.anthropic.com → Billing 에서 충전해 주세요")
+RuntimeError: Claude API 크레딧이 다 떨어졌어요 → console.anthropic.com → Billing 에서 충전해 주세요
+이번 작업 비용(추정) [woodenjoy / 글 만들기]: Claude $1.298 · Google AI Studio 188원
