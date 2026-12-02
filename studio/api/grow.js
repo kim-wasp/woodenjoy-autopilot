@@ -27,6 +27,18 @@ module.exports = guard(async (req, res) => {
     }
     return send(res, 200, { ok: true, message: `@${user} 반하리 완료로 표시했어요` });
   }
+  if (action === 'fb_all') {
+    // 반하리 명단 전부 완료 (12/2 사장님 요청). site 를 주면 그 계정만
+    let n = 0;
+    for (const [sid, r] of Object.entries(tr)) {
+      if (!r || !r.follow_back || (site && sid !== site)) continue;
+      r.followed_back = r.followed_back || {};
+      for (const u of Object.keys(r.follow_back)) { r.followed_back[u] = now; n++; }
+      r.follow_back = {};
+    }
+    if (n) await writeFile(TR, JSON.stringify(tr, null, 2) + '\n', `반하리 ${n}명 한꺼번에 완료`);
+    return send(res, 200, { ok: true, message: n ? `${n}명 모두 완료로 표시했어요` : '완료할 사람이 없어요' });
+  }
   if (action === 'pick') {
     // picks: [{blog, message}] 체크한 블로그만 '신청 대기'로
     let n = 0;
