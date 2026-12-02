@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-02T13:30+09:00",
+  "updated": "2026-12-02T15:17+09:00",
   "items": [
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-11-04-bubble-wrap-window-which-side",
-      "title": "뽁뽁이 붙이는 면, 택배용·단열용 달라요… 반대로 붙이면 들떠요",
-      "platform": "blog",
-      "at": "2026-11-06T07:37:24+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
@@ -1983,6 +1973,15 @@
       "title": "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터",
       "platform": "instagram",
       "at": "2026-12-03T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "forsmartlife",
+      "site_name": "건강 (forsmartlife.com)",
+      "dir": "content/forsmartlife/2026-12-02-fine-dust-bad-day-outing-kf80-kf94-mask",
+      "title": "미세먼지 나쁨 외출에 방한 마스크? 평균 40%만 걸렀어요",
+      "platform": "blog",
+      "at": "2026-12-04T07:00+09:00",
       "state": "planned"
     },
     {
