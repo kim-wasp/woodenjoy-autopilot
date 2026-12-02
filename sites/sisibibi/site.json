@@ -71,8 +71,9 @@
   },
   "approval": true,
   "llm": {
-    "model": "claude-opus-5-5",
-    "web_search": true
+    "model": "claude-sonnet-5-5",
+    "web_search": true,
+    "model_note": "2026-12-02 사장님 결정: 비용 절감(Max 월 크레딧 100달러 안에 맞추기)으로 Sonnet. 품질 별로면 Opus 로 되돌리기"
   },
   "images": {
     "hero": {

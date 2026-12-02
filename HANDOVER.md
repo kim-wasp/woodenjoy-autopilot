@@ -162,3 +162,4 @@
 - 12/1 쿠팡: 11/29 정보형 글 쿠팡 목록 비우기 때문에 12/1 현관문 패킹 글이 링크 0개 → 정보형도 '이 글에 쓴 준비물' 1~2개로 되돌림, site.json monetization.coupang.require=true 로 링크 없으면 점검 실패. 현관문 패킹 글(승인 병합 대기)에는 고무패킹·문풍지 링크 직접 추가. 11/30 베란다 결로 글이 첫 구매 가이드(kind buy).
 - 12/2 사장님 글쓰기 원칙 반영: READER_GUIDE(쓰기 전 궁금한 것 3·후기 2·요즘 이슈 1 웹 검색 → reader_research 저장, 제목은 찾는 말+궁금한 말, 고객이 아는 말). 모든 블로그 사이트 build_prompt, 스레드 HOOK_COMMON 에도 한 줄. 승인 화면 점검 탭에 '독자 조사' 표시.
 - 12/2 사진 모델 4개 사이트 gemini-3-pro-image(장당 0.134달러) → gemini-3.1-flash-image(Nano Banana 2, 0.067달러). 품질 별로면 site.json image.model 되돌리기.
+- 12/2 크레딧 소진(11/15 Max 100달러 + 충전 60달러 다 씀, 하루 약 4.2달러). 사장님 충전. 시시비비·forsmartlife 글 모델 Opus → Sonnet (우드엔조이만 Opus). 품질 피드백 대기.
