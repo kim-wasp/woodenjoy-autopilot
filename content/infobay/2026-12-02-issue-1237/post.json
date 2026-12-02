@@ -1,0 +1,57 @@
+{
+  "site": "infobay",
+  "title": "⚡ 아내·애 셋은 이코노미, 남편만 일등석 승급 논란",
+  "status": "draft",
+  "rush": true,
+  "platforms": [
+    "threads"
+  ],
+  "created_at": "2026-12-02T12:37+09:00",
+  "keyword": "아내 이코노미 남편 일등석",
+  "link": "",
+  "issue": {
+    "keyword": "아내 이코노미 남편 일등석",
+    "score": 7,
+    "why": "가족 여행 좌석과 돈 쓰는 기준을 두고 '갑론을박' 기사가 여러 건 나와, 가족 문화에 관심 있는 독자가 자기 경험을 꺼낼 만한 주제예요.",
+    "traffic": 0
+  },
+  "threads": {
+    "posts": [
+      "아내랑 애 셋은 이코노미, 아빠는 마이타이\n추수감사절 하와이행 비행기에서 남편만 일등석으로 승급됐어.\n이륙 전 칵테일 셀카를 올렸다가 조회수 100만이 넘게 터졌거든.\n너라면 승급 좌석 아내 줘, 그냥 앉아?",
+      "인사이트와 서울신문 보도 기준이야.\n1. 샌디에이고에 사는 마이크 엄브로가 알래스카항공 호놀룰루행에서 혼자 일등석으로 승급됐어. 11월 26일 X에 올린 글은 100만 조회를 넘겼대.\n2. 인사이트에 따르면 본인은 자리를 바꾸려 했는데 승무원이 일등석 이탈을 막았다고 해명했어.\n3. 현지 매체 인터뷰에서 아내는 크게 화나지 않았다고 말했어.",
+      "가족 여행 좌석은 누가 정하는지, 관계별 기준은 여기에 표로 정리해놨어 {LINK}"
+    ],
+    "hooks": [
+      "아내랑 애 셋은 이코노미, 아빠는 마이타이 (장면, 9점)",
+      "일등석 승급, 아내 줄래 너가 앉을래? (질문, 8점)",
+      "내 셀카 하나에 조회수 100만, 가족은 뒷자리 (숫자, 8점)"
+    ],
+    "topic_tag": "가족여행",
+    "style": "속보"
+  },
+  "sources": [
+    {
+      "title": "인사이트 아내·아이들은 이코노미석, 남편은 일등석... 혼자 칵테일 즐긴 미국 아빠 ‘갑론을박’",
+      "url": "https://www.insight.co.kr/news/584414"
+    },
+    {
+      "title": "서울신문 남편 혼자 일등석, 아내·아이는 이코노미…“이게 맞냐” 갑론을박 [월드픽]",
+      "url": "https://www.seoul.co.kr/news/international/2026/11/30/20261130500211"
+    },
+    {
+      "title": "Fox News California man gets first-class upgrade on flight to Hawaii with family in coach",
+      "url": "https://www.foxnews.com/travel/husband-defends-drinking-mai-tais-first-class-while-wife-kids-sit-economy"
+    }
+  ],
+  "checks": {
+    "ok": true,
+    "issues": []
+  },
+  "korean_check": {
+    "sns": {
+      "스레드1": "A",
+      "스레드2": "A",
+      "스레드3": "A"
+    }
+  }
+}
