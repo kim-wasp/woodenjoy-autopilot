@@ -2,6 +2,13 @@
   "_note": "사장님이 직접 해야 하는 한 번짜리 일. Claude 가 새로 생기면 여기에 넣고, 관리화면 홈 '내가 할 일'에서 완료를 누르면 done 이 채워져요.",
   "items": [
     {
+      "id": "claude-credit-1202",
+      "title": "Claude API 크레딧 충전 (12/2 저녁부터 다 떨어져 글·글감·답글이 멈춤)",
+      "how": "platform.claude.com/settings/billing → Buy credits. 자동 충전(auto-reload)도 켜 두기. Max 요금제 월 API 크레딧을 이 조직에 연결했는지도 확인",
+      "added": "2026-12-02",
+      "done": null
+    },
+    {
       "id": "del-anthropic-secret",
       "title": "GitHub 비밀키 ANTHROPIC_API_KEY 삭제",
       "how": "GitHub 저장소 → Settings → Secrets and variables → Actions → ANTHROPIC_API_KEY 휴지통 → 본인 확인. 지금은 키 없이(WIF) 돌아가서 필요 없어요",
