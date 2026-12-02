@@ -1,220 +1,179 @@
 {
   "ideas": [
     {
-      "title": "유시민 \"이대로면 총선 국힘 압승\"…지금 여론조사 숫자로 보면?",
-      "keyword": "유시민 총선 전망",
-      "facts": "유시민 작가는 1일 유튜브 '새날'에서 이재명 대통령이 윤석열 전 대통령을, 민주당이 국민의힘을 닮아간다고 주장했어요. 이대로 가면 내후년(2028년) 총선에서 국민의힘이 과반을 얻는다는 전망도 내놨어요. 한국갤럽 11월 24~26일 조사(1,000명)에서는 대통령 직무 긍정 41%·부정 50%, 정당 지지도는 민주당 37%·국민의힘 30%였어요. 유 작가는 민주당 최민희 최고위원의 당원권 정지 2년 징계도 비판했어요.",
-      "sides": "유 작가 쪽: 권력에 중독되면 남의 말을 안 듣게 되고, 당 지도부의 행태가 대통령 책임으로 돌아가며 총선 패배로 이어질 수 있다는 입장 / 여권 내 반론 쪽: 친명계 청년 정치인은 시사저널에 유 작가가 선을 넘었고 오히려 진영을 분열시킨 쪽이라고 말했고, 당 윤리심판원의 징계는 당 내부 절차라는 입장",
-      "question": "유 작가의 '총선 압승 내줄 것' 경고와 지금 지지율(민주 37% 대 국힘 30%) 사이의 간극을 어떻게 보세요? 여권 내부 비판은 약일까요, 독일까요?",
-      "links": [
-        {
-          "title": "유시민 \"李대통령·與, 尹·국힘 닮아가…이대로면 총선 압승 내줄 것\" - 파이낸셜뉴스",
-          "url": "https://www.fnnews.com/news/202612012319561667"
-        },
-        {
-          "title": "유시민 \"李 대통령, 점점 尹 닮아가…이대로면 총선서 국민의힘 압승\" - 서울경제(뉴스1 인용 보도)",
-          "url": "https://m.sedaily.com/article/20121500"
-        },
-        {
-          "title": "유시민, 최민희 징계에 \"윤리심판원은 개…민주당 망해가는 증상\" - 서울경제",
-          "url": "https://m.sedaily.com/article/20121527"
-        },
-        {
-          "title": "\"李, 1년 반 후 아무것도 못 할 것\"…유시민의 '예언'에 또 흔들리는 與 - 시사저널",
-          "url": "https://www.sisajournal.com/news/articleView.html?idxno=395923"
-        },
-        {
-          "title": "[한국갤럽] 李 대통령 국정 지지율 41%…민주 37% 국힘 30% - 민주신문",
-          "url": "http://www.iminju.net/news/articleView.html?idxno=173221"
-        },
-        {
-          "title": "이재명 대통령 지지율 41%…부정 평가 50%, 한국갤럽 11월 4주차 조사 - 뉴스인",
-          "url": "http://www.newsin.co.kr/news/articleView.html?idxno=135267"
-        }
-      ],
-      "metrics": {
-        "news_24h": 4,
-        "naver_month": 10
-      },
-      "why": "사장님 글감 · 구글 뉴스 24시간 기사 4건, 네이버 월간 검색 10회",
-      "mine": true,
-      "request": "유시민 \"李대통령·與, 尹·국힘 닮아가…이대로면 총선 압승 내줄 것\"",
-      "used_at": "2026-12-02T00:17+09:00"
-    },
-    {
-      "title": "가석방 없는 무기형 뜻, 지금 무기징역과 뭐가 다를까… 대통령 '신속 추진' 지시",
-      "keyword": "가석방 없는 무기형",
-      "search_query": "가석방 없는 무기형",
+      "title": "65세 정년 연장 노사 합의 무산, 이제 국회가 정한다? 법제화 쟁점",
+      "keyword": "정년 연장 노사 합의 무산",
+      "search_query": "정년 연장 법안",
       "search_alts": [
-        "절대적 종신형 뜻",
-        "무기징역 가석방 조건"
+        "정년 연장 법안",
+        "정년 연장 언제부터"
       ],
       "trend_keyword": "",
-      "facts": "이재명 대통령이 흉악범을 영구 격리하는 '가석방 없는 무기형'을 신속히 추진하라고 지시했어요. 세종 글벗중 피습 사건을 애도하면서 관계성 범죄 같은 강력 범죄에 엄정 대응하라고도 했어요.",
-      "sides": "도입 찬성 측: 흉악범을 사회와 영구히 떼어 놓아 국민 안전을 지켜야 한다 / 신중론 측: 교화 가능성을 아예 막고 수용 비용·인권 문제가 생긴다",
-      "question": "가석방 없는 무기형, 흉악범 대책으로 효과가 있다고 보세요, 아니면 다른 대책이 먼저라고 보세요?",
+      "facts": "정년 연장을 두고 노사 합의가 무산됐고, 65세 법제화 논의는 국회로 넘어갔다고 보도됐어요. 공노총은 국회에 공무원 정년 연장 법안 발의를 촉구하는 기자회견도 했어요.",
+      "sides": "노동계 측 입장과 경영계 측 입장을 기사에서 확인해 한 줄씩 정리 필요",
+      "question": "노사가 합의 못 한 정년 연장, 국회가 법으로 정하는 게 맞을까요?",
       "metrics": {
-        "news_24h": 100,
-        "news_6h": 41,
-        "news_capped": true,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
-        "naver_month": 160,
-        "search_query": "가석방 없는 무기형",
-        "search_naver_month": 160,
-        "in_google_suggest": true
-      },
-      "google_suggest": [
-        "가석방",
-        "가석방 뜻",
-        "가석방 없는 무기형",
-        "가석방 심사 위원회 회의록",
-        "가석방 조건",
-        "가석방 요건",
-        "가석방 없는 무기징역",
-        "가석방 없는 종신형"
-      ],
-      "links": [
-        {
-          "title": "이 대통령 “‘가석방 없는 무기형’ 도입 신속 추진…수감 시설 확대” - KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JTW5nRGdVWHRIR21RaDZrUHNJRE0tSnlWdkI0UnlIVE5RQnp5RXpBbzR0LXlLY3NPZGlkRi0wLTNjWGQyNFBUVG1WajlqN3k5THZLeWluYTFtTE5ja3J0b1ZvbDM0Zw?oc=5"
-        },
-        {
-          "title": "李 “가석방 없는 무기형 신속 추진⋯ 유가족에 진심 어린 위로” - 국민일보",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CbmpCaFBZWGs0a1RENFY0RG00ZHNwR0pHZnpPcTZkQ3pBQjJVQkFGQ19MSVRXSXVrckdCeGNITlJqby1qNEhjRjFNcWp5YXVJN0pydnJTamw?oc=5"
-        },
-        {
-          "title": "'가석방 없는 무기형' 도입되나…법원 입장·교정시설 과밀 변수 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nanZnZzdPNWIwUV9QTlg5aXY4TnRJd0Rsakl3MVBiVFQyX2RnbzRhRHNLY3R4UmdkQjBxZGoxVlVSb1VnQ2YxSGVJQzd1VDFrbzFUYmFqVkRfNlXSAWBBVV95cUxNWEQ0bl9hXzhrUTBoZWUtZjEtdzlWTmxQMjFKd2Y0MUlLa1YzY3kycjRIRWtkbElFN2pyUXhUWUhrTi12WDlmTXJwMjJweEVWZWZkeDdZWm9VNEw4dW1kVko?oc=5"
-        }
-      ],
-      "why": "검색어 '가석방 없는 무기형' 네이버 월 160회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 41건)",
-      "score": 183.7
-    },
-    {
-      "title": "국민주권의 날은 무슨 날? 12·3 비상계엄 해제 2주년, 국회 첫 기념식·특별전",
-      "keyword": "국민주권의 날",
-      "search_query": "국민주권의 날",
-      "search_alts": [
-        "12월 3일 무슨 날",
-        "비상계엄 해제 과정"
-      ],
-      "trend_keyword": "",
-      "facts": "12·3 비상계엄 해제 2주년을 맞아 국회에서 첫 '국민주권의 날' 기념식이 열리고 특별전이 개막했어요. 전시장에는 그날 밤 부서진 문과 다 쓴 소화기가 나왔고, 조정식 국회의장은 '우리가 지켜낸 것은 민주주의'라고 했어요.",
-      "sides": "기념 측: 국민이 민주주의를 지켜낸 날로 기억해야 한다(국회의장) / 다른 시각: 이 날을 부르는 이름과 평가는 진영마다 다르다(반대 측 공식 입장은 헤드라인에 없어 확인 필요)",
-      "question": "12월 3일을 국가 차원에서 기념하는 것, 어떤 이름과 방식이 모두가 받아들이기 좋다고 보세요?",
-      "metrics": {
-        "news_24h": 52,
+        "news_24h": 9,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "국민주권의 날",
-        "search_naver_month": 10,
+        "search_query": "정년 연장 법안",
+        "search_naver_month": 35560,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "국민주권의 날",
-        "국민주권의 원리",
-        "국민주권의 원리 사례",
-        "국민주권의날 공휴일",
-        "국민주권의 날 빨간날",
-        "국민주권의날 휴무",
-        "국민주권의날 출근",
-        "국민주권의날 임시공휴일"
+        "정년",
+        "정년연장",
+        "정년연장 정부안",
+        "정년 연장 특위",
+        "정년이",
+        "정년 연장 법안",
+        "정년 연장안",
+        "정년 연장 특별 위원회"
       ],
       "links": [
         {
-          "title": "[경인칼럼] 처음 맞는 ‘12·3국민주권의 날’ - 경인일보",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BREVRVTdaZlZsb19vWDQ1ZjlieGdITGFDY056aWlQRC1SS3FVcVFyT3F2UURFS0pzUWhsLVk0am1FS1J5ZGpVS3hVMW9ZUG15TXc?oc=5"
+          "title": "'65세 정년 연장' 합의 무산...민주 입법 강행키로 - YTN",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55aDcxUFNGd3AxdzkweDFWSnp3eWFjWXdMdXlSVjZaWmhzZV9WRHNVQ01qd254VVhaMzE5V1UzVGU2U3R3THR5Y3QzaHVYLTdWSmh0Q0hkdGtIVkdpbFE?oc=5"
         },
         {
-          "title": "12·3 비상계엄 2년…국회서 첫 '국민주권의 날' 기념식 개최 - 스트레이트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YYi1IMHBhVVFHZEFLbjNUUTljQ0tsWmdhdXMtbnlxQWp6aXVobnNPbUpTMGlMaFN6cFNjVTE5MkR6UFhicTlEdXVWLVpzVy1oeFNWekhDYUdUQ0F0R2VleEdsYVJNbXNURXNaMV9wclp0N0HSAXdBVV95cUxOUjJxT3VJSF91dTNOSXY4ZEQ3WTlnUThrNk9PdDRnUWVtbTB4d1g2VVZpeHpXVW1GX0JhcHZSak91SUFmajYxYzdqWVBuTDNtRGlMV1paaWRiQmRhU3dHMU43N1NacEktd05LSUZHWUZpMnU4TFpUdw?oc=5"
+          "title": "정년 연장 노사 합의 무산…65세 법제화 논의 국회로 - 경북일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96TW9td3dSYnU2am5STFI3SHdCSldBSEpJTXZBSVhQcEE5cVFKRXpCUGZOWF9DMzZTNkR6MlBIeXkzNDk2UFF2WkVFck4xYlcyQTRtV2pVX3V2N3VKZlhlaFN1TXJSNjZ5MFVZUXNrRQ?oc=5"
         },
         {
-          "title": "비상계엄 2주년 D-2…12.3 국민주권의 날 기념 전시 - 연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xT243Q280b3BtSENWeG5zTzJxcmpxYnNkajl5X3hMVzk5RWd3cDZrWHhvcFA5NHBrU2NPeHlwY2gtTUlQeUt2SFpPYkFaZWtxTE1XTkg0VHp6VTg?oc=5"
+          "title": "여당 정년연장특위, 노사 합의 무산으로 자체법안 발의 - 기호일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HZy05RXhwMlhCR3kwekpBSVh1aXpZeE9fek9DTGp5eWtqNU9YQndGM2VMUmdMY2RGeGgwSENxSkhuTFpNM09mZzdsOGViMnB2dHY1bjI1ak1MZG1rdkdGempXV1FuanV1WGVqWkVZNA?oc=5"
         }
       ],
-      "why": "검색어 '국민주권의 날' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 52건",
-      "score": 112.2
+      "why": "검색어 '정년 연장 법안' 네이버 월 35,560회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 9건",
+      "score": 469.0
     },
     {
-      "title": "교부금 개편 뜻, 교사 삼보일배·시장군수까지 반대… 개편안 본회의 직행",
-      "keyword": "교부금 개편 본회의",
-      "search_query": "지방교육재정교부금",
+      "title": "가상자산 과세 유예, 코인 세금 언제부터? 2년 더 미뤄진 이유",
+      "keyword": "가상자산 과세 2년 유예",
+      "search_query": "코인 세금 유예",
       "search_alts": [
-        "지방교육재정교부금",
-        "보통교부세 개편"
+        "코인 세금 유예",
+        "가상자산 소득세 유예"
       ],
       "trend_keyword": "",
-      "facts": "정부의 교육재정 교부금 개편안이 국회 본회의에 부의돼 처리가 임박했어요. 전교조 교사 100여 명은 국회까지 삼보일배를 했고, 전국시장군수구청장협의회는 보통교부세 개편에 반대하는 결의문을 국회에 냈어요.",
-      "sides": "개편 추진 측: 정부는 교부금 구조를 바꾸는 개편안을 냈다(개편 이유는 정부 자료로 확인 필요) / 반대 측: 아이들 교육비와 지방재정이 줄어든다(전교조·교육감·기초지자체장)",
-      "question": "교육·지방 예산을 다시 나누는 개편, 필요한 조정이라고 보세요, 아니면 속도와 방식이 문제라고 보세요?",
+      "facts": "가상자산 소득 과세를 2년 더 유예하는 소득세법 개정안이 국회 본회의를 통과했어요. 한 보도는 유예 시점을 2029년으로 전했어요.",
+      "sides": "유예 찬성 측 논리와 유예 반대 측 논리를 기사에서 확인해 한 줄씩 정리 필요",
+      "question": "코인 과세를 또 미루는 것, 시장 보호라고 보세요 아니면 형평성 문제라고 보세요?",
       "metrics": {
-        "news_24h": 19,
+        "news_24h": 42,
+        "news_6h": 0,
+        "news_capped": false,
+        "trend": "",
+        "trend_traffic": 0,
+        "trend_label": "",
+        "naver_month": 30,
+        "search_query": "코인 세금 유예",
+        "search_naver_month": 1790,
+        "in_google_suggest": false
+      },
+      "google_suggest": [
+        "코인판",
+        "코인마켓캡",
+        "코인",
+        "코인니스",
+        "코인원",
+        "코인베이스",
+        "코인노래방",
+        "코인 과세"
+      ],
+      "links": [
+        {
+          "title": "‘가상자산 소득 과세 2년 더 유예’ 소득세법 개정안, 국회 본회의 통과 - KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wM0lMVklFUVl4WHRBVUxYT0kwdGFaYXp3S3RZYWViSXRFS2NxQmQtY2NBbUNhQTVOWDdSTHhWNkY0MmlOWkdUQUVlQTlGQlQ4ZWQ4RHhhbTI0Yk0?oc=5"
+        },
+        {
+          "title": "[속보] ‘가상자산 소득 과세 2년 유예’ 소득세법, 본회의 통과 - 중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56Y0FTQ0Z5b3Z2T0YwYnRWWV9TbVdxYVlzVmp5ZW9wYlNERW9oN3lXcHBYSUFmLUR3MTVHaTVYdGhUMkI4bzVjYk1Mal9DYVBuTVZSakVR?oc=5"
+        },
+        {
+          "title": "코인 과세 2년 유예…국내 거래소 고객 이탈 우려 덜어 - 매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QWG5talY5a2RwZ3lXeExVNzF6VTh5ejNJZWhMODFrLW5tQlZISFF1R29MeTZFd0ZIUGh3VlFXNHVLWUgtYURKR29MUE5WSWdJM0E?oc=5"
+        }
+      ],
+      "why": "검색어 '코인 세금 유예' 네이버 월 1,790회 · 구글 뉴스 24시간 기사 42건",
+      "score": 77.8
+    },
+    {
+      "title": "1주택 종부세 공제 금액, 실거주 14억·비거주 12억 차이 정리",
+      "keyword": "1주택 종부세 공제 14억",
+      "search_query": "종부세 기준 14억",
+      "search_alts": [
+        "종부세 기준 14억",
+        "종부세 실거주 비거주 차이"
+      ],
+      "trend_keyword": "",
+      "facts": "1주택자 종부세 공제를 실거주는 14억 원, 비거주는 12억 원으로 나누는 개정안이 국회 본회의를 통과했어요. 기존에는 공제 기준이 12억 원이었고, 이번에 실거주 쪽만 2억 원 올라간 셈이에요.",
+      "sides": "실거주 우대 측: 실제 사는 집과 아닌 집을 다르게 봐야 한다 / 반대 측 논리는 기사별로 확인해서 같은 무게로 정리 필요",
+      "question": "같은 1주택인데 사는 집과 아닌 집을 나눠서 세금을 매기는 것, 공정하다고 보세요?",
+      "metrics": {
+        "news_24h": 63,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "지방교육재정교부금",
-        "search_naver_month": 1470,
-        "in_google_suggest": true
+        "search_query": "종부세 기준 14억",
+        "search_naver_month": 20,
+        "in_google_suggest": false
       },
       "google_suggest": [
-        "지방교육재정교부금",
-        "지방교육재정교부금법",
-        "지방교육재정교부금 개편",
-        "지방교육재정교부금 개편안",
-        "지방교육재정교부금법 시행령",
-        "지방교육재정교부금 뜻",
-        "지방교육재정교부금 논란",
-        "지방교육재정교부금 비율"
+        "종부세",
+        "종부세 기준",
+        "종부세 조회",
+        "종부세 뜻",
+        "종부세 대상",
+        "종부세 대상자",
+        "종부세 납부",
+        "종부세 고지서"
       ],
       "links": [
         {
-          "title": "교육재정 빨간불… 개편안 국회 본회의 직행 - 경남신문",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlTk1oWlBvRU1WMkVGSVFocWlrUkNTd2w1c3d0enpjdW5ITFh4Z3FsMm4yeXdsLWEzOFYyY2RRUTd4SmpiMmRCUm4xY1dHT1NwcWV2cnhQbl82Zw?oc=5"
+          "title": "1주택 종부세 공제 ‘거주 14억·비거주 12억’ 개정안, 국회 통과 - KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jOWtRRlUtRng2QnVSak5jaTdkT1YxeVFmNnlGSE9iX0M1Mkp2VHdaMG5qTlV0TXpacWtlUUsxVExZTkpNeTVqRjZtRHB2ZDBxZFFlNFFaUUkyNGM?oc=5"
         },
         {
-          "title": "교육계 총력전에도 막지 못한 '교부금 개편'…국회 본회의 자동 부의 - 뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SeDlKVFlua2FBWGoxckNNOFczRUN3czFkX3dBemhrc3BKTHdOTXllT1Y0Ry1aejhmZ1RUR0xnbm5WV21raDNFNnJLZTFEX3AxcEEtM2hqcUlxS3MxbHFWaNIBeEFVX3lxTE92TmVqLTJFV1BTdlA0c01CaTJ6dnNVT0xzM0N0OTFhdmVvVXdOZm51aXpnUG1NQUpVQnpGZVFaTjZRRS1IajJyNzZhR2tJZ0tRdk50MTZ4akdkT0IyOHhHaGFpcE5hNTZ4NmtLc29JQWI1UDV3dGxmSQ?oc=5"
+          "title": "[속보]1주택 종부세 공제, 실거주 14억-비거주 12억…개정안 본회의 통과 - 동아일보",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WT19mNlRrZk5BV0V4NmJ5NE1KWkhNaEl3YWIwVFl1OHFObThDT0dVODl3TzdScy1lX09MSlcySmFTRmdKa2lIbE9NRVBVUFJiLUxGNXRXcHgwa24xVGkybGp4MFUwY250V1pwNzYwZ1B2RXNIYXNF0gFmQVVfeXFMTUpHLXJ1XzhRdmxrSnJiOVotLUQtZlFOSXZTRGlTdzRaOE9OS2t1WVlZZ0UyS3p6OVNUZ1AteVpsQXBSSThVZUZlVFFUaHdHZGhXTjZjVzFyMXBDYXJtYW1XeUZCOFRB?oc=5"
         },
         {
-          "title": "지방교육재정교부금 개편안, 정부안·상생안 함께 부의 - 교육언론[창]",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fcEJlZnFPQlhXQ0l2MlZ5ZFM1UkM1N3JKdFlCblJJUXlra1BlbjBMUTZDdTFTUXBSc3BVbnI4SzR5RGdESVNVNFRqMlZtU2piQXFCZVlMQjNTczQ4S2hKTlkyNXA0TFlpdXdCU9IBcEFVX3lxTE5kTEhSVmEyM2UydUlBT1BfdlpyNnhpdEZ3OG4ydXdCWXNvQXdMUlVtc0dyOExzR1RPNkZyaXZpbHBzdHpfQTZXX3pBYVU3ZEo0cVJmdmIzOXREZlg5V1JQSTgzQUxaUlJhZ1hRS05YdE0?oc=5"
+          "title": "실거주 1주택 종부세 공제 14억·미래대응기금 신설‥국회 통과 - MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1USnpzLW5wQXJlWnpyVzdUMDg0ODJlUWNWTzNMWDVfUTdQOHdWdUxyVTdfWHNna3haMzh1cG13T2ItRW9jb2lET1BrUlFzS1hWSFBaVjBXaUZ2a3hRNEsxOWJ0MzJWbTVIQUpqeE5GSS15MWF6Q25DRtIBeEFVX3lxTE9JT0lIU2pxQlpzcjdyc0d2QlhWNHNMSnhDbE41RGtEYWQ5YlJiV1JBeEpuQnZwU0VIMllGc2NVamdjT1A5WmZleXhiT3JmeklqOE92a1RISHBxaG5VVTN2dVJBaUNPWDBFUmpvSjM1UjdnZUxVMF93Tw?oc=5"
         }
       ],
-      "why": "검색어 '지방교육재정교부금' 네이버 월 1,470회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 19건",
-      "score": 108.4
+      "why": "검색어 '종부세 기준 14억' 네이버 월 20회 · 구글 뉴스 24시간 기사 63건",
+      "score": 63.4
     }
   ],
-  "updated": "2026-12-01T23:44+09:00",
+  "updated": "2026-12-02T23:33+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 91753,
-        "output_tokens": 2472,
-        "web_searches": 4,
-        "calls": 1,
-        "usd": 0.2482
+        "input_tokens": 26292,
+        "output_tokens": 9044,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.143
       }
     },
     "images": {},
-    "usd": 0.2482,
-    "claude_usd": 0.2049,
+    "usd": 0.143,
+    "claude_usd": 0.143,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.2482,
-    "total_krw": 350,
+    "total_usd": 0.143,
+    "total_krw": 200,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
