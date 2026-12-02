@@ -1,0 +1,14 @@
+  이번 글은 '공구 사용법' 차례
+[가구·인테리어 (우드엔조이)] 글 만들기 시작 · 주제: 자동 선택
+  Claude 인증: WIF (키 없이 단기 토큰)
+  키워드 후보 만들기 실패: Claude API 크레딧이 다 떨어졌어요 → console.anthropic.com → Billing 에서 충전해 주세요
+Traceback (most recent call last):
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/generate.py", line 1589, in <module>
+    _, iss = generate(a.site, a.topic, a.notes, a.out, a.view, a.photos)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/generate.py", line 1278, in generate
+    res = llm.ask_json(SYSTEM, build_prompt(site, topic, notes, view), model=llm_cfg.get("model"),
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/llm.py", line 201, in ask_json
+    raise RuntimeError("Claude API 크레딧이 다 떨어졌어요 → console.anthropic.com → Billing 에서 충전해 주세요")
+RuntimeError: Claude API 크레딧이 다 떨어졌어요 → console.anthropic.com → Billing 에서 충전해 주세요
