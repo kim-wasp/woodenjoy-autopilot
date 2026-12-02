@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T20:50:00+09:00",
+  "updated": "2026-12-02T20:50:00+09:00",
   "candidates": [
     {
       "blog": "kirkepick",
@@ -360,6 +360,186 @@
       "added": "2026-12-01T20:50:00+09:00",
       "at": "2026-12-01T20:50:00+09:00",
       "result": "pending"
+    },
+    {
+      "blog": "dazeey",
+      "name": "기록저장소",
+      "url": "https://blog.naver.com/dazeey",
+      "lastPostDate": "2026-12-02",
+      "posts": [
+        {
+          "title": "고양이 집사의 가성비있는 내 집 리모델링 후기 (22년 견적)",
+          "url": "https://blog.naver.com/dazeey/224501666184"
+        }
+      ],
+      "why": "직접 집 리모델링한 경험을 쓰는 개인 기록 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-02T20:50:00+09:00",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "today_hunter",
+      "name": "자취생 최꽁치의 살림연구소",
+      "url": "https://blog.naver.com/today_hunter",
+      "lastPostDate": "2026-12-02",
+      "posts": [
+        {
+          "title": "세탁기 급수호스 교체 주기 3년｜몰랐는데 1만 원짜리 호스가 아래....",
+          "url": "https://blog.naver.com/today_hunter/224501654305"
+        }
+      ],
+      "why": "자취하며 직접 해 본 살림, 생활 수리 글을 쓰는 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-02T20:50:00+09:00",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "ttssung",
+      "name": "탄탄쓩! 우리 가족 홈스토리",
+      "url": "https://blog.naver.com/ttssung",
+      "lastPostDate": "2026-12-02",
+      "posts": [
+        {
+          "title": "40평대 집 팔고 전세 찾다가, 결국 거미 나오는 30년 구축을 고른 이....",
+          "url": "https://blog.naver.com/ttssung/224501589261"
+        }
+      ],
+      "why": "구축 집 살이를 쓰는 가족 일상 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-02T20:50:00+09:00",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "yano44",
+      "name": "일상 기록",
+      "url": "https://blog.naver.com/yano44",
+      "lastPostDate": "2026-12-02",
+      "posts": [
+        {
+          "title": "2026/12/2 집수리 가결산",
+          "url": "https://blog.naver.com/yano44/224501388274"
+        }
+      ],
+      "why": "직접 집수리한 비용을 기록하는 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-02T20:50:00+09:00",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "kay841024",
+      "name": "민티즌의 창의적인 잉여생활",
+      "url": "https://blog.naver.com/kay841024",
+      "lastPostDate": "2026-12-02",
+      "posts": [
+        {
+          "title": "DS대성하우징 소형아파트 욕실 티오람미니환풍기 셀프 인테리어 도....",
+          "url": "https://blog.naver.com/kay841024/224501519796"
+        }
+      ],
+      "why": "욕실 셀프 인테리어를 직접 해 본 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "거절됨",
+      "added": "2026-12-02T20:50:00+09:00",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "naver_follow_blocked"
+    },
+    {
+      "blog": "ygl13345",
+      "name": "살림템픽",
+      "url": "https://blog.naver.com/ygl13345",
+      "lastPostDate": "2026-12-02",
+      "posts": [
+        {
+          "title": "창문 단열필름 효과 있을까?｜겨울철 창문 결로방지·다이소 단열시....",
+          "url": "https://blog.naver.com/ygl13345/224501430582"
+        }
+      ],
+      "why": "결로 방지 같은 살림 팁을 쓰는 살림 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-02T20:50:00+09:00",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "10min_papa",
+      "name": "10분파파의 육아와 생활",
+      "url": "https://blog.naver.com/10min_papa",
+      "lastPostDate": "2026-12-02",
+      "posts": [
+        {
+          "title": "어린이집 보육료 인상, 알고 보니 3세는 7만원 덜 낸다",
+          "url": "https://blog.naver.com/10min_papa/224501482012"
+        }
+      ],
+      "why": "아빠가 쓰는 육아, 생활 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-02T20:50:00+09:00",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "stylish67",
+      "name": "리오맘의 가성비 살림·육아 일기",
+      "url": "https://blog.naver.com/stylish67",
+      "lastPostDate": "2026-12-02",
+      "posts": [
+        {
+          "title": "쌍둥이 겨울 내복 고르는 기준｜아기 내복 사이즈·소재·가격대 정....",
+          "url": "https://blog.naver.com/stylish67/224501678118"
+        }
+      ],
+      "why": "쌍둥이 엄마의 살림, 육아 일기 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-02T20:50:00+09:00",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "ha_gemma",
+      "name": "하젬마의 육아·리빙·여행 기록",
+      "url": "https://blog.naver.com/ha_gemma",
+      "lastPostDate": "2026-12-02",
+      "posts": [
+        {
+          "title": "겨울철 실내 적정습도 몇 퍼센트? 아기방 가습기 사용법과 습도 관....",
+          "url": "https://blog.naver.com/ha_gemma/224501404453"
+        }
+      ],
+      "why": "육아, 리빙 기록을 쓰는 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "거절됨",
+      "added": "2026-12-02T20:50:00+09:00",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "naver_follow_blocked"
+    },
+    {
+      "blog": "wertyuio951",
+      "name": "단정이 취향",
+      "url": "https://blog.naver.com/wertyuio951",
+      "lastPostDate": "2026-12-02",
+      "posts": [
+        {
+          "title": "미니멀라이프 실천, 주방에서 안 쓰는 살림 5가지 비우기",
+          "url": "https://blog.naver.com/wertyuio951/224501567193"
+        }
+      ],
+      "why": "미니멀 살림을 직접 실천하며 쓰는 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-02T20:50:00+09:00",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
     }
   ],
   "history": [
@@ -481,6 +661,66 @@
       "blog": "wang_doo_",
       "name": "해본 아빠 - 아빠가 해보니",
       "at": "2026-12-01T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "dazeey",
+      "name": "기록저장소",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "today_hunter",
+      "name": "자취생 최꽁치의 살림연구소",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "ttssung",
+      "name": "탄탄쓩! 우리 가족 홈스토리",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "yano44",
+      "name": "일상 기록",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "kay841024",
+      "name": "민티즌의 창의적인 잉여생활",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "naver_follow_blocked"
+    },
+    {
+      "blog": "ygl13345",
+      "name": "살림템픽",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "10min_papa",
+      "name": "10분파파의 육아와 생활",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "stylish67",
+      "name": "리오맘의 가성비 살림·육아 일기",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "ha_gemma",
+      "name": "하젬마의 육아·리빙·여행 기록",
+      "at": "2026-12-02T20:50:00+09:00",
+      "result": "naver_follow_blocked"
+    },
+    {
+      "blog": "wertyuio951",
+      "name": "단정이 취향",
+      "at": "2026-12-02T20:50:00+09:00",
       "result": "pending"
     }
   ]
