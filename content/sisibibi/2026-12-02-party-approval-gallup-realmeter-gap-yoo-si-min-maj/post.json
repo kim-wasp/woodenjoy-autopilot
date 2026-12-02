@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-02-party-approval-gallup-realmeter-gap-yoo-si-min-maj",
   "site": "sisibibi",
   "title": "정당 지지율, 갤럽 민주 7%p·리얼미터 국힘 10.8%p…국힘 압승 맞나",
-  "status": "ready",
+  "status": "published",
   "created_at": "2026-12-02T00:16+09:00",
   "requested_topic": "유시민 \"이대로면 총선 국힘 압승\"…지금 여론조사 숫자로 보면?",
   "keywords": {
@@ -229,6 +229,12 @@
   "published": {
     "blog": "posts/2026-12-02-party-approval-gallup-realmeter-gap-yoo-si-min-maj",
     "blog_url": "https://sisibibinote.kr/posts/party-approval-gallup-realmeter-gap-yoo-si-min-maj/",
-    "blog_at": "2026-12-02T12:02:07+09:00"
+    "blog_at": "2026-12-02T12:02:07+09:00",
+    "threads": [
+      "17958651084318794",
+      "18124154255047909",
+      "17981920980178436"
+    ],
+    "threads_at": "2026-12-02T20:02:50+09:00"
   }
 }
