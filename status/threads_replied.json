@@ -157,8 +157,9 @@
       }
     },
     "skipped": {},
-    "follow_back": {
-      "meta_mong25": "2026-11-30T22:57+09:00"
+    "follow_back": {},
+    "followed_back": {
+      "meta_mong25": "2026-12-02 21:25"
     }
   },
   "woodenjoy": {
@@ -301,20 +302,19 @@
         "why": "같은 사람 2번 한도"
       }
     },
-    "follow_back": {
-      "jeno_tile": "2026-11-30T22:58+09:00",
-      "homecarelee": "2026-11-30T23:57+09:00",
-      "kkoktaegi_studio": "2026-11-30T23:57+09:00",
-      "jamtang.zip": "2026-11-30T23:58+09:00",
-      "mgm._.st": "2026-11-30T23:58+09:00",
-      "today_cheatkey": "2026-12-01T07:01+09:00",
-      "clean_mugyeol": "2026-12-01T07:01+09:00",
-      "banself_salaryman": "2026-12-01T10:00+09:00",
-      "monetile_official": "2026-12-01T13:00+09:00"
-    },
+    "follow_back": {},
     "followed_back": {
       "mobssi44": "2026-12-02 21:14",
-      "somaworks_studio": "2026-12-02 21:21"
+      "somaworks_studio": "2026-12-02 21:21",
+      "jeno_tile": "2026-12-02 21:25",
+      "homecarelee": "2026-12-02 21:25",
+      "kkoktaegi_studio": "2026-12-02 21:25",
+      "jamtang.zip": "2026-12-02 21:25",
+      "mgm._.st": "2026-12-02 21:25",
+      "today_cheatkey": "2026-12-02 21:25",
+      "clean_mugyeol": "2026-12-02 21:25",
+      "banself_salaryman": "2026-12-02 21:25",
+      "monetile_official": "2026-12-02 21:25"
     }
   },
   "updated": "2026-12-02T20:52+09:00",
