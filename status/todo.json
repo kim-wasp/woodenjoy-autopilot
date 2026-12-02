@@ -1,12 +1,6 @@
 {
-  "updated": "2026-12-03T07:44+09:00",
+  "updated": "2026-12-03T08:43+09:00",
   "items": [
-    {
-      "id": "review",
-      "title": "승인 대기 글 2편",
-      "how": "관리화면 승인 대기에서 보고 승인",
-      "link": "#/review"
-    },
     {
       "id": "m:ig-uplika-connect",
       "title": "인스타 woodenjoy00, infobay_kr 를 업리카에 연결 (댓글 자동 DM용)",
@@ -23,7 +17,7 @@
     }
   ],
   "sent": {
-    "morning": "2026-12-02",
+    "morning": "2026-12-03",
     "evening": "2026-12-02"
   }
 }
