@@ -160,3 +160,4 @@
   - myinfobay 404 4개는 전부 옛 영문 주소(/en/android-emergency-contacts-setup/, /en/home/, /en/fix-smartphone-bluetooth-not-connecting/, /en/fix-slow-internet-on-smartphone/, 마지막 크롤링 6월) → 없어진 게 맞아서 그대로 둠(구글이 알아서 뺌).
   - 12/15 10:07 이 세션에서 2차 점검 예약(trig_01TajQRVie1uDReoBBAtz98A).
 - 12/1 쿠팡: 11/29 정보형 글 쿠팡 목록 비우기 때문에 12/1 현관문 패킹 글이 링크 0개 → 정보형도 '이 글에 쓴 준비물' 1~2개로 되돌림, site.json monetization.coupang.require=true 로 링크 없으면 점검 실패. 현관문 패킹 글(승인 병합 대기)에는 고무패킹·문풍지 링크 직접 추가. 11/30 베란다 결로 글이 첫 구매 가이드(kind buy).
+- 12/2 사장님 글쓰기 원칙 반영: READER_GUIDE(쓰기 전 궁금한 것 3·후기 2·요즘 이슈 1 웹 검색 → reader_research 저장, 제목은 찾는 말+궁금한 말, 고객이 아는 말). 모든 블로그 사이트 build_prompt, 스레드 HOOK_COMMON 에도 한 줄. 승인 화면 점검 탭에 '독자 조사' 표시.

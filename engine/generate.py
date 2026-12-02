@@ -93,7 +93,8 @@ HOOK_COMMON = """[스레드 첫 줄 세기 — 사장님 지시, 위 규칙보�
   '건전지 갈았는데 또 삐리리?' → '새 건전지 넣었는데 또 삐삐, 돈 버린 거야'
 - 첫 줄 후보 3개(hooks)를 만든 뒤 '타임라인에서 손가락이 멈추는가'로 스스로 1~10점을 매기고, 8점 미만이면 더 세게 다시 써요. 가장 센 것을 첫 줄로.
 - 둘째 줄은 첫 줄의 감정에 기름을 붓는 사실 하나(숫자, 누가 득 보고 누가 손해 보는지).
-- 지켜야 할 선(이건 세기와 상관없이 그대로): 사실만(숫자·인용은 기사 그대로), 지어낸 경험 금지, 특정 개인 조롱·욕설 금지, 성별·지역·출신·장애 비하 금지, 확인 안 된 의혹 단정 금지, 건강은 공포 조장 금지."""
+- 지켜야 할 선(이건 세기와 상관없이 그대로): 사실만(숫자·인용은 기사 그대로), 지어낸 경험 금지, 특정 개인 조롱·욕설 금지, 성별·지역·출신·장애 비하 금지, 확인 안 된 의혹 단정 금지, 건강은 공포 조장 금지.
+- 고객이 아는 말로: 사람들이 실제로 검색하고 말하는 단어를 써요. 업계 말은 쉬운 말 뒤 괄호로 한 번만. 요즘 이 주제로 사람들이 궁금해하는 것·불만을 건드리면 더 세져요."""
 HOOK_CONFLICT = """[갈등 구도 허용 — 시시비비·커먼센스]
 - 사람들이 실제로 갈리는 두 편을 첫 줄에 정면으로 세워도 돼요: 세입자 vs 집주인, 신입 vs 부장, 며느리 vs 시어머니, 하객 vs 혼주, 청년 vs 은퇴 세대, 세금 내는 쪽 vs 받는 쪽, 회사 vs 직원.
   구도 예시(문장을 그대로 쓰지 말고, 숫자·사실은 그날 기사로 채워요): '축의금 5만원 낸 친구, 손절해도 돼?' / '더 내는 건 우리, 더 받는 건 누구?' / '안 판 집에 세금 고지서, 이게 맞아?'
@@ -189,7 +190,8 @@ def schema(site):
              '"slug": "영문-소문자-하이픈"',
              '"keywords": {"main": "핵심 키워드", "sub": ["연관 키워드"...]}',
              '"brief": {"reader": "누가 어떤 상황에서", "question": "답할 질문 1개", "answer": "핵심 답 한 문장", "out_of_scope": "다루지 않을 것", "next_action": "읽고 할 행동"}',
-             '"why_this_topic": "이 주제를 고른 근거 (검색량·시기·검색 결과)"']
+             '"why_this_topic": "이 주제를 고른 근거 (검색량·시기·검색 결과)"',
+             '"reader_research": {"questions": ["사람들이 실제로 묻는 질문 3개"], "reviews": ["실제 후기·불만 2개 (출처 이름)"], "issue": "요즘 이슈 1개 또는 없음"}']
     if blog:
         r = site.get("rules", {})
         inline = {"cards": "소제목 아래 적절한 곳에 [[card:번호]] 2~3개(카드 번호는 slides 순서)",
@@ -372,6 +374,17 @@ TITLE_GUIDE = """[제목 정하기 — 본문만큼 중요해요]
 
 
 # 검색에서 '팔리는' 글 구조 (네이버 검색 콘텐츠 작성 가이드 2026-05·06, 업리카가 잰 AI 브리핑 인용 문장, 구글 디스커버 정책)
+READER_GUIDE = """[쓰기 전에 독자부터 — 모든 글·카드·캡션·스레드 (2026-12-02 사장님 원칙)]
+1. 먼저 웹 검색으로 세 가지를 확인하고 reader_research 에 적어요.
+   - 궁금한 것: 사람들이 실제로 묻는 질문 3개 (네이버 지식iN·카페·자동완성·커뮤니티 질문 그대로의 말투)
+   - 후기: 실제로 해 본 사람들의 후기·불만 2개 (잘 된 점, 실패한 점)
+   - 요즘 이슈: 지금 이 주제가 다시 화제인 이유 1개 (뉴스, 계절, 가격 변화, 제도 변화. 없으면 '없음')
+   본문은 이 질문에 답하고, 후기에서 나온 실패를 미리 막아 주고, 이슈가 있으면 첫 문단에 한 줄 넣어요.
+2. 제목은 '찾는 말 + 궁금한 말' 순서: 맨 앞에 사람들이 검색창에 치는 말(메인 키워드), 그 뒤에 그 사람이 진짜 궁금한 것.
+   예) 현관문 결로 + 문틀 틈부터 보세요 / 도어락 건전지 교체 + 했는데 또 삐삐? / 재초환 뜻 + 안 판 집에 2.2억 고지서
+3. 고객이 아는 말로 써요. 업계 말(가스켓, 백셋, 래치볼트 등)은 사람들이 실제로 검색하는 말을 먼저 쓰고 괄호로 한 번만. 처음 보는 말은 그 자리에서 풀어요."""
+
+
 SEARCH_GUIDE = """[검색에서 클릭되고 인용되는 글 구조 — 모든 블로그 글]
 1. 첫 문단: 누가, 어떤 상황에서, 왜 이 글을 찾는지 한 줄 + 바로 답 한 문장. 인사말·배경 설명으로 시작하지 않아요.
 2. 소제목마다 첫 문장은 그 소제목의 답이나 정의(「X는 ~하는 Y예요」). 근거와 설명은 그다음에.
@@ -447,6 +460,7 @@ def build_prompt(site, topic, notes, view=None):
          "[승인 대기 중인 글 주제(영문 요약) — 이 주제들과도 겹치지 않게, 다른 주제로]\n" + "\n".join(pending_topics(site["id"]) or ["(없음)"])]
     if blog:
         p.append(STAGE_GUIDE.get(m.get("stage", "pre_adsense" if blog_kind(site) == "wordpress" else "adpost"), ""))
+        p.append(READER_GUIDE)
         p.append(SEARCH_GUIDE)
         p.append(TITLE_GUIDE)
         links = [x for x in posts if x["url"]][-40:]
@@ -738,7 +752,7 @@ def write_post(site, res, d, topic):
     post = {
         "id": f"{site['id']}/{d.name}", "site": site["id"], "title": res["title"], "status": "draft",
         "created_at": now_kst().isoformat(timespec="minutes"), "requested_topic": topic or "",
-        "keywords": res.get("keywords", {}), "brief": res.get("brief", {}), "why_this_topic": res.get("why_this_topic", ""),
+        "keywords": res.get("keywords", {}), "brief": res.get("brief", {}), "why_this_topic": res.get("why_this_topic", ""), "reader_research": res.get("reader_research") or {},
         "title_candidates": res.get("title_candidates") or old.get("title_candidates") or [], "title_research": res.get("title_research") or old.get("title_research", ""),
         "meta_description": res.get("meta_description", ""), "hero_prompt": res.get("hero_prompt", ""), "thumb_text": res.get("thumb_text", ""),
         "category": res.get("category", ""), "kind": res.get("kind", ""), "summary": res.get("summary") or old.get("summary") or [],
