@@ -1,0 +1,223 @@
+{
+  "id": "infobay/2026-12-03-ex-boyfriend-wedding-gift-money-2026",
+  "site": "infobay",
+  "title": "전남친 축의금 300만원, 쓰고 숨겼다가 이혼 요구까지",
+  "status": "ready",
+  "created_at": "2026-12-03T20:17+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "전남친 축의금",
+    "sub": [
+      "전여친 축의금",
+      "전 연인 축의금",
+      "축의금 돌려주기",
+      "축의금 배우자에게 말해야",
+      "축의금 증여세"
+    ]
+  },
+  "brief": {
+    "reader": "전남친이 보낸 축의금을 받았거나, 전 연인에게 축의금을 보낼지 고민하는 20~40대",
+    "question": "전 연인이 보낸(보낼) 축의금, 받아도(보내도) 될까?",
+    "answer": "일반 하객 금액(5~10만원)이면 감사 인사로 끝내도 되지만 300만원처럼 크면 쓰기 전에 배우자에게 먼저 말하고 돌려줄 길부터 찾는 쪽이 뒤탈이 적어요(이 글의 판단 기준).",
+    "out_of_scope": "이혼 사유 여부 같은 법률 판단, 개별 세금 신고, 연애 상담",
+    "next_action": "쓰기 전에 배우자에게 금액과 보낸 이유를 그대로 말하기"
+  },
+  "why_this_topic": "네이버 검색광고 급등 키워드(크리스마스데이트·판교중식 등)는 에티켓 주제와 거리가 멀어 쓰지 않았어요. 앱에 새로 들어간 카드 '헤어진 전 연인이 보낸 축의금은 받아도 된다'가 draft 상태이고, 8월 4일 커뮤니티 글(전남친 300만원)이 여러 매체에 보도된 뒤 9월 JTBC 사건반장, 9월 20일 신혼여행 풀빌라 사연, 최근 방송 사연까지 이어져 화제가 반복돼요. 최근 올린 글에 전 연인 주제는 없어서 겹치지 않아요. 기존 '축의금 얼마' 글이 순위권 밖이라 검색어를 '전남친 축의금'으로 좁혔어요.",
+  "reader_research": {
+    "questions": [
+      "전남친이 결혼 소식 듣고 축의금 300만원 보냈는데 받아도 돼?",
+      "전 여친 결혼 소식 우연히 접했는데 축의금 보내도 될까요",
+      "전남친 축의금 받은 거 남편한테 말해야 하나요"
+    ],
+    "reviews": [
+      "실패: 전남친 축의금 300만원으로 신혼여행 숙소를 풀빌라로 올리고 남편에게 숨겼다가 카톡이 들통나 이혼 요구를 받았다는 사연(뉴시스 9/24, 사연자 주장)",
+      "잘 된 점: 댓글에 '내 친구도 전남친 축의금 때문에 남편과 크게 싸웠는데 결국 돌려주고 화해했다'는 경험담(뉴시스 9/24 기사 속 댓글 인용)"
+    ],
+    "issue": "8월 전남친 300만원 사연이 퍼진 뒤 9월 JTBC 사건반장(전 여친에게 축의금 보내도 될까), 9월 신혼여행 풀빌라 사연, 최근 방송 사연까지 비슷한 이야기가 계속 보도됨"
+  },
+  "title_candidates": [
+    {
+      "title": "전남친 축의금 300만원, 쓰고 숨겼다가 이혼 요구까지",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "전남친 축의금 받았다면 쓰기 전에 배우자에게 먼저 말하세요",
+      "pattern": "결론 먼저",
+      "score": 7
+    },
+    {
+      "title": "전남친 축의금 300만원은 일반 하객 10만원의 30배",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "전여친 결혼 축의금 보내도 될까, 초대 안 받았다면",
+      "pattern": "대상·상황",
+      "score": 7
+    },
+    {
+      "title": "전남친 축의금, 법은 괜찮은데 갈리는 건 따로 있어요",
+      "pattern": "반전",
+      "score": 6
+    }
+  ],
+  "title_research": "상위 제목은 '300만원 받아도 될까요?' 같은 사연 전달형이 대부분이고 받는 쪽의 확인 순서와 숨겼을 때의 후폭풍은 빠져 있음 / 우리는 일반 축의금 통계와 비교한 금액 기준, 받기 전 확인 4가지, 쓰고 숨긴 사연의 경과, 보내는 쪽 기준, 증여세 범위까지 한 글에 담음",
+  "meta_description": "결혼식 참석 때 가장 많이 내는 돈은 10만원(67.4%). 300만원이 오면? 받기 전 확인 4가지, 배우자에게 말할 순서, 증여세 범위, 보내는 쪽 기준까지 짚어요.",
+  "hero_prompt": "Candid smartphone snapshot of a living room coffee table in a Korean apartment with a phone lit by a new notification, a white envelope, a coffee mug and a tablet, a blurred couple sitting on the sofa in the background, slightly off-center framing, mixed warm lamp and window light, ordinary clutter, faces not visible, no readable text on screen or envelope",
+  "thumb_text": "",
+  "category": "관혼상제",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "지하철 좌석에서 휴대폰을 들여다보며 고민하는 30대 남성의 뒷모습",
+      "prompt": "Candid smartphone snapshot of an ordinary Korean man in his thirties sitting on a subway seat looking at his phone, seen from the side and slightly behind, slightly off-center framing, mixed fluorescent and window light, other passengers blurred, face not in close-up, not a stock photo, no glossy CGI look, no text"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "머니투데이 \"그때 잡아줘서 고맙다\" 축의금 300만원 낸 전남친…받아도 될까요?",
+      "url": "https://www.mt.co.kr/society/2026/08/05/2026080512031174159"
+    },
+    {
+      "title": "뉴시스(네이트) 전남친이 보낸 축의금 300만원, 신혼여행 풀빌라에 썼다가…\"이혼하자\"",
+      "url": "https://m.news.nate.com/view/20260924n00058"
+    },
+    {
+      "title": "뉴시스(네이트) \"전 여친 결혼 소식 우연히 접했는데…축의금 보내도 될까요\"",
+      "url": "https://m.news.nate.com/view/20260920n17350"
+    },
+    {
+      "title": "MSN 전남친 축의금 300만원 신혼여행에 쓴 아내... 남편 \"추억 더럽혀져\" 이혼 통보",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%A0%84%EB%82%A8%EC%B9%9C-%EC%B6%95%EC%9D%98%EA%B8%88-300%EB%A7%8C%EC%9B%90-%EC%8B%A0%ED%98%BC%EC%97%AC%ED%96%89%EC%97%90-%EC%93%B4-%EC%95%84%EB%82%B4-%EB%82%A8%ED%8E%B8-%EC%B6%94%EC%96%B5-%EB%8D%94%EB%9F%BD%ED%98%80%EC%A0%B8-%EC%9D%B4%ED%98%BC-%ED%86%B5%EB%B3%B4/ss-AA2hF0XR"
+    },
+    {
+      "title": "인사이트 \"방황하던 때 잡아줘서 고마워\"... 축의금 300만원 보낸 전남친 때문에 고민 빠진 예비신부",
+      "url": "https://www.insight.co.kr/news/566857"
+    },
+    {
+      "title": "위키트리 \"유부남인 전남친에게 축의금 300만원 받았습니다...\" (신한은행 2024·인크루트 2023 수치 인용)",
+      "url": "https://www.wikitree.co.kr/articles/1150629"
+    },
+    {
+      "title": "WOWTV 유부남 전 남친이 준 '축의금 300만원'…\"받아도 될까요?\" 고민에 갑론을박",
+      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202608080527"
+    },
+    {
+      "title": "축의금이나 명절 용돈도 증여세 비과세 대상에 해당하나요?",
+      "url": "https://ai.bznav.com/contents/3235836"
+    },
+    {
+      "title": "축의금을 받은 경우 증여세 신고는 어떻게 하나요?",
+      "url": "https://app-q.3o3.co.kr/%EC%83%81%EC%86%8D_%EC%A6%9D%EC%97%AC%EC%84%B8/%EC%B6%95%EC%9D%98%EA%B8%88%EC%9D%84_%EB%B0%9B%EC%9D%80_%EA%B2%BD%EC%9A%B0_%EC%A6%9D%EC%97%AC%EC%84%B8_%EC%8B%A0%EA%B3%A0%EB%8A%94_%EC%96%B4%EB%96%BB%EA%B2%8C_%ED%95%98%EB%82%98%EC%9A%94"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "appblog",
+  "instagram": {
+    "framework": "퀴즈형",
+    "ending": "저장",
+    "cover_hooks": [
+      "전남친 축의금 쓰고 숨긴 아내, 어디서 들켰을까?",
+      "전남친이 축의금 300만원 보냈다, 받을까 돌려줄까",
+      "축의금 300만원은 하객 1위 금액 10만원의 몇 배일까"
+    ],
+    "caption": "300만원이 입금됐는데 보낸 사람이 전남친이라면?\n\n받아도 되는지 못 박은 법은 찾지 못했어요. 갈리는 건 금액, 관계, 배우자가 아는지예요.\n참석 때 가장 많이 내는 축의금은 10만원(67.4%, 신한은행 2024)이라 300만원은 그 30배예요.\n보도된 사연에서 기사는 돈의 출처를 숨긴 점을 문제로 짚었어요(사연자 주장).\n\n비슷한 돈이 불쑥 들어오는 날 꺼내 보게, 확인 4가지는 저장해 둘 만해요.\n\n갈리는 상식 #15\n#축의금 #전남친축의금 #결혼식예절 #경조사"
+  },
+  "threads": {
+    "style": "썰 한 장면",
+    "hooks": [
+      "신혼여행 풀빌라값, 전남친이 낸 300만원이었어",
+      "전남친이 축의금 300만원 보냈는데 받아? 돌려줘?",
+      "남편이 태블릿 카톡 보고 신혼여행이 통째로 깨졌어"
+    ],
+    "posts": [
+      "신혼여행 풀빌라값, 전남친이 보낸 300만원이었어.\n아내는 돌려주기 애매해서 숙소를 올리는 데 썼고, 남편한테는 이벤트 무료 업그레이드라고 했대. (뉴시스에 나온 사연이야)\n남편은 태블릿에 연동된 카톡을 보고 알았고 이혼하자고 한대. 사연자 주장이긴 해.\n돈 쓴 게 더 큰 잘못이야, 숨긴 게 더 큰 잘못이야?",
+      "1. 받아도 되는지 정한 법이나 예절은 못 찾았어. 금액, 관계, 배우자가 아는지로 갈려\n2. 참석 때 가장 많이 내는 축의금은 10만원(67.4%), 신한은행 2024 보고서 기준이야\n3. 30만원 이상은 가족이나 아주 친한 사이만 낸다는 인크루트 2023 조사도 있어\n4. 이 글 기준은 쓰기 전에 배우자한테 먼저 말하기야",
+      "전남친·전여친 축의금 기준표는 블로그에 넣어 뒀어 {LINK}"
+    ],
+    "topic_tag": "경조사"
+  },
+  "revision": 2,
+  "checks": {
+    "ok": false,
+    "issues": [
+      "카드: 3장: 첫 번째 줄의 '300만원 입금' 라벨이 '입 / 금'으로 한 글자만 다음 줄로 넘어가 의도하지 않은 줄바꿈이 생겼어요",
+      "카드: 3장: 같은 줄의 설명 '결혼 일주일 전 전남친에게서 받음'도 '받 / 음'으로 끊겨 한 글자가 다음 줄로 넘어갔어요"
+    ],
+    "at": "2026-12-03T20:18+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-03T20:16+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3435자 (기준 1,500~3,200자)"
+    },
+    {
+      "at": "2026-12-03T20:16+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 7장: 아래 빈 공간 큼 (405px)"
+    },
+    {
+      "at": "2026-12-03T20:17+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3313자 (기준 1,500~3,200자)"
+    },
+    {
+      "at": "2026-12-03T20:17+09:00",
+      "kind": "카드: N장: '결혼 일주일 전 계좌 문의 뒤'라고 썼는데, 글과 캡션에는 계좌 문의 내용이 없고 '결혼 일주일 전 N만원을 받았다'까지만 있음. 카드에만 있는 근거 없는 내용",
+      "text": "카드: 3장: '결혼 일주일 전 계좌 문의 뒤'라고 썼는데, 글과 캡션에는 계좌 문의 내용이 없고 '결혼 일주일 전 300만원을 받았다'까지만 있음. 카드에만 있는 근거 없는 내용"
+    },
+    {
+      "at": "2026-12-03T20:17+09:00",
+      "kind": "카드: N장: 첫 번째 줄의 'N만원 입금' 라벨이 '입 / 금'으로 한 글자만 다음 줄로 넘어가 의도하지 않은 줄바꿈이 생겼어요",
+      "text": "카드: 3장: 첫 번째 줄의 '300만원 입금' 라벨이 '입 / 금'으로 한 글자만 다음 줄로 넘어가 의도하지 않은 줄바꿈이 생겼어요"
+    },
+    {
+      "at": "2026-12-03T20:17+09:00",
+      "kind": "카드: N장: 같은 줄의 설명 '결혼 일주일 전 전남친에게서 받음'도 '받 / 음'으로 끊겨 한 글자가 다음 줄로 넘어갔어요",
+      "text": "카드: 3장: 같은 줄의 설명 '결혼 일주일 전 전남친에게서 받음'도 '받 / 음'으로 끊겨 한 글자가 다음 줄로 넘어갔어요"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 10632,
+        "output_tokens": 3180,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0027
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 427939,
+        "output_tokens": 83295,
+        "web_searches": 10,
+        "calls": 8,
+        "usd": 1.7888
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 2,
+        "usd": 0.134
+      }
+    },
+    "usd": 1.9255,
+    "claude_usd": 1.428,
+    "google_usd": 0.134,
+    "other_usd": 0,
+    "google_krw": 188,
+    "total_usd": 1.9255,
+    "total_krw": 2700,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
