@@ -174,3 +174,10 @@
 ## 12/3 Vercel 하루 배포 한도
 - 상태 기록 커밋(스레드 답글, 색인 요청함 등)도 Vercel 배포로 세어져 하루 한도 초과 → 관리화면 변경이 24시간 반영 안 됨
 - vercel.json git.deploymentEnabled.main=false, 대신 .github/workflows/studio-deploy.yml 이 studio/** 바뀐 push 때만 Deploy Hook 호출 (비밀키 VERCEL_DEPLOY_HOOK, 가이드 16번, 할 일 vercel-hook)
+
+## 12/4 쿠팡 링크 빠진 채 발행 사고 (소파 글)
+- 원인: 쿠팡 API가 링크 3개를 채웠는데, 넣을 문장(after)을 본문에서 못 찾아 전부 뺌. 점검은 coupang_wish만 있으면 통과시켜서 그대로 발행
+- 고침: generate.insert_coupang 이 못 넣은 상품을 '## 이 글에 쓴 준비물' 칸(체크리스트/자주 묻는 질문 앞)에 모음 (supplies_block)
+  checks: coupang_wish 예외 삭제(실제 link.coupang.com 있어야 통과)
+  publish.coupang_guard: 네이버 발행 직전 링크 없으면 coupang_links.json 링크로 준비물 칸 채움, 그래도 없으면 발행 멈춤(에러)
+- 소파 글(224503544410)은 uplika update_post로 대가성 문구+준비물 3개 넣어 고침

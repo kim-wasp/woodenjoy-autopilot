@@ -55,13 +55,41 @@ def body_images(d, post, md):
 
 
 # ---------- 네이버 (uplika) ----------
+def coupang_guard(site, d, post):
+    """12/4 사장님: 우드엔조이는 쿠팡이 수익원이라 쿠팡 링크 없이 올리면 안 돼요.
+    링크가 없으면 coupang_wish 로 받아 둔 링크를 '이 글에 쓴 준비물' 칸에 넣고(글 파일에도 저장), 그래도 없으면 발행을 멈춰요"""
+    f = d / "article.md"
+    md = f.read_text(encoding="utf-8")
+    need = ((site.get("monetization") or {}).get("coupang") or {}).get("require") and post.get("kind") != "issue"
+    if not need or "link.coupang.com" in md:
+        return md
+    sys.path.insert(0, str(ROOT / "engine"))
+    from generate import supplies_block, load_json as _lj
+    items = (_lj(ROOT / "topics/coupang_links.json", {}) or {}).get("items", [])
+    by = {(i.get("search") or i.get("name") or "").replace(" ", ""): i for i in items}
+    got = []
+    for w in post.get("coupang_wish") or []:
+        i = by.get((w.get("search") or w.get("name") or "").replace(" ", ""))
+        if i and i.get("url"):
+            got.append({"name": w["name"], "url": i["url"], "why": w.get("why", "")})
+    md2 = supplies_block(md, got)
+    if "link.coupang.com" not in md2:
+        raise RuntimeError("쿠팡 링크가 없어서 발행을 멈췄어요 → 관리화면 쿠팡 링크에서 이 글 상품 링크를 채운 뒤 다시 발행")
+    if "쿠팡 파트너스 활동" not in md2:
+        md2 = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n" + md2
+    f.write_text(md2, encoding="utf-8")
+    log(f"  쿠팡 링크 {len(got)}개를 준비물 칸에 넣고 발행해요")
+    return md2
+
+
 def publish_naver(site, d, post, dry):
     import re
     if not dry:
         os.environ["UPLIKA_API_KEY"] = secret("UPLIKA_API_KEY")
     from publish_naver import Uplika  # tools/publish_naver.py (크롬 확장으로 올려요)
     api = Uplika(dry)
-    md = with_ai_note(d, post, (d / "article.md").read_text(encoding="utf-8"))
+    md = coupang_guard(site, d, post)
+    md = with_ai_note(d, post, md)
     media = {}
     imgs = body_images(d, post, md)
     if (d / "hero.jpg").exists():

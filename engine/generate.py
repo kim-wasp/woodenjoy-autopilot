@@ -846,6 +846,7 @@ def insert_coupang(md, got, site):
     """'after' 문장이 있는 문단 바로 아래에 [상품](링크) 한 줄. 글 전체 쿠팡 링크는 최대 3개(settings naver_max_links)"""
     cap = ((load_json(ROOT / "config/settings.json", {}).get("affiliate") or {}).get("coupang") or {}).get("naver_max_links", 3)
     paras = md.split("\n\n")
+    left = []
     for g in got:
         if len(set(re.findall(r"https?://link\.coupang\.com/[^\s)\]]+", "\n\n".join(paras)))) >= cap:
             break
@@ -855,7 +856,7 @@ def insert_coupang(md, got, site):
         idx = next((n for n, p in enumerate(paras) if key and key in re.sub(r"\s+", "", p)
                     and not p.lstrip().startswith(("|", "#", "[["))), None)
         if idx is None:
-            log(f"  쿠팡 상품 '{g['name']}' 넣을 자리를 못 찾아 이번 글엔 빼요")
+            left.append(g)  # 넣을 문장을 못 찾으면 '이 글에 쓴 준비물' 칸으로 모아요 (12/4 소파 글 링크 0개 사고)
             continue
         at = idx + 1
         while at < len(paras) and paras[at].startswith("👉 ["):  # 같은 자리 비교 상품은 순서대로 이어서
@@ -863,7 +864,30 @@ def insert_coupang(md, got, site):
         why = f" — {g['why']}" if g.get("why") else ""
         paras.insert(at, f"👉 [{g['name']}]({g['url']}){why}")
         log(f"  쿠팡 링크 넣음: {g['name']}")
-    return "\n\n".join(paras)
+    md = "\n\n".join(paras)
+    return supplies_block(md, left, cap)
+
+
+def supplies_block(md, items, cap=3):
+    """본문 문장 옆에 못 넣은 상품을 '## 이 글에 쓴 준비물' 칸에 모아 넣어요 (자주 묻는 질문/체크리스트/요약 앞)"""
+    have = set(re.findall(r"https?://link\.coupang\.com/[^\s)\]]+", md))
+    rows = []
+    for g in items:
+        if len(have) >= cap or g["url"] in md:
+            continue
+        why = f" — {g['why']}" if g.get("why") else ""
+        rows.append(f"👉 [{g['name']}]({g['url']}){why}")
+        have.add(g["url"])
+        log(f"  쿠팡 링크 넣음 (준비물 칸): {g['name']}")
+    if not rows:
+        return md
+    if "## 이 글에 쓴 준비물" in md:
+        return re.sub(r"(## 이 글에 쓴 준비물[^\n]*\n)", lambda m: m.group(1) + "\n" + "\n\n".join(rows) + "\n", md, count=1)
+    block = "## 이 글에 쓴 준비물\n\n" + "\n\n".join(rows) + "\n\n"
+    for h in ("## 하기 전 체크리스트", "## 자주 묻는 질문", "## 3줄 요약", "## 참고 자료"):
+        if h in md:
+            return md.replace(h, block + h, 1)
+    return md.rstrip() + "\n\n" + block
 
 
 def preview_html(site, post, d):
