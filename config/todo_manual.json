@@ -41,7 +41,8 @@
       "title": "관리화면 배포 연결 (Vercel Deploy Hook)",
       "how": "관리화면 연결 가이드 16번. 끝나면 Claude 에게 알려 주세요",
       "added": "2026-12-03",
-      "urgent": true
+      "urgent": true,
+      "done": true
     }
   ]
 }
