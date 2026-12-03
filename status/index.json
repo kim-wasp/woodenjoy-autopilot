@@ -284,7 +284,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "g_requested": "2026-12-03 22:05"
     },
     "https://myinfobay.com/blog/year-end-greeting-suko-boss-2026": {
       "site": "infobay",
@@ -884,13 +885,6 @@
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
   "late": [
-    {
-      "url": "https://myinfobay.com/blog/wedding-flower-wreath-check-before-order-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "결혼화환 보냈는데 리본만 걸린 이유, 주문 전 확인 5가지",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    },
     {
       "url": "https://myinfobay.com/blog/doljanchi-gift-money-meal-cost-2026",
       "engine": "google",
