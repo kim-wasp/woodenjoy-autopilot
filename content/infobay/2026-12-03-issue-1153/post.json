@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 청첩장 1위 바른컴퍼니, 모바일 청첩장 페이지 자동 접속으로 개인정보 수집 확인",
-  "status": "draft",
+  "status": "ready",
   "rush": true,
   "platforms": [
     "threads"
