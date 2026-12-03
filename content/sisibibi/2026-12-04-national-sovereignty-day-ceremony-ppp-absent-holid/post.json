@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-04-national-sovereignty-day-ceremony-ppp-absent-holid",
   "site": "sisibibi",
   "title": "국민주권의 날 기념식, 국힘 불참 이유 3가지와 공휴일 여부",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-04T00:16+09:00",
   "requested_topic": "국민주권의 날 뜻, 12월 3일 첫 기념식에서 국힘만 빠진 이유",
   "keywords": {
@@ -281,7 +281,7 @@
     "usd": 0.8094,
     "claude_usd": 0.6245,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 0.8094,
     "total_krw": 1130,
