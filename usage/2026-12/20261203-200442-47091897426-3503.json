@@ -1,0 +1,43 @@
+{
+"workflow": "스튜디오 업로드",
+"event": "workflow_dispatch",
+"run_id": "47091897426",
+"argv": [
+"engine/threads_poll.py",
+"due"
+],
+"entries": [
+{
+"t": "2026-12-03T20:03:32+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "threads_poll",
+"purpose": "make_queue",
+"where": "threads_poll.make_queue",
+"model": "claude-sonnet-5-5",
+"input": 15051,
+"cache_write": 0,
+"cache_read": 0,
+"output": 4000,
+"web_searches": 0,
+"sec": 32.7,
+"usd": 0.0701
+},
+{
+"t": "2026-12-03T20:04:26+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "threads_poll",
+"purpose": "make_queue",
+"where": "threads_poll.make_queue",
+"model": "claude-sonnet-5-5",
+"input": 15051,
+"cache_write": 0,
+"cache_read": 0,
+"output": 7225,
+"web_searches": 0,
+"sec": 54.1,
+"usd": 0.10235
+}
+]
+}
