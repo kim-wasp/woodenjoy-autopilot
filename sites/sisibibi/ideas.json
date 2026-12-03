@@ -1,179 +1,175 @@
 {
   "ideas": [
     {
-      "title": "65세 정년 연장 노사 합의 무산, 이제 국회가 정한다? 법제화 쟁점",
-      "keyword": "정년 연장 노사 합의 무산",
-      "search_query": "정년 연장 법안",
+      "title": "국민주권의 날 뜻, 12월 3일 첫 기념식에서 국힘만 빠진 이유",
+      "keyword": "국민주권의날 기념식",
+      "search_query": "국민주권의 날 기념식",
       "search_alts": [
-        "정년 연장 법안",
-        "정년 연장 언제부터"
+        "국민주권의 날 12월 3일",
+        "국민주권의 날 기념식"
+      ],
+      "trend_keyword": "국민주권의날",
+      "facts": "12월 3일 국회에서 '12·3 국민주권의 날' 첫 기념식이 열렸고 이재명 대통령이 참석했어요. 국민의힘(국힘)은 기념식에 빠졌고, 장동혁 의원은 충남에서 민생 일정을 했다는 보도가 나왔어요.",
+      "sides": "기념식 측: 2년 전 국회로 모인 시민을 기억하고 민주주의 성과를 되새기는 날 / 불참 측: 국힘이 빠진 구체적 이유와 입장은 본문에서 확인한 것만 쓰기",
+      "question": "정치적 기념일을 여야가 함께 치르지 못하는 상황, 어떻게 보세요?",
+      "metrics": {
+        "news_24h": 100,
+        "news_6h": 100,
+        "news_capped": true,
+        "trend": "국민주권의날",
+        "trend_traffic": 500,
+        "trend_label": "500+",
+        "naver_month": 990,
+        "search_query": "국민주권의 날 기념식",
+        "search_naver_month": 990,
+        "in_google_suggest": false
+      },
+      "google_suggest": [
+        "국민주권의 날",
+        "국민주권의 원리",
+        "국민주권의 원리 사례",
+        "국민주권의날 공휴일",
+        "국민주권의 날 빨간날",
+        "국민주권의날 휴무",
+        "국민주권의날 출근",
+        "국민주권의날 임시공휴일"
+      ],
+      "links": [
+        {
+          "title": "'국민주권의 날' 첫 기념식‥시민들이 지켜낸 민주주의 - MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Hem56dHpKWktSaWJ3UEFZOHh0LUdacmVVUWhsb0tRRTVBUGVGZ195aDYwcTBLbU02ZXVkamZrZmhGdGlRaGREdFdIbEVTYjFsUzA3YWF5eGEwTXpfUFc1ZTNWMWdqNUhtUUFtcS1GTE8xa3g3MVZJZNIBeEFVX3lxTE5iV2oxRUJ2bHFhLVdBZmlHU0w2SzRTM0gxaG1GekZTbXJUb01VTlNsOGMtNjhJRnNaMWV2LXNoRmpBM1lJc2N3a2NHV2FHTXd0OTktb1UybUhKTFdWTVdva0xnOVl0ZzU2Uy1sUVQtdmR2c1dRNC1fSQ?oc=5"
+        },
+        {
+          "title": "[LIVE] 오늘 국회에서 제1회 국민주권의 날 기념식 열려 - KBS 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oWDE0LWZ5NGktZHFPcngwend5RnA4cnd6WGFFRkxWT1Bfam1JSUo1cHBKNE40NXk1TGEtMFo1SEVvdzVxS2xxSmNGQlhpMVcxQjJqckVfaDk4LVk?oc=5"
+        },
+        {
+          "title": "’국민주권의 날’ 첫 기념식…국민의힘 불참 - 연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02VnBORVpKVXRiY2xzWktQWi1xR1dHTmFucTI2dUhfekl2UTVmRVRMRGJqVEhzTDk3SGxXZ0xYN1hyTUNtSE9mNXpzMFlsWjlTS2pSeVRpemJDOTNaVlZNc0xVRlF4VWM?oc=5"
+        }
+      ],
+      "why": "검색어 '국민주권의 날 기념식' 네이버 월 990회 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 100건), 구글 검색 급증 '국민주권의날' 500+",
+      "score": 172.3
+    },
+    {
+      "title": "아동수당 나이 13세까지? 확대 추진 소식, 지금 확인된 것과 아닌 것",
+      "keyword": "아동수당 13세 확대",
+      "search_query": "아동수당 나이",
+      "search_alts": [
+        "아동수당 금액",
+        "아동수당 확대 언제"
       ],
       "trend_keyword": "",
-      "facts": "정년 연장을 두고 노사 합의가 무산됐고, 65세 법제화 논의는 국회로 넘어갔다고 보도됐어요. 공노총은 국회에 공무원 정년 연장 법안 발의를 촉구하는 기자회견도 했어요.",
-      "sides": "노동계 측 입장과 경영계 측 입장을 기사에서 확인해 한 줄씩 정리 필요",
-      "question": "노사가 합의 못 한 정년 연장, 국회가 법으로 정하는 게 맞을까요?",
+      "facts": "출생아 수가 반등하자 국회가 아동수당을 13세까지 넓히는 방안을 추진한다는 보도가 나왔어요. 아직 추진 단계인지, 법안 통과 여부와 시행 시기는 확인이 필요해요.",
+      "sides": "확대 찬성: 출생아 반등 흐름을 이어가고 양육 부담을 덜어야 한다 / 신중 측: 재원 부담과 효과를 따져봐야 한다",
+      "question": "아동수당을 늘리는 것, 저출생 대책으로 효과가 있을까요?",
       "metrics": {
-        "news_24h": 9,
+        "news_24h": 26,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "정년 연장 법안",
-        "search_naver_month": 35560,
+        "search_query": "아동수당 나이",
+        "search_naver_month": 600,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "정년",
-        "정년연장",
-        "정년연장 정부안",
-        "정년 연장 특위",
-        "정년이",
-        "정년 연장 법안",
-        "정년 연장안",
-        "정년 연장 특별 위원회"
+        "아동수당",
+        "아동수당 계좌변경",
+        "아동수당 언제까지",
+        "아동수당 나이",
+        "아동수당 20 만원",
+        "아동수당 지급 기준",
+        "아동수당 얼마",
+        "아동수당법"
       ],
       "links": [
         {
-          "title": "'65세 정년 연장' 합의 무산...민주 입법 강행키로 - YTN",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55aDcxUFNGd3AxdzkweDFWSnp3eWFjWXdMdXlSVjZaWmhzZV9WRHNVQ01qd254VVhaMzE5V1UzVGU2U3R3THR5Y3QzaHVYLTdWSmh0Q0hkdGtIVkdpbFE?oc=5"
+          "title": "출생아 수 반등에 국회도 움직였다…아동수당 13세까지 확대 추진 - 매경헬스",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxWDlmR0VNODV2TTVTbzZraDV6QmZCRENmQ0hldGs5Ykl2ZXM5UjRvSFlsVS0tb1hxZXBNQ2wwR0xxYzhSX1VMLTVDOGNIdmJhNGVHZnZYa1I1TjlSZ1NOUXpZVDVUTTFtVzB6bw?oc=5"
         },
         {
-          "title": "정년 연장 노사 합의 무산…65세 법제화 논의 국회로 - 경북일보",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96TW9td3dSYnU2am5STFI3SHdCSldBSEpJTXZBSVhQcEE5cVFKRXpCUGZOWF9DMzZTNkR6MlBIeXkzNDk2UFF2WkVFck4xYlcyQTRtV2pVX3V2N3VKZlhlaFN1TXJSNjZ5MFVZUXNrRQ?oc=5"
+          "title": "내년 1월생부터 아동수당 월 20만~30만원…복지부 예산 153조 확정 - 뉴시안",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NSjhvaXhZN1pQTlBPNGZFWmg1dk1OTGZ0QktxOUpwZTJKMEgybDlDM3dYYXJudE5RWURpRXlfTTlWQVlrSzk3ZzJyWXYwaGxIYXV6S1NsWjhfa1Nrbjlic191YUhfTzNKdGY0ZA?oc=5"
         },
         {
-          "title": "여당 정년연장특위, 노사 합의 무산으로 자체법안 발의 - 기호일보",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HZy05RXhwMlhCR3kwekpBSVh1aXpZeE9fek9DTGp5eWtqNU9YQndGM2VMUmdMY2RGeGgwSENxSkhuTFpNM09mZzdsOGViMnB2dHY1bjI1ak1MZG1rdkdGempXV1FuanV1WGVqWkVZNA?oc=5"
+          "title": "복지부 예산 153조…아동수당 월 20만원 확대 - 팩트인뉴스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TWnRJQlppOVdGS2tWalUyemVpWXVmYnU2S043TGNkMzZwdlZBd3BDX3B4eGhkYkhfdnUyZjBHb2tOY0p6Q29lY2RVRWFQZUVQZUVXNXJLV2VYSkVDWHRmTjl5RllKVFB5RkhYeXFMMGbSAXRBVV95cUxQbWRnVWN0Rjg3b3MyR2RlXzBYblB5QXNFbDlqTFVuVTFMNDJzamdIZDB1N01ac1VxLTNSWTViU2lCSTBDR0dxdUR4ZTQ3UWJyTTB2alMzOS1lRkxlRUQ4OWNhX0xCVXdxYnBjQjh6OHpUNHhHNw?oc=5"
         }
       ],
-      "why": "검색어 '정년 연장 법안' 네이버 월 35,560회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 9건",
-      "score": 469.0
+      "why": "검색어 '아동수당 나이' 네이버 월 600회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 26건",
+      "score": 98.0
     },
     {
-      "title": "가상자산 과세 유예, 코인 세금 언제부터? 2년 더 미뤄진 이유",
-      "keyword": "가상자산 과세 2년 유예",
-      "search_query": "코인 세금 유예",
+      "title": "행정수도특별법 뜻, 국회 소위 안건에서 빠지자 세종이 '8일 처리' 외친 이유",
+      "keyword": "행정수도특별법 소위",
+      "search_query": "행정수도특별법 내용",
       "search_alts": [
-        "코인 세금 유예",
-        "가상자산 소득세 유예"
+        "행정수도특별법 내용",
+        "세종 행정수도 완성"
       ],
       "trend_keyword": "",
-      "facts": "가상자산 소득 과세를 2년 더 유예하는 소득세법 개정안이 국회 본회의를 통과했어요. 한 보도는 유예 시점을 2029년으로 전했어요.",
-      "sides": "유예 찬성 측 논리와 유예 반대 측 논리를 기사에서 확인해 한 줄씩 정리 필요",
-      "question": "코인 과세를 또 미루는 것, 시장 보호라고 보세요 아니면 형평성 문제라고 보세요?",
+      "facts": "행정수도특별법이 국회 소위 안건에서 제외되자 세종 정치권이 8일 처리를 촉구했다는 보도가 나왔어요. 한편 행복청 내년 예산은 5,741억 원으로 올해의 2배 수준이고 대통령실 착공이 거론된다고 해요.",
+      "sides": "처리 촉구 측: 세종 행정수도 건설을 법으로 뒷받침해야 한다 / 신중 측: 소위 안건에서 빠진 배경과 논의가 덜 된 쟁점이 무엇인지 확인 필요",
+      "question": "행정수도를 법으로 못 박는 일, 지금 서둘러야 할까요?",
       "metrics": {
-        "news_24h": 42,
+        "news_24h": 26,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 30,
-        "search_query": "코인 세금 유예",
-        "search_naver_month": 1790,
-        "in_google_suggest": false
+        "naver_month": 50,
+        "search_query": "행정수도특별법 내용",
+        "search_naver_month": 15,
+        "in_google_suggest": true
       },
       "google_suggest": [
-        "코인판",
-        "코인마켓캡",
-        "코인",
-        "코인니스",
-        "코인원",
-        "코인베이스",
-        "코인노래방",
-        "코인 과세"
+        "행정수도특별법",
+        "행정수도특별법 공청회",
+        "행정수도특별법 내용",
+        "세종 행정수도특별법"
       ],
       "links": [
         {
-          "title": "‘가상자산 소득 과세 2년 더 유예’ 소득세법 개정안, 국회 본회의 통과 - KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wM0lMVklFUVl4WHRBVUxYT0kwdGFaYXp3S3RZYWViSXRFS2NxQmQtY2NBbUNhQTVOWDdSTHhWNkY0MmlOWkdUQUVlQTlGQlQ4ZWQ4RHhhbTI0Yk0?oc=5"
+          "title": "행정수도특별법 국회 소위 안건 제외…세종 정치권 \"8일 처리해야\" - 티제이비",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yVEtrMFdwbWZROHV3ejROU1UtSm9wTld5ckJDdW43S2d3dV9Nc09tSHNQVVVsT1VFTHU1ZENZdGkyUkNMb1dyZHU4eXVQX3B0TFBCRE9ZSEZEQ3pxUTdiaGtn?oc=5"
         },
         {
-          "title": "[속보] ‘가상자산 소득 과세 2년 유예’ 소득세법, 본회의 통과 - 중앙일보",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56Y0FTQ0Z5b3Z2T0YwYnRWWV9TbVdxYVlzVmp5ZW9wYlNERW9oN3lXcHBYSUFmLUR3MTVHaTVYdGhUMkI4bzVjYk1Mal9DYVBuTVZSakVR?oc=5"
+          "title": "행정수도특별법 상정 무산에 세종 지역사회 \"깊은 유감\" - 굿모닝충청",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QbWVmbEJ4VVktNmR6a0RUUmNEUUpyclFVb0U2UUFhRVZhY3A3RUtkT0hUWnpTbEV0ZngxRFBCd3pGeUV5ODF4ZkNEQ1Jyc2hBeG1IQ2tlbmhHdTF5VXZvZFRNc2hsT2ZZLWVnbVA2RXh1UQ?oc=5"
         },
         {
-          "title": "코인 과세 2년 유예…국내 거래소 고객 이탈 우려 덜어 - 매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QWG5talY5a2RwZ3lXeExVNzF6VTh5ejNJZWhMODFrLW5tQlZISFF1R29MeTZFd0ZIUGh3VlFXNHVLWUgtYURKR29MUE5WSWdJM0E?oc=5"
+          "title": "황운하 의원, 행정수도 특별법 소위 미상정에 강력 유감… “충청권 주민 희망고문 그만해야” - 계룡일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QOXZZM0E0U25ReUR3UU05UGtOdXV0OWlXclQyUFJCQzlYdTIyVU1GckpKQ3VDcnowQmZidFEyVVJTdHk2b0hHZTVfcjFucDBfajM5REticHNaM2dwNTc4SEF2VFcyMHdWbVHSAW5BVV95cUxQeUVIQ0VGUGdQd001aUl4b0NDQUlnN18xNndEWjNFMklGZnNvRm13bUJkRTNhd1R0dW84OUZNd0lVcmxlSWdaT2dLNXcxSG8xNDF5NmdHNGFuUDFDb0s4Q19ybVZZblo0NVJtOFUwdw?oc=5"
         }
       ],
-      "why": "검색어 '코인 세금 유예' 네이버 월 1,790회 · 구글 뉴스 24시간 기사 42건",
-      "score": 77.8
-    },
-    {
-      "title": "1주택 종부세 공제 금액, 실거주 14억·비거주 12억 차이 정리",
-      "keyword": "1주택 종부세 공제 14억",
-      "search_query": "종부세 기준 14억",
-      "search_alts": [
-        "종부세 기준 14억",
-        "종부세 실거주 비거주 차이"
-      ],
-      "trend_keyword": "",
-      "facts": "1주택자 종부세 공제를 실거주는 14억 원, 비거주는 12억 원으로 나누는 개정안이 국회 본회의를 통과했어요. 기존에는 공제 기준이 12억 원이었고, 이번에 실거주 쪽만 2억 원 올라간 셈이에요.",
-      "sides": "실거주 우대 측: 실제 사는 집과 아닌 집을 다르게 봐야 한다 / 반대 측 논리는 기사별로 확인해서 같은 무게로 정리 필요",
-      "question": "같은 1주택인데 사는 집과 아닌 집을 나눠서 세금을 매기는 것, 공정하다고 보세요?",
-      "metrics": {
-        "news_24h": 63,
-        "news_6h": 0,
-        "news_capped": false,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
-        "naver_month": 10,
-        "search_query": "종부세 기준 14억",
-        "search_naver_month": 20,
-        "in_google_suggest": false
-      },
-      "google_suggest": [
-        "종부세",
-        "종부세 기준",
-        "종부세 조회",
-        "종부세 뜻",
-        "종부세 대상",
-        "종부세 대상자",
-        "종부세 납부",
-        "종부세 고지서"
-      ],
-      "links": [
-        {
-          "title": "1주택 종부세 공제 ‘거주 14억·비거주 12억’ 개정안, 국회 통과 - KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jOWtRRlUtRng2QnVSak5jaTdkT1YxeVFmNnlGSE9iX0M1Mkp2VHdaMG5qTlV0TXpacWtlUUsxVExZTkpNeTVqRjZtRHB2ZDBxZFFlNFFaUUkyNGM?oc=5"
-        },
-        {
-          "title": "[속보]1주택 종부세 공제, 실거주 14억-비거주 12억…개정안 본회의 통과 - 동아일보",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WT19mNlRrZk5BV0V4NmJ5NE1KWkhNaEl3YWIwVFl1OHFObThDT0dVODl3TzdScy1lX09MSlcySmFTRmdKa2lIbE9NRVBVUFJiLUxGNXRXcHgwa24xVGkybGp4MFUwY250V1pwNzYwZ1B2RXNIYXNF0gFmQVVfeXFMTUpHLXJ1XzhRdmxrSnJiOVotLUQtZlFOSXZTRGlTdzRaOE9OS2t1WVlZZ0UyS3p6OVNUZ1AteVpsQXBSSThVZUZlVFFUaHdHZGhXTjZjVzFyMXBDYXJtYW1XeUZCOFRB?oc=5"
-        },
-        {
-          "title": "실거주 1주택 종부세 공제 14억·미래대응기금 신설‥국회 통과 - MBC 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1USnpzLW5wQXJlWnpyVzdUMDg0ODJlUWNWTzNMWDVfUTdQOHdWdUxyVTdfWHNna3haMzh1cG13T2ItRW9jb2lET1BrUlFzS1hWSFBaVjBXaUZ2a3hRNEsxOWJ0MzJWbTVIQUpqeE5GSS15MWF6Q25DRtIBeEFVX3lxTE9JT0lIU2pxQlpzcjdyc0d2QlhWNHNMSnhDbE41RGtEYWQ5YlJiV1JBeEpuQnZwU0VIMllGc2NVamdjT1A5WmZleXhiT3JmeklqOE92a1RISHBxaG5VVTN2dVJBaUNPWDBFUmpvSjM1UjdnZUxVMF93Tw?oc=5"
-        }
-      ],
-      "why": "검색어 '종부세 기준 14억' 네이버 월 20회 · 구글 뉴스 24시간 기사 63건",
-      "score": 63.4
+      "why": "검색어 '행정수도특별법 내용' 네이버 월 15회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 26건",
+      "score": 86.3
     }
   ],
-  "updated": "2026-12-02T23:33+09:00",
+  "updated": "2026-12-03T21:53+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 26292,
-        "output_tokens": 9044,
+        "input_tokens": 26508,
+        "output_tokens": 9576,
         "web_searches": 0,
         "calls": 2,
-        "usd": 0.143
+        "usd": 0.1488
       }
     },
     "images": {},
-    "usd": 0.143,
-    "claude_usd": 0.143,
+    "usd": 0.1488,
+    "claude_usd": 0.1488,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.143,
-    "total_krw": 200,
+    "total_usd": 0.1488,
+    "total_krw": 210,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
