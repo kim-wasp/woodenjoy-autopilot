@@ -385,6 +385,24 @@
       "picked": "클린코드 초강력 곰팡이제거제 벽 벽지 화장실 베란다 실리콘 창틀 욕실 결로, 1개, 650ml",
       "price": 12900,
       "rocket": false
+    },
+    {
+      "key": "wall-월패치-석고보드-보수",
+      "name": "월패치 석고보드 보수 패치",
+      "search": "월패치 석고보드 보수",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9851517824&itemId=29509233412&vendorItemId=96416393956&traceid=V0-153-ba78fd12a0e6e3bf&requestid=20261204084122614019445013&token=31850C%7CGM&pt=0&slot=1",
+      "status": "API 자동 (12/04) 확인 전",
+      "post_dir": "content/woodenjoy/2026-11-16-wall-hole-filling-putty-1mm-two-coats",
+      "site": "woodenjoy"
+    },
+    {
+      "key": "wall-벽-보수-퍼티-메꾸미",
+      "name": "벽 보수 퍼티 내부용 (헤라 포함)",
+      "search": "벽 보수 퍼티 메꾸미",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9746069693&itemId=29350018820&vendorItemId=96263226857&traceid=V0-153-d97ff51579ff5f42&requestid=20261204084123103138893912&token=31850C%7CGM&pt=0&slot=3",
+      "status": "API 자동 (12/04) 확인 전",
+      "post_dir": "content/woodenjoy/2026-11-16-wall-hole-filling-putty-1mm-two-coats",
+      "site": "woodenjoy"
     }
   ]
 }
