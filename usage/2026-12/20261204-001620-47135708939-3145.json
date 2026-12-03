@@ -1,0 +1,90 @@
+{
+"workflow": "스튜디오 글 만들기",
+"event": "workflow_dispatch",
+"run_id": "47135708939",
+"argv": [
+"engine/generate.py",
+"sisibibi",
+"--topic",
+"국민주권의 날 뜻, 12월 3일 첫 기념식에서 국힘만 빠진 이유"
+],
+"entries": [
+{
+"t": "2026-12-04T00:15:52+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "글 쓰기(본문·SNS)",
+"where": "generate.generate",
+"model": "claude-sonnet-5-5",
+"input": 8,
+"cache_write": 95091,
+"cache_read": 91923,
+"output": 25280,
+"web_searches": 6,
+"sec": 173.0,
+"usd": 0.56893
+},
+{
+"t": "2026-12-04T00:16:02+09:00",
+"kind": "image",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 만들기",
+"where": "imagegen.generate",
+"model": "gemini-3.1-flash-image",
+"provider": "gemini",
+"count": 1,
+"usd": 0.067,
+"krw": 94
+},
+{
+"t": "2026-12-04T00:16:03+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 방향 검수",
+"where": "imagegen.orientation",
+"model": "claude-sonnet-5-5",
+"input": 481,
+"cache_write": 0,
+"cache_read": 0,
+"output": 80,
+"web_searches": 0,
+"sec": 1.1,
+"usd": 0.00176
+},
+{
+"t": "2026-12-04T00:16:11+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "글 쓰기(본문·SNS)",
+"where": "generate.generate",
+"model": "claude-sonnet-5-5",
+"input": 1552,
+"cache_write": 0,
+"cache_read": 0,
+"output": 1118,
+"web_searches": 0,
+"sec": 7.3,
+"usd": 0.01428
+},
+{
+"t": "2026-12-04T00:16:19+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "AI 티 다듬기",
+"where": "generate.humanize",
+"model": "claude-sonnet-5-5",
+"input": 13989,
+"cache_write": 0,
+"cache_read": 0,
+"output": 1151,
+"web_searches": 0,
+"sec": 8.4,
+"usd": 0.03949
+}
+]
+}
