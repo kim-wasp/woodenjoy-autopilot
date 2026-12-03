@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-04T07:38+09:00",
+  "updated": "2026-12-04T08:35+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-09-space-aerospace-city-special-act-sacheon-goheung-r",
-      "title": "우주항공 특별법 11개월째 계류…사천·고흥 500명이 국회 간 이유",
-      "platform": "blog",
-      "at": "2026-11-10T12:01:52+09:00",
-      "state": "done",
-      "url": "https://sisibibinote.kr/posts/space-aerospace-city-special-act-sacheon-goheung-r/"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-10-night-shower-washing-machine-noise-rule-2026",
-      "title": "밤 10시 샤워·세탁기 층간소음일까? 법은 제외, 규약은 '자제'",
-      "platform": "blog",
-      "at": "2026-11-11T07:01:27+09:00",
-      "state": "done",
-      "url": "https://myinfobay.com/blog/night-shower-washing-machine-noise-rule-2026"
-    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1917,7 +1897,17 @@
       "dir": "content/woodenjoy/2026-12-03-sofa-sagging-hand-stapler-band-repair",
       "title": "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터",
       "platform": "blog",
-      "at": "2026-12-04T08:00+09:00",
+      "at": "2026-12-04T08:35:10+09:00",
+      "state": "done",
+      "url": "https://blog.naver.com/cafe_peanut/224503544410"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-04-national-sovereignty-day-ceremony-ppp-absent-holid",
+      "title": "국민주권의 날 기념식, 국힘 불참 이유 3가지와 공휴일 여부",
+      "platform": "blog",
+      "at": "2026-12-04T12:00+09:00",
       "state": "planned"
     },
     {
@@ -1936,6 +1926,15 @@
       "title": "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터",
       "platform": "threads",
       "at": "2026-12-04T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-04-national-sovereignty-day-ceremony-ppp-absent-holid",
+      "title": "국민주권의 날 기념식, 국힘 불참 이유 3가지와 공휴일 여부",
+      "platform": "threads",
+      "at": "2026-12-04T19:30+09:00",
       "state": "planned"
     },
     {
