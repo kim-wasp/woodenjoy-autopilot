@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-03-sofa-sagging-hand-stapler-band-repair",
   "site": "woodenjoy",
   "title": "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-03T13:19+09:00",
   "requested_topic": "",
   "keywords": {
@@ -236,7 +236,7 @@
     "usd": 2.1679,
     "claude_usd": 1.4615,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 2.1679,
     "total_krw": 3040,
