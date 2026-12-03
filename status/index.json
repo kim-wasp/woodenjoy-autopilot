@@ -248,7 +248,8 @@
         "raw": "크롤링됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "2026-11-24T09:20:08Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "g_requested": "2026-12-03 22:06"
     },
     "https://myinfobay.com/blog/doljanchi-gift-money-meal-cost-2026": {
       "site": "infobay",
@@ -886,13 +887,6 @@
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
   "late": [
-    {
-      "url": "https://myinfobay.com/blog/funeral-notice-text-reply-smishing-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "부고 문자 답장 예문 6개, 링크 한 번에 3000만원 빚 된 판결",
-      "state": "크롤링됨 - 현재 색인이 생성되지 않음"
-    },
     {
       "url": "https://myinfobay.com/blog/buzo-envelope-how-to-write-2026",
       "engine": "google",
