@@ -230,7 +230,8 @@
         "raw": "크롤링됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "2026-11-24T09:20:09Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "g_requested": "2026-12-03 22:06"
     },
     "https://myinfobay.com/blog/funeral-notice-text-reply-smishing-2026": {
       "site": "infobay",
@@ -887,13 +888,6 @@
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
   "late": [
-    {
-      "url": "https://myinfobay.com/blog/buzo-envelope-how-to-write-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "부조봉투 쓰는법, '삼가 고인의 명복을 빕니다'는 봉투에 안 써요",
-      "state": "크롤링됨 - 현재 색인이 생성되지 않음"
-    },
     {
       "url": "https://myinfobay.com/blog/funeral-condolence-etiquette-mistakes-2026",
       "engine": "google",
