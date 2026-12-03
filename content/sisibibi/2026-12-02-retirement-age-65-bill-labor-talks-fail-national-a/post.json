@@ -253,5 +253,10 @@
     "total_krw": 1190,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-02T23:50+09:00"
+  "approved_at": "2026-12-02T23:50+09:00",
+  "published": {
+    "blog": "posts/2026-12-03-retirement-age-65-bill-labor-talks-fail-national-a",
+    "blog_url": "https://sisibibinote.kr/posts/retirement-age-65-bill-labor-talks-fail-national-a/",
+    "blog_at": "2026-12-03T12:02:11+09:00"
+  }
 }
