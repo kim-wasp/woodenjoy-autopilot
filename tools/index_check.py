@@ -155,6 +155,7 @@ def main():
         url, at = pub.get("blog_url"), pub.get("blog_at")
         if not (url and at and url.startswith("http")):
             continue
+        url = url.replace("https://commonsense-one.vercel.app/", "https://myinfobay.com/")  # 예전 주소 (11/21 도메인 연결 전)
         age = days_since(at)
         if age < 2 or age > 90:
             continue
