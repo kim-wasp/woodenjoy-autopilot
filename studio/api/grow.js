@@ -5,6 +5,7 @@ const { guard, send, body, readJson, writeFile } = require('./_lib');
 const NB = 'status/neighbors.json';
 const BL = 'status/backlinks.json';
 const TR = 'status/threads_replied.json';
+const IX = 'status/index.json';
 
 module.exports = guard(async (req, res) => {
   const nb = (await readJson(NB)) || { candidates: [], history: [] };
@@ -12,9 +13,11 @@ module.exports = guard(async (req, res) => {
   const tr = (await readJson(TR)) || {};
   if (req.method === 'GET') {
     const fb = Object.entries(tr).flatMap(([site, r]) => Object.entries((r && r.follow_back) || {}).map(([user, at]) => ({ site, user, at })));
-    return send(res, 200, { neighbors: nb, backlinks: bl, followback: fb.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
+    const ix = (await readJson(IX)) || {};
+    return send(res, 200, { index: { late: ix.late || [], blog_missing: ix.blog_missing || [], updated: ix.updated, google_on: ix.google_on }, neighbors: nb, backlinks: bl, followback: fb.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
   }
-  const { action, blog, message, picks = [], id, site, user } = await body(req);
+  const body0 = await body(req);
+  const { action, blog, message, picks = [], id, site, user } = body0;
   const now = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');
   if (action === 'fb_done') {
     // 반하리 끝낸 사람은 명단에서 빼고 기록만 남겨요
@@ -26,6 +29,17 @@ module.exports = guard(async (req, res) => {
       await writeFile(TR, JSON.stringify(tr, null, 2) + '\n', `반하리 완료 @${user}`);
     }
     return send(res, 200, { ok: true, message: `@${user} 반하리 완료로 표시했어요` });
+  }
+  if (action === 'idx_done') {
+    // 사장님이 서치 콘솔/서치어드바이저에서 요청한 글: 할 일에서 빼고 다음 확인 때 결과만 봐요
+    const ix = (await readJson(IX)) || {};
+    const r = (ix.posts || {})[body0.url];
+    if (r) {
+      r[body0.engine === 'naver' ? 'n_requested' : 'g_requested'] = now;
+      ix.late = (ix.late || []).filter((x) => !(x.url === body0.url && x.engine === body0.engine));
+      await writeFile(IX, JSON.stringify(ix, null, 2) + '\n', '색인 요청함 표시');
+    }
+    return send(res, 200, { ok: true, message: '요청함으로 표시했어요. 며칠 뒤 다시 확인해요' });
   }
   if (action === 'fb_all') {
     // 반하리 명단 전부 완료 (12/2 사장님 요청). site 를 주면 그 계정만

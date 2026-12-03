@@ -1,0 +1,211 @@
+"""발행한 글이 구글, 네이버 검색에 들어갔는지(색인) 자동 확인 (2026-12-03 사장님 요청)
+
+- 대상: 발행 2~90일 된 글 (블로그 주소가 있는 글). 이미 들어간 글은 다시 안 봐요
+- 구글: 서치 콘솔 URL 검사 API (조회만. 일반 글은 구글이 자동 신청을 허용하지 않아요)
+  GitHub 비밀키 GSC_SA_JSON (서비스 계정 JSON). 그 계정을 서치 콘솔 각 속성에 사용자로 추가해야 해요.
+  없으면 구글 확인은 건너뛰어요. 우드엔조이(네이버 블로그)는 구글 확인 대상이 아니에요
+- 네이버: 검색 공식 API로 글 제목을 검색해서 그 주소가 나오는지 봐요 (서치어드바이저는 색인 조회 API가 없어요)
+  나오지 않으면 IndexNow로 한 번 더 알려요 (자동 재신청, 사이트 설정 indexnow_key 있는 사이트)
+- 결과: status/index.json. 발행 4일이 지나도 안 들어간 글은 관리화면 '내가 할 일'과 '네이버 키우기 → 검색 색인'에 떠요
+사용: python3 tools/index_check.py
+"""
+import base64
+import json
+import os
+import re
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import urlparse
+
+import requests
+
+ROOT = Path(__file__).resolve().parent.parent
+KST = timezone(timedelta(hours=9))
+NOW = datetime.now(KST)
+OUT = ROOT / "status/index.json"
+RECHECK_DAYS = 2      # 안 들어간 글은 이틀마다 다시 확인
+LATE_DAYS = 4         # 이 날수가 지나도 안 들어가면 사장님께 알림
+MAX_GOOGLE = 60       # 한 번에 구글 조회 최대 (하루 한도 2,000건보다 훨씬 적게)
+
+GSTATE = {  # 서치 콘솔 coverageState → 쉬운 말
+    "Submitted and indexed": "색인됨",
+    "Indexed, not submitted in sitemap": "색인됨 (사이트맵 밖)",
+    "URL is unknown to Google": "구글이 아직 모름",
+    "Discovered - currently not indexed": "발견했지만 아직 안 넣음",
+    "Crawled - currently not indexed": "읽었지만 안 넣음",
+    "Page with redirect": "다른 주소로 넘어감",
+    "Duplicate without user-selected canonical": "중복으로 봄",
+    "Duplicate, Google chose different canonical than user": "중복으로 봄 (다른 주소를 대표로)",
+    "Excluded by 'noindex' tag": "noindex 로 막힘",
+    "Blocked by robots.txt": "robots.txt 로 막힘",
+    "Not found (404)": "페이지 없음 (404)",
+}
+
+
+def j(p, d):
+    try:
+        return json.loads(Path(p).read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return d
+
+
+def days_since(at):
+    try:
+        return (NOW - datetime.fromisoformat(at)).total_seconds() / 86400
+    except Exception:  # noqa: BLE001
+        return 999
+
+
+# ---------- 구글 ----------
+def google_token():
+    raw = os.environ.get("GSC_SA_JSON", "").strip()
+    if not raw:
+        return None
+    from cryptography.hazmat.primitives import hashes, serialization
+    from cryptography.hazmat.primitives.asymmetric import padding
+    sa = json.loads(raw)
+    b64 = lambda b: base64.urlsafe_b64encode(b).rstrip(b"=").decode()  # noqa: E731
+    now = int(time.time())
+    head = b64(json.dumps({"alg": "RS256", "typ": "JWT"}).encode())
+    claim = b64(json.dumps({"iss": sa["client_email"], "scope": "https://www.googleapis.com/auth/webmasters.readonly",
+                            "aud": "https://oauth2.googleapis.com/token", "iat": now, "exp": now + 3600}).encode())
+    key = serialization.load_pem_private_key(sa["private_key"].encode(), password=None)
+    sig = b64(key.sign(f"{head}.{claim}".encode(), padding.PKCS1v15(), hashes.SHA256()))
+    r = requests.post("https://oauth2.googleapis.com/token", timeout=30,
+                      data={"grant_type": "urn:ietf:params:oauth:grant-type:jwt-bearer", "assertion": f"{head}.{claim}.{sig}"})
+    r.raise_for_status()
+    return r.json()["access_token"]
+
+
+def google_inspect(tok, url, props):
+    host = urlparse(url).netloc
+    bare = host.replace("www.", "")
+    tries = [props[host]] if props.get(host) else [f"sc-domain:{bare}", f"https://{host}/", f"https://{bare}/", f"http://{host}/"]
+    last = None
+    for prop in tries:
+        r = requests.post("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect", timeout=60,
+                          headers={"Authorization": f"Bearer {tok}"}, json={"inspectionUrl": url, "siteUrl": prop, "languageCode": "ko"})
+        if r.status_code == 200:
+            props[host] = prop
+            ix = r.json().get("inspectionResult", {}).get("indexStatusResult", {})
+            cov = ix.get("coverageState", "")
+            return {"ok": ix.get("verdict") == "PASS", "state": GSTATE.get(cov, cov or ix.get("verdict", "")),
+                    "raw": cov, "last_crawl": ix.get("lastCrawlTime", "")}
+        last = f"{r.status_code} {r.text[:160]}"
+        if r.status_code not in (403, 404, 400):
+            break
+    raise RuntimeError(last or "조회 실패")
+
+
+# ---------- 네이버 ----------
+def naver_found(url, title):
+    cid, sec = os.environ.get("NAVER_CLIENT_ID"), os.environ.get("NAVER_CLIENT_SECRET")
+    if not (cid and sec):
+        return None
+    blog = "blog.naver.com" in url
+    q = re.sub(r"[^\w\s가-힣·,.?!%~-]", " ", title)
+    q = re.sub(r"\s+", " ", q).strip()[:60]
+    r = requests.get(f"https://openapi.naver.com/v1/search/{'blog' if blog else 'webkr'}.json", timeout=20,
+                     params={"query": q, "display": 100, "sort": "sim"},
+                     headers={"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": sec})
+    if not r.ok:
+        return None
+    path = urlparse(url).path.strip("/")
+    log_no = url.rstrip("/").split("/")[-1]
+    host = urlparse(url).netloc.replace("www.", "")
+    for it in r.json().get("items", []):
+        link = it.get("link", "")
+        if (blog and log_no in link) or (not blog and host in link and (path in link or link.rstrip("/") == url.rstrip("/"))):
+            return True
+    return False
+
+
+def indexnow(site, url):
+    key = site.get("indexnow_key")
+    if not key:
+        return None
+    host = urlparse(url).netloc
+    r = requests.post("https://api.indexnow.org/indexnow", timeout=30,
+                      json={"host": host, "key": key, "keyLocation": f"https://{host}/{key}.txt", "urlList": [url]})
+    return r.status_code
+
+
+def main():
+    data = j(OUT, {"posts": {}, "props": {}})
+    data.setdefault("props", {})
+    try:
+        tok = google_token()
+    except Exception as e:  # noqa: BLE001
+        print("구글 로그인 실패:", e); tok = None
+        data["google_error"] = str(e)[:200]
+    if tok:
+        data.pop("google_error", None)
+    sites = {}
+    ng = 0
+    for f in sorted((ROOT / "content").glob("*/*/post.json")):
+        p = j(f, {})
+        pub = p.get("published") or {}
+        url, at = pub.get("blog_url"), pub.get("blog_at")
+        if not (url and at and url.startswith("http")):
+            continue
+        age = days_since(at)
+        if age < 2 or age > 90:
+            continue
+        sid = p.get("site") or f.parts[-3]
+        site = sites.setdefault(sid, j(ROOT / f"sites/{sid}/site.json", {}))
+        rec = data["posts"].setdefault(url, {"site": sid, "title": p.get("title", ""), "at": at})
+        rec["age"] = int(age)
+        own = "blog.naver.com" not in url
+        # 구글
+        g = rec.get("google") or {}
+        if own and tok and not g.get("ok") and days_since(g.get("checked", "2000-01-01T00:00+09:00")) >= RECHECK_DAYS and ng < MAX_GOOGLE:
+            try:
+                res = google_inspect(tok, url, data["props"])
+                rec["google"] = {**res, "checked": NOW.isoformat(timespec="minutes")}
+                ng += 1
+                print(f"  구글 {sid} {res['state']}: {url}")
+            except Exception as e:  # noqa: BLE001
+                rec["google"] = {**g, "error": str(e)[:160], "checked": NOW.isoformat(timespec="minutes")}
+                print(f"  구글 조회 실패 {url}: {e}")
+        # 네이버
+        n = rec.get("naver") or {}
+        if not n.get("ok") and days_since(n.get("checked", "2000-01-01T00:00+09:00")) >= RECHECK_DAYS:
+            try:
+                found = naver_found(url, rec["title"])
+            except Exception as e:  # noqa: BLE001
+                print("  네이버 검색 실패:", e); found = None
+            if found is not None:
+                n = {**n, "ok": found, "checked": NOW.isoformat(timespec="minutes")}
+                if not found and own and not n.get("repinged") and age >= LATE_DAYS:
+                    try:
+                        code = indexnow(site, url)
+                        if code:
+                            n["repinged"] = NOW.isoformat(timespec="minutes")
+                            print(f"  IndexNow 다시 알림 {code}: {url}")
+                    except Exception as e:  # noqa: BLE001
+                        print("  IndexNow 실패:", e)
+                rec["naver"] = n
+                print(f"  네이버 {sid} {'나옴' if found else '안 나옴'}: {url}")
+    # 사장님이 할 일: 늦은 글 (구글은 직접 요청, 네이버 사이트 글은 서치어드바이저 수집 요청)
+    late = []
+    for url, r in data["posts"].items():
+        if r.get("age", 0) < LATE_DAYS or r.get("age", 0) > 90:
+            continue
+        g, n = r.get("google") or {}, r.get("naver") or {}
+        own = "blog.naver.com" not in url
+        if own and g.get("checked") and not g.get("ok") and not r.get("g_requested"):
+            late.append({"url": url, "engine": "google", "site": r["site"], "title": r["title"], "state": g.get("state", "")})
+        if own and n.get("checked") and not n.get("ok") and not r.get("n_requested") and (n.get("repinged") or not sites.get(r["site"], {}).get("indexnow_key")):
+            late.append({"url": url, "engine": "naver", "site": r["site"], "title": r["title"], "state": "네이버 검색에 안 나옴"})
+    data["late"] = late
+    data["blog_missing"] = [{"url": u, "title": r["title"], "age": r.get("age")} for u, r in data["posts"].items()
+                            if "blog.naver.com" in u and (r.get("naver") or {}).get("checked") and not r["naver"].get("ok") and r.get("age", 0) >= LATE_DAYS]
+    data["updated"] = NOW.isoformat(timespec="minutes")
+    data["google_on"] = bool(tok)
+    OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"확인 끝. 사장님 요청 필요 {len(late)}건, 네이버 블로그 검색 누락 {len(data['blog_missing'])}건")
+
+
+if __name__ == "__main__":
+    main()

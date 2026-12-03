@@ -53,6 +53,12 @@ def items():
     bl = [x for x in (j("status/backlinks.json", {}) or {}).get("items", []) if x.get("status") == "확인 대기"]
     if bl:
         out.append({"id": "backlinks", "title": f"예전 글에 구매 가이드 링크 {len(bl)}건 확인", "how": "관리화면 네이버 키우기 아래에서 이대로 넣기 또는 안 넣기", "link": "#/grow"})
+    ix = j("status/index.json", {}) or {}
+    late = ix.get("late") or []
+    if late:
+        g = sum(1 for x in late if x["engine"] == "google"); n = len(late) - g
+        out.append({"id": "index", "title": "검색에 안 들어간 글 " + ", ".join(t for t in [f"구글 {g}편" if g else "", f"네이버 {n}편" if n else ""] if t),
+                    "how": "관리화면 네이버 키우기 → 검색 색인에서 주소 복사 → 서치 콘솔(또는 서치어드바이저)에 붙여 넣고 요청 → 요청함", "link": "#/grow"})
     exp = (ROOT / "topics/experience.md").read_text(encoding="utf-8") if (ROOT / "topics/experience.md").exists() else ""
     wait = re.findall(r"^## (E\d+[^\n]*)\(사장님 확인 대기\)", exp, re.M)
     if wait:

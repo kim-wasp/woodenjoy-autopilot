@@ -22,12 +22,16 @@ jobs:
         continue-on-error: true
         env: { COUPANG_ACCESS_KEY: "${{ secrets.COUPANG_ACCESS_KEY }}", COUPANG_SECRET_KEY: "${{ secrets.COUPANG_SECRET_KEY }}" }
         run: python3 tools/coupang_report.py
+      - name: 검색 색인 확인 (구글 서치 콘솔 + 네이버 검색)
+        continue-on-error: true
+        env: { GSC_SA_JSON: "${{ secrets.GSC_SA_JSON }}", NAVER_CLIENT_ID: "${{ secrets.NAVER_CLIENT_ID }}", NAVER_CLIENT_SECRET: "${{ secrets.NAVER_CLIENT_SECRET }}" }
+        run: pip install -q cryptography && python3 tools/index_check.py
       - name: 구매 가이드 링크 후보
         continue-on-error: true
         run: python3 tools/buy_backlinks.py
       - run: |
           git config user.name studio-bot; git config user.email bot@users.noreply.github.com
-          for i in 1 2 3; do git add status/ranks.json; [ -f status/coupang_report.json ] && git add status/coupang_report.json; [ -f status/backlinks.json ] && git add status/backlinks.json; git commit -qm "순위 확인 $(date +%F)" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+          for i in 1 2 3; do git add status/ranks.json; [ -f status/coupang_report.json ] && git add status/coupang_report.json; [ -f status/backlinks.json ] && git add status/backlinks.json; [ -f status/index.json ] && git add status/index.json; git commit -qm "순위 확인 $(date +%F)" || break; git pull -q --rebase && git push -q && break; sleep 5; done
       - name: 실패 알림 (휴대폰)
         if: failure()
         env:

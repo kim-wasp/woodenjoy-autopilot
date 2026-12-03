@@ -163,3 +163,10 @@
 - 12/2 사장님 글쓰기 원칙 반영: READER_GUIDE(쓰기 전 궁금한 것 3·후기 2·요즘 이슈 1 웹 검색 → reader_research 저장, 제목은 찾는 말+궁금한 말, 고객이 아는 말). 모든 블로그 사이트 build_prompt, 스레드 HOOK_COMMON 에도 한 줄. 승인 화면 점검 탭에 '독자 조사' 표시.
 - 12/2 사진 모델 4개 사이트 gemini-3-pro-image(장당 0.134달러) → gemini-3.1-flash-image(Nano Banana 2, 0.067달러). 품질 별로면 site.json image.model 되돌리기.
 - 12/2 크레딧 소진(11/15 Max 100달러 + 충전 60달러 다 씀, 하루 약 4.2달러). 사장님 충전. 시시비비·forsmartlife 글 모델 Opus → Sonnet (우드엔조이만 Opus). 품질 피드백 대기.
+
+## 12/3 검색 색인 자동 확인
+- tools/index_check.py (rank-check.yml 안에서 하루 4번, 글마다 2일 간격 재확인). 결과 status/index.json
+- 구글: URL 검사 API로 조회만 (Indexing API는 채용, 라이브 페이지 전용이라 일반 글 자동 신청은 규칙 위반이라 안 씀). 비밀키 GSC_SA_JSON(서비스 계정 JSON), 서치 콘솔 각 속성에 사용자(전체)로 추가 필요. 사장님 할 일(gsc-sa)로 등록
+- 네이버: 검색 API로 제목 검색해 주소가 나오는지 확인. 발행 4일 지나도 안 나오면 IndexNow 한 번 더(키 있는 사이트), 그래도 안 되면 사장님 할 일
+- 사장님 요청 필요 글은 관리화면 네이버 키우기 → 검색 색인 카드(주소 복사, 요청함), 내가 할 일에도 뜸
+- forsmartlife IndexNow는 사장님이 Rank Math에서 켜 둠(12/3 확인)
