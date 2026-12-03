@@ -1,0 +1,10 @@
+[정치 (시시비비노트)] 글 만들기 시작 · 주제: 국민주권의 날 뜻, 12월 3일 첫 기념식에서 국힘만 빠진 이유
+  Claude 인증: WIF (키 없이 단기 토큰)
+  대표 이미지 생성 (gemini)
+  점검에 걸림 → 고치기:
+   - 스레드: 본문 첫 줄 37자 → 한 줄 15자 안팎으로
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  비용 추정(누적): Claude $0.625 · Google AI Studio 94원
+완료: content/sisibibi/2026-12-04-national-sovereignty-day-ceremony-ppp-absent-holid · 점검 통과
+::set-output-dir::content/sisibibi/2026-12-04-national-sovereignty-day-ceremony-ppp-absent-holid
+이번 작업 비용(추정) [sisibibi / 글 만들기]: Claude $0.625 · Google AI Studio 94원
