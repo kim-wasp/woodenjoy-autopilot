@@ -1,11 +1,15 @@
 #!/bin/bash
 # 점검용 (필요할 때 바꿔 써요)
-# 12/3: forsmartlife 네이버 수집 점검 (Claude 안 씀)
-Y="Mozilla/5.0 (compatible; Yeti/1.1; +https://naver.me/spd)"
-echo "== robots"; curl -s -A "$Y" https://forsmartlife.com/robots.txt
-for u in https://forsmartlife.com/ https://forsmartlife.com/insomnia-symptoms-10-minute-rule-when-to-see-docto/ https://forsmartlife.com/flu-vaccine-november-2026-free-eligibility-timing/ https://forsmartlife.com/feed/ https://forsmartlife.com/sitemap_index.xml; do
-  curl -s -o /tmp/p -A "$Y" -w "== $u %{http_code} %{content_type} %{time_total}s %{size_download}B\n" "$u"
-  grep -oE '<meta name="robots"[^>]*>|<meta name="naver-site-verification"[^>]*>|<link rel="canonical"[^>]*>' /tmp/p | head -3
-  grep -ciE "captcha|cf-chl|challenge-platform|wordfence|access denied" /tmp/p
-done
-curl -s -A "$Y" https://forsmartlife.com/feed/ | grep -c "<item>"
+# 12/4: 11/16 벽 구멍 퍼티 글의 '링크 필요' 쿠팡 상품 링크 채우기 (Claude 안 씀, 쿠팡 API 2회)
+python3 - <<'PY'
+import json, sys
+sys.path.insert(0, "engine")
+import coupang
+f = "topics/coupang_links.json"
+d = json.load(open(f))
+items = [i for i in d["items"] if "wall-hole-filling" in (i.get("post_dir") or "") and not i.get("url")]
+print("대상", [i["name"] for i in items])
+n = coupang.fill(items, "12/04")
+for i in items: print("LINK", i["name"], "|", i.get("product_name") or i.get("title") or "", "|", i.get("url"))
+json.dump(d, open(f, "w"), ensure_ascii=False, indent=2)
+PY
