@@ -1,0 +1,237 @@
+{
+  "id": "woodenjoy/2026-12-03-mold-remover-spray-gel-wallpaper-guide",
+  "site": "woodenjoy",
+  "title": "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준",
+  "status": "ready",
+  "created_at": "2026-12-03T20:25+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "곰팡이제거스프레이",
+    "sub": [
+      "곰팡이제거제",
+      "화장실실리콘곰팡이제거",
+      "벽지곰팡이",
+      "창틀곰팡이제거"
+    ]
+  },
+  "brief": {
+    "reader": "겨울 결로로 욕실 실리콘, 창틀, 벽지에 곰팡이가 생겨 제거제를 사려는 사람",
+    "question": "곰팡이 제거 스프레이 하나로 욕실·창틀·벽지를 다 해도 되나, 아니면 무엇을 사야 하나?",
+    "answer": "타일 넓은 면은 스프레이, 실리콘·창틀 홈은 젤, 종이 벽지는 비염소 제품을 구석에 먼저 시험해 보고 쓰고, 락스 계열은 산성 세정제와 섞지 않는다.",
+    "out_of_scope": "실리콘 재시공 상세 순서, 결로 원인별 단열 공사, 곰팡이 관련 건강 진단",
+    "next_action": "집에 있는 곰팡이 제거제 뒷면 성분표를 확인하고, 곰팡이가 난 자리에 맞는 제형을 고른다"
+  },
+  "why_this_topic": "'곰팡이제거스프레이'는 월 검색 370회인데 최근 2주 검색이 +117%(데이터랩), 쇼핑 클릭이 +279%로 후보 중에서 가장 가파르게 오르고 있어요. 연관 검색어 급등 목록에서도 곰팡이제거스프레이(+38%), 창틀곰팡이제거(+62%), 곰팡이냄새(+59%)가 같이 오르는 중이에요. 겨울 결로 철이라 실제로 살 사람이 늘고 있고, 등록된 쿠팡 링크(뿌리는 곰팡이 제거제, 곰팡이 제거젤)로 비교 구매 글을 쓰기 좋아요. 최근에 쓴 창틀 곰팡이 글은 정보형(락스 덮기, 실리콘 속)이라 각도가 달라요.",
+  "reader_research": {
+    "questions": [
+      "벽지에 곰팡이 제거제 뿌려도 되나요? 뿌렸더니 하얗게 됐어요",
+      "곰팡이 제거 스프레이랑 젤 중에 뭐 사야 돼요?",
+      "락스 뿌리고 구연산이나 다른 세제 같이 써도 되나요?"
+    ],
+    "reviews": [
+      "유한클로락스 묻고답하기: 벽지에 곰팡이 제거제를 뿌렸더니 하얗게 경계선이 생겼다는 문의. 답변은 흡습성 벽지라면 성분이 벽지 염료나 접착 성분과 반응했을 가능성을 들었어요(실패 사례).",
+      "클리앙 '벽지 곰팡이 제거 실패': 유튜브 방법을 따라 했는데 변화가 없었다는 후기. 댓글에서는 뿌리는 제거제, 붓으로 바르기 같은 다른 방법을 권했어요. 틸노트 비교 글에도 스프레이가 실리콘에서 흘러내려 이틀 뒤 다시 올라왔다는 후기가 있었어요."
+    ],
+    "issue": "겨울 결로 철. 곰팡이제거스프레이 검색이 최근 2주 +117%(네이버 데이터랩, 2026년 12월 기준), 쇼핑 클릭 +279%"
+  },
+  "title_candidates": [
+    {
+      "title": "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "곰팡이 제거 스프레이, 실리콘엔 흘러내려요… 자리별로 젤·스프레이",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "곰팡이 제거 스프레이 vs 젤, 타일·실리콘·벽지 어디냐로 갈려요",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "곰팡이 제거 스프레이 사기 전, 뒷면 성분 3가지만 보세요",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "곰팡이 제거 스프레이에 구연산 더하면 손해, KF94도 못 막는 가스",
+      "pattern": "실수·손해",
+      "score": 6
+    }
+  ],
+  "title_research": "상위 글들은 대부분 '욕실 기준 스프레이 vs 젤' 비교에 머물러요. 우리는 벽지 탈색과 함께 쓰면 안 되는 성분까지, 곰팡이가 난 자리(타일, 실리콘, 벽지)별 기준으로 나눠서 갑니다.",
+  "meta_description": "스프레이는 세로로 선 실리콘에서 흘러내리고, 종이 벽지는 락스 계열에 탈색될 수 있어요. 타일·실리콘·벽지별 제형 비교표, 뒷면 성분 3가지, 같이 쓰면 안 되는 세정제를 정리했어요.",
+  "hero_prompt": "Casual smartphone photo inside a Korean apartment bedroom, slightly tilted frame, mixed warm ceiling light and cold window light. Corner of a beige paper wallpaper wall next to a window frame, with clusters of black mold spots spreading near the floor corner and one blotchy whitish bleached patch where cleaner was sprayed. A white trigger spray bottle without any label text standing on the laminate floor at the edge of the frame, a bit of a curtain and dust on the window sill visible. Center of the image relatively plain wall area. Realistic, unstaged, no people, no text, no HDR, no heavy background blur.",
+  "thumb_text": "실리콘엔 스프레이\n흘러내려요",
+  "category": "",
+  "kind": "buy",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "스페셜타임스, 곰팡이제거 스프레이 고르는 법…성분과 사용법으로 본 차이",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=464610"
+    },
+    {
+      "title": "유한클로락스 묻고답하기, 벽지에 곰팡이제거제를 뿌렸는데 안지워집니다",
+      "url": "https://yuhanclorox.com/qna/?cmd=view_post&post_id=378825"
+    },
+    {
+      "title": "한국경제, 락스로 욕실 청소할 때…조심하세요 경고 나온 이유",
+      "url": "https://www.hankyung.com/article/2025111203307"
+    },
+    {
+      "title": "뷰어스, 곰팡이 없애려다 폐 망가진다…절대 함께 쓰면 안 되는 세제 조합 2가지",
+      "url": "https://feed.viewus.co.kr/ai/article/366651/"
+    },
+    {
+      "title": "행머니, 곰팡이 제거제 타입별 비교와 소재에 맞는 선택 방법",
+      "url": "https://moneyroan.com/gompangi-jegeolje-type-guide-2026/"
+    },
+    {
+      "title": "미국 환경보호청(EPA), 집안 곰팡이 제거",
+      "url": "https://www.epa.gov/node/254913"
+    },
+    {
+      "title": "뉴욕시 보건부, 집에서 곰팡이를 예방 및 제거하는 방법",
+      "url": "https://www.nyc.gov/assets/doh/downloads/pdf/epi/prevent-and-get-rid-of-mold-ko.pdf"
+    },
+    {
+      "title": "네이트 뉴스, 집은 건조한데 곰팡이는 는다…겨울 결로가 건강까지 위협하는 이유",
+      "url": "https://m.news.nate.com/view/20260111n00842"
+    },
+    {
+      "title": "TILNOTE, 욕실 곰팡이 제거제 스프레이 vs 젤 (사용 후기)",
+      "url": "https://tilnote.io/en/pages/6a775258102bb8fb84f56b83"
+    },
+    {
+      "title": "클리앙, 벽지 곰팡이 제거 실패",
+      "url": "https://www.clien.net/service/board/park/18724079"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "오해와 진실형",
+    "ending": "링크",
+    "cover_hooks": [
+      "벽지에 뿌렸다 하얀 얼룩?",
+      "스프레이 하나면 실리콘도 끝?",
+      "락스에 섞으면 더 세진다?"
+    ],
+    "caption": "곰팡이 제거제 한 통으로 욕실, 창틀, 벽지 다 닦고 있어요?\n\n스프레이는 세로로 선 실리콘에서 금방 흘러내려요. 실리콘 줄과 창틀 홈엔 젤이 붙어 있고요.\n종이 벽지는 락스 계열에 탈색될 수 있어서 구석에 먼저 시험해 봐야 해요.\n락스 계열은 식초, 구연산, 산성 세정제와 섞으면 염소가스가 나와요.\n\n자리별 비교표와 사용 순서는 블로그 글에 정리해 뒀어요. 프로필에서 바로 열려요.\n\n집수리 노트 16번째\n#셀프인테리어 #곰팡이제거 #곰팡이제거스프레이 #욕실곰팡이 #벽지곰팡이"
+  },
+  "threads": {
+    "style": "숫자 한 방",
+    "hooks": [
+      "KF94 끼고 락스 청소, 그 마스크로 못 막아",
+      "곰팡이 스프레이 한 통 다 썼는데 실리콘은 그대로야?",
+      "벽지에 곰팡이 약 뿌렸다가 하얀 얼룩만 남았어?"
+    ],
+    "posts": [
+      "KF94 끼고 락스 청소, 그 마스크로 못 막아\n욕실 곰팡이 안 빠진다고 락스 뿌린 자리에 구연산 세제까지 붓는 거, 생각보다 흔하더라.\n둘이 만나면 염소가스가 나오는데 입자가 작아서 KF94로도 안 걸러진대.\n너네 락스랑 구연산, 같은 날 써 아니면 날 나눠 써?",
+      "1. 통 뒷면에 차아염소산나트륨 있으면 락스 계열이야\n2. 식초, 구연산, 산성 욕실세제, 염산 든 변기세정제랑 같은 날 쓰지 마\n3. 희석은 찬물로만, 창문 열고 환풍기 켜고\n4. 실리콘 줄은 스프레이보다 젤이 덜 흘러내려",
+      "벽지에 뿌려도 되는지, 스프레이랑 젤 자리별로 고르는 표는 여기 있어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "coupang_wish": [
+    {
+      "name": "벽지용 비염소 곰팡이 제거제",
+      "search": "벽지 곰팡이제거제 비염소",
+      "why": "종이 벽지나 붙박이장 안쪽 벽처럼 락스 계열에 탈색이 걱정되는 집",
+      "after": "종이 벽지라면 비염소 제품을 따로 고르세요."
+    }
+  ],
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 9.5,
+      "left": [
+        "영어 인용 과다: '환경보호청(EPA)'"
+      ]
+    },
+    "sns": {
+      "스레드1": "A",
+      "스레드2": "A",
+      "스레드3": "A",
+      "인스타": "A"
+    }
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-03T20:26+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-03T20:24+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3574자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-03T20:24+09:00",
+      "kind": "인스타: 해시태그 N개 (N개 이하)",
+      "text": "인스타: 해시태그 6개 (5개 이하)"
+    },
+    {
+      "at": "2026-12-03T20:25+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 2953자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-03T20:25+09:00",
+      "kind": "카드: N장: '사용 N단계'라고 했는데 블로그 글의 사용 순서는 N단계(N~N번)라서 내용이 어긋남",
+      "text": "카드: 6장: '사용 5단계'라고 했는데 블로그 글의 사용 순서는 4단계(1~4번)라서 내용이 어긋남"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 9950,
+        "output_tokens": 3629,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0028
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 287171,
+        "output_tokens": 47415,
+        "web_searches": 4,
+        "calls": 4,
+        "usd": 2.137
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 42812,
+        "output_tokens": 5927,
+        "web_searches": 0,
+        "calls": 5,
+        "usd": 0.1449
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 2.3517,
+    "claude_usd": 1.7411,
+    "google_usd": 0.067,
+    "other_usd": 0,
+    "google_krw": 94,
+    "total_usd": 2.3517,
+    "total_krw": 3290,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
