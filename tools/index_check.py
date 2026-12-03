@@ -202,8 +202,11 @@ def main():
         own = "blog.naver.com" not in url
         if own and g.get("checked") and not g.get("ok") and not r.get("g_requested"):
             late.append({"url": url, "engine": "google", "site": r["site"], "title": r["title"], "state": g.get("state", "")})
-        if own and n.get("checked") and not n.get("ok") and not r.get("n_requested") and (n.get("repinged") or not sites.get(r["site"], {}).get("indexnow_key")):
+        if own and n.get("checked") and not n.get("ok") and not r.get("n_requested") and (days_since(n.get("repinged", "2999-01-01T00:00+09:00")) >= RECHECK_DAYS or not sites.get(r["site"], {}).get("indexnow_key")):
             late.append({"url": url, "engine": "naver", "site": r["site"], "title": r["title"], "state": "네이버 검색에 안 나옴"})
+    # 한 번에 너무 많으면 못 해요: 최근 글부터 엔진별 10편만 (나머지는 다음에)
+    late.sort(key=lambda x: data["posts"][x["url"]].get("age", 0))
+    late = [x for x in late if x["engine"] == "google"][:10] + [x for x in late if x["engine"] == "naver"][:10]
     data["late"] = late
     data["blog_missing"] = [{"url": u, "title": r["title"], "age": r.get("age")} for u, r in data["posts"].items()
                             if "blog.naver.com" in u and (r.get("naver") or {}).get("checked") and not r["naver"].get("ok") and r.get("age", 0) >= LATE_DAYS]
