@@ -100,7 +100,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "g_requested": "2026-12-03 21:46"
     },
     "https://forsmartlife.com/insomnia-symptoms-10-minute-rule-when-to-see-docto/": {
       "site": "forsmartlife",
@@ -879,13 +880,6 @@
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
   "late": [
-    {
-      "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
-      "engine": "google",
-      "site": "forsmartlife",
-      "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    },
     {
       "url": "https://myinfobay.com/blog/wedding-flower-wreath-check-before-order-2026",
       "engine": "google",
