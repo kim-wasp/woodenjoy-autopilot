@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-02-retirement-age-65-bill-labor-talks-fail-national-a",
   "site": "sisibibi",
   "title": "정년 연장 법안, 68년생은 재고용 1년·73년생부터 65세",
-  "status": "ready",
+  "status": "published",
   "created_at": "2026-12-02T23:48+09:00",
   "requested_topic": "65세 정년 연장 노사 합의 무산, 이제 국회가 정한다? 법제화 쟁점",
   "keywords": {
@@ -257,6 +257,12 @@
   "published": {
     "blog": "posts/2026-12-03-retirement-age-65-bill-labor-talks-fail-national-a",
     "blog_url": "https://sisibibinote.kr/posts/retirement-age-65-bill-labor-talks-fail-national-a/",
-    "blog_at": "2026-12-03T12:02:11+09:00"
+    "blog_at": "2026-12-03T12:02:11+09:00",
+    "threads": [
+      "18655447483012671",
+      "18179196115455709",
+      "17873916591633075"
+    ],
+    "threads_at": "2026-12-03T20:02:57+09:00"
   }
 }
