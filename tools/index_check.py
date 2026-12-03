@@ -137,6 +137,30 @@ def indexnow(site, url):
     return r.status_code
 
 
+def sitemap_urls(home):
+    """사이트맵(색인 사이트맵이면 하위까지)의 주소 모음. 못 읽으면 None"""
+    seen, out, todo = set(), set(), [home.rstrip("/") + "/sitemap_index.xml", home.rstrip("/") + "/sitemap.xml"]
+    while todo:
+        u = todo.pop(0)
+        if u in seen or len(seen) > 30:
+            continue
+        seen.add(u)
+        try:
+            r = requests.get(u, timeout=30)
+        except Exception:  # noqa: BLE001
+            continue
+        if not r.ok or "<" not in r.text[:200]:
+            continue
+        locs = re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", r.text)
+        if "<sitemapindex" in r.text:
+            todo += locs
+        else:
+            out.update(x.rstrip("/") for x in locs)
+        if out and u.endswith("sitemap_index.xml"):
+            break
+    return out or None
+
+
 def main():
     data = j(OUT, {"posts": {}, "props": {}})
     data.setdefault("props", {})
@@ -209,6 +233,20 @@ def main():
     late.sort(key=lambda x: data["posts"][x["url"]].get("age", 0))
     late = [x for x in late if x["engine"] == "google"][:10] + [x for x in late if x["engine"] == "naver"][:10]
     data["late"] = late
+    # 사이트맵에 빠진 글 (12/3 forsmartlife Rank Math 사이트맵이 11/23 글부터 멈춰 있었음)
+    miss = {}
+    for sid, site in sites.items():
+        home = (site.get("blog") or {}).get("url") or site.get("url") or ""
+        if not home.startswith("http") or "blog.naver.com" in home:
+            continue
+        sm = sitemap_urls(home)
+        if sm is None:
+            continue
+        m = [u for u, r in data["posts"].items() if r["site"] == sid and r.get("age", 0) >= 1 and u.rstrip("/") not in sm]
+        if m:
+            miss[sid] = m
+            print(f"  사이트맵에 빠진 글 {sid}: {len(m)}편")
+    data["sitemap_missing"] = miss
     data["blog_missing"] = [{"url": u, "title": r["title"], "age": r.get("age")} for u, r in data["posts"].items()
                             if "blog.naver.com" in u and (r.get("naver") or {}).get("checked") and not r["naver"].get("ok") and r.get("age", 0) >= LATE_DAYS]
     data["updated"] = NOW.isoformat(timespec="minutes")
