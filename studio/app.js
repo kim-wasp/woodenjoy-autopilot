@@ -467,7 +467,7 @@ async function viewGrow() {
     if (!late.length) return '<p class="muted small">지금은 요청할 글이 없어요</p>';
     const sites = [...new Set(late.map((x) => x.site))];
     const row = (x) => `<div class="item" style="flex-wrap:wrap"><div class="t"><span class="small"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></span><span class="small muted">${esc(x.state)}</span></div><div class="btns"><button class="ghost small" data-cp="${esc(x.url)}">주소 복사</button><button class="btn small" data-ix="${esc(x.engine)}|${esc(x.url)}">요청함</button></div></div>`;
-    return sites.map((sid) => `<h3 style="margin:16px 0 4px">${esc(siteName(sid))}</h3>${[['google', '구글 (서치 콘솔 → 색인 생성 요청)'], ['naver', '네이버 (서치어드바이저 → 웹 페이지 수집)']].map(([eng, label]) => { const xs = late.filter((x) => x.site === sid && x.engine === eng); return xs.length ? `<p class="small" style="margin:8px 0 2px"><b>${label}</b> ${xs.length}편</p>${xs.map(row).join('')}` : ''; }).join('')}`).join('');
+    return sites.map((sid) => `<h3 style="margin:16px 0 4px">${esc(siteName(sid))}</h3>${[['google', '구글 (서치 콘솔 → 색인 생성 요청)'], ['naver', '네이버 (서치어드바이저 → 웹 페이지 수집)']].map(([eng, label]) => { const xs = late.filter((x) => x.site === sid && x.engine === eng); return xs.length ? `<div style="display:flex;align-items:center;gap:10px;margin:8px 0 2px"><p class="small" style="margin:0"><b>${label}</b> ${xs.length}편</p><button class="ghost small" data-ixall="${esc(sid)}|${eng}">전부 요청함</button></div>${xs.map(row).join('')}` : ''; }).join('')}`).join('');
   })()}${(ix.blog_missing || []).length ? `<p class="small muted" style="margin-top:10px">우드엔조이 블로그 글 중 네이버 블로그 검색에 제목으로 안 나오는 글 ${ix.blog_missing.length}편 (블로그는 직접 요청 방법이 없어 참고만): ${ix.blog_missing.slice(0, 5).map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`).join(', ')}</p>` : ''}</div></div>`;
   const post = async (b) => { try { const r = await api('grow', { method: 'POST', body: b }); toast(r.message || '저장했어요'); setTimeout(viewGrow, 1200); } catch (e) { if (e.message !== 'login') toast(e.message); } };
   const pk = $('#pick');
@@ -477,6 +477,7 @@ async function viewGrow() {
   $('#main').querySelectorAll('[data-no]').forEach((b) => { b.onclick = () => post({ action: 'reject_link', id: b.dataset.no }); });
   const fa = $('#fball'); if (fa) fa.onclick = () => { if (confirm(`반하리 명단 ${fb.length}명을 모두 완료로 표시할까요? 앱에서 팔로우·하트를 다 누른 뒤에 눌러 주세요.`)) post({ action: 'fb_all' }); };
   $('#main').querySelectorAll('[data-cp]').forEach((b) => { b.onclick = async () => { try { await navigator.clipboard.writeText(b.dataset.cp); toast('주소를 복사했어요'); } catch { prompt('주소를 복사하세요', b.dataset.cp); } }; });
+  $('#main').querySelectorAll('[data-ixall]').forEach((b) => { b.onclick = () => { const [site, engine] = b.dataset.ixall.split('|'); if (confirm(`${siteName(site)} ${engine === 'google' ? '구글' : '네이버'} 목록을 전부 요청함으로 바꿀까요?`)) post({ action: 'idx_all', site, engine }); }; });
   $('#main').querySelectorAll('[data-ix]').forEach((b) => { b.onclick = () => { const [engine, ...u] = b.dataset.ix.split('|'); post({ action: 'idx_done', engine, url: u.join('|') }); }; });
   $('#main').querySelectorAll('[data-fb]').forEach((b) => { b.onclick = () => { const [site, user] = b.dataset.fb.split('|'); post({ action: 'fb_done', site, user }); }; });
 }

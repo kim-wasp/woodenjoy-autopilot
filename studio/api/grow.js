@@ -30,6 +30,16 @@ module.exports = guard(async (req, res) => {
     }
     return send(res, 200, { ok: true, message: `@${user} 반하리 완료로 표시했어요` });
   }
+  if (action === 'idx_all') {
+    // 한 사이트의 구글 또는 네이버 목록을 한 번에 요청함으로
+    const ix = (await readJson(IX)) || {};
+    const key = body0.engine === 'naver' ? 'n_requested' : 'g_requested';
+    const hit = (ix.late || []).filter((x) => x.site === body0.site && x.engine === body0.engine);
+    for (const x of hit) { const r = (ix.posts || {})[x.url]; if (r) r[key] = now; }
+    ix.late = (ix.late || []).filter((x) => !(x.site === body0.site && x.engine === body0.engine));
+    if (hit.length) await writeFile(IX, JSON.stringify(ix, null, 2) + '\n', `색인 요청함 ${hit.length}편 표시`);
+    return send(res, 200, { ok: true, message: `${hit.length}편을 요청함으로 표시했어요. 며칠 뒤 다시 확인해요` });
+  }
   if (action === 'idx_done') {
     // 사장님이 서치 콘솔/서치어드바이저에서 요청한 글: 할 일에서 빼고 다음 확인 때 결과만 봐요
     const ix = (await readJson(IX)) || {};
