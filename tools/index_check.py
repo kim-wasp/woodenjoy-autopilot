@@ -101,14 +101,20 @@ def google_inspect(tok, url, props):
 # ---------- 네이버 ----------
 def naver_found(url, title):
     cid, sec = os.environ.get("NAVER_CLIENT_ID"), os.environ.get("NAVER_CLIENT_SECRET")
-    if not (cid and sec):
-        return None
+    hid, hkey = os.environ.get("NAVER_HUB_ID"), os.environ.get("NAVER_HUB_KEY")
     blog = "blog.naver.com" in url
+    kind = "blog" if blog else "webkr"
     q = re.sub(r"[^\w\s가-힣·,.?!%~-]", " ", title)
     q = re.sub(r"\s+", " ", q).strip()[:60]
-    r = requests.get(f"https://openapi.naver.com/v1/search/{'blog' if blog else 'webkr'}.json", timeout=20,
-                     params={"query": q, "display": 100, "sort": "sim"},
-                     headers={"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": sec})
+    params = {"query": q, "display": 100, "sort": "sim"}
+    if cid and sec:
+        r = requests.get(f"https://openapi.naver.com/v1/search/{kind}.json", timeout=20, params=params,
+                         headers={"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": sec})
+    elif hid and hkey:  # NAVER API HUB (같은 검색 API)
+        r = requests.get(f"https://naverapihub.apigw.ntruss.com/search/v1/{kind}", timeout=20, params=params,
+                         headers={"X-NCP-APIGW-API-KEY-ID": hid, "X-NCP-APIGW-API-KEY": hkey})
+    else:
+        return None
     if not r.ok:
         return None
     path = urlparse(url).path.strip("/")
