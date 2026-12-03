@@ -3,7 +3,8 @@
     "deploymentEnabled": {
       "studio/**": false,
       "studio-logs": false,
-      "media": false
+      "media": false,
+      "main": false
     }
   },
   "functions": {

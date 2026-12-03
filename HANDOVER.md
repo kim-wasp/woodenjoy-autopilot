@@ -170,3 +170,7 @@
 - 네이버: 검색 API로 제목 검색해 주소가 나오는지 확인. 발행 4일 지나도 안 나오면 IndexNow 한 번 더(키 있는 사이트), 그래도 안 되면 사장님 할 일
 - 사장님 요청 필요 글은 관리화면 네이버 키우기 → 검색 색인 카드(주소 복사, 요청함), 내가 할 일에도 뜸
 - forsmartlife IndexNow는 사장님이 Rank Math에서 켜 둠(12/3 확인)
+
+## 12/3 Vercel 하루 배포 한도
+- 상태 기록 커밋(스레드 답글, 색인 요청함 등)도 Vercel 배포로 세어져 하루 한도 초과 → 관리화면 변경이 24시간 반영 안 됨
+- vercel.json git.deploymentEnabled.main=false, 대신 .github/workflows/studio-deploy.yml 이 studio/** 바뀐 push 때만 Deploy Hook 호출 (비밀키 VERCEL_DEPLOY_HOOK, 가이드 16번, 할 일 vercel-hook)

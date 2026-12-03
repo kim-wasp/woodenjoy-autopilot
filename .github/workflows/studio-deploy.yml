@@ -1,0 +1,18 @@
+name: studio-deploy
+# 관리화면(studio/)이 바뀐 커밋만 Vercel 에 배포 (12/3: 상태 기록 커밋까지 배포로 세어져 하루 한도 초과)
+# Vercel 자동 배포는 main 에서 꺼 두고(vercel.json git.deploymentEnabled), 여기서 Deploy Hook 을 불러요
+on:
+  push:
+    branches: [main]
+    paths: ["studio/**"]
+  workflow_dispatch:
+concurrency: { group: studio-deploy, cancel-in-progress: true }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Vercel 배포 요청
+        env: { HOOK: "${{ secrets.VERCEL_DEPLOY_HOOK }}" }
+        run: |
+          if [ -z "$HOOK" ]; then echo "VERCEL_DEPLOY_HOOK 비밀키가 없어요 (연결 가이드 16번)"; exit 1; fi
+          curl -fsS -X POST "$HOOK" | head -c 300
