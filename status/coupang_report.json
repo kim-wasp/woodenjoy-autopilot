@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-02",
- "period": "2026-11-02 ~ 2026-12-01",
+ "updated": "2026-12-03",
+ "period": "2026-11-03 ~ 2026-12-02",
  "total_30d": {
-  "click": 1,
+  "click": 3,
   "order": 0,
   "cancel": 0,
   "commission": 0.0,
@@ -16,11 +16,29 @@
    "cancel": 0,
    "commission": 0.0,
    "gmv": 0.0
+  },
+  {
+   "date": "20261202",
+   "click": 2,
+   "order": 0,
+   "cancel": 0,
+   "commission": 0.0,
+   "gmv": 0.0
   }
  ],
  "orders": [],
  "by_post": {
   "창문 결로방지 테이프 붙였는데 유리는 그대로? 습도 60%부터 보세요": {
+   "clicks": 1,
+   "orders": 0,
+   "commission": 0
+  },
+  "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터": {
+   "clicks": 1,
+   "orders": 0,
+   "commission": 0
+  },
+  "아침마다 현관문 결로 줄줄? 습기보다 문틀 틈부터 보세요": {
    "clicks": 1,
    "orders": 0,
    "commission": 0
