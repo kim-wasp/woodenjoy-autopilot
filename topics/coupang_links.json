@@ -333,6 +333,45 @@
       "picked": "결로억제 곰팡이 방지 보온 냉기차단 접착식 단열벽지 폼블럭 폼패널 단열재, 폼블럭_아트그레이, 1개",
       "price": 26000,
       "rocket": false
+    },
+    {
+      "key": "post-11",
+      "name": "핸드타카 (손타카)",
+      "search": "핸드타카 스테이플건 타카핀 포함",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9724278895&itemId=29100289727&vendorItemId=95781034994&traceid=V0-153-a1e6fe05515730f8&requestid=20261203131827940186500520&token=31850C%7CGM&pt=0&slot=1",
+      "status": "API 자동 (12/03) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-03-sofa-sagging-hand-stapler-band-repair",
+      "after": "손타카는 설명서에 적힌 핀 폭부터 확인하고",
+      "site": "woodenjoy",
+      "picked": "해이톡 목공용 타카건 수동 핸드 타카기 타카핀(2000PCS) 포함",
+      "price": 9900,
+      "rocket": true
+    },
+    {
+      "key": "post-12",
+      "name": "소파밴드 (이태리밴드)",
+      "search": "소파 고무밴드 이태리밴드",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=7974632350&itemId=22102546155&vendorItemId=76211303402&traceid=V0-153-7e19eb6f5119d395&requestid=20261203131828478284561138&token=31850C%7CGM&pt=0&slot=1",
+      "status": "API 자동 (12/03) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-03-sofa-sagging-hand-stapler-band-repair",
+      "after": "소파밴드는 길이 단위로 팔아서 넉넉히",
+      "site": "woodenjoy",
+      "picked": "자코모 뉴트 3인 데이위브 패브릭 소파+스툴",
+      "price": 1510000.0,
+      "rocket": false
+    },
+    {
+      "key": "post-13",
+      "name": "소파 보강용 고탄성 스펀지",
+      "search": "소파 꺼짐 보강 고탄성 스펀지",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=4869090581&itemId=9212089711&vendorItemId=72338145024&traceid=V0-153-5d26c3c57b295c75&requestid=20261203131828944281397968&token=31850C%7CGM&pt=0&slot=4",
+      "status": "API 자동 (12/03) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-03-sofa-sagging-hand-stapler-band-repair",
+      "after": "보강 스펀지는 꺼진 칸 크기를 재고",
+      "site": "woodenjoy",
+      "picked": "올폼 방석용 고탄성 스펀지 SRH30 4p",
+      "price": 14000,
+      "rocket": true
     }
   ]
 }
