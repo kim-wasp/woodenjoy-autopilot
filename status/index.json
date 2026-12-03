@@ -49,7 +49,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "g_requested": "2026-12-03 21:51"
     },
     "https://forsmartlife.com/kimjang-back-pain-rest-posture-warning-signs/": {
       "site": "forsmartlife",
@@ -902,13 +903,6 @@
       "site": "infobay",
       "title": "부고 문자 답장 예문 6개, 링크 한 번에 3000만원 빚 된 판결",
       "state": "크롤링됨 - 현재 색인이 생성되지 않음"
-    },
-    {
-      "url": "https://forsmartlife.com/postmeal-bloating-indigestion-eating-habits-warnin/",
-      "engine": "google",
-      "site": "forsmartlife",
-      "title": "식후 더부룩함·소화불량, 먼저 바꿀 식사 습관 5가지와 병원 갈 신호",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
     },
     {
       "url": "https://myinfobay.com/blog/buzo-envelope-how-to-write-2026",
