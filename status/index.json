@@ -32,7 +32,8 @@
         "raw": "발견됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "g_requested": "2026-12-03 21:51"
     },
     "https://forsmartlife.com/postmeal-bloating-indigestion-eating-habits-warnin/": {
       "site": "forsmartlife",
@@ -910,13 +911,6 @@
       "site": "infobay",
       "title": "부조봉투 쓰는법, '삼가 고인의 명복을 빕니다'는 봉투에 안 써요",
       "state": "크롤링됨 - 현재 색인이 생성되지 않음"
-    },
-    {
-      "url": "https://forsmartlife.com/norovirus-symptoms-prevention-disinfection/",
-      "engine": "google",
-      "site": "forsmartlife",
-      "title": "노로바이러스 증상·예방법: 손소독제 말고 비누, 굴은 85℃에서 1분",
-      "state": "발견됨 - 현재 색인이 생성되지 않음"
     },
     {
       "url": "https://myinfobay.com/blog/funeral-condolence-etiquette-mistakes-2026",
