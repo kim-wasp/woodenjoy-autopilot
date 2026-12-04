@@ -1,7 +1,7 @@
 {
   "id": "sisibibi/2026-11-07-fabricated-indictment-special-counsel-passed-next-",
   "site": "sisibibi",
-  "title": "조작기소 특검법 통과, 남은 건 국무회의…7번째 특검 수사대상 12개",
+  "title": "조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리",
   "status": "published",
   "created_at": "2026-11-07T11:27+09:00",
   "requested_topic": "조작기소 특검법 통과, 남은 건 대통령 재가뿐…7번째 특검은 뭘 수사하나",
@@ -24,7 +24,7 @@
     "next_action": "10일 국무회의 결과와 국민의힘의 특검 후보 추천 참여 여부를 지켜보기"
   },
   "why_this_topic": "11월 6일 본회의 통과 직후라 '조작기소 특검법 통과·공포·수사대상' 검색이 몰리는 시점이에요. 기사들이 수사 대상 개수(12개와 17개)와 임명 날짜(21일과 22일)를 다르게 써서 헷갈리기 쉬워요. 그래서 절차·일정·대상·양쪽 논리를 한 번에 정리한 글이 필요해요. 기존 글(필리버스터, 표결 당일)과 달리 통과 '이후'의 절차와 수사 범위만 다뤄요.",
-  "meta_description": "조작기소 특검법이 6일 찬성 167표로 국회를 통과했어요. 이제 국무회의와 공포가 남았고 특검 임명은 21~22일께로 예상돼요. 수사대상 12개와 309명·200일 규모, 양쪽 쟁점을 한 번에 정리했어요.",
+  "meta_description": "조작기소 특검법이 11월 17일 국무회의를 통과하고 19일 공포됐어요. 다음은 특검 후보 추천과 임명이에요. 수사대상 12개와 309명·200일 규모, 양쪽 쟁점을 정리했어요.",
   "hero_prompt": "Wide shot of an empty South Korean National Assembly plenary chamber in soft evening light, rows of empty wooden desks and chairs, a neat stack of bound legal documents on a desk in the foreground, calm and neutral mood, no people, no text, no logos, no party colors",
   "thumb_text": "",
   "category": "정책과 법안",
@@ -126,6 +126,14 @@
       "at": "2026-11-07T11:27+09:00",
       "kind": "블로그: 핵심 부분이 N자 (짧고 쉽게 N자 이내로)",
       "text": "블로그: 핵심 부분이 1203자 (짧고 쉽게 1200자 이내로)"
+    }
+  ],
+  "title_history": [
+    {
+      "title": "조작기소 특검법 통과, 남은 건 국무회의…7번째 특검 수사대상 12개",
+      "meta_description": "조작기소 특검법이 6일 찬성 167표로 국회를 통과했어요. 이제 국무회의와 공포가 남았고 특검 임명은 21~22일께로 예상돼요. 수사대상 12개와 309명·200일 규모, 양쪽 쟁점을 한 번에 정리했어요.",
+      "until": "2026-12-04",
+      "why": "구글 1위 노출 28 클릭 0, 국무회의 지난 소식"
     }
   ]
 }
