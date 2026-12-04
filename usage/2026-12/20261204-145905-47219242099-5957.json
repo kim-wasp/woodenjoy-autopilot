@@ -1,0 +1,43 @@
+{
+"workflow": "속보 감지",
+"event": "workflow_dispatch",
+"run_id": "47219242099",
+"argv": [
+"engine/issue.py",
+"watch"
+],
+"entries": [
+{
+"t": "2026-12-04T14:58:57+09:00",
+"kind": "claude",
+"site": "woodenjoy",
+"task": "속보 감지",
+"purpose": "속보 고르기",
+"where": "issue.pick",
+"model": "claude-haiku-5-5",
+"input": 2577,
+"cache_write": 0,
+"cache_read": 0,
+"output": 815,
+"web_searches": 0,
+"sec": 4.0,
+"usd": 0.00067
+},
+{
+"t": "2026-12-04T14:59:05+09:00",
+"kind": "claude",
+"site": "woodenjoy",
+"task": "속보 감지",
+"purpose": "속보 글 쓰기",
+"where": "issue.write",
+"model": "claude-sonnet-5-5",
+"input": 8,
+"cache_write": 36070,
+"cache_read": 40036,
+"output": 738,
+"web_searches": 3,
+"sec": 8.2,
+"usd": 0.13558
+}
+]
+}
