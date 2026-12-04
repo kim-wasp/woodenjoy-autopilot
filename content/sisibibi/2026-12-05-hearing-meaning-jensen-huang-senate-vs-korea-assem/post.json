@@ -1,0 +1,257 @@
+{
+  "id": "sisibibi/2026-12-05-hearing-meaning-jensen-huang-senate-vs-korea-assem",
+  "site": "sisibibi",
+  "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
+  "status": "ready",
+  "created_at": "2026-12-05T05:40+09:00",
+  "requested_topic": "청문회 뜻, 젠슨 황이 미국 의회에 불려간 이유와 한국 국회 청문회 차이",
+  "keywords": {
+    "main": "청문회 뜻",
+    "sub": [
+      "청문회 젠슨 황",
+      "청문회 증인",
+      "청문회 영어로",
+      "인사청문회",
+      "청문회 결과",
+      "청문회 요약"
+    ]
+  },
+  "brief": {
+    "reader": "젠슨 황 청문회 뉴스를 보다가 청문회가 정확히 뭔지, 한국 국회 청문회와 뭐가 다른지 궁금한 사람",
+    "question": "청문회는 무엇이고, 젠슨 황은 왜 불려갔고, 한국 국회 청문회와 뭐가 다를까?",
+    "answer": "청문회는 증인을 불러 직접 듣고 따지는 자리이고, 젠슨 황은 AI 칩 중국 우회 반출 의혹 때문에 선서하고 증언했어요. 증인 선서와 위증 처벌은 한국과 비슷하고, 진행 방식은 비교 보도가 갈려요.",
+    "out_of_scope": "젠슨 황의 사생활 보도, 엔비디아 주가 전망, 미국 의회 소환장·의회모욕죄 같은 확인하지 못한 미국 제도 설명",
+    "next_action": "다음 청문회 뉴스를 볼 때 입법·조사·인사 중 어느 종류인지, 증인이 선서했는지 두 가지부터 확인하기"
+  },
+  "why_this_topic": "지정된 주제예요. '청문회 뜻'은 네이버 월 1,030회 검색어이고, 구글 트렌드에서 '젠슨 황'이 20000+로 급등했어요. 12월 3일(현지시간) 상원 은행위원회 공개 청문회가 열려서 뜻과 한국 차이를 함께 찾는 사람이 늘 때예요.",
+  "reader_research": {
+    "questions": [
+      "청문회가 정확히 뭐예요? 국정감사랑 뭐가 달라요?",
+      "젠슨 황은 왜 미국 청문회에 불려갔어요? 결과가 어떻게 됐어요?",
+      "청문회 증인은 꼭 나가야 해요? 안 나가거나 거짓말하면 어떻게 돼요?"
+    ],
+    "reviews": [
+      "한국경제: 청문회가 끝난 뒤 '정말 잔인한 청문회였다'는 평가가 나왔고, 의원들이 여야 가리지 않고 수출통제 위반을 캐물었다고 전했어요.",
+      "WSJ 칼럼(한국경제 인용): 미국 청문회도 카메라를 의식한 과시성 발언이 많고 알맹이가 부족한 경우가 많다는 불만이 나왔어요."
+    ],
+    "issue": "12월 1일 하원 비공개 조사, 2일 엔비디아 법무총괄 조사에 이어 3일(현지시간) 상원 은행위원회가 젠슨 황을 단독 증인으로 불러 공개 청문회를 열었어요. 한국 시간으로는 4일 0시에 시작했어요."
+  },
+  "title_candidates": [
+    {
+      "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
+      "pattern": "대상·상황",
+      "score": 8
+    },
+    {
+      "title": "청문회 뜻, 증인이 거짓말하면 징역 1~10년…젠슨 황 청문회로 보니",
+      "pattern": "숫자·기준",
+      "score": 8
+    },
+    {
+      "title": "청문회 뜻 헷갈리면 3가지만, 입법·조사·인사 중 뭔지부터",
+      "pattern": "실수·손해",
+      "score": 7
+    },
+    {
+      "title": "청문회 뜻, 미국은 첫 질문까지 23분…한국 청문회는 왜 길까",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "청문회 뜻, 불려간 CEO가 한 문단만 더 읽게 해 달라고 한 이유",
+      "pattern": "짜증 장면",
+      "score": 6
+    }
+  ],
+  "title_research": "상위 글은 '인사청문회란?' 같은 사전식 정의와 백과 설명이 대부분이고 요즘 실제 사건과 숫자가 없어요. 이 글은 젠슨 황 청문회 사례로 뜻을 풀고, 증인 선서와 처벌 같은 한국 제도 차이를 붙여요.",
+  "meta_description": "젠슨 황은 3일 선서하고 3시간 넘게 증언했고, 하원 비공개 조사는 12시간 가까이였어요. 한국 청문회 3종류와 위증 징역 1~10년 기준을 비교해요.",
+  "hero_prompt": "Empty U.S. Senate hearing room, a lone witness table with a microphone and blank name placard facing a raised dais, soft daylight through tall windows, documents stacked neatly, no people, no text, no logos",
+  "thumb_text": "",
+  "category": "국제정치",
+  "kind": "",
+  "summary": [],
+  "conclusion": "청문회는 증인을 불러 직접 듣고 따지는 자리예요. 젠슨 황은 선서하고 3시간 넘게 중국 우회 반출 의혹에 답했어요.",
+  "opinion": "미국이든 중국이든 엔비디아칩을 정치적으로 이용하려하지 않았으리라는 생각은 들지 않는다.\n어떤 기업이라도 일정 이상의 규모가 되고 그들의 재화가 영향력이 있게된 다음부터는 정치권에서 가만 두려하지 않았을테니까...\n다만 그 한쪽이 많은 나라들이 두려워하면서도 싫어하는 두나라 즉, 미국과 중국이라는 사실이고 자칫 서로의 심기를 건드려 극단적인 결정을 하게될까 두렵다. 혹은 그 두나라가 엔비디아를 못살게 굴어서 세계 경제적 혼란이 올까봐 두려울 뿐이다. 삼성이나 sk하이닉스 같은 기업이 있어 반사이익을 얻는 부분도 있겠지만...",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "'청문회 출석' 젠슨 황 \"진실 밝히겠다\"…美의회, 진상 규명 한목소리 - 뉴스1",
+      "url": "https://www.news1.kr/world/usa-canada/6375697"
+    },
+    {
+      "title": "'청문회 출석' 젠슨 황 \"진실 밝히겠다\" - 네이트뉴스",
+      "url": "https://m.news.nate.com/view/20261203n40729"
+    },
+    {
+      "title": "\"정말 잔인한 청문회였다\" ...3시간여만에 종료 - 한국경제",
+      "url": "https://www.hankyung.com/article/202612048572i"
+    },
+    {
+      "title": "젠슨 황, 美 의회에서 시험대에 오르다 [이번주 WSJ] - 한국경제",
+      "url": "https://www.hankyung.com/article/202612049494i"
+    },
+    {
+      "title": "\"거짓말하고 있다\"…美 상원, 젠슨 황 3시간30분 추궁 - 파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612040442039388"
+    },
+    {
+      "title": "\"트럼프, 中 칩 판매 수익 50% 원했었다\" - 이데일리",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03503046645674912"
+    },
+    {
+      "title": "\"트럼프, 中 칩 판매수익 절반 요구\" 엔비디아 의회 증언 파장 - 서플",
+      "url": "https://supple.kr/news/cmx7xj14wdwp5qv7i3x8qaf2b"
+    },
+    {
+      "title": "트럼프의 의회 장악력 흔들리나…젠슨 황 증언과 엡스타인 법안 - NEWS M",
+      "url": "https://www.newsm.com/news/articleView.html?idxno=26867"
+    },
+    {
+      "title": "젠슨 황 상원 청문회, 의혹 못 풀고 불신 키워 - 서플",
+      "url": "https://supple.kr/news/cmx8g3r6y6jtisra17b3x063q"
+    },
+    {
+      "title": "엔비디아 황 CEO 상원 청문회 증언 - 헤드토픽",
+      "url": "https://kr.headtopics.com/news/5064448708463561283107-90438728"
+    },
+    {
+      "title": "한국선 의원들 공방만 몇 시간…젠슨 황 청문회로 본 美 국회 - 네이트뉴스",
+      "url": "https://news.nate.com/view/20261204n00727"
+    },
+    {
+      "title": "청문회 - 한국민족문화대백과사전",
+      "url": "https://encykorea.aks.ac.kr/Article/E0056444"
+    },
+    {
+      "title": "기록으로 만나는 대한민국 인사청문회 - 국가기록원",
+      "url": "https://theme.archives.go.kr/next/koreaOfRecord/personnelHearing.do"
+    },
+    {
+      "title": "인사청문회란 무엇일까 [정치용어번역기⑬] - 쿠키뉴스",
+      "url": "https://www.kukinews.com/article/view/kuk202609070147"
+    },
+    {
+      "title": "국정감사 증인 출석 의무와 법적 책임 - 산업안전",
+      "url": "https://www.sano.co.kr/%EA%B5%AD%EC%A0%95%EA%B0%90%EC%82%AC-%EC%A6%9D%EC%9D%B8-%EC%B6%9C%EC%84%9D-%EC%9D%98%EB%AC%B4%EC%99%80-%EB%B2%95%EC%A0%81-%EC%B1%85%EC%9E%84"
+    },
+    {
+      "title": "판례 국회에서의증언감정등에관한법률위반(제12조) - 국가법령정보센터",
+      "url": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=70560"
+    },
+    {
+      "title": "국회에서의 증언·감정 등에 관한 법률 일부개정법률안 - 법제처 국민참여입법센터",
+      "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2213213/detailRP"
+    },
+    {
+      "title": "'청문회도 동행명령장 발부' 증감법 개정안 국회 본회의 통과 - 뉴시스",
+      "url": "https://www.newsis.com/view/NISX20241128_0002976738"
+    },
+    {
+      "title": "국회증언감정법 개정안의 주요 내용과 시사점 - 법률신문",
+      "url": "https://www.lawtimes.co.kr/LawFirm-NewsLetter/204252"
+    },
+    {
+      "title": "국감 피해 꼼수 해외 출장 이제 끝? 증언감정법 발의 - 국민일보",
+      "url": "https://www.kmib.co.kr/article/view.asp?arcid=1750064276"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads"
+  ],
+  "blog_platform": "static",
+  "instagram": null,
+  "threads": {
+    "style": "썰 한 장면",
+    "hooks": [
+      "한 문단만 더 읽게 해달라고 빌던 CEO 봤어?",
+      "청문회 시작하고 23분 만에 첫 질문이 나왔어.",
+      "청문회 질문까지 몇 시간, 이게 우리 국회잖아"
+    ],
+    "posts": [
+      "청문회 시작하고 23분 만에 첫 질문이 나왔어.\n3일 미국 상원에 단독 증인으로 앉은 젠슨 황은 발언 시간이 끝났다는 말에 한 문단만 더 읽겠다고 사정했어.\n의사진행발언을 한 의원도 딱 한 명이었고.\n시간 칼같이 끊는 미국식 vs 절차 발언도 다 하는 한국식, 넌 어느 쪽이 나아?",
+      "1. 한국 청문회는 입법·조사·인사 3종류야.\n2. 증인은 선서하고, 거짓말하면 1년 이상 10년 이하 징역이야.\n3. 23분 얘기는 한 언론의 비교 내용이고, WSJ는 미국 청문회도 카메라 의식한 과시성 발언이 많다고 꼬집었어.\n황 CEO는 3일 오전 10시쯤 시작해서 오후 1시 20분쯤까지 답했어.",
+      "청문회 뜻부터 한국이랑 다른 점까지 한 번에 적은 글이야. {LINK}"
+    ],
+    "topic_tag": "정치"
+  },
+  "revision": 0,
+  "signature": {
+    "verdict": {
+      "issue": "젠슨 황 청문회에서 트럼프 대통령의 중국 칩 수익 50% 요구가 확인됐나?",
+      "rows": [
+        {
+          "who": "그레고리 믹스 하원 외교위 민주당 간사",
+          "claim": "트럼프 대통령이 H200 중국 판매 수익 50%를 요구했다가 협상 끝에 25%가 됐다",
+          "check": "비공개 증언 내용을 의원이 전한 것이고, 보도는 이 전언에 근거해요(이데일리·뉴스1 등)",
+          "status": "확인 중"
+        },
+        {
+          "who": "토드 블랜치 미국 법무부 장관",
+          "claim": "반도체 불법 판매 수사에 엔비디아는 포함되지 않는다",
+          "check": "폭스뉴스 출연 발언으로 보도됐고, 수사 여부를 따로 확인한 자료는 없어요",
+          "status": "확인 중"
+        },
+        {
+          "who": "마이클 매콜 공화당 하원의원",
+          "claim": "엔비디아의 대중국 AI 칩 판매는 거의 반역이자 간첩 행위다",
+          "check": "12월 1일 한 발언으로 보도된 평가이고, 사실 판단은 아니에요",
+          "status": "의견"
+        },
+        {
+          "who": "젠슨 황 엔비디아 CEO",
+          "claim": "칩이 든 컴퓨터가 밀반입된 것으로 믿지만 고객사에서 비롯됐다",
+          "check": "밀반입 가능성을 인정한 건 상원 청문회 보도로 확인되고, 책임 소재는 워런 의원 등이 의문을 제기하고 있어요",
+          "status": "일부 사실"
+        }
+      ],
+      "unknown": "트럼프 대통령 쪽의 공식 답변, 중국으로 흘러간 칩의 규모와 책임 소재는 아직 확인되지 않았어요."
+    }
+  },
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 9,
+      "left": [
+        "번역투: '에서의'",
+        "추측·약화: '것 같다'"
+      ]
+    },
+    "sns": {
+      "스레드1": "A",
+      "스레드2": "A",
+      "스레드3": "A"
+    }
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-05T05:40+09:00"
+  },
+  "cost": {
+    "claude": {
+      "claude-sonnet-5-5": {
+        "input_tokens": 210526,
+        "output_tokens": 24595,
+        "web_searches": 6,
+        "calls": 3,
+        "usd": 0.727
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 0.794,
+    "claude_usd": 0.5876,
+    "google_usd": 0.067,
+    "other_usd": 0,
+    "google_krw": 94,
+    "total_usd": 0.794,
+    "total_krw": 1110,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
