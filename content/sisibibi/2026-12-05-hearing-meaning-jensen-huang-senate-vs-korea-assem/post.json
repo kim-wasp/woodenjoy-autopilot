@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-05-hearing-meaning-jensen-huang-senate-vs-korea-assem",
   "site": "sisibibi",
   "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-05T05:40+09:00",
   "requested_topic": "청문회 뜻, 젠슨 황이 미국 의회에 불려간 이유와 한국 국회 청문회 차이",
   "keywords": {
@@ -212,7 +212,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 9.0,
+      "score": 9,
       "left": [
         "번역투: '에서의'",
         "추측·약화: '것 같다'"
@@ -248,7 +248,7 @@
     "usd": 0.794,
     "claude_usd": 0.5876,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 0.794,
     "total_krw": 1110,
