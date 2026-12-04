@@ -73,11 +73,14 @@ def analyze(tok, sid, prop, known):
         pos, imp, clk = r["position"], r["impressions"], r["clicks"]
         row = {"url": u, "title": info(u).get("title", ""), "dir": info(u).get("dir", ""), "position": round(pos, 1),
                "impressions": imp, "clicks": clk, "ctr": round(r["ctr"] * 100, 1), "top_query": top_q.get(u, {}).get("query", "")}
-        if 10.5 <= pos <= 20.5 and imp >= 10:
+        if 10.5 <= pos <= 20.5 and imp >= 3:  # 사이트가 작아서 기준을 낮게
             page2.append(row)
         exp = EXP_CTR.get(max(1, min(10, round(pos))), 0)
-        if pos <= 10.5 and imp >= 30 and r["ctr"] < exp * 0.5:
+        if pos <= 10.5 and imp >= 10 and r["ctr"] < exp * 0.5:
             lowctr.append(row)
+    allrows = sorted(({"url": r["keys"][0], "title": info(r["keys"][0]).get("title", ""), "position": round(r["position"], 1),
+                       "impressions": r["impressions"], "clicks": r["clicks"], "top_query": top_q.get(r["keys"][0], {}).get("query", "")}
+                      for r in pages), key=lambda x: -x["impressions"])
     page2.sort(key=lambda x: -x["impressions"])
     lowctr.sort(key=lambda x: -x["impressions"])
     tot = lambda rows, k: sum(x[k] for x in rows)  # noqa: E731
@@ -101,7 +104,8 @@ def analyze(tok, sid, prop, known):
         fix.append(f"'{x['title'] or x['url']}' {x['position']}위 (검색어 '{x['top_query']}') → 본문 보강하면 1페이지 가능")
     if not pages:
         fix.append("최근 4주 구글 노출이 거의 없어요 → 색인부터")
-    return {"page2": page2[:10], "low_ctr": lowctr[:10], "week": week, "fix": fix[:3],
+    return {"top": allrows[:15], "queries": sorted(({"query": r["keys"][1], "url": r["keys"][0], "impressions": r["impressions"], "clicks": r["clicks"], "position": round(r["position"], 1)} for r in pq), key=lambda x: -x["impressions"])[:20],
+            "page2": page2[:10], "low_ctr": lowctr[:10], "week": week, "fix": fix[:3],
             "pages": len(pages), "clicks28": tot(pages, "clicks"), "impressions28": tot(pages, "impressions")}
 
 
