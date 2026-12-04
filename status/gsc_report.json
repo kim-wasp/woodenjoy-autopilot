@@ -1,9 +1,220 @@
 {
-  "updated": "2026-12-04T15:14+09:00",
+  "updated": "2026-12-04T15:17+09:00",
   "sites": {
     "sisibibi": {
-      "page2": [],
-      "low_ctr": [],
+      "top": [
+        {
+          "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
+          "title": "조작기소 특검법 통과, 남은 건 국무회의…7번째 특검 수사대상 12개",
+          "position": 1,
+          "impressions": 28,
+          "clicks": 0,
+          "top_query": "이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과"
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
+          "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
+          "position": 5.9,
+          "impressions": 15,
+          "clicks": 0,
+          "top_query": "당원권 정지 의미"
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/yoon-election-law-appeal-397-refund-timeline/",
+          "title": "윤석열 2심도 당선무효형…국힘 397억 반환, 빠르면 언제?",
+          "position": 6.4,
+          "impressions": 13,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
+          "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
+          "position": 6,
+          "impressions": 10,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/ppp-rally-impeachment-after-special-counsel-bill/",
+          "title": "국민의힘 ‘이재명 탄핵’ 외쳤지만 필요한 건 200표…왜 거리로?",
+          "position": 6.5,
+          "impressions": 8,
+          "clicks": 1,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
+          "title": "추경호 1심 무죄, 구형 20년인데 왜? 법원 ‘국힘 빼도 가결’",
+          "position": 11.3,
+          "impressions": 7,
+          "clicks": 0,
+          "top_query": "추경호 1심 무죄"
+        },
+        {
+          "url": "https://sisibibinote.kr/",
+          "title": "",
+          "position": 1.7,
+          "impressions": 3,
+          "clicks": 2,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/about/",
+          "title": "",
+          "position": 3,
+          "impressions": 2,
+          "clicks": 1,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/contact/",
+          "title": "",
+          "position": 5,
+          "impressions": 2,
+          "clicks": 1,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/category/world/",
+          "title": "",
+          "position": 8,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/super-regional-special-zone-act-kefe-vs-civil-soci/",
+          "title": "초광역특구법, 경총은 '빨리' 시민단체는 '재벌 특혜'…갈린 이유 3가지",
+          "position": 4,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/us-midterm-korea/",
+          "title": "트럼프가 졌다고 한국이 편해질까? 아니요",
+          "position": 12.5,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/basic-pension-amount-2027-three-tiers-subcommittee/",
+          "title": "기초연금 금액 2027년 4월부터 3단계…38만·35.9만·35만원",
+          "position": 25,
+          "impressions": 1,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-enforced-app/",
+          "title": "조작기소 특검법 시행, 국힘이 추천 안 해도 특검은 나온다…마감 11월 30일",
+          "position": 9,
+          "impressions": 1,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/livelihood-benefit-35-percent-2030-emergency-300k/",
+          "title": "생계급여 35%? 2027년엔 32% 그대로…30만원은 선지급",
+          "position": 9,
+          "impressions": 1,
+          "clicks": 0,
+          "top_query": ""
+        }
+      ],
+      "queries": [
+        {
+          "query": "이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과",
+          "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
+          "impressions": 21,
+          "clicks": 0,
+          "position": 1
+        },
+        {
+          "query": "당원권 정지 의미",
+          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 5.2
+        },
+        {
+          "query": "추경호 1심 무죄",
+          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 22.3
+        },
+        {
+          "query": "당원권 정지 뜻",
+          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 8
+        },
+        {
+          "query": "당원권정지란",
+          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 2
+        }
+      ],
+      "page2": [
+        {
+          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
+          "title": "추경호 1심 무죄, 구형 20년인데 왜? 법원 ‘국힘 빼도 가결’",
+          "dir": "content/sisibibi/2026-11-18-choo-kyung-ho-acquittal-first-trial-reasons-appeal",
+          "position": 11.3,
+          "impressions": 7,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": "추경호 1심 무죄"
+        }
+      ],
+      "low_ctr": [
+        {
+          "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
+          "title": "조작기소 특검법 통과, 남은 건 국무회의…7번째 특검 수사대상 12개",
+          "dir": "content/sisibibi/2026-11-07-fabricated-indictment-special-counsel-passed-next-",
+          "position": 1,
+          "impressions": 28,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": "이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과"
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
+          "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
+          "dir": "content/sisibibi/2026-11-29-party-membership-suspension-meaning-choi-min-hee-1",
+          "position": 5.9,
+          "impressions": 15,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": "당원권 정지 의미"
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/yoon-election-law-appeal-397-refund-timeline/",
+          "title": "윤석열 2심도 당선무효형…국힘 397억 반환, 빠르면 언제?",
+          "dir": "content/sisibibi/2026-11-04-yoon-election-law-appeal-397-refund-timeline",
+          "position": 6.4,
+          "impressions": 13,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
+          "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
+          "dir": "content/sisibibi/2026-11-24-confirmation-hearing-process-kang-geum-sil-hong-ik",
+          "position": 6,
+          "impressions": 10,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": ""
+        }
+      ],
       "week": {
         "clicks": 0,
         "impressions": 30,
@@ -13,14 +224,301 @@
         "to": "2026-12-02"
       },
       "fix": [
-        "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청"
+        "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
+        "'조작기소 특검법 통과, 남은 건 국무회의…7번째 특검 수사대상 12개' 노출 28회인데 클릭 0회 → 제목을 '이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과' 찾는 사람에 맞게",
+        "'추경호 1심 무죄, 구형 20년인데 왜? 법원 ‘국힘 빼도 가결’' 11.3위 (검색어 '추경호 1심 무죄') → 본문 보강하면 1페이지 가능"
       ],
       "pages": 17,
       "clicks28": 5,
       "impressions28": 99
     },
     "forsmartlife": {
-      "page2": [],
+      "top": [
+        {
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "position": 7,
+          "impressions": 117,
+          "clicks": 5,
+          "top_query": "석류 씨 먹어도 되나요"
+        },
+        {
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "position": 45.6,
+          "impressions": 11,
+          "clicks": 0,
+          "top_query": "운동 전 크레아틴"
+        },
+        {
+          "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
+          "title": "",
+          "position": 30,
+          "impressions": 9,
+          "clicks": 0,
+          "top_query": "삶은 토마토효능"
+        },
+        {
+          "url": "https://forsmartlife.com/flu-isolation-return-work/",
+          "title": "",
+          "position": 23.6,
+          "impressions": 8,
+          "clicks": 1,
+          "top_query": "독감 출근"
+        },
+        {
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "title": "",
+          "position": 66.6,
+          "impressions": 7,
+          "clicks": 0,
+          "top_query": "눈 떨림 마그네슘 음식"
+        },
+        {
+          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
+          "title": "",
+          "position": 13.8,
+          "impressions": 6,
+          "clicks": 0,
+          "top_query": "ru21 복용법"
+        },
+        {
+          "url": "https://forsmartlife.com/biumhwan-med-interaction-check/",
+          "title": "",
+          "position": 11.4,
+          "impressions": 5,
+          "clicks": 1,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/dongchungcho-med-interaction-check/",
+          "title": "",
+          "position": 6.8,
+          "impressions": 4,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/dry-cough-gerd-symptoms/",
+          "title": "",
+          "position": 43.7,
+          "impressions": 3,
+          "clicks": 0,
+          "top_query": "식도염 기침"
+        },
+        {
+          "url": "https://forsmartlife.com/autophagy-diet-anti-aging-guide/",
+          "title": "",
+          "position": 3,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/hiking-shoes-knee-cartilage-protection-guide/",
+          "title": "",
+          "position": 8.5,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/magnesium-dosage-timing-guide/",
+          "title": "",
+          "position": 6.5,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/norovirus-dishes-family-habits/",
+          "title": "",
+          "position": 6.5,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/pollen-food-allergy-cross-reaction/",
+          "title": "",
+          "position": 9,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/red-ginseng-sugar-label/",
+          "title": "",
+          "position": 4,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
+        }
+      ],
+      "queries": [
+        {
+          "query": "석류 씨 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 17.5
+        },
+        {
+          "query": "독감 출근",
+          "url": "https://forsmartlife.com/flu-isolation-return-work/",
+          "impressions": 3,
+          "clicks": 1,
+          "position": 35
+        },
+        {
+          "query": "석류 씨앗 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 12.3
+        },
+        {
+          "query": "석류씨 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 14.7
+        },
+        {
+          "query": "식도염 기침",
+          "url": "https://forsmartlife.com/dry-cough-gerd-symptoms/",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 60
+        },
+        {
+          "query": "ru21 복용법",
+          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 39
+        },
+        {
+          "query": "운동 전 크레아틴",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 51
+        },
+        {
+          "query": "크레아틴 뇌",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 60
+        },
+        {
+          "query": "크레아틴 스푼 없을 때",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 33
+        },
+        {
+          "query": "크레아틴 스푼 없을때",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 30
+        },
+        {
+          "query": "크레아틴 언제",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 51
+        },
+        {
+          "query": "크레아틴 운동 전",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 59
+        },
+        {
+          "query": "크레아틴 운동전",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 54
+        },
+        {
+          "query": "눈 떨림 마그네슘 음식",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 64
+        },
+        {
+          "query": "눈꺼풀 떨림",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 66
+        },
+        {
+          "query": "눈떨림 마그네슘 음식",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 63
+        },
+        {
+          "query": "눈밑 떨림 마그네슘",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 62
+        },
+        {
+          "query": "역삼역 신경과 오른쪽 눈떨림 원인",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 63
+        },
+        {
+          "query": "꽃가루 알레르기 대처법",
+          "url": "https://forsmartlife.com/pollen-allergy-symptoms-care/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 6
+        },
+        {
+          "query": "석류 씨",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 45
+        }
+      ],
+      "page2": [
+        {
+          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
+          "title": "",
+          "dir": "",
+          "position": 13.8,
+          "impressions": 6,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": "ru21 복용법"
+        },
+        {
+          "url": "https://forsmartlife.com/biumhwan-med-interaction-check/",
+          "title": "",
+          "dir": "",
+          "position": 11.4,
+          "impressions": 5,
+          "clicks": 1,
+          "ctr": 20.0,
+          "top_query": ""
+        }
+      ],
       "low_ctr": [],
       "week": {
         "clicks": 1,
@@ -31,13 +529,25 @@
         "to": "2026-12-02"
       },
       "fix": [
-        "구글 색인 안 된 글 7편 → 관리화면 검색 색인에서 요청"
+        "구글 색인 안 된 글 7편 → 관리화면 검색 색인에서 요청",
+        "'https://forsmartlife.com/aluyu21-hangover-use-check/' 13.8위 (검색어 'ru21 복용법') → 본문 보강하면 1페이지 가능"
       ],
       "pages": 33,
       "clicks28": 7,
       "impressions28": 202
     },
     "infobay": {
+      "top": [
+        {
+          "url": "https://myinfobay.com/",
+          "title": "",
+          "position": 3.5,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
+        }
+      ],
+      "queries": [],
       "page2": [],
       "low_ctr": [],
       "week": {
