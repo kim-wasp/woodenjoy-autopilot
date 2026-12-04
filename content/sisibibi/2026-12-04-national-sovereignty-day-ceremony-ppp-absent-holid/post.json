@@ -287,5 +287,10 @@
     "total_krw": 1130,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-04T08:30+09:00"
+  "approved_at": "2026-12-04T08:30+09:00",
+  "published": {
+    "blog": "posts/2026-12-04-national-sovereignty-day-ceremony-ppp-absent-holid",
+    "blog_url": "https://sisibibinote.kr/posts/national-sovereignty-day-ceremony-ppp-absent-holid/",
+    "blog_at": "2026-12-04T12:22:54+09:00"
+  }
 }
