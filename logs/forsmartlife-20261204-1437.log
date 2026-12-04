@@ -1,0 +1,25 @@
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 0): 
+  출력 한도를 6000로 늘려 다시 받아요
+  데이터랩 /search-trend/v1/search 오류 400: {"error":{"errorCode":500,"message":"검색 트렌드 API 호출 오류"}}
+  데이터랩 /search-trend/v1/search 오류 400: {"error":{"errorCode":500,"message":"검색 트렌드 API 호출 오류"}}
+  주제 자동 선택: 수면안대 쓰기 전 확인할 수면환경 기준과 주의할 점 (네이버 월간 검색 22,600회, 12월 시기 주제) · 다른 후보: 비염증상, 실내 건조 때문인지 확인하는 방법과 병원 갈 신호 | 한랭질환 증상·예방: 추운 날 외출 전 확인할 것 | 건강검진 대상, 내가 받을 수 있는 항목 확인법
+[건강 (forsmartlife.com)] 글 만들기 시작 · 주제: 수면안대 쓰기 전 확인할 수면환경 기준과 주의할 점
+카테고리: 건강 루틴
+이 글이 답할 질문: 잠자리 빛을 줄이는 것이 수면 관리에 어떤 의미가 있고, 수면안대를 쓸 때 불편하거나 주의해야 할 점은 무엇인가요?
+고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 22,600회, 12월 시기 주제
+  대표 이미지 생성 (gemini)
+  대표 이미지 생성 (gemini)
+  대표 이미지 생성 (gemini)
+  점검에 걸림 → 고치기:
+   - 블로그: 글자 수 3553자 (기준 2,500~3,500자)
+   - 블로그: 근거 없는 과장 표현 '100%'
+  점검에 걸림 → 고치기:
+   - 블로그: 근거 없는 과장 표현 '100%'
+  점검에 걸림 → 고치기:
+   - 블로그: 근거 없는 과장 표현 '100%'
+  열리지 않는 출처·링크 1개 뺌: https://iaqinfo.nier.go.kr/library/edu_pr_read.do?nttId=232&bbsTyCode=000&bbsAttrbCode=000&searchCnd=0&searchWrd=&rowNo=1&pageIndex=1
+  비용 추정(누적): Claude $0.782 · Google AI Studio 281원
+완료: content/forsmartlife/2026-12-04-sleep-mask-bedroom-light-checklist-caution · 점검 실패 1건
+::set-output-dir::content/forsmartlife/2026-12-04-sleep-mask-bedroom-light-checklist-caution
+이번 작업 비용(추정) [forsmartlife / 글 만들기]: Claude $0.782 · Google AI Studio 281원
