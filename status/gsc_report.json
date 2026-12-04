@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T15:17+09:00",
+  "updated": "2026-12-04T23:06+09:00",
   "sites": {
     "sisibibi": {
       "top": [
         {
           "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
-          "title": "조작기소 특검법 통과, 남은 건 국무회의…7번째 특검 수사대상 12개",
+          "title": "조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리",
           "position": 1,
           "impressions": 28,
           "clicks": 0,
@@ -14,8 +14,8 @@
         {
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
-          "position": 5.9,
-          "impressions": 15,
+          "position": 5.8,
+          "impressions": 17,
           "clicks": 0,
           "top_query": "당원권 정지 의미"
         },
@@ -31,7 +31,7 @@
           "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
           "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
           "position": 6,
-          "impressions": 10,
+          "impressions": 11,
           "clicks": 0,
           "top_query": ""
         },
@@ -45,7 +45,7 @@
         },
         {
           "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
-          "title": "추경호 1심 무죄, 구형 20년인데 왜? 법원 ‘국힘 빼도 가결’",
+          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
           "position": 11.3,
           "impressions": 7,
           "clicks": 0,
@@ -54,8 +54,8 @@
         {
           "url": "https://sisibibinote.kr/",
           "title": "",
-          "position": 1.7,
-          "impressions": 3,
+          "position": 14,
+          "impressions": 4,
           "clicks": 2,
           "top_query": ""
         },
@@ -135,7 +135,7 @@
         {
           "query": "당원권 정지 의미",
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
-          "impressions": 4,
+          "impressions": 5,
           "clicks": 0,
           "position": 5.2
         },
@@ -164,19 +164,29 @@
       "page2": [
         {
           "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
-          "title": "추경호 1심 무죄, 구형 20년인데 왜? 법원 ‘국힘 빼도 가결’",
+          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
           "dir": "content/sisibibi/2026-11-18-choo-kyung-ho-acquittal-first-trial-reasons-appeal",
           "position": 11.3,
           "impressions": 7,
           "clicks": 0,
           "ctr": 0,
           "top_query": "추경호 1심 무죄"
+        },
+        {
+          "url": "https://sisibibinote.kr/",
+          "title": "",
+          "dir": "",
+          "position": 14,
+          "impressions": 4,
+          "clicks": 2,
+          "ctr": 50.0,
+          "top_query": ""
         }
       ],
       "low_ctr": [
         {
           "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
-          "title": "조작기소 특검법 통과, 남은 건 국무회의…7번째 특검 수사대상 12개",
+          "title": "조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리",
           "dir": "content/sisibibi/2026-11-07-fabricated-indictment-special-counsel-passed-next-",
           "position": 1,
           "impressions": 28,
@@ -188,8 +198,8 @@
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
           "dir": "content/sisibibi/2026-11-29-party-membership-suspension-meaning-choi-min-hee-1",
-          "position": 5.9,
-          "impressions": 15,
+          "position": 5.8,
+          "impressions": 17,
           "clicks": 0,
           "ctr": 0,
           "top_query": "당원권 정지 의미"
@@ -209,7 +219,7 @@
           "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
           "dir": "content/sisibibi/2026-11-24-confirmation-hearing-process-kang-geum-sil-hong-ik",
           "position": 6,
-          "impressions": 10,
+          "impressions": 11,
           "clicks": 0,
           "ctr": 0,
           "top_query": ""
@@ -217,7 +227,7 @@
       ],
       "week": {
         "clicks": 0,
-        "impressions": 30,
+        "impressions": 34,
         "prev_clicks": 0,
         "prev_impressions": 11,
         "from": "2026-11-26",
@@ -225,20 +235,20 @@
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
-        "'조작기소 특검법 통과, 남은 건 국무회의…7번째 특검 수사대상 12개' 노출 28회인데 클릭 0회 → 제목을 '이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과' 찾는 사람에 맞게",
-        "'추경호 1심 무죄, 구형 20년인데 왜? 법원 ‘국힘 빼도 가결’' 11.3위 (검색어 '추경호 1심 무죄') → 본문 보강하면 1페이지 가능"
+        "'조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리' 노출 28회인데 클릭 0회 → 제목을 '이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과' 찾는 사람에 맞게",
+        "'추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다' 11.3위 (검색어 '추경호 1심 무죄') → 본문 보강하면 1페이지 가능"
       ],
       "pages": 17,
       "clicks28": 5,
-      "impressions28": 99
+      "impressions28": 103
     },
     "forsmartlife": {
       "top": [
         {
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
-          "position": 7,
-          "impressions": 117,
+          "position": 7.7,
+          "impressions": 124,
           "clicks": 5,
           "top_query": "석류 씨 먹어도 되나요"
         },
@@ -253,8 +263,8 @@
         {
           "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
           "title": "",
-          "position": 30,
-          "impressions": 9,
+          "position": 31.1,
+          "impressions": 10,
           "clicks": 0,
           "top_query": "삶은 토마토효능"
         },
@@ -269,10 +279,10 @@
         {
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
           "title": "",
-          "position": 66.6,
-          "impressions": 7,
+          "position": 66,
+          "impressions": 8,
           "clicks": 0,
-          "top_query": "눈 떨림 마그네슘 음식"
+          "top_query": "역삼역 신경과 오른쪽 눈떨림 원인"
         },
         {
           "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
@@ -305,6 +315,14 @@
           "impressions": 3,
           "clicks": 0,
           "top_query": "식도염 기침"
+        },
+        {
+          "url": "https://forsmartlife.com/stomach-cramp-emergency-relief-pose-tea/",
+          "title": "",
+          "position": 8.7,
+          "impressions": 3,
+          "clicks": 0,
+          "top_query": ""
         },
         {
           "url": "https://forsmartlife.com/autophagy-diet-anti-aging-guide/",
@@ -345,14 +363,6 @@
           "impressions": 2,
           "clicks": 0,
           "top_query": ""
-        },
-        {
-          "url": "https://forsmartlife.com/red-ginseng-sugar-label/",
-          "title": "",
-          "position": 4,
-          "impressions": 2,
-          "clicks": 0,
-          "top_query": ""
         }
       ],
       "queries": [
@@ -390,6 +400,13 @@
           "impressions": 2,
           "clicks": 0,
           "position": 60
+        },
+        {
+          "query": "역삼역 신경과 오른쪽 눈떨림 원인",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 62.5
         },
         {
           "query": "ru21 복용법",
@@ -476,13 +493,6 @@
           "position": 62
         },
         {
-          "query": "역삼역 신경과 오른쪽 눈떨림 원인",
-          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 63
-        },
-        {
           "query": "꽃가루 알레르기 대처법",
           "url": "https://forsmartlife.com/pollen-allergy-symptoms-care/",
           "impressions": 1,
@@ -522,7 +532,7 @@
       "low_ctr": [],
       "week": {
         "clicks": 1,
-        "impressions": 61,
+        "impressions": 71,
         "prev_clicks": 3,
         "prev_impressions": 62,
         "from": "2026-11-26",
@@ -534,7 +544,7 @@
       ],
       "pages": 33,
       "clicks28": 7,
-      "impressions28": 202
+      "impressions28": 212
     },
     "infobay": {
       "top": [

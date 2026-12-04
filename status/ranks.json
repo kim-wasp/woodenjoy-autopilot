@@ -246,6 +246,14 @@
      "read": true,
      "briefing": true,
      "cited": false
+    },
+    {
+     "day": 30,
+     "at": "2026-12-04T23:05+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -1439,6 +1447,6 @@
    ]
   }
  },
- "updated": "2026-12-04T15:14+09:00",
+ "updated": "2026-12-04T23:05+09:00",
  "last_error": "네이버 검색 API(블로그/웹문서 순위)로 대신 확인"
 }
