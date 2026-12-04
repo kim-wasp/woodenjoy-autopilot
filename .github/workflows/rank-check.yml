@@ -26,12 +26,16 @@ jobs:
         continue-on-error: true
         env: { GSC_SA_JSON: "${{ secrets.GSC_SA_JSON }}", NAVER_CLIENT_ID: "${{ secrets.NAVER_CLIENT_ID }}", NAVER_CLIENT_SECRET: "${{ secrets.NAVER_CLIENT_SECRET }}", NAVER_HUB_ID: "${{ secrets.NAVER_HUB_ID }}", NAVER_HUB_KEY: "${{ secrets.NAVER_HUB_KEY }}" }
         run: pip install -q cryptography && python3 tools/index_check.py
+      - name: 구글 검색 성적 분석 (2페이지 글, 클릭 적은 글, 월요일 알림)
+        continue-on-error: true
+        env: { GSC_SA_JSON: "${{ secrets.GSC_SA_JSON }}", NTFY_TOPIC: "${{ secrets.NTFY_TOPIC }}" }
+        run: python3 tools/gsc_report.py --notify
       - name: 구매 가이드 링크 후보
         continue-on-error: true
         run: python3 tools/buy_backlinks.py
       - run: |
           git config user.name studio-bot; git config user.email bot@users.noreply.github.com
-          for i in 1 2 3; do git add status/ranks.json; [ -f status/coupang_report.json ] && git add status/coupang_report.json; [ -f status/backlinks.json ] && git add status/backlinks.json; [ -f status/index.json ] && git add status/index.json; git commit -qm "순위 확인 $(date +%F)" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+          for i in 1 2 3; do git add status/ranks.json; [ -f status/coupang_report.json ] && git add status/coupang_report.json; [ -f status/backlinks.json ] && git add status/backlinks.json; [ -f status/index.json ] && git add status/index.json; [ -f status/gsc_report.json ] && git add status/gsc_report.json; git commit -qm "순위 확인 $(date +%F)" || break; git pull -q --rebase && git push -q && break; sleep 5; done
       - name: 실패 알림 (휴대폰)
         if: failure()
         env:
