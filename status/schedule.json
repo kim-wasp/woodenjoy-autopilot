@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:22+09:00",
+  "updated": "2026-12-04T12:33+09:00",
   "items": [
     {
       "site": "woodenjoy",
@@ -1912,13 +1912,24 @@
       "url": "https://sisibibinote.kr/posts/national-sovereignty-day-ceremony-ppp-absent-holid/"
     },
     {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-03-ex-boyfriend-wedding-gift-money-2026",
+      "title": "전남친 축의금 300만원, 쓰고 숨겼다가 이혼 요구까지",
+      "platform": "threads",
+      "at": "2026-12-04T12:32:58+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-03-sofa-sagging-hand-stapler-band-repair",
       "title": "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터",
       "platform": "threads",
-      "at": "2026-12-04T12:30+09:00",
-      "state": "planned"
+      "at": "2026-12-04T12:33:35+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "infobay",
@@ -1954,15 +1965,6 @@
       "title": "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준",
       "platform": "blog",
       "at": "2026-12-07T08:00+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-03-ex-boyfriend-wedding-gift-money-2026",
-      "title": "전남친 축의금 300만원, 쓰고 숨겼다가 이혼 요구까지",
-      "platform": "threads",
-      "at": "2026-12-07T12:30+09:00",
       "state": "planned"
     },
     {
