@@ -113,6 +113,14 @@
      "read": true,
      "briefing": true,
      "cited": false
+    },
+    {
+     "day": 30,
+     "at": "2026-12-04T11:32+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -606,6 +614,14 @@
      "area": "웹문서 검색",
      "method": "api",
      "read": true
+    },
+    {
+     "day": 7,
+     "at": "2026-12-04T11:32+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -670,6 +686,14 @@
      "read": true,
      "briefing": true,
      "cited": false
+    },
+    {
+     "day": 14,
+     "at": "2026-12-04T11:32+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
     }
    ]
   },
@@ -714,6 +738,14 @@
     {
      "day": 3,
      "at": "2026-11-30T19:36+09:00",
+     "rank": null,
+     "area": "웹문서 검색",
+     "method": "api",
+     "read": true
+    },
+    {
+     "day": 7,
+     "at": "2026-12-04T11:32+09:00",
      "rank": null,
      "area": "웹문서 검색",
      "method": "api",
@@ -1351,8 +1383,23 @@
      "read": true
     }
    ]
+  },
+  "https://blog.naver.com/cafe_peanut/224502179954": {
+   "title": "현관문 패킹 새로 끼워도 바람 새는 집, 양쪽 문틈 폭부터 확인",
+   "keyword": "현관문패킹",
+   "site": "woodenjoy",
+   "checks": [
+    {
+     "day": 1,
+     "at": "2026-12-04T11:32+09:00",
+     "rank": null,
+     "area": "블로그 검색",
+     "method": "api",
+     "read": true
+    }
+   ]
   }
  },
- "updated": "2026-12-03T17:04+09:00",
+ "updated": "2026-12-04T11:32+09:00",
  "last_error": "네이버 검색 API(블로그/웹문서 순위)로 대신 확인"
 }
