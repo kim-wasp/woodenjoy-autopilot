@@ -1,0 +1,60 @@
+{
+  "updated": "2026-12-04T15:14+09:00",
+  "sites": {
+    "sisibibi": {
+      "page2": [],
+      "low_ctr": [],
+      "week": {
+        "clicks": 0,
+        "impressions": 30,
+        "prev_clicks": 0,
+        "prev_impressions": 11,
+        "from": "2026-11-26",
+        "to": "2026-12-02"
+      },
+      "fix": [
+        "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청"
+      ],
+      "pages": 17,
+      "clicks28": 5,
+      "impressions28": 99
+    },
+    "forsmartlife": {
+      "page2": [],
+      "low_ctr": [],
+      "week": {
+        "clicks": 1,
+        "impressions": 61,
+        "prev_clicks": 3,
+        "prev_impressions": 62,
+        "from": "2026-11-26",
+        "to": "2026-12-02"
+      },
+      "fix": [
+        "구글 색인 안 된 글 7편 → 관리화면 검색 색인에서 요청"
+      ],
+      "pages": 33,
+      "clicks28": 7,
+      "impressions28": 202
+    },
+    "infobay": {
+      "page2": [],
+      "low_ctr": [],
+      "week": {
+        "clicks": 0,
+        "impressions": 0,
+        "prev_clicks": 0,
+        "prev_impressions": 1,
+        "from": "2026-11-26",
+        "to": "2026-12-02"
+      },
+      "fix": [
+        "구글 색인 안 된 글 14편 → 관리화면 검색 색인에서 요청"
+      ],
+      "pages": 1,
+      "clicks28": 0,
+      "impressions28": 2
+    }
+  },
+  "sent": ""
+}
