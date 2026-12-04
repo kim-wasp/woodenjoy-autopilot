@@ -1,0 +1,74 @@
+{
+"workflow": "스튜디오 글 만들기",
+"event": "workflow_dispatch",
+"run_id": "47420307780",
+"argv": [
+"engine/generate.py",
+"sisibibi",
+"--topic",
+"청문회 뜻, 젠슨 황이 미국 의회에 불려간 이유와 한국 국회 청문회 차이"
+],
+"entries": [
+{
+"t": "2026-12-05T05:40:04+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "글 쓰기(본문·SNS)",
+"where": "generate.generate",
+"model": "claude-sonnet-5-5",
+"input": 8,
+"cache_write": 92999,
+"cache_read": 103270,
+"output": 24019,
+"web_searches": 6,
+"sec": 171.4,
+"usd": 0.55336
+},
+{
+"t": "2026-12-05T05:40:13+09:00",
+"kind": "image",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 만들기",
+"where": "imagegen.generate",
+"model": "gemini-3.1-flash-image",
+"provider": "gemini",
+"count": 1,
+"usd": 0.067,
+"krw": 94
+},
+{
+"t": "2026-12-05T05:40:16+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 방향 검수",
+"where": "imagegen.orientation",
+"model": "claude-sonnet-5-5",
+"input": 481,
+"cache_write": 0,
+"cache_read": 0,
+"output": 83,
+"web_searches": 0,
+"sec": 2.6,
+"usd": 0.00179
+},
+{
+"t": "2026-12-05T05:40:21+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "AI 티 다듬기",
+"where": "generate.humanize",
+"model": "claude-sonnet-5-5",
+"input": 13768,
+"cache_write": 0,
+"cache_read": 0,
+"output": 493,
+"web_searches": 0,
+"sec": 4.0,
+"usd": 0.03247
+}
+]
+}
