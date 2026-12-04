@@ -6,6 +6,7 @@ const NB = 'status/neighbors.json';
 const BL = 'status/backlinks.json';
 const TR = 'status/threads_replied.json';
 const IX = 'status/index.json';
+const GR = 'status/gsc_report.json';
 
 module.exports = guard(async (req, res) => {
   const nb = (await readJson(NB)) || { candidates: [], history: [] };
@@ -14,7 +15,8 @@ module.exports = guard(async (req, res) => {
   if (req.method === 'GET') {
     const fb = Object.entries(tr).flatMap(([site, r]) => Object.entries((r && r.follow_back) || {}).map(([user, at]) => ({ site, user, at })));
     const ix = (await readJson(IX)) || {};
-    return send(res, 200, { index: { late: ix.late || [], blog_missing: ix.blog_missing || [], updated: ix.updated, google_on: ix.google_on }, neighbors: nb, backlinks: bl, followback: fb.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
+    const gr = (await readJson(GR)) || {};
+    return send(res, 200, { gsc: gr, index: { late: ix.late || [], blog_missing: ix.blog_missing || [], updated: ix.updated, google_on: ix.google_on }, neighbors: nb, backlinks: bl, followback: fb.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
   }
   const body0 = await body(req);
   const { action, blog, message, picks = [], id, site, user } = body0;

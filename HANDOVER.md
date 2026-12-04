@@ -181,3 +181,8 @@
   checks: coupang_wish 예외 삭제(실제 link.coupang.com 있어야 통과)
   publish.coupang_guard: 네이버 발행 직전 링크 없으면 coupang_links.json 링크로 준비물 칸 채움, 그래도 없으면 발행 멈춤(에러)
 - 소파 글(224503544410)은 uplika update_post로 대가성 문구+준비물 3개 넣어 고침
+
+## 12/4 구글 검색 성적 분석 (OpenSEO 가이드 방식을 직접)
+- tools/gsc_report.py: Search Analytics API(같은 서비스 계정, 무료). 2페이지 글, 노출 대비 클릭 적은 글, 사이트별 고칠 것 3개, 월요일 08시 이후 ntfy 주간 성적. rank-check.yml 에서 실행, status/gsc_report.json
+- 관리화면 네이버 키우기 → '구글 검색 성적' 카드
+- OpenSEO 커넥터는 안 씀 (같은 서치 콘솔 자료라 중복, 키워드 조사는 유료 크레딧)
