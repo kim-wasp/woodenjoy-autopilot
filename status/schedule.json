@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-04T15:37+09:00",
+  "updated": "2026-12-04T15:38+09:00",
   "items": [
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-11-05-cabinet-gas-strut-replacement-kg-length",
-      "title": "상부장 가스쇼바 교체, kg 잘못 고르면 문이 쾅 닫히거나 안 닫혀요",
-      "platform": "threads",
-      "at": "2026-11-11T12:55:36+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-11-super-regional-special-zone-act-kefe-vs-civil-soci",
-      "title": "초광역특구법, 경총은 '빨리' 시민단체는 '재벌 특혜'…갈린 이유 3가지",
-      "platform": "blog",
-      "at": "2026-11-11T16:43:38+09:00",
-      "state": "done",
-      "url": "https://sisibibinote.kr/posts/super-regional-special-zone-act-kefe-vs-civil-soci/"
-    },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
@@ -1934,6 +1914,16 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-04-issue-1307",
+      "title": "⚡ 퇴근 후 알바, 회사 허락 받아야 할까? 겸업 금지 조항과 법원 기준",
+      "platform": "threads",
+      "at": "2026-12-04T15:38:33+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-03-ex-boyfriend-wedding-gift-money-2026",
       "title": "전남친 축의금 300만원, 쓰고 숨겼다가 이혼 요구까지",
       "platform": "instagram",
@@ -1956,6 +1946,15 @@
       "title": "국민주권의 날 기념식, 국힘 불참 이유 3가지와 공휴일 여부",
       "platform": "threads",
       "at": "2026-12-05T19:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "forsmartlife",
+      "site_name": "건강 (forsmartlife.com)",
+      "dir": "content/forsmartlife/2026-12-04-sleep-mask-bedroom-light-checklist-caution",
+      "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
+      "platform": "blog",
+      "at": "2026-12-07T07:00+09:00",
       "state": "planned"
     },
     {
