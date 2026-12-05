@@ -5,7 +5,7 @@
 - 네이버 블로그 글은 블로그 아이디로, 다른 사이트 글은 주소(도메인)로 결과 목록에서 찾아요
 - 결과: status/ranks.json (스튜디오 '순위' 화면, 다음 글감 고르기에 참고)
 - 구글 순위는 서치콘솔 연결(구글 클라우드)이 필요해서 아직 없어요
-- 확장이 꺼져 있으면(PC 꺼짐) 네이버 검색 공식 API로 대신 재요 (2026-11-29): 블로그 글은 '블로그' 검색 순위,
+- (12/5 중단) 확장이 꺼져 있으면 네이버 검색 공식 API로 대신 재던 것 → 약관(검색 결과 표시 용도만) 때문에 끔. 예전 설명:: 블로그 글은 '블로그' 검색 순위,
   다른 사이트 글은 '웹문서' 검색 순위 (상위 100개 안). 통합검색 화면 순위와는 달라서 method 로 구분해요
 """
 import json
@@ -135,7 +135,7 @@ def main():
     if not todo:
         return
     data.pop("last_error", None)
-    offline = os.environ.get("RANK_API_ONLY") == "1" or not (os.environ.get("UPLIKA_RESEARCH_KEY") or os.environ.get("UPLIKA_API_KEY"))
+    offline = not (os.environ.get("UPLIKA_RESEARCH_KEY") or os.environ.get("UPLIKA_API_KEY"))
     done = set()
     for i in range(0 if not offline else len(todo), len(todo), 10):
         batch = todo[i:i + 10]
@@ -179,11 +179,8 @@ def main():
             print(f"  {t['site']} {t['keyword']}: {rank or '10위 밖'} ({t['day']}일째)")
             done.add(t["url"])
     rest = [t for t in todo if t["url"] not in done]
-    if rest:  # 확장이 꺼졌거나 결과를 못 받은 글  # PC(확장)가 꺼져 있어도 순위 기록이 끊기지 않게 공식 API로 대신
-        n = by_api(data, rest)
-        print(f"공식 API로 {n}개 확인")
-        if n:
-            data["last_error"] = (data.get("last_error", "") + " → 네이버 검색 API(블로그/웹문서 순위)로 대신 확인").strip(" →")
+    if rest:  # 12/5: 네이버 검색 API 대신 확인은 약관 때문에 끔. 확장이 켜졌을 때 다음 차례(하루 4번)에 다시 확인해요
+        print(f"이번에 못 본 글 {len(rest)}개 → 다음 차례에 다시")
     # 네이버 검색 API 로 얻은 순위는 API HUB 특약상 오래 보관하지 않아요 (서버 이력 조회 목적 최대 21일) → 21일 지난 api 기록은 지움
     cutoff = (NOW - timedelta(days=21)).isoformat()
     for rec in data["posts"].values():

@@ -5,7 +5,7 @@ on:
     - cron: "43 1,5,9,13 * * *"   # 한국 10:43, 14:43, 18:43, 22:43
   workflow_dispatch:
     inputs:
-      api_only: { description: "1 이면 uplika 없이 네이버 검색 API로만 (시험용)", required: false, default: "" }
+      api_only: { description: "(12/5부터 안 씀) 네이버 검색 API 대신 확인은 약관 때문에 껐어요", required: false, default: "" }
 permissions:
   contents: write
 concurrency: rank-check
@@ -24,7 +24,7 @@ jobs:
         run: python3 tools/coupang_report.py
       - name: 검색 색인 확인 (구글 서치 콘솔 + 네이버 검색)
         continue-on-error: true
-        env: { GSC_SA_JSON: "${{ secrets.GSC_SA_JSON }}", NAVER_CLIENT_ID: "${{ secrets.NAVER_CLIENT_ID }}", NAVER_CLIENT_SECRET: "${{ secrets.NAVER_CLIENT_SECRET }}", NAVER_HUB_ID: "${{ secrets.NAVER_HUB_ID }}", NAVER_HUB_KEY: "${{ secrets.NAVER_HUB_KEY }}" }
+        env: { GSC_SA_JSON: "${{ secrets.GSC_SA_JSON }}", UPLIKA_RESEARCH_KEY: "${{ secrets.UPLIKA_RESEARCH_KEY }}", UPLIKA_API_KEY: "${{ secrets.UPLIKA_API_KEY }}" }
         run: pip install -q cryptography && python3 tools/index_check.py
       - name: 구글 검색 성적 분석 (2페이지 글, 클릭 적은 글, 월요일 알림)
         continue-on-error: true

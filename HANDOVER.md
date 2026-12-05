@@ -206,3 +206,8 @@
 - 네이버 뉴스 24시간 기사 수는 못 씀: 검색 API 특약(2026-09)으로 결과를 보여주는 용도 외 사용 금지 → trends.has_naver() False 유지
 - 대신 데이터랩 일 단위 검색어 트렌드로 '최근 2일 vs 그 전 12일' 배수(naver_datalab.recent_spike) → metrics.naver_spike, why 문구, 점수(+최대 50)
 - 주의: rank_check / index_check 도 네이버 검색 API(블로그·웹문서 검색)를 씀. 약관 문구상 회색지대 → 사장님께 보고함
+
+## 12/5 네이버 검색 API 사용 중단 (약관: 검색 결과 표시 용도만)
+- rank_check: 확장이 꺼졌을 때 검색 API로 대신 재던 것 삭제 → 다음 차례(하루 4번)에 uplika로 다시
+- index_check: 네이버 색인 확인을 uplika 통합검색 확인(글 제목 검색)으로 바꿈. 한 번에 최대 30편, 확장 꺼지면 다음에
+- 남은 사용처: tools/keywords.py blog_total(수동 키워드 도구, 생성 쪽은 settings 로 기본 꺼짐), trends 뉴스(has_naver False로 꺼짐)

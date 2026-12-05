@@ -4,12 +4,13 @@
 - 구글: 서치 콘솔 URL 검사 API (조회만. 일반 글은 구글이 자동 신청을 허용하지 않아요)
   GitHub 비밀키 GSC_SA_JSON (서비스 계정 JSON). 그 계정을 서치 콘솔 각 속성에 사용자로 추가해야 해요.
   없으면 구글 확인은 건너뛰어요. 우드엔조이(네이버 블로그)는 구글 확인 대상이 아니에요
-- 네이버: 검색 공식 API로 글 제목을 검색해서 그 주소가 나오는지 봐요 (서치어드바이저는 색인 조회 API가 없어요)
+- 네이버: uplika 확장으로 네이버 통합검색에 글 제목을 넣어 그 주소가 나오는지 봐요 (12/5부터, 검색 API는 약관 때문에 안 써요)
   나오지 않으면 IndexNow로 한 번 더 알려요 (자동 재신청, 사이트 설정 indexnow_key 있는 사이트)
 - 결과: status/index.json. 발행 4일이 지나도 안 들어간 글은 관리화면 '내가 할 일'과 '네이버 키우기 → 검색 색인'에 떠요
 사용: python3 tools/index_check.py
 """
 import base64
+import sys
 import json
 import os
 import re
@@ -99,32 +100,44 @@ def google_inspect(tok, url, props):
 
 
 # ---------- 네이버 ----------
-def naver_found(url, title):
-    cid, sec = os.environ.get("NAVER_CLIENT_ID"), os.environ.get("NAVER_CLIENT_SECRET")
-    hid, hkey = os.environ.get("NAVER_HUB_ID"), os.environ.get("NAVER_HUB_KEY")
-    blog = "blog.naver.com" in url
-    kind = "blog" if blog else "webkr"
-    q = re.sub(r"[^\w\s가-힣·,.?!%~-]", " ", title)
-    q = re.sub(r"\s+", " ", q).strip()[:60]
-    params = {"query": q, "display": 100, "sort": "sim"}
-    if cid and sec:
-        r = requests.get(f"https://openapi.naver.com/v1/search/{kind}.json", timeout=20, params=params,
-                         headers={"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": sec})
-    elif hid and hkey:  # NAVER API HUB (같은 검색 API)
-        r = requests.get(f"https://naverapihub.apigw.ntruss.com/search/v1/{kind}", timeout=20, params=params,
-                         headers={"X-NCP-APIGW-API-KEY-ID": hid, "X-NCP-APIGW-API-KEY": hkey})
-    else:
-        return None
-    if not r.ok:
-        return None
-    path = urlparse(url).path.strip("/")
-    log_no = url.rstrip("/").split("/")[-1]
-    host = urlparse(url).netloc.replace("www.", "")
-    for it in r.json().get("items", []):
-        link = it.get("link", "")
-        if (blog and log_no in link) or (not blog and host in link and (path in link or link.rstrip("/") == url.rstrip("/"))):
-            return True
-    return False
+def naver_query(title):
+    q = re.sub(r"[^\w\s가-힣,.?!%~-]", " ", title)
+    return re.sub(r"\s+", " ", q).strip()[:40]
+
+
+def naver_found_batch(items):
+    """네이버 통합검색 화면에서 글 제목으로 검색해 우리 주소가 나오는지 (uplika 확장이 사장님 브라우저로 읽어요).
+    12/5: 네이버 검색 API는 약관(검색 결과 표시 용도만)에 걸릴 수 있어 쓰지 않아요.
+    items: [(url, title)] → {url: True/False}, 확장이 꺼져 있으면 빈 값"""
+    sys.path.insert(0, str(ROOT / "tools"))
+    from rank_check import check
+    out = {}
+    for k in range(0, len(items), 10):
+        batch = items[k:k + 10]
+        qs = {naver_query(t): u for u, t in batch}
+        args = {"keywords": list(qs)}
+        blogs = [urlparse(u).path.strip("/").split("/")[0] for u, _ in batch if "blog.naver.com" in u]
+        if blogs:
+            args["blog"] = blogs[0]
+        try:
+            res = check(args)
+        except Exception as e:  # noqa: BLE001
+            print("  네이버 확인 못 함 (uplika):", str(e)[:120])
+            break
+        for r in res.get("results") or []:
+            u = qs.get(r.get("keyword"))
+            if not u or r.get("error"):
+                continue
+            host, path, log_no = urlparse(u).netloc.replace("www.", ""), urlparse(u).path.strip("/"), u.rstrip("/").split("/")[-1]
+            hit = False
+            for o in (r.get("organic") or []):
+                ou = o.get("url", "")
+                if ("blog.naver.com" in u and (o.get("logNo") == log_no or log_no in ou)) or \
+                        ("blog.naver.com" not in u and host in ou and (path in ou or ou.rstrip("/") == u.rstrip("/"))):
+                    hit = True
+                    break
+            out[u] = hit
+    return out
 
 
 def indexnow(site, url):
@@ -173,6 +186,7 @@ def main():
         data.pop("google_error", None)
     sites = {}
     ng = 0
+    naver_todo = []
     for f in sorted((ROOT / "content").glob("*/*/post.json")):
         p = j(f, {})
         pub = p.get("published") or {}
@@ -199,25 +213,26 @@ def main():
             except Exception as e:  # noqa: BLE001
                 rec["google"] = {**g, "error": str(e)[:160], "checked": NOW.isoformat(timespec="minutes")}
                 print(f"  구글 조회 실패 {url}: {e}")
-        # 네이버
+        # 네이버: 아래에서 한꺼번에 (uplika)
         n = rec.get("naver") or {}
         if not n.get("ok") and days_since(n.get("checked", "2000-01-01T00:00+09:00")) >= RECHECK_DAYS:
+            naver_todo.append((url, rec["title"]))
+    found_map = naver_found_batch(naver_todo[:30])
+    for url, found in found_map.items():
+        rec = data["posts"][url]
+        sid, age, own = rec["site"], rec.get("age", 0), "blog.naver.com" not in url
+        site = sites.get(sid, {})
+        n = {**(rec.get("naver") or {}), "ok": found, "checked": NOW.isoformat(timespec="minutes"), "how": "uplika"}
+        if not found and own and not n.get("repinged") and age >= LATE_DAYS:
             try:
-                found = naver_found(url, rec["title"])
+                code = indexnow(site, url)
+                if code:
+                    n["repinged"] = NOW.isoformat(timespec="minutes")
+                    print(f"  IndexNow 다시 알림 {code}: {url}")
             except Exception as e:  # noqa: BLE001
-                print("  네이버 검색 실패:", e); found = None
-            if found is not None:
-                n = {**n, "ok": found, "checked": NOW.isoformat(timespec="minutes")}
-                if not found and own and not n.get("repinged") and age >= LATE_DAYS:
-                    try:
-                        code = indexnow(site, url)
-                        if code:
-                            n["repinged"] = NOW.isoformat(timespec="minutes")
-                            print(f"  IndexNow 다시 알림 {code}: {url}")
-                    except Exception as e:  # noqa: BLE001
-                        print("  IndexNow 실패:", e)
-                rec["naver"] = n
-                print(f"  네이버 {sid} {'나옴' if found else '안 나옴'}: {url}")
+                print("  IndexNow 실패:", e)
+        rec["naver"] = n
+        print(f"  네이버 {sid} {'나옴' if found else '안 나옴'}: {url}")
     # 사장님이 할 일: 늦은 글 (구글은 직접 요청, 네이버 사이트 글은 서치어드바이저 수집 요청)
     late = []
     for url, r in data["posts"].items():
