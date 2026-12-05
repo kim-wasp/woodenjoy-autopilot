@@ -1,76 +1,27 @@
 {
   "ideas": [
     {
-      "title": "청문회 뜻, 젠슨 황이 미국 의회에 불려간 이유와 한국 국회 청문회 차이",
-      "keyword": "젠슨 황 청문회 엔비디아",
-      "search_query": "청문회 뜻",
+      "title": "대통령 탄핵 아닌 대법원장 탄핵, 절차는? 조희대 탄핵안 12월 임시국회 시점 고심 (법원장 46명 공동 대응)",
+      "keyword": "조희대 탄핵안",
+      "search_query": "탄핵소추 뜻",
       "search_alts": [
-        "국정조사 청문회 차이",
-        "미국 의회 청문회"
+        "탄핵소추 뜻",
+        "탄핵 의결 정족수"
       ],
-      "trend_keyword": "젠슨 황",
-      "facts": "엔비디아 젠슨 황 CEO가 미국 의회에서 증언했고, '트럼프 대통령이 중국 칩 판매 수익의 절반을 요구했다'는 내용이 파장을 일으키고 있어요. 한국에서는 이 청문회를 두고 '한국 국회는 의원들 공방만 몇 시간' 같은 비교 기사가 나왔어요.",
-      "sides": "미국식 청문회 장점론: 질문과 답변 중심으로 사실을 확인하는 자리 / 한국식 옹호론: 정치적 책임 추궁도 청문회의 역할",
-      "question": "국회 청문회는 '정보 확인'과 '책임 추궁' 중 어느 쪽에 무게를 둬야 한다고 보세요?",
+      "trend_keyword": "",
+      "facts": "민주당이 조희대 대법원장 탄핵안을 12월 임시국회에서 언제 낼지 고심 중이라고 보도됐어요. 법원장 46명이 공동 대응에 나섰고, 국민의힘 장동혁 대표는 강하게 반대했어요. 여당 법사위는 법원장들을 불러 긴급 질의를 하겠다고 했어요. (지난 글 이후 새로 생긴 일부터 쓸 것)",
+      "sides": "탄핵 추진 측: 국회의 사법부 견제권 행사다 / 반대 측: 사법 독립을 흔드는 부당한 탄핵이다",
+      "question": "대법원장 탄핵 추진은 국회 견제권으로 보세요, 사법 독립 침해로 보세요?",
       "metrics": {
         "news_24h": 100,
-        "news_6h": 28,
+        "news_6h": 34,
         "news_capped": true,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 10,
-        "search_query": "청문회 뜻",
-        "search_naver_month": 1030,
-        "in_google_suggest": true
-      },
-      "google_suggest": [
-        "청문회",
-        "청문회 영어로",
-        "청문회 젠슨 황",
-        "청문회 일정",
-        "청문회 뜻",
-        "청문회 요약",
-        "청문회 결과",
-        "청문회 증인"
-      ],
-      "links": [
-        {
-          "title": "젠슨 황, ‘중국과 비밀 협약’ 청문회 질문에 “비공개 합의였다” - 한겨레",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRDhSOTFqN1FQZV9XSFNmSzVld0pka2p2Y19Ib1Z5bDN6emdRcHpjR25tMmY2OFJSdXBCdDNmaGR2TVloeFBIa1FQX2ZoT1pyTHI3V2dqYlMxN3hhazMyVGZwSWllZUlEbTExRTd6ei1pQl9Ca2V4aW1LalNBOTRYdjJB?oc=5"
-        },
-        {
-          "title": "젠슨 황, ‘맹공격’ 상원 청문회서 ‘AI 반도체 중국 밀반입’ 사실상 인정 - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1pN1JxTmlmeWN0ZklvYVRkcGh0TFFuOEkzdW9XamJXUVNrc3YzUEFZdkwxVDRsM1N3UkQ0bGNlRk5UbWZRcUc3T2Z2dEVCNE5sSFh0ZFhnaXBWTXhDU1HSAWNBVV95cUxPSEJTZlNIcVpfWlVOcTJKZTZrX2dpekthcWNfOUk1Tjh5N2szVE1sdDFVOUphMGNjX181ckRzYzYxMnhVTFRLUDRKZWNfdXRVUUVMNTJvWkF3RGVWX3FwSVljc28?oc=5"
-        },
-        {
-          "title": "젠슨 황 청문회 여파에도…엔비디아·K-AI 반도체 협력 순항 전망 - 지디넷코리아",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OcDk3SkgxZVVjcWIzUnZTRGNjWUpQa2hnbUg5VHVFcXpIWG1PdnlpOVpNQ0JoN2lyTDI0dUZYazQ4dEtVZzhIWFhuRTJ1LWg1V25RQVFR?oc=5"
-        }
-      ],
-      "why": "검색어 '청문회 뜻' 네이버 월 1,030회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 28건)",
-      "score": 194.6
-    },
-    {
-      "title": "대법원장 탄핵 절차, 탄핵안 발의하면 뭐부터 하고 언제 끝날까",
-      "keyword": "조희대 탄핵 발의",
-      "search_query": "탄핵소추 뜻",
-      "search_alts": [
-        "탄핵소추 뜻",
-        "탄핵 발의 표결 요건"
-      ],
-      "trend_keyword": "탄핵",
-      "facts": "예산안 처리를 마친 여당이 조희대 대법원장 탄핵 추진에 본격 나섰고, 탄핵안 발의 시점이 관심이에요. 민주당 안에서도 회의론이 나오고 있어요. 지난 글 이후 새로 생긴 일 중심으로 쓰면 돼요.",
-      "sides": "추진 측: 사법부 책임을 물어야 한다는 입장 / 신중론 측: 당내 회의론이 있고 시점과 실효성을 따져야 한다는 입장",
-      "question": "대법원장 탄핵은 국회가 쓸 수 있는 정당한 견제 수단일까요, 신중해야 할 카드일까요?",
-      "metrics": {
-        "news_24h": 24,
-        "news_6h": 0,
-        "news_capped": false,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
-        "naver_month": 110,
+        "naver_month": 340,
+        "naver_spike": 2.7,
+        "naver_spike_last": "2026-12-04",
         "search_query": "탄핵소추 뜻",
         "search_naver_month": 970,
         "in_google_suggest": true
@@ -87,93 +38,140 @@
       ],
       "links": [
         {
-          "title": "법원장들도 \"부당한 탄핵 단호히 반대\"…범여권 발의 앞두고 '일촉즉발' | - 스트레이트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE54ZmhZQVZ5V1daRmpwTkFsaTJxUkl5bTlFMmk1N3hKdG43a2kta0p3Z2pMUGRwUTBCUFNiTTlMMllqRENIQ1ctZDBLMlN5d25iWFJLM3R2aGtJTm42bVRNLVhaZ2xkeTAyaXhETURyTHBqM2ozMTVJ?oc=5"
+          "title": "\"조희대 탄핵 부당\" 법원장들 한목소리…여야 공방 격화 - JTBC",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4RWwtazJnelRlbVBQYkt2TjVMbVYtbERpNU5lUEpyQUdUcnpQck10NTloZVVFQ2RtNmdTU2V5YnpJRDZmVXJrYnlrY25oSzNocVpEQg?oc=5"
         },
         {
-          "title": "[후속분석] 법원장회의도 “부당한 탄핵 단호히 반대”…조희대 탄핵, 9일 민주당 의총이 다음 분수령 - 미디어피아",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0Uk9nM3JadlRyNW9oYTE5WGxYUzU4NW0ySUR3bkhhUXhhb0NpaFVCSlJQU3VXMkQ4NEJfQnBBM1hJVGhvMU5sb21EYkdxaE1rNkZRVnFmaElob3N5WXFWNUJ4U1ZDbjdXbTgxQzlB?oc=5"
+          "title": "'조희대 탄핵' 공방 가열...\"사법부 성찰해야\" vs. \"개가 주인 무는 짓\" - YTN",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ob2YwNU9XMGJiQTFsdXA3LUN6aU14NW5OckZ5RVVUcFVWTjY2VmowRHN6NlJpem9vdnRKVHJsQ2hjZ09OTHNGU1diWHVuY1hQQ1E2NThVWFVGa05ra1E?oc=5"
         },
         {
-          "title": "'조희대 탄핵' 연내 처리 시동‥여야 공방 격화 - MBC 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5mWWxFVGhWeldBV2YtRndEYWJheUlVTHA1dTVXWEVndG5qbWg0RnpkeEZaWVBLVWh4Q09MeVoxeUNhbVB1bkZsc3hFTVdiNTlzaWlhWV91Sm9MTDBNUTdITGphZE5OVUtkMllOMVBKSG9HS2JsOVlKdtIBeEFVX3lxTFBHWFlzbWZGbVFEdFE0MkRlODJRWm5jdjUwQldNUjdEQ1luNklDVXc1T3RjNTFqT1VXODhaSkc0bXNzejZOSnktZnFpMU1UV3JlVGpCNm9DR0xvVkJZS1Q0R0F3bkNVNklJVTVxQ3BGRTZXT3Q5S2FPNw?oc=5"
+          "title": "“미룰 이유 하나 없다”…‘260쪽 분량’으로 조희대 탄핵안 완성한 민주당 - 매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCUEN6anJ4QkZpSVd3MTdZUmdiZUs3R0hXM1Q1dTFaaFFzV2lmWXFNOVRKTG9TNHYtM0FVVHMxTXJfT2wtY1BLM0VSeTBvQk9FZjg1OFZR?oc=5"
         }
       ],
-      "why": "검색어 '탄핵소추 뜻' 네이버 월 970회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 24건",
-      "score": 103.4
+      "why": "검색어 '탄핵소추 뜻' 네이버 월 970회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 34건) · 네이버 검색 최근 2일 2.7배 (데이터랩, 12-04까지)",
+      "score": 223.4
     },
     {
-      "title": "지방교육재정교부금 뜻, 내국세 연동 폐지법이 국회를 통과하면 바뀌는 것",
-      "keyword": "지방교육재정교부금법 개정안 통과",
-      "search_query": "지방교육재정교부금 뜻",
+      "title": "인사청문회 대상, 한준호 후보자 학력 누락 논란이 10일 청문회 쟁점이 된 이유",
+      "keyword": "한준호 청문회",
+      "search_query": "청문보고서 채택 뜻",
       "search_alts": [
-        "교육교부금 폐지",
-        "교육교부금 내국세 연동"
+        "청문보고서 채택 뜻",
+        "공직 후보자 학력 검증"
       ],
       "trend_keyword": "",
-      "facts": "내국세에 일정 비율을 연동해 교육 예산을 자동으로 정해 주던 방식을 없애는 지방교육재정교부금법 개정안이 국회를 통과했어요. 박홍근 의원은 늘어난 교부세를 정해진 규칙에 따라 지역에 배분한다고 설명했어요.",
-      "sides": "폐지 찬성 측: 세금이 늘면 교육 예산도 자동으로 늘어 쓰임새를 점검하기 어렵다 / 반대 측: 안정적인 교육 재원이 흔들릴 수 있다",
-      "question": "교육 예산을 세수에 자동 연동하는 방식, 유지가 맞을까요 폐지가 맞을까요?",
+      "facts": "한준호 후보자의 학력 누락 논란이 10일 인사청문회의 핵심 쟁점으로 떠올랐어요. 야당은 '학력세탁' 고발을 거론했고, 같은 대학 동문인 여당 의원은 '자랑스럽다'고 했어요. 이준석 의원은 싱가포르에서 후보자의 인종비하 발언이 현지에 퍼지고 있다며 지명 철회를 촉구했어요.",
+      "sides": "야당: 학력을 빠뜨린 건 검증 대상이고 지명을 철회해야 한다 / 여당: 착오 수준이고 후보자를 방어할 이유가 있다",
+      "question": "공직 후보자의 학력·이력 논란은 어디까지가 '인사 검증' 대상이고 어디부터가 정치 공세라고 보세요?",
       "metrics": {
-        "news_24h": 27,
+        "news_24h": 55,
+        "news_6h": 0,
+        "news_capped": false,
+        "trend": "",
+        "trend_traffic": 0,
+        "trend_label": "",
+        "naver_month": 1120,
+        "naver_spike": 3.8,
+        "naver_spike_last": "2026-12-04",
+        "search_query": "청문보고서 채택 뜻",
+        "search_naver_month": 10,
+        "in_google_suggest": true
+      },
+      "google_suggest": [
+        "청문보고서 채택",
+        "청문보고서",
+        "청문보고서 채택 절차",
+        "청문보고서 채택 뜻",
+        "청문보고서 채택 불발",
+        "김지용 청문보고서",
+        "신현송 청문보고서",
+        "한성숙 청문보고서"
+      ],
+      "links": [
+        {
+          "title": "한준호 학력 누락 논란 확산⋯10일 인사청문회 핵심 쟁점으로 부상 - 경북신문",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Xb2Y3eDNxN251V0lPRFgySWFTVGY5YWl4SG5Xb3k3ekNvNERzZE5YVjNYTHlPWW9VQ1dGS2c2bDNMQ1VSSXpWZGxjZzRhUnhscEtOVGt2QTA?oc=5"
+        },
+        {
+          "title": "민주당, 한준호 논란 엄호 나서…\"인사청문회서 밝혀질 것\" - 세계일보",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBITHVtWUhCOTFfUEQ1ejdvM3B0ZjVkZzI4QjN4ZC1VbkdYd3g0a3ZqbmpBQ05zY0NZaTFFQW1xQm8zZGctb2x4UGVYV0RpdFJDMmExM0E5aTDSAVRBVV95cUxOZ2VCdW9WeERjVElsNmxsY2hMNXQ5V29MTWk3MVVsUlFfTTNqRjhCSWthN1ZVdUx1a3F0TEhaV1NtWXU5OXUzT1p1enV4UE5hVHNudlM?oc=5"
+        },
+        {
+          "title": "한준호, 청문회 열리기도 전 고발당해…\"허위 학력 자료, 중대 범죄행위\" - 매일신문",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3dzVLeGtxb0gxa2VES3lMMm5xWVUyRlJpSjlqRHlfcEswOUo2cHF0d1lCMnlnOUc1RHVyaTlEVFVqX0dWOFVLVlJQMVhEMUJ6Um1NUWRwRmdTbENsRWlXVmFB?oc=5"
+        }
+      ],
+      "why": "검색어 '청문보고서 채택 뜻' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 55건 · 네이버 검색 최근 2일 3.8배 (데이터랩, 12-04까지)",
+      "score": 153.2
+    },
+    {
+      "title": "쪽지예산 뜻, 825조 예산 법정시한 내 통과…국회 심의에서 4조 1천억 늘어난 이유",
+      "keyword": "2027년 예산 825조",
+      "search_query": "쪽지예산 뜻",
+      "search_alts": [
+        "예산안 처리 절차",
+        "예산 법정시한 언제"
+      ],
+      "trend_keyword": "",
+      "facts": "2027년도 예산 825조 원이 법정시한 안에 확정됐어요. 국회 심의 과정에서 4조 1천억 원이 순증했다고 보도됐어요. 정부는 양극화 해소와 민생안정을 보강했다고 설명하고, 일부 언론은 밀실협의·쪽지예산이 반복됐다고 지적해요.",
+      "sides": "정부·여당: 시한을 지켰고 민생 예산을 보강했다 / 비판 측: 밀실 협의와 쪽지예산 관행이 또 반복됐다",
+      "question": "시한 안에 처리한 것과 심의 과정이 투명했는지, 어느 쪽을 더 중요하게 보세요?",
+      "metrics": {
+        "news_24h": 24,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "지방교육재정교부금 뜻",
-        "search_naver_month": 15,
+        "search_query": "쪽지예산 뜻",
+        "search_naver_month": 20,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "지방교육재정교부금",
-        "지방교육재정교부금법",
-        "지방교육재정교부금 개편",
-        "지방교육재정교부금 개편안",
-        "지방교육재정교부금법 시행령",
-        "지방교육재정교부금 뜻",
-        "지방교육재정교부금 논란",
-        "지방교육재정교부금 비율"
+        "쪽지예산",
+        "쪽지예산 뜻"
       ],
       "links": [
         {
-          "title": "내국세 정률 연동방식 폐지 지방교육재정교부금법 개정안 국회 통과 - 시사뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43WnpRanYtZ0kzZlpvY0Y0UlpWRWdUekF1eFl0OFBta2h6X1JROUpYWGxJb2JYLWsxSVFZY3l4Um1rQ05sU2dnMHZ5TmhfQlpwbE5JWXdGNXZjcXRkQW5lak5fbw?oc=5"
+          "title": "2027년 예산 825조 원 확정…양극화 해소·민생안정 대폭 보강 - 대한민국 정책브리핑",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5SjRVekxuM3ZadEdLdXhRdldrTW1JTlJQSnFHZlg4ZF85MTRVRkRlX1dKam9jM3dxaDg1RnhwT2k3MHNxRnAzaTNIZ2RKenZUZG1xOFU3MHltSzI1Y3BpV3FmNnBwdjk5REp6QQ?oc=5"
         },
         {
-          "title": "경남교육청, 교육재정교부금법 개정안 통과 유감 … \"교육자치 기반 흔들\" - 아시아경제",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tTGlGQVRnenJ6UFhCMjR4NXFUYTl4TzFqUEd1N1RiWTBic21CSy1INDExY1NRbDY2M3NKRmVwR0h1Q3VQTkhlbGJYOW1PTVpDRUhybmhIU0ZiSmFrcldPTA?oc=5"
+          "title": "7거래일 오르던 코스피, 갑자기 5% 급락한 이유는? - 네이버페이 머니스토리",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OT3oxTUQ5NXVoS2VtczdfOFdzWmd0ZXhURjZlMWJkZlNyZjNJdzI2MDJzZWZTWWRRWGZXMENybk1FYVh0ZXFaQXBzODQ3R1JIemc?oc=5"
         },
         {
-          "title": "제주교육청, 지방교육재정교부금 개편 법안 통과에 깊은 유감:경찰연합신문 - 경찰연합신문",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vdTF1cFE1RExQRjE1YVJVNm5mSTU1UzZEaE5HZEFQaGpieThGZEdINWxCZ19EaTN6UWlzMHVqbU40b1B4WnAtMl9ZTDRfSWtNOHJucmlVakc2X3NB0gFsQVVfeXFMTmZIOGhfQm5nTWFmVlozaHBkRzE5NDVZRjBCOGRpSDcwSU15WVNsTmhnYVY5MkZVRlE5amJocGxlZ3JMSGZqSEJ3enNjRXNuZ09lVWF4WFBOMkplUFF3cXd3TTZwc2pNaGNpY2dG?oc=5"
+          "title": "새해 825조 슈퍼 예산… K-뷰티 몫은 얼마? - CNC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lOHpkcjNnTlFYeGxCNmFXM0FYeXhtdGxqaVJSWUpReDM3OWwxVmxxN0xPT2V2SHQ2dmxQM2R6S0JLRExpd3o2R25QSUpMb0pLdUVlaXN5V3RLcjVpdzAxMnp3?oc=5"
         }
       ],
-      "why": "검색어 '지방교육재정교부금 뜻' 네이버 월 15회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 27건",
-      "score": 87.3
+      "why": "검색어 '쪽지예산 뜻' 네이버 월 20회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 24건",
+      "score": 84.4
     }
   ],
-  "updated": "2026-12-05T05:16+09:00",
-  "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 구글 트렌드",
+  "updated": "2026-12-06T00:50+09:00",
+  "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 27108,
-        "output_tokens": 10222,
+        "input_tokens": 14256,
+        "output_tokens": 4580,
         "web_searches": 0,
-        "calls": 2,
-        "usd": 0.1564
+        "calls": 1,
+        "usd": 0.0743
       }
     },
     "images": {},
-    "usd": 0.1564,
-    "claude_usd": 0.1564,
+    "usd": 0.0743,
+    "claude_usd": 0.0743,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.1564,
-    "total_krw": 220,
+    "total_usd": 0.0743,
+    "total_krw": 100,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
