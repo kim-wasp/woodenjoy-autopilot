@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-05T14:42+09:00",
+  "updated": "2026-12-05T14:43+09:00",
   "items": [
-    {
-      "site": "forsmartlife",
-      "site_name": "건강 (forsmartlife.com)",
-      "dir": "content/forsmartlife/2026-11-12-flu-vaccine-november-2026-free-eligibility-timing",
-      "title": "독감예방접종 11월에 맞아도 될까? 무료 대상·시기 2026 정리",
-      "platform": "blog",
-      "at": "2026-11-13T07:01:35+09:00",
-      "state": "done",
-      "url": "https://forsmartlife.com/flu-vaccine-november-2026-free-eligibility-timing/"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-12-bad-service-review-star-rating-law-2026",
-      "title": "별점 1점 리뷰 고소당할까? 불친절은 의견, 거짓은 최대 7년",
-      "platform": "blog",
-      "at": "2026-11-13T07:01:39+09:00",
-      "state": "done",
-      "url": "https://myinfobay.com/blog/bad-service-review-star-rating-law-2026"
-    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1928,6 +1908,25 @@
       "title": "⚡ 아시안게임 병역특례 제외 권고, 올림픽 3위 유지 이유 (병무청 연구용역)",
       "platform": "threads",
       "at": "2026-12-05T14:42:24+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-05-issue-1429",
+      "title": "⚡ 캐디피 팀당 15만원, 4명이면 1인 3만7500원 (한국경제 12/5)",
+      "platform": "threads",
+      "at": "2026-12-05T14:43+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-05-issue-1046",
+      "title": "⚡ 2027년 휴일 119일, 연차 이틀이면 추석 9일 연휴 (연차 눈치 논쟁)",
+      "platform": "threads",
+      "at": "2026-12-05T14:43:30+09:00",
       "state": "done",
       "url": null
     },
