@@ -171,11 +171,10 @@
     "https://iaqinfo.nier.go.kr/library/edu_pr_read.do?nttId=232&bbsTyCode=000&bbsAttrbCode=000&searchCnd=0&searchWrd=&rowNo=1&pageIndex=1"
   ],
   "checks": {
-    "ok": false,
-    "issues": [
-      "블로그: 근거 없는 과장 표현 '100%'"
-    ],
-    "at": "2026-12-04T14:37+09:00"
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-05T20:30+09:00",
+    "note": "'100%'는 표 너비 코드(width:100%)를 잘못 잡은 것 → 점검 고침"
   },
   "check_history": [
     {

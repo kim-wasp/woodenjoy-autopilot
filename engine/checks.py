@@ -197,8 +197,13 @@ def check(site, post, article_md=None):
     # 출처(기사 제목 등)에 그대로 있는 말이면 인용이라 과장으로 보지 않아요 (예: 장관 발언 '100% 못 잡아')
     cited = " ".join(str(x.get("title", "")) for x in post.get("sources") or [] if isinstance(x, dict)).lower()
     for label, text in texts.items():
+        # HTML 꾸밈 코드(style="width:100%" 등)는 글이 아니라서 빼고 봐요 (12/5: 표 너비 100% 를 과장으로 잘못 잡던 문제)
+        # '흔히 듣는 말'(틀린 통념) 칸과 따옴표 안 인용은 우리 주장이 아니라서 빼요 (예: 통념 '무조건 KF94가 낫다', 발언 '100% 못 잡아')
+        bare = re.sub(r"<td[^>]*#9a3b2f[^>]*>.*?</td>", " ", text, flags=re.S)
+        bare = re.sub(r"<[^>]+>", " ", bare)
+        bare = re.sub(r"[‘'“\"「『][^‘'“\"」』’”\n]{1,60}[’'”\"」』]", " ", bare)
         for w in HYPE:
-            if w.lower() in text.lower() and w.lower() not in cited:
+            if w.lower() in bare.lower() and w.lower() not in cited:
                 issues.append(f"{label}: 근거 없는 과장 표현 '{w}'")
         for w in MEMO:
             if w in text and not (w == "{LINK}" and label == "스레드"):
