@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-05T13:29+09:00",
+  "updated": "2026-12-05T14:42+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-12-choi-min-hee-hyena-remark-apology-photo-journalist",
-      "title": "최민희 ‘하이에나 떼들’ 엿새 만에 사과…500명 단톡방이 비공개?",
-      "platform": "blog",
-      "at": "2026-11-12T12:54:57+09:00",
-      "state": "done",
-      "url": "https://sisibibinote.kr/posts/choi-min-hee-hyena-remark-apology-photo-journalist/"
-    },
     {
       "site": "forsmartlife",
       "site_name": "건강 (forsmartlife.com)",
@@ -1934,10 +1924,20 @@
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-05-issue-0702",
+      "title": "⚡ 아시안게임 병역특례 제외 권고, 올림픽 3위 유지 이유 (병무청 연구용역)",
+      "platform": "threads",
+      "at": "2026-12-05T14:42:24+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
       "dir": "content/sisibibi/2026-12-05-hearing-meaning-jensen-huang-senate-vs-korea-assem",
       "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
       "platform": "threads",
-      "at": "2026-12-05T19:30+09:00",
+      "at": "2026-12-06T19:30+09:00",
       "state": "planned"
     },
     {
