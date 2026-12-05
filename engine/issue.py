@@ -31,7 +31,7 @@ STATE = ROOT / "status" / "issue_seen.json"
 PICK_MODEL = "claude-haiku-5-5"
 WRITE_MODEL = "claude-sonnet-5-5"
 QUIET = (0, 7)  # 한국 0시~7시는 만들지 않아요 (승인할 사람이 자고 있어요)
-STUDIO = os.environ.get("STUDIO_URL", "https://woodenjoy-studio.vercel.app")
+STUDIO = os.environ.get("STUDIO_URL", "https://woodenjoy-autopilot-studio.vercel.app")
 
 
 def _key(s):
