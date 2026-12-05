@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:43+09:00",
+  "updated": "2026-12-05T19:37+09:00",
   "items": [
     {
       "site": "woodenjoy",
@@ -1914,19 +1914,20 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-05-issue-1429",
-      "title": "⚡ 캐디피 팀당 15만원, 4명이면 1인 3만7500원 (한국경제 12/5)",
-      "platform": "threads",
-      "at": "2026-12-05T14:43+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-05-issue-1046",
       "title": "⚡ 2027년 휴일 119일, 연차 이틀이면 추석 9일 연휴 (연차 눈치 논쟁)",
       "platform": "threads",
       "at": "2026-12-05T14:43:30+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-05-issue-1429",
+      "title": "⚡ 캐디피 팀당 15만원, 4명이면 1인 3만7500원 (한국경제 12/5)",
+      "platform": "threads",
+      "at": "2026-12-05T19:37:10+09:00",
       "state": "done",
       "url": null
     },
@@ -1936,8 +1937,9 @@
       "dir": "content/sisibibi/2026-12-05-hearing-meaning-jensen-huang-senate-vs-korea-assem",
       "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
       "platform": "threads",
-      "at": "2026-12-06T19:30+09:00",
-      "state": "planned"
+      "at": "2026-12-05T19:37:48+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "forsmartlife",
