@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04",
- "period": "2026-11-04 ~ 2026-12-03",
+ "updated": "2026-12-05",
+ "period": "2026-11-05 ~ 2026-12-04",
  "total_30d": {
-  "click": 3,
-  "order": 0,
+  "click": 4,
+  "order": 1,
   "cancel": 0,
-  "commission": 0.0,
-  "gmv": 0.0
+  "commission": 413.0,
+  "gmv": 13760.0
  },
  "daily": [
   {
@@ -24,9 +24,25 @@
    "cancel": 0,
    "commission": 0.0,
    "gmv": 0.0
+  },
+  {
+   "date": "20261204",
+   "click": 1,
+   "order": 1,
+   "cancel": 0,
+   "commission": 413.0,
+   "gmv": 13760.0
   }
  ],
- "orders": [],
+ "orders": [
+  {
+   "date": "20261204",
+   "product": "제피드 마이크로 SD카드 블랙박스 메모리카드 UHS-I",
+   "qty": 1,
+   "commission": 413.0,
+   "ours": false
+  }
+ ],
  "by_post": {
   "창문 결로방지 테이프 붙였는데 유리는 그대로? 습도 60%부터 보세요": {
    "clicks": 1,
@@ -34,7 +50,7 @@
    "commission": 0
   },
   "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터": {
-   "clicks": 1,
+   "clicks": 2,
    "orders": 0,
    "commission": 0
   },

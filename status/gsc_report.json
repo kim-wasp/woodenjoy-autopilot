@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:06+09:00",
+  "updated": "2026-12-05T18:50+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -14,9 +14,9 @@
         {
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
-          "position": 5.8,
-          "impressions": 17,
-          "clicks": 0,
+          "position": 5.9,
+          "impressions": 18,
+          "clicks": 1,
           "top_query": "당원권 정지 의미"
         },
         {
@@ -30,8 +30,8 @@
         {
           "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
           "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
-          "position": 6,
-          "impressions": 11,
+          "position": 6.4,
+          "impressions": 12,
           "clicks": 0,
           "top_query": ""
         },
@@ -195,16 +195,6 @@
           "top_query": "이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과"
         },
         {
-          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
-          "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
-          "dir": "content/sisibibi/2026-11-29-party-membership-suspension-meaning-choi-min-hee-1",
-          "position": 5.8,
-          "impressions": 17,
-          "clicks": 0,
-          "ctr": 0,
-          "top_query": "당원권 정지 의미"
-        },
-        {
           "url": "https://sisibibinote.kr/posts/yoon-election-law-appeal-397-refund-timeline/",
           "title": "윤석열 2심도 당선무효형…국힘 397억 반환, 빠르면 언제?",
           "dir": "content/sisibibi/2026-11-04-yoon-election-law-appeal-397-refund-timeline",
@@ -218,29 +208,29 @@
           "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
           "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
           "dir": "content/sisibibi/2026-11-24-confirmation-hearing-process-kang-geum-sil-hong-ik",
-          "position": 6,
-          "impressions": 11,
+          "position": 6.4,
+          "impressions": 12,
           "clicks": 0,
           "ctr": 0,
           "top_query": ""
         }
       ],
       "week": {
-        "clicks": 0,
-        "impressions": 34,
+        "clicks": 1,
+        "impressions": 36,
         "prev_clicks": 0,
         "prev_impressions": 11,
-        "from": "2026-11-26",
-        "to": "2026-12-02"
+        "from": "2026-11-27",
+        "to": "2026-12-03"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
         "'조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리' 노출 28회인데 클릭 0회 → 제목을 '이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과' 찾는 사람에 맞게",
         "'추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다' 11.3위 (검색어 '추경호 1심 무죄') → 본문 보강하면 1페이지 가능"
       ],
-      "pages": 17,
-      "clicks28": 5,
-      "impressions28": 103
+      "pages": 18,
+      "clicks28": 6,
+      "impressions28": 106
     },
     "forsmartlife": {
       "top": [
@@ -248,8 +238,8 @@
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
           "position": 7.7,
-          "impressions": 124,
-          "clicks": 5,
+          "impressions": 126,
+          "clicks": 4,
           "top_query": "석류 씨 먹어도 되나요"
         },
         {
@@ -269,20 +259,20 @@
           "top_query": "삶은 토마토효능"
         },
         {
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "title": "",
+          "position": 65.7,
+          "impressions": 9,
+          "clicks": 0,
+          "top_query": "역삼역 신경과 오른쪽 눈떨림 원인"
+        },
+        {
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "title": "",
           "position": 23.6,
           "impressions": 8,
           "clicks": 1,
           "top_query": "독감 출근"
-        },
-        {
-          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
-          "title": "",
-          "position": 66,
-          "impressions": 8,
-          "clicks": 0,
-          "top_query": "역삼역 신경과 오른쪽 눈떨림 원인"
         },
         {
           "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
@@ -305,6 +295,14 @@
           "title": "",
           "position": 6.8,
           "impressions": 4,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "position": 4,
+          "impressions": 3,
           "clicks": 0,
           "top_query": ""
         },
@@ -333,6 +331,14 @@
           "top_query": ""
         },
         {
+          "url": "https://forsmartlife.com/diabetes-symptoms-thirst-urination/",
+          "title": "",
+          "position": 10.5,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": "당뇨 소변 횟수 디시"
+        },
+        {
           "url": "https://forsmartlife.com/hiking-shoes-knee-cartilage-protection-guide/",
           "title": "",
           "position": 8.5,
@@ -344,22 +350,6 @@
           "url": "https://forsmartlife.com/magnesium-dosage-timing-guide/",
           "title": "",
           "position": 6.5,
-          "impressions": 2,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
-          "url": "https://forsmartlife.com/norovirus-dishes-family-habits/",
-          "title": "",
-          "position": 6.5,
-          "impressions": 2,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
-          "url": "https://forsmartlife.com/pollen-food-allergy-cross-reaction/",
-          "title": "",
-          "position": 9,
           "impressions": 2,
           "clicks": 0,
           "top_query": ""
@@ -381,6 +371,13 @@
           "position": 35
         },
         {
+          "query": "역삼역 신경과 오른쪽 눈떨림 원인",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 62.7
+        },
+        {
           "query": "석류 씨앗 먹어도 되나요",
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "impressions": 3,
@@ -400,13 +397,6 @@
           "impressions": 2,
           "clicks": 0,
           "position": 60
-        },
-        {
-          "query": "역삼역 신경과 오른쪽 눈떨림 원인",
-          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 62.5
         },
         {
           "query": "ru21 복용법",
@@ -465,6 +455,13 @@
           "position": 54
         },
         {
+          "query": "당뇨 소변 횟수 디시",
+          "url": "https://forsmartlife.com/diabetes-symptoms-thirst-urination/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 10
+        },
+        {
           "query": "눈 떨림 마그네슘 음식",
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
           "impressions": 1,
@@ -498,13 +495,6 @@
           "impressions": 1,
           "clicks": 0,
           "position": 6
-        },
-        {
-          "query": "석류 씨",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 45
         }
       ],
       "page2": [
@@ -532,27 +522,27 @@
       "low_ctr": [],
       "week": {
         "clicks": 1,
-        "impressions": 71,
-        "prev_clicks": 3,
-        "prev_impressions": 62,
-        "from": "2026-11-26",
-        "to": "2026-12-02"
+        "impressions": 79,
+        "prev_clicks": 2,
+        "prev_impressions": 59,
+        "from": "2026-11-27",
+        "to": "2026-12-03"
       },
       "fix": [
-        "구글 색인 안 된 글 7편 → 관리화면 검색 색인에서 요청",
+        "구글 색인 안 된 글 2편 → 관리화면 검색 색인에서 요청",
         "'https://forsmartlife.com/aluyu21-hangover-use-check/' 13.8위 (검색어 'ru21 복용법') → 본문 보강하면 1페이지 가능"
       ],
-      "pages": 33,
-      "clicks28": 7,
-      "impressions28": 212
+      "pages": 36,
+      "clicks28": 6,
+      "impressions28": 220
     },
     "infobay": {
       "top": [
         {
           "url": "https://myinfobay.com/",
           "title": "",
-          "position": 3.5,
-          "impressions": 2,
+          "position": 2.8,
+          "impressions": 4,
           "clicks": 0,
           "top_query": ""
         }
@@ -562,18 +552,18 @@
       "low_ctr": [],
       "week": {
         "clicks": 0,
-        "impressions": 0,
+        "impressions": 2,
         "prev_clicks": 0,
-        "prev_impressions": 1,
-        "from": "2026-11-26",
-        "to": "2026-12-02"
+        "prev_impressions": 0,
+        "from": "2026-11-27",
+        "to": "2026-12-03"
       },
       "fix": [
         "구글 색인 안 된 글 14편 → 관리화면 검색 색인에서 요청"
       ],
       "pages": 1,
       "clicks28": 0,
-      "impressions28": 2
+      "impressions28": 4
     }
   },
   "sent": ""
