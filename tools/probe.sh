@@ -1,12 +1,10 @@
 #!/bin/bash
 # 점검용 (필요할 때 바꿔 써요)
-# 12/4: 11/16 벽 구멍 퍼티 글 쿠팡 상품 링크 만들기 (Claude 안 씀, 쿠팡 API 최대 4회)
+# 12/5: 네이버 색인 확인(uplika 통합검색) 시험 2건 (Claude 안 씀)
 python3 - <<'PY'
-import sys
-sys.path.insert(0, "engine")
-import coupang
-items = [{"name": "월패치 석고보드 보수 패치", "search": "월패치 석고보드 보수", "url": ""},
-         {"name": "벽 보수 퍼티 내부용 (헤라 포함)", "search": "벽 보수 퍼티 메꾸미", "url": ""}]
-coupang.fill(items, "12/04")
-for i in items: print("LINK", i["name"], "|", i.get("product") or i.get("product_name") or "", "|", i.get("url"))
+import sys; sys.path.insert(0, "tools")
+import index_check as ic
+items = [("https://blog.naver.com/cafe_peanut/224503544410", "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터"),
+         ("https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/", "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다")]
+print("결과", ic.naver_found_batch(items))
 PY
