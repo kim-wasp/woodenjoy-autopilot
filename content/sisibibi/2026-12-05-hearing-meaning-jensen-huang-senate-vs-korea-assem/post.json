@@ -254,5 +254,10 @@
     "total_krw": 1110,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-05T06:13+09:00"
+  "approved_at": "2026-12-05T06:13+09:00",
+  "published": {
+    "blog": "posts/2026-12-05-hearing-meaning-jensen-huang-senate-vs-korea-assem",
+    "blog_url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
+    "blog_at": "2026-12-05T12:02:04+09:00"
+  }
 }
