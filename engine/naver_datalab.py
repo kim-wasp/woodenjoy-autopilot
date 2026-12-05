@@ -77,6 +77,31 @@ def search_growth(keywords, days=56, recent=14):
     return out
 
 
+def recent_spike(keywords, days=14, recent=2):
+    """시시비비 글감용 '네이버 최근' 지표 (12/5): 최근 2일 검색 지수 평균이 그 전 12일 평균의 몇 배인가.
+    검색 API(뉴스 기사 수)는 약관상 못 써서, 네이버 쪽 최신 화제성은 데이터랩 일 단위 검색어 트렌드로 봐요.
+    데이터랩은 보통 어제까지 들어와요. {키워드: {"x": 배수, "last": 마지막 날짜}}"""
+    out = {}
+    kws = [k for k in dict.fromkeys(k.strip() for k in keywords if k and k.strip())]
+    end = date.today()
+    start = end - timedelta(days=days)
+    for i in range(0, len(kws), 5):
+        chunk = kws[i:i + 5]
+        j = _post("/search-trend/v1/search", {"startDate": start.isoformat(), "endDate": end.isoformat(), "timeUnit": "date",
+                                              "keywordGroups": [{"groupName": k, "keywords": [k]} for k in chunk]}, "search")
+        for res in (j or {}).get("results", []):
+            pts = res.get("data", [])
+            vals = [x.get("ratio", 0) for x in pts]
+            if len(vals) < recent + 3:
+                continue
+            now, before = vals[-recent:], vals[:-recent]
+            b = sum(before) / len(before)
+            n = sum(now) / len(now)
+            x = round(n / b, 1) if b > 0 else (99.0 if n > 0 else 0.0)
+            out[res.get("title")] = {"x": x, "last": pts[-1].get("period", "")}
+    return out
+
+
 def season_peak(keyword):
     """지난 2년 월별 검색어 트렌드에서 가장 많이 찾는 달 (1~12) 과 지금 달이 최고치의 몇 % 인지"""
     end = date.today().replace(day=1) - timedelta(days=1)

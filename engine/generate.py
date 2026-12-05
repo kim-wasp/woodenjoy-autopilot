@@ -1507,6 +1507,11 @@ def ideas(site_id, topic=None):
             '"sides": "찬성 측 한 줄 / 반대 측 한 줄", "question": "사장님께 묻는 질문 한 줄(견해 쓰기 쉽게)"}]}'])
         res = llm.ask_json(SYSTEM, prompt, model=site.get("llm", {}).get("model"), web_search=False, mock_name=f"{site_id}_ideas", max_tokens=5000)
         ranked = []
+        try:  # 네이버 최근 화제성: 데이터랩 일 단위 검색 지수 (최근 2일 vs 그 전 12일)
+            import naver_datalab as _dl
+            spikes = _dl.recent_spike([x.get("keyword", "") for x in (res.get("ideas") or [])[:6]])
+        except Exception:  # noqa: BLE001
+            spikes = {}
         for x in (res.get("ideas") or [])[:6]:
             n, top = trends.count_24h(x.get("keyword") or x.get("title", ""))
             t = next((t for t in tr if x.get("trend_keyword") and t["keyword"] == x["trend_keyword"]), None) or trends.trend_match(x.get("keyword", ""), tr)
@@ -1515,6 +1520,9 @@ def ideas(site_id, topic=None):
                             "trend_label": t["traffic_label"] if t else ""}
             nv = trends.naver_volume(x.get("keyword") or "")
             x["metrics"]["naver_month"] = nv
+            sp = spikes.get(x.get("keyword", ""))
+            if sp:
+                x["metrics"].update({"naver_spike": sp["x"], "naver_spike_last": sp["last"]})
             # 설명형 검색어: 사람들이 실제로 치는 말인지 (네이버 월간 검색 수 + 구글 자동완성)
             sq, sq_nv, sug, in_sug = trends.search_demand([x.get("search_query", "")] + list(x.get("search_alts") or []))
             if sq:
@@ -1522,14 +1530,15 @@ def ideas(site_id, topic=None):
                 x["metrics"].update({"search_query": sq, "search_naver_month": sq_nv, "in_google_suggest": in_sug})
             x["links"] = top
             x["why"] = ((f"검색어 '{sq}' 네이버 월 {sq_nv:,}회" + (", 구글 자동완성에 있음" if in_sug else "") + " · ") if sq else "") + \
-                f"{trends.source_name()} 24시간 기사 {n}{'+' if n >= 100 else ''}건" + (f" (최근 6시간 {n6}건)" if n >= 100 else "") + (f", 구글 검색 급증 '{t['keyword']}' {t['traffic_label']}" if t else "")
+                f"{trends.source_name()} 24시간 기사 {n}{'+' if n >= 100 else ''}건" + (f" (최근 6시간 {n6}건)" if n >= 100 else "") + (f", 구글 검색 급증 '{t['keyword']}' {t['traffic_label']}" if t else "") + \
+                (f" · 네이버 검색 최근 2일 {sp['x']}배 (데이터랩, {sp['last'][5:]}까지)" if sp else "")
             # 순위: 화제성(기사 수)만으로 고르면 검색에 안 걸려요 → 꾸준히 찾는 검색어가 있는 이슈를 앞으로
             demand = min(sq_nv or 0, 20000) / 50 + (60 if in_sug else 0) if sq else 0
-            x["score"] = min(n, 100) + n6 / 2 + (t["traffic"] / 200 if t else 0) + demand
+            x["score"] = min(n, 100) + n6 / 2 + (t["traffic"] / 200 if t else 0) + demand + (min(sp["x"], 5) * 10 if sp else 0)
             ranked.append(x)
         ranked.sort(key=lambda x: x["score"], reverse=True)
         out = {"ideas": ranked[:3], "updated": now_kst().isoformat(timespec="minutes"),
-               "basis": f"설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + {trends.source_name()} 최근 24시간 기사 수 + 구글 트렌드", "cost": usage_cost()}
+               "basis": f"설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + {trends.source_name()} 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드", "cost": usage_cost()}
         save_json(SITES / site_id / "ideas.json", keep_mine(site_id, out))
         log("이슈 후보 3개 저장: " + " | ".join(f"{x['title']} ({x['why']})" for x in out["ideas"]))
         return
