@@ -1,0 +1,187 @@
+{
+  "id": "forsmartlife/2026-12-07-shingles-symptoms-flank-pain-before-rash-72-hours",
+  "site": "forsmartlife",
+  "title": "대상포진 증상, 옆구리 통증만 있을 때 72시간은 언제부터?",
+  "status": "ready",
+  "created_at": "2026-12-07T04:15+09:00",
+  "requested_topic": "대상포진 증상, 한쪽 옆구리 통증이 먼저 올 때 확인할 것\n카테고리: 증상 관리\n이 글이 답할 질문: 대상포진의 초기 증상은 무엇이고, 피부 발진 전 통증만 있을 때 언제 병원에 가야 하나?\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 73,350회, 12월 시기 주제, 네이버 검색 최근 2주 -7%(데이터랩)",
+  "keywords": {
+    "main": "대상포진 증상",
+    "sub": [
+      "대상포진 초기증상",
+      "대상포진 옆구리 통증",
+      "대상포진 72시간",
+      "대상포진 전조증상",
+      "대상포진 근육통 차이"
+    ]
+  },
+  "brief": {
+    "reader": "한쪽 옆구리가 며칠째 쑤시는데 피부는 멀쩡해서 근육통인지 대상포진인지 헷갈리는 30~60대",
+    "question": "대상포진의 초기 증상은 무엇이고, 피부 발진 전 통증만 있을 때 언제 병원에 가야 하나?",
+    "answer": "초기에는 몸 한쪽의 통증·저림·따가움이 먼저 오고, 약 시작 기준인 72시간은 통증이 아닌 발진이 보인 때부터 세니, 발진이 보이면 그날 진료를 잡고 발진 전이라도 한쪽 통증이 뚜렷하면 진료 상담을 받는다.",
+    "out_of_scope": "진단·처방, 항바이러스제 종류와 용량, 백신 종류별 비교와 접종 비용, 지자체별 접종 지원 내용",
+    "next_action": "아픈 자리의 시작 날짜·위치·느낌을 메모하고 하루 두 번 같은 자리 피부를 확인하기"
+  },
+  "why_this_topic": "네이버 월간 검색 73,350회, 12월 시기 주제, 네이버 검색 최근 2주 -7%(데이터랩). 검색량이 큰 주제인데 상위 글이 초기증상 나열과 72시간 강조에 몰려 있어서, 옆구리 통증만 있을 때의 확인 순서와 72시간의 시작점을 따로 짚는 방향으로 잡음",
+  "reader_research": {
+    "questions": [
+      "옆구리가 한쪽만 콕콕 쑤시는데 대상포진 초기증상일 수 있나요?",
+      "대상포진은 물집 없이 통증만 있을 수도 있나요?",
+      "대상포진 72시간이 지났는데 병원 가도 소용없나요?"
+    ],
+    "reviews": [
+      "통증 초기에 파스를 붙이고 며칠 버티다 물집이 번지고 통증이 심해진 뒤 내원하는 경우가 있다는 내과 병동 경력자 칼럼 (healthweek.co.kr). 실패 지점은 발진이 나오기 전 며칠을 근육통으로 넘긴 것",
+      "옆구리 통증 때문에 요로결석을 먼저 의심하거나 가슴 통증으로 협심증 검사부터 받았다가 나중에 같은 선을 따라 물집이 올라와 방향이 잡힌 사례 (healthweek.co.kr 칼럼). 잘 된 점은 발진이 보이자 진단이 빨라진 것"
+    ],
+    "issue": "없음 (뚜렷한 새 제도·뉴스는 확인 못 함. 12월 시기 주제)"
+  },
+  "title_candidates": [
+    {
+      "title": "대상포진 증상, 옆구리 통증만 있을 때 72시간은 언제부터?",
+      "pattern": "반전",
+      "score": 9
+    },
+    {
+      "title": "대상포진 증상, 물집 없이 옆구리만 아파도 진료받을까?",
+      "pattern": "대상·상황",
+      "score": 8
+    },
+    {
+      "title": "대상포진 증상, 파스 붙이고 버티기 전에 볼 한 가지",
+      "pattern": "짜증 장면",
+      "score": 7
+    },
+    {
+      "title": "대상포진 증상 옆구리 통증, 물집 뜨기 2~3일 전이 제일 헷갈려요",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "대상포진 초기증상, 근육통으로 넘기기 전 확인할 4가지",
+      "pattern": "실수·손해",
+      "score": 6
+    }
+  ],
+  "title_research": "상위 제목은 '초기증상+72시간'과 '근육통과 구별'이 공통이고 72시간을 언제부터 세는지, 발진 전 통증만 있을 때 어떻게 하는지는 제목에 없음 / 우리는 '옆구리 통증만 있을 때'라는 상황과 72시간의 시작점(발진 시점)을 제목에 넣고, 본문에서 확인 순서와 진료 기준을 표와 번호 목록으로 제시",
+  "meta_description": "발진이 나오기 2~3일 전에는 통증만 올 수 있어요. 72시간 약 시작 기준을 세는 시점, 옆구리 통증 확인 4가지, 당일 진료가 필요한 신호를 정리했어요.",
+  "hero_prompt": "Candid smartphone snapshot of a Korean woman in her 50s at a bright apartment kitchen in Korea on a winter morning, gently pressing one hand to her side while leaning on the counter, warm tea cup nearby, natural uneven window light, slightly off-center framing, real lived-in surroundings, not a stock photo, no glossy CGI look, face not in close-up, no text anywhere in the image",
+  "thumb_text": "",
+  "category": "증상 관리",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "거실에서 한쪽 옆구리에 손을 대고 휴대폰을 보는 중년 여성",
+      "prompt": "Candid smartphone snapshot of a Korean middle-aged woman in her 50s standing in a home living room, one hand resting on her side below the ribs while looking at a phone, taken casually by a family member; natural uneven window light, slightly off-center framing, real lived-in surroundings with a sofa and laundry basket, not a stock photo, no glossy CGI look, face not in close-up, no text, no medical gore, no pills or products as the main subject"
+    },
+    {
+      "file": "photo2.jpg",
+      "alt": "동네 의원 대기실에서 순서를 기다리는 중년 남성",
+      "prompt": "Candid smartphone snapshot of a Korean man in his 50s sitting in a small neighborhood clinic waiting room in Korea, looking at his phone, taken casually by a family member; natural uneven light, slightly off-center framing, real lived-in surroundings with plastic chairs and a reception desk in the background, not a stock photo, no glossy CGI look, face not in close-up, no text, no medical gore, no pills or products as the main subject"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "질병관리청 국가건강정보포털, 수두와 대상포진",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6679"
+    },
+    {
+      "title": "국민건강보험공단, 수두와 대상포진",
+      "url": "https://www.nhis.or.kr/nbinfo/wbhfaa06200m29.do?mode=view&articleNo=11000072&title=%EC%88%98%EB%91%90%EC%99%80+%EB%8C%80%EC%83%81%ED%8F%AC%EC%A7%84%28chickenpox%3Dvaricella%2C+Herpes+zoster%29"
+    },
+    {
+      "title": "서울아산병원 질환백과, 대상포진",
+      "url": "https://m.amc.seoul.kr/asan/mobile/healthinfo/disease/diseaseDetail.do?contentId=31541&diseaseKindId=C000001"
+    },
+    {
+      "title": "세브란스병원 건강정보, 대상포진",
+      "url": "https://health.severance.healthcare/health/encyclopedia/disease/disease.do?mode=view&articleNo=65687&title=%EB%8C%80%EC%83%81%ED%8F%AC%EC%A7%84+%5BHerpes+zoster%5D"
+    }
+  ],
+  "platforms": [
+    "blog"
+  ],
+  "blog_platform": "wordpress",
+  "instagram": null,
+  "threads": null,
+  "revision": 1,
+  "signature": {
+    "myth_check": [
+      {
+        "myth": "물집이 없으면 대상포진이 아니에요",
+        "fact": "드물게 수포 없이 통증만 생기는 경우도 있다고 안내함",
+        "source": "서울아산병원 질환백과 대상포진"
+      },
+      {
+        "myth": "72시간 지나면 병원 가도 소용없어요",
+        "fact": "면역저하자는 발진 후 72시간이 지나도 항바이러스제 치료가 필요",
+        "source": "질병관리청 국가건강정보포털 수두와 대상포진"
+      },
+      {
+        "myth": "옆구리가 아프면 그냥 근육통이에요",
+        "fact": "초기에 단순 근육통으로 오해해 병원을 찾지 않는 경우가 있어 주의",
+        "source": "세브란스병원 건강정보 대상포진"
+      }
+    ]
+  },
+  "dead_links_removed": [
+    "https://nip.kdca.go.kr/irhp/infm/goVcntInfo.do?menuLv=1&menuCd=1117",
+    "https://www.snuh.org/health/nMedInfo/nView.do?medid=AA000006"
+  ],
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 10,
+      "left": []
+    },
+    "sns": {}
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-07T04:16+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-07T04:14+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 4309자 (기준 2,500~3,500자)"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 9778,
+        "output_tokens": 7071,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0045
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 209682,
+        "output_tokens": 35225,
+        "web_searches": 6,
+        "calls": 6,
+        "usd": 0.8316
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 3,
+        "usd": 0.201
+      }
+    },
+    "usd": 1.0371,
+    "claude_usd": 0.7115,
+    "google_usd": 0.201,
+    "other_usd": 0,
+    "google_krw": 281,
+    "total_usd": 1.0371,
+    "total_krw": 1450,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
