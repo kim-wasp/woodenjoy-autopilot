@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-06T12:32+09:00",
+  "updated": "2026-12-06T12:55+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-12-nhis-special-judicial-police-act-subcommittee-doct",
-      "title": "건보공단에 수사권? 특사경법 소위 통과…‘11.9개월’ vs ‘4.9%’ 쟁점",
-      "platform": "blog",
-      "at": "2026-11-13T12:01:51+09:00",
-      "state": "done",
-      "url": "https://sisibibinote.kr/posts/nhis-special-judicial-police-act-subcommittee-doct/"
-    },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
@@ -1938,6 +1928,16 @@
       "title": "⚡ 청년미래적금 2차 41만 4천 명 가입, 3차는 내년 1분기 소득 제한 폐지",
       "platform": "threads",
       "at": "2026-12-06T10:11:17+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-06-issue-1211",
+      "title": "⚡ 육아휴직자 4개월 조기 복직, 계약 남은 대체인력은 부당해고 판단",
+      "platform": "threads",
+      "at": "2026-12-06T12:55:06+09:00",
       "state": "done",
       "url": null
     },
