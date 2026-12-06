@@ -88,7 +88,8 @@
         "last_crawl": "2026-12-03T12:41:32Z",
         "checked": "2026-12-05T18:47+09:00"
       },
-      "g_requested": "2026-12-03 21:47"
+      "g_requested": "2026-12-03 21:47",
+      "n_requested": "2026-12-06 17:39"
     },
     "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/": {
       "site": "forsmartlife",
@@ -106,7 +107,8 @@
         "last_crawl": "2026-12-03T10:05:00Z",
         "checked": "2026-12-05T18:47+09:00"
       },
-      "g_requested": "2026-12-03 21:46"
+      "g_requested": "2026-12-03 21:46",
+      "n_requested": "2026-12-06 17:39"
     },
     "https://forsmartlife.com/insomnia-symptoms-10-minute-rule-when-to-see-docto/": {
       "site": "forsmartlife",
@@ -123,7 +125,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-12-03T10:05:01Z",
         "checked": "2026-12-05T18:47+09:00"
-      }
+      },
+      "n_requested": "2026-12-06 17:39"
     },
     "https://myinfobay.com/blog/ticket-resale-face-value-law-2026": {
       "site": "infobay",
@@ -1076,27 +1079,6 @@
       "site": "infobay",
       "title": "축의금 얼마? 평균 11만7천원인데 제일 많이 낸 금액은 5만원",
       "state": "크롤링됨 - 현재 색인이 생성되지 않음"
-    },
-    {
-      "url": "https://forsmartlife.com/insomnia-symptoms-10-minute-rule-when-to-see-docto/",
-      "engine": "naver",
-      "site": "forsmartlife",
-      "title": "불면증 증상, 잠 안 올 때 10분 넘게 뒤척이면 일어나세요",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
-      "engine": "naver",
-      "site": "forsmartlife",
-      "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://forsmartlife.com/wrist-pain-numbness-after-housework-warning-signs/",
-      "engine": "naver",
-      "site": "forsmartlife",
-      "title": "손목 통증·저림에 밤마다 깬다면: 집안일 뒤 병원 갈 신호 6가지",
-      "state": "네이버 검색에 안 나옴"
     }
   ],
   "blog_missing": [],
