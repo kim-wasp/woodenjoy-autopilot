@@ -1,0 +1,250 @@
+{
+  "id": "infobay/2026-12-06-average-funeral-cost-estimate-check-2026",
+  "site": "infobay",
+  "title": "평균 장례비용 1,500만원, 1,000만원 안내받고 1,600만원 청구",
+  "status": "ready",
+  "created_at": "2026-12-06T20:12+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "평균 장례비용",
+    "sub": [
+      "장례비용",
+      "장례식 1일장",
+      "무빈소 장례"
+    ]
+  },
+  "brief": {
+    "reader": "가족 장례를 처음 준비하거나 미리 알아두려는 20~40대가 평균 장례비용을 검색하는 상황",
+    "question": "평균 장례비용은 얼마이고, 견적과 청구서가 달라지지 않게 계약 전에 뭘 확인해야 할까?",
+    "answer": "조문객 150명 기준 약 1,500만원이라는 설명이 많이 인용되지만, 내 비용은 빈소 시간·식대·용품·장지로 달라지므로 총액 말고 항목별 단가를 서면으로 받아 e하늘 등록 가격과 맞춰 보는 게 먼저예요.",
+    "out_of_scope": "상조 상품 추천·가입 비교, 장지·봉안당 선택, 종교별 절차, 법적 분쟁 소송 방법",
+    "next_action": "e하늘 장사정보서비스에서 가까운 장례식장 한 곳의 시설임대료와 안치료를 메모해 둔다"
+  },
+  "why_this_topic": "메인 키워드 '평균장례비용' 월 검색 1,960회(최근 2주 데이터랩 +0%). 후보 중 부조·부고 글과 겹치지 않는 비용 주제이고 월 검색량이 두 번째로 큼. 최근 글은 조의금·조문 예절·부고 문자·부조봉투를 이미 다뤘고 장례 비용은 없음. 2026년 8월 25일 공정위 장례식장 표준약관 개정(비용 사전 설명·화환·외부 음식)으로 지금 다시 화제. 최근 글이 정보형 위주라 비슷한 유형이지만 관혼상제 중 비용 축이라 보완됨.",
+  "reader_research": {
+    "questions": [
+      "장례식장 평균 비용은 얼마나 드나요? (a-ha 질문 제목)",
+      "무빈소 장례 비용 200만원이면 된다는데 정말 그 돈이면 끝나나요? (검색 결과 글 제목)",
+      "장례식장에서 장례용품을 반드시 구매해야 하나요? (장례비용 비교 글 FAQ 질문)"
+    ],
+    "reviews": [
+      "무빈소 장례 이용 후기(마이데이앤라이프): 제목에 오른 80만원·120만원은 상조 비용만 말하는 것 같고, 최저로 해도 100만원 조금 넘게 봤다. 지정 화장터가 없는 지역이라 화장만 100만원이 들었고, 2일장도 가능했지만 화장터 예약 때문에 3일장이 됐다. 장점은 유족끼리 오붓하게 추모한 시간.",
+      "국민권익위 민원 사례(조선일보·뉴스1 보도): 계약 전 안치실에 두세 시간 모셨는데 안치실 사용료 39만원을 청구받았고, 오전 10시쯤 안치해 다음 날 오전 5시까지 썼는데 2일 치 240만원이 나왔다는 불만."
+    ],
+    "issue": "2026년 8월 25일 공정위가 장례식장 표준약관을 개정해 계약 전 비용 항목 설명, 조리하지 않은 외부 음식 반입, 화환은 유족 소유를 명시했다(법적 강제는 아님)."
+  },
+  "title_candidates": [
+    {
+      "title": "평균 장례비용 1,500만원, 1,000만원 안내받고 1,600만원 청구",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "평균 장례비용 1,500만원, 무빈소는 200만원이면 될까?",
+      "pattern": "비교",
+      "score": 8
+    },
+    {
+      "title": "평균 장례비용 조사마다 1,500만원, 2,000만원 갈리는 이유",
+      "pattern": "반전",
+      "score": 7
+    },
+    {
+      "title": "평균 장례비용 150명 조문객이면 식대만 300만~375만원",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "평균 장례비용 말고 e하늘부터, 빈소 가격 미리 보는 순서",
+      "pattern": "결론 먼저",
+      "score": 6
+    }
+  ],
+  "title_research": "상위 글은 대부분 평균 1,500만원과 절약법·상조 가입을 앞세우고 가격 비교 경로는 짧게 다룸 / 우리는 '안내 1,000만원이 정산 1,600만원'이 된 민원 장면으로 시작하고, 항목별 견적 읽는 법·무빈소와 1일장 비교·2026년 8월 표준약관 개정으로 계약 전 확인 순서를 줌",
+  "meta_description": "평균 장례비용은 조문객 150명 기준 약 1,500만원이라는 설명이 많지만 안내 1,000만원이 정산 1,600만원이 된 민원도 있어요. 항목별 견적 읽는 법과 무빈소·1일장 비교를 담았어요.",
+  "hero_prompt": "Candid smartphone-style photo of a hand holding a printed itemized funeral cost estimate over a wooden desk in a Korean office-style consultation room, a pen and a folder nearby, soft daylight, no faces, no text visible",
+  "thumb_text": "",
+  "category": "관혼상제",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "장례식장 상담 데스크에 놓인 견적서와 펜",
+      "prompt": "Candid smartphone snapshot of an everyday situation in Korea: a printed itemized estimate sheet and a pen on a counter at a hospital funeral-home reception, a hand resting beside it, slightly off-center framing, mixed fluorescent and window lighting, ordinary clutter like a tissue box and file folders, faces not in close-up, not a stock photo, no glossy CGI look, no text"
+    },
+    {
+      "file": "photo2.jpg",
+      "alt": "병원 복도 의자에서 휴대폰으로 장례 정보를 찾아보는 사람",
+      "prompt": "Candid smartphone snapshot of an everyday situation in Korea: a person sitting in a quiet hospital hallway bench looking at a smartphone, bag on lap, slightly off-center framing, mixed real lighting, ordinary clutter, seen from behind, faces not in close-up, not a stock photo, no glossy CGI look, no text"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "머니투데이, 3일장 2000만원 깨져 조문객도 뚝 무빈소 장례 느는 이유",
+      "url": "https://www.mt.co.kr/society/2026/05/02/2026042814142633875"
+    },
+    {
+      "title": "보아스매거진, 평균 장례비용 항목별 견적 읽는 법",
+      "url": "https://magazine.lboas.com/%ED%8F%89%EA%B7%A0-%EC%9E%A5%EB%A1%80%EB%B9%84%EC%9A%A9/"
+    },
+    {
+      "title": "코리아데일리, 화환 임의 처분 막고 외부 술·과일 반입 허용 (공정위 표준약관 개정)",
+      "url": "https://www.koreadaily.com/article/20260824184922173"
+    },
+    {
+      "title": "경향신문, 장례식장에 과일·주류 비조리 음식 반입 가능해진다",
+      "url": "https://www.khan.co.kr/article/202608252110015"
+    },
+    {
+      "title": "더파워뉴스, 장례식장에 과일·주류 반입 가능 화환은 유족 소유",
+      "url": "https://www.thepowernews.co.kr/view.php?ud=202608251113354947de3f0aa1be_7"
+    },
+    {
+      "title": "스포츠경향, 묻지마 청구파 장례식장 깜깜이 비용 관행 제동",
+      "url": "https://sports.khan.co.kr/article/202608251033003/"
+    },
+    {
+      "title": "조선일보(다음), 장례식장 이용 불만 민원 매년 130여건",
+      "url": "https://v.daum.net/v/XVAQBJzTFz?f=p"
+    },
+    {
+      "title": "뉴스1(다음), 장례식장 사용료 과다 청구·용품 강매 권익위",
+      "url": "https://v.daum.net/v/20250626100146388"
+    },
+    {
+      "title": "비건뉴스, 장례식장 빈소 임대료와 용품값 e하늘서 따로 비교",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=415610"
+    },
+    {
+      "title": "소비자24, e하늘 장사정보",
+      "url": "https://www.consumer.go.kr/consumer/subIndex/961.do"
+    },
+    {
+      "title": "마이데이앤라이프, 무빈소 장례 후기 비용 인식 등 고려사항",
+      "url": "https://www.mydaynlife.com/%EB%AC%B4%EB%B9%88%EC%86%8C-%EC%9E%A5%EB%A1%80-%ED%9B%84%EA%B8%B0-%EB%B9%84%EC%9A%A9-%EC%9D%B8%EC%8B%9D-%EB%93%B1-%EA%B3%A0%EB%A0%A4%EC%82%AC%ED%95%AD/"
+    },
+    {
+      "title": "고이 장례 가이드북, 무빈소 장례",
+      "url": "https://www.goifuneral.co.kr/guidebook/tip/ongoing/3/"
+    },
+    {
+      "title": "아정당 라이프, 1일장 절차와 비용",
+      "url": "https://www.ajd.co.kr/contents/basic-tip/detail/1%EC%9D%BC%EC%9E%A5_%EC%A0%88%EC%B0%A8%EC%99%80_%EB%B9%84%EC%9A%A9_%EC%B4%9D%EC%A0%95%EB%A6%AC_%ED%95%98%EB%A3%A8_%EB%A7%8C%EC%97%90_%EC%9E%A5%EB%A1%80%EC%8B%9D_%EB%81%9D%EB%82%BC_%EC%88%98_%EC%9E%88%EC%9D%84%EA%B9%8C-95538"
+    },
+    {
+      "title": "아정당 라이프, 2026년 평균 장례비용 절반으로 줄이는 3가지 방법",
+      "url": "https://www.ajdlife.co.kr/blog/%EC%9E%A5%EB%A1%80%EB%B9%84-1500%EB%A7%8C%EC%9B%90%EC%A0%88%EB%B0%98%EC%9C%BC%EB%A1%9C-%EC%A4%84%EC%9D%B4%EB%8A%94-%ED%8C%81"
+    },
+    {
+      "title": "a-ha, 장례식장 평균 비용은 얼마나 드나요?",
+      "url": "https://www.a-ha.io/questions/42c02150c1c8168ebca0bd17173a8eee"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "appblog",
+  "instagram": {
+    "framework": "순서형",
+    "ending": "보내기",
+    "cover_hooks": [
+      "견적 1,000만원 청구 1,600만원 (숫자 반전)",
+      "장례식장 안치료 몇 시간 맡겨도 하루 치일까 (질문)",
+      "평균 장례비용 1,500만원은 누구 기준일까 (비교)"
+    ],
+    "caption": "장례식장에서 총액만 듣고 계약해도 될까요?\n\n조문객 150명 기준 평균 약 1,500만원이라는 설명이 많이 인용돼요(을지대 김시덕 교수, 2026년 5월 머니투데이). 내 청구서는 빈소 시간·식대·용품·장지에 따라 달라져요.\n\n그래서 총액보다 항목별 단가가 먼저예요. e하늘 장사정보서비스의 장사시설/장례용품가격에서 같은 시설의 등록 가격을 맞춰 보세요.\n\n2026년 8월 공정위가 장례식장 표준약관을 고쳐 계약 전 비용 설명을 넣었지만 강제는 아니에요.\n\n장례 준비를 처음 맡게 된 친구에게 이 카드를 보내 주세요. 미리 알면 덜 당황해요.\n\n갈리는 상식 16편\n\n#생활상식 #평균장례비용 #장례비용 #무빈소장례 #장례식장"
+  },
+  "threads": {
+    "style": "숫자 한 방",
+    "hooks": [
+      "1,000만원이라더니 정산서가 1,600만원이야",
+      "안치실에 두세 시간 뒀는데 39만원 청구야",
+      "장례비 평균 1,500만원, 근데 누구 기준인지 알아?"
+    ],
+    "posts": [
+      "1,000만원이라더니 정산서가 1,600만원이야\n\n국민신문고에 실제로 접수된 장례식장 민원이야.\n정신없는 유족은 따지기 어렵다는 점이 문제로 지적됐어.\n\n총액만 듣고 계약할래, 항목별 단가 종이로 받고 계약할래?",
+      "1. 총액 말고 시설임대료·안치료·용품 항목별 단가를 서면으로 받아\n2. e하늘 장사정보서비스에서 같은 시설 등록 가격이랑 맞춰 봐\n3. 평균 약 1,500만원은 조문객 150명 기준이라는 설명이야(을지대 김시덕 교수)\n4. 정산할 땐 거래명세서랑 영수증 챙겨",
+      "2026년 8월 공정위 표준약관 개정이랑 무빈소 비교표는 글에 정리해놨어 {LINK}"
+    ],
+    "topic_tag": "생활상식"
+  },
+  "revision": 2,
+  "checks": {
+    "ok": false,
+    "issues": [
+      "카드: 1장: 본문이 계정명 자리까지 내려옴",
+      "카드: 7장: 본문이 계정명 자리까지 내려옴"
+    ],
+    "at": "2026-12-06T20:12+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-06T20:12+09:00",
+      "kind": "인스타: 해시태그 N개 (N개 이하)",
+      "text": "인스타: 해시태그 6개 (5개 이하)"
+    },
+    {
+      "at": "2026-12-06T20:12+09:00",
+      "kind": "카드: s.sub.split is not a function",
+      "text": "카드: s.sub.split is not a function"
+    },
+    {
+      "at": "2026-12-06T20:12+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 1장: 아래 빈 공간 큼 (488px)"
+    },
+    {
+      "at": "2026-12-06T20:12+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 7장: 아래 빈 공간 큼 (405px)"
+    },
+    {
+      "at": "2026-12-06T20:12+09:00",
+      "kind": "카드: N장: 본문이 계정명 자리까지 내려옴",
+      "text": "카드: 1장: 본문이 계정명 자리까지 내려옴"
+    },
+    {
+      "at": "2026-12-06T20:12+09:00",
+      "kind": "카드: N장: 본문이 계정명 자리까지 내려옴",
+      "text": "카드: 7장: 본문이 계정명 자리까지 내려옴"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 5178,
+        "output_tokens": 1410,
+        "web_searches": 0,
+        "calls": 1,
+        "usd": 0.0012
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 201219,
+        "output_tokens": 35803,
+        "web_searches": 5,
+        "calls": 6,
+        "usd": 0.8105
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 3,
+        "usd": 0.201
+      }
+    },
+    "usd": 1.0127,
+    "claude_usd": 0.6692,
+    "google_usd": 0.201,
+    "other_usd": 0,
+    "google_krw": 281,
+    "total_usd": 1.0127,
+    "total_krw": 1420,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
