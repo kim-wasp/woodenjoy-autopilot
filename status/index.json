@@ -307,7 +307,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-05T18:47+09:00"
-      }
+      },
+      "g_requested": "2026-12-06 17:27"
     },
     "https://sisibibinote.kr/posts/us-midterm-korea/": {
       "site": "sisibibi",
@@ -1025,13 +1026,6 @@
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
   "late": [
-    {
-      "url": "https://myinfobay.com/blog/year-end-greeting-suko-boss-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "연말인사말 상사에게 '수고하셨습니다' 써도 될까?",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    },
     {
       "url": "https://forsmartlife.com/flu-vaccine-november-2026-free-eligibility-timing/",
       "engine": "google",
