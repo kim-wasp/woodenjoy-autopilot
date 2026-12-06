@@ -403,6 +403,32 @@
       "status": "API 자동 (12/04) 확인 전",
       "post_dir": "content/woodenjoy/2026-11-16-wall-hole-filling-putty-1mm-two-coats",
       "site": "woodenjoy"
+    },
+    {
+      "key": "230",
+      "name": "방한커튼 누빔 암막 (바닥 길이)",
+      "search": "방한커튼 누빔 암막 230",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9696384878&itemId=29003136041&vendorItemId=95973426704&traceid=V0-153-7e080a836d051ad1&requestid=20261206201737534192107566&token=31850C%7CGM&pt=0&slot=2",
+      "status": "API 자동 (12/06) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap",
+      "after": "창 아래가 비어 있는 거실·베란다 창이면 바닥 길이로",
+      "site": "woodenjoy",
+      "picked": "소하임 온기지킴 누빔 방한커튼",
+      "price": 25800,
+      "rocket": true
+    },
+    {
+      "key": "5m",
+      "name": "줄자 5m",
+      "search": "줄자 5m",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=6552631041&itemId=14634776233&vendorItemId=81876309717&traceid=V0-153-c1f322188be84b8c&requestid=20261206201737916106019379&token=31850C%7CMIXED&pt=0&slot=1",
+      "status": "API 자동 (12/06) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap",
+      "after": "레일 폭과 고리 아래~바닥 길이를 재는",
+      "site": "woodenjoy",
+      "picked": "탐사 고급 오토락 자동 줄자 5m",
+      "price": 3140,
+      "rocket": true
     }
   ]
 }
