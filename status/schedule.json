@@ -2,36 +2,6 @@
   "updated": "2026-12-06T22:19+09:00",
   "items": [
     {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-13-president-approval-39-gallup-party-gap-margin-of-e",
-      "title": "대통령 지지율 39%, 민주 39%·국힘 26%…'오차 밖' 13%p 진짜 뜻",
-      "platform": "blog",
-      "at": "2026-11-14T12:01:50+09:00",
-      "state": "done",
-      "url": "https://sisibibinote.kr/posts/president-approval-39-gallup-party-gap-margin-of-e/"
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-15-fabricated-indictment-special-counsel-cabinet-dead",
-      "title": "조작기소 특검법 17일 국무회의 유력…21일 대구 집회 날이 거부권 마감",
-      "platform": "blog",
-      "at": "2026-11-15T12:01:52+09:00",
-      "state": "done",
-      "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-cabinet-dead/"
-    },
-    {
-      "site": "forsmartlife",
-      "site_name": "건강 (forsmartlife.com)",
-      "dir": "content/forsmartlife/2026-11-13-norovirus-symptoms-prevention-disinfection",
-      "title": "노로바이러스 증상·예방법: 손소독제 말고 비누, 굴은 85℃에서 1분",
-      "platform": "blog",
-      "at": "2026-11-16T07:01:41+09:00",
-      "state": "done",
-      "url": "https://forsmartlife.com/norovirus-symptoms-prevention-disinfection/"
-    },
-    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-11-12-door-hinge-easy-hinge-replacement-check",
@@ -1977,6 +1947,24 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap",
+      "title": "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓",
+      "platform": "blog",
+      "at": "2026-12-08T08:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap",
+      "title": "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓",
+      "platform": "threads",
+      "at": "2026-12-08T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-03-sofa-sagging-hand-stapler-band-repair",
       "title": "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터",
       "platform": "instagram",
@@ -1990,6 +1978,15 @@
       "title": "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준",
       "platform": "instagram",
       "at": "2026-12-09T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap",
+      "title": "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓",
+      "platform": "instagram",
+      "at": "2026-12-10T21:00+09:00",
       "state": "planned"
     }
   ]
