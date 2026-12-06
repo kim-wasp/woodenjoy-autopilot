@@ -15,7 +15,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-05T18:47+09:00"
-      }
+      },
+      "g_requested": "2026-12-06 17:32"
     },
     "https://forsmartlife.com/norovirus-symptoms-prevention-disinfection/": {
       "site": "forsmartlife",
@@ -1027,13 +1028,6 @@
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
   "late": [
-    {
-      "url": "https://forsmartlife.com/flu-vaccine-november-2026-free-eligibility-timing/",
-      "engine": "google",
-      "site": "forsmartlife",
-      "title": "독감예방접종 11월에 맞아도 될까? 무료 대상·시기 2026 정리",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    },
     {
       "url": "https://myinfobay.com/blog/night-shower-washing-machine-noise-rule-2026",
       "engine": "google",
