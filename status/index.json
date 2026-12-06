@@ -144,7 +144,8 @@
         "raw": "크롤링됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "2026-11-24T09:16:08Z",
         "checked": "2026-12-05T18:47+09:00"
-      }
+      },
+      "g_requested": "2026-12-06 17:46"
     },
     "https://myinfobay.com/blog/year-end-party-skip-company-dinner-2026": {
       "site": "infobay",
@@ -162,7 +163,8 @@
         "raw": "크롤링됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "2026-11-24T09:18:08Z",
         "checked": "2026-12-05T18:47+09:00"
-      }
+      },
+      "g_requested": "2026-12-06 17:46"
     },
     "https://myinfobay.com/blog/night-shower-washing-machine-noise-rule-2026": {
       "site": "infobay",
@@ -180,7 +182,8 @@
         "raw": "크롤링됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "2026-11-24T09:18:09Z",
         "checked": "2026-12-05T18:47+09:00"
-      }
+      },
+      "g_requested": "2026-12-06 17:46"
     },
     "https://myinfobay.com/blog/bad-service-review-star-rating-law-2026": {
       "site": "infobay",
@@ -932,7 +935,8 @@
         "ok": false,
         "checked": "2026-12-04T11:33+09:00",
         "repinged": "2026-12-04T11:33+09:00"
-      }
+      },
+      "g_requested": "2026-12-06 17:46"
     },
     "https://myinfobay.com/blog/interview-marriage-childbirth-question-law": {
       "site": "infobay",
@@ -950,7 +954,8 @@
         "ok": false,
         "checked": "2026-12-04T11:33+09:00",
         "repinged": "2026-12-04T11:33+09:00"
-      }
+      },
+      "g_requested": "2026-12-06 17:46"
     },
     "https://myinfobay.com/blog/condolence-money-how-much-2026": {
       "site": "infobay",
@@ -968,7 +973,8 @@
         "ok": false,
         "checked": "2026-12-04T11:33+09:00",
         "repinged": "2026-12-04T11:33+09:00"
-      }
+      },
+      "g_requested": "2026-12-06 17:46"
     },
     "https://myinfobay.com/blog/wedding-guest-blouse-white-etiquette-2026": {
       "site": "infobay",
@@ -1037,50 +1043,7 @@
     "myinfobay.com": "sc-domain:myinfobay.com",
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
-  "late": [
-    {
-      "url": "https://myinfobay.com/blog/night-shower-washing-machine-noise-rule-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "밤 10시 샤워·세탁기 층간소음일까? 법은 제외, 규약은 '자제'",
-      "state": "크롤링됨 - 현재 색인이 생성되지 않음"
-    },
-    {
-      "url": "https://myinfobay.com/blog/year-end-party-skip-company-dinner-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "송년회 빠져도 될까? 회식 반복 권유는 괴롭힘 아니라는 노동부 사례",
-      "state": "크롤링됨 - 현재 색인이 생성되지 않음"
-    },
-    {
-      "url": "https://myinfobay.com/blog/ticket-resale-face-value-law-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "티켓 양도 정가면 괜찮을까? 암표법 기준, 1장 웃돈도 걸리는 경우",
-      "state": "크롤링됨 - 현재 색인이 생성되지 않음"
-    },
-    {
-      "url": "https://myinfobay.com/blog/condolence-money-how-much-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "조의금 5만원 vs 10만원? 설문 1위와 성균관 권고가 다른 이유",
-      "state": "크롤링됨 - 현재 색인이 생성되지 않음"
-    },
-    {
-      "url": "https://myinfobay.com/blog/interview-marriage-childbirth-question-law",
-      "engine": "google",
-      "site": "infobay",
-      "title": "면접 결혼 계획 질문, 과태료 500만원? 서류와 면접은 달라요",
-      "state": "크롤링됨 - 현재 색인이 생성되지 않음"
-    },
-    {
-      "url": "https://myinfobay.com/blog/wedding-gift-money-how-much-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "축의금 얼마? 평균 11만7천원인데 제일 많이 낸 금액은 5만원",
-      "state": "크롤링됨 - 현재 색인이 생성되지 않음"
-    }
-  ],
+  "late": [],
   "blog_missing": [],
   "updated": "2026-12-06T06:30+09:00",
   "google_on": true,
