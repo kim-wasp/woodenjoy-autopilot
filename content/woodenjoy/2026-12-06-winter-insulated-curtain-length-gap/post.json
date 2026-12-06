@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-06-winter-insulated-curtain-length-gap",
   "site": "woodenjoy",
   "title": "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-06T20:19+09:00",
   "requested_topic": "",
   "keywords": {
@@ -190,7 +190,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -250,7 +250,7 @@
     "usd": 2.3415,
     "claude_usd": 1.6142,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 2.3415,
     "total_krw": 3280,
