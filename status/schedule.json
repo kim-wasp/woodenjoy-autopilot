@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-06T09:56+09:00",
+  "updated": "2026-12-06T10:11+09:00",
   "items": [
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-11-10-door-hinge-screw-stripped-hole-fix",
-      "title": "방문경첩 나사 헛돌 때, 구멍 꽉 채우고 본드 굳히면 안 들어가요",
-      "platform": "blog",
-      "at": "2026-11-13T08:11:21+09:00",
-      "state": "done",
-      "url": "https://blog.naver.com/cafe_peanut/224475223062"
-    },
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
@@ -1938,6 +1928,16 @@
       "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
       "platform": "threads",
       "at": "2026-12-05T19:37:48+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-06-issue-0731",
+      "title": "⚡ 청년미래적금 2차 41만 4천 명 가입, 3차는 내년 1분기 소득 제한 폐지",
+      "platform": "threads",
+      "at": "2026-12-06T10:11:17+09:00",
       "state": "done",
       "url": null
     },
