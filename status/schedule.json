@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-07T07:38+09:00",
+  "updated": "2026-12-07T08:38+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-15-suneung-ai-glasses-cheating-1312-sites-tax-account",
-      "title": "수능 AI 안경 부정행위, 1312곳 눈으로 본다…세무사 수석은 카메라",
-      "platform": "blog",
-      "at": "2026-11-16T12:01:51+09:00",
-      "state": "done",
-      "url": "https://sisibibinote.kr/posts/suneung-ai-glasses-cheating-1312-sites-tax-account/"
-    },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
@@ -1887,8 +1877,9 @@
       "dir": "content/woodenjoy/2026-12-03-mold-remover-spray-gel-wallpaper-guide",
       "title": "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준",
       "platform": "blog",
-      "at": "2026-12-07T08:00+09:00",
-      "state": "planned"
+      "at": "2026-12-07T08:38:34+09:00",
+      "state": "done",
+      "url": "https://blog.naver.com/cafe_peanut/224506770056"
     },
     {
       "site": "sisibibi",
@@ -1969,6 +1960,15 @@
       "title": "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터",
       "platform": "instagram",
       "at": "2026-12-08T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "forsmartlife",
+      "site_name": "건강 (forsmartlife.com)",
+      "dir": "content/forsmartlife/2026-12-07-shingles-symptoms-flank-pain-before-rash-72-hours",
+      "title": "대상포진 증상, 옆구리 통증만 있을 때 72시간은 언제부터?",
+      "platform": "blog",
+      "at": "2026-12-09T07:00+09:00",
       "state": "planned"
     },
     {
