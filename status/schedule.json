@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-06T22:19+09:00",
+  "updated": "2026-12-06T22:35+09:00",
   "items": [
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-11-12-door-hinge-easy-hinge-replacement-check",
-      "title": "방문경첩 교체, 이지경첩 거꾸로 달면 나사 자국 드러나요",
-      "platform": "blog",
-      "at": "2026-11-16T08:11:58+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-15-funeral-condolence-etiquette-mistakes-2026",
-      "title": "장례식 조문 예절 실수 6가지, 절은 영정 2번·상주 1번",
-      "platform": "blog",
-      "at": "2026-11-16T11:53:32+09:00",
-      "state": "done",
-      "url": "https://myinfobay.com/blog/funeral-condolence-etiquette-mistakes-2026"
-    },
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
@@ -1909,6 +1889,15 @@
       "state": "planned"
     },
     {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-06-impeachment-meaning-chief-justice-dec-15-vote-susp",
+      "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
+      "platform": "blog",
+      "at": "2026-12-07T12:00+09:00",
+      "state": "planned"
+    },
+    {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-06-average-funeral-cost-estimate-check-2026",
@@ -1924,6 +1913,15 @@
       "title": "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준",
       "platform": "threads",
       "at": "2026-12-07T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-06-impeachment-meaning-chief-justice-dec-15-vote-susp",
+      "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
+      "platform": "threads",
+      "at": "2026-12-07T19:30+09:00",
       "state": "planned"
     },
     {
