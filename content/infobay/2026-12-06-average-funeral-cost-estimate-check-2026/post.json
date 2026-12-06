@@ -2,7 +2,7 @@
   "id": "infobay/2026-12-06-average-funeral-cost-estimate-check-2026",
   "site": "infobay",
   "title": "평균 장례비용 1,500만원, 1,000만원 안내받고 1,600만원 청구",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-06T20:12+09:00",
   "requested_topic": "",
   "keywords": {
@@ -241,7 +241,7 @@
     "usd": 1.0127,
     "claude_usd": 0.6692,
     "google_usd": 0.201,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 281,
     "total_usd": 1.0127,
     "total_krw": 1420,
