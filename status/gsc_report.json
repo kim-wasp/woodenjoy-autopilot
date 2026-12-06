@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T06:30+09:00",
+  "updated": "2026-12-06T18:29+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -54,30 +54,14 @@
         {
           "url": "https://sisibibinote.kr/",
           "title": "",
-          "position": 14,
-          "impressions": 4,
-          "clicks": 2,
-          "top_query": ""
-        },
-        {
-          "url": "https://sisibibinote.kr/about/",
-          "title": "",
-          "position": 3,
+          "position": 26,
           "impressions": 2,
           "clicks": 1,
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/contact/",
-          "title": "",
-          "position": 5,
-          "impressions": 2,
-          "clicks": 1,
-          "top_query": ""
-        },
-        {
-          "url": "https://sisibibinote.kr/category/world/",
-          "title": "",
+          "url": "https://sisibibinote.kr/posts/livelihood-benefit-35-percent-2030-emergency-300k/",
+          "title": "생계급여 35%? 2027년엔 32% 그대로…30만원은 선지급",
           "position": 8,
           "impressions": 2,
           "clicks": 0,
@@ -87,14 +71,6 @@
           "url": "https://sisibibinote.kr/posts/super-regional-special-zone-act-kefe-vs-civil-soci/",
           "title": "초광역특구법, 경총은 '빨리' 시민단체는 '재벌 특혜'…갈린 이유 3가지",
           "position": 4,
-          "impressions": 2,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
-          "url": "https://sisibibinote.kr/posts/us-midterm-korea/",
-          "title": "트럼프가 졌다고 한국이 편해질까? 아니요",
-          "position": 12.5,
           "impressions": 2,
           "clicks": 0,
           "top_query": ""
@@ -116,9 +92,25 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/livelihood-benefit-35-percent-2030-emergency-300k/",
-          "title": "생계급여 35%? 2027년엔 32% 그대로…30만원은 선지급",
-          "position": 9,
+          "url": "https://sisibibinote.kr/posts/real-estate-bomb-passing-meaning-public-purchase/",
+          "title": "부동산 폭탄 돌리기 뜻, 집값 급락 땐 정부가 산다? 매입 기준은 미정",
+          "position": 4,
+          "impressions": 1,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/suneung-ban-10-years-bills-5-years-retroactive/",
+          "title": "수능 응시제한 10년? 낸 법안은 5년, 지금 법은 1년",
+          "position": 10,
+          "impressions": 1,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/us-midterm-korea/",
+          "title": "트럼프가 졌다고 한국이 편해질까? 아니요",
+          "position": 10,
           "impressions": 1,
           "clicks": 0,
           "top_query": ""
@@ -171,16 +163,6 @@
           "clicks": 0,
           "ctr": 0,
           "top_query": "추경호 1심 무죄"
-        },
-        {
-          "url": "https://sisibibinote.kr/",
-          "title": "",
-          "dir": "",
-          "position": 14,
-          "impressions": 4,
-          "clicks": 2,
-          "ctr": 50.0,
-          "top_query": ""
         }
       ],
       "low_ctr": [
@@ -217,28 +199,28 @@
       ],
       "week": {
         "clicks": 1,
-        "impressions": 36,
+        "impressions": 37,
         "prev_clicks": 0,
-        "prev_impressions": 11,
-        "from": "2026-11-27",
-        "to": "2026-12-03"
+        "prev_impressions": 10,
+        "from": "2026-11-28",
+        "to": "2026-12-04"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
         "'조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리' 노출 28회인데 클릭 0회 → 제목을 '이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과' 찾는 사람에 맞게",
         "'추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다' 11.3위 (검색어 '추경호 1심 무죄') → 본문 보강하면 1페이지 가능"
       ],
-      "pages": 18,
-      "clicks28": 6,
-      "impressions28": 106
+      "pages": 14,
+      "clicks28": 3,
+      "impressions28": 97
     },
     "forsmartlife": {
       "top": [
         {
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
-          "position": 7.7,
-          "impressions": 126,
+          "position": 7.6,
+          "impressions": 128,
           "clicks": 4,
           "top_query": "석류 씨 먹어도 되나요"
         },
@@ -251,12 +233,12 @@
           "top_query": "운동 전 크레아틴"
         },
         {
-          "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
-          "title": "",
-          "position": 31.1,
-          "impressions": 10,
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "position": 4.2,
+          "impressions": 9,
           "clicks": 0,
-          "top_query": "삶은 토마토효능"
+          "top_query": ""
         },
         {
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
@@ -269,18 +251,18 @@
         {
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "title": "",
-          "position": 23.6,
-          "impressions": 8,
+          "position": 24.1,
+          "impressions": 7,
           "clicks": 1,
           "top_query": "독감 출근"
         },
         {
-          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
+          "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
           "title": "",
-          "position": 13.8,
-          "impressions": 6,
+          "position": 23.6,
+          "impressions": 7,
           "clicks": 0,
-          "top_query": "ru21 복용법"
+          "top_query": "익힌 토마토 효능"
         },
         {
           "url": "https://forsmartlife.com/biumhwan-med-interaction-check/",
@@ -291,18 +273,18 @@
           "top_query": ""
         },
         {
+          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
+          "title": "",
+          "position": 14.6,
+          "impressions": 5,
+          "clicks": 0,
+          "top_query": "ru21 복용법"
+        },
+        {
           "url": "https://forsmartlife.com/dongchungcho-med-interaction-check/",
           "title": "",
           "position": 6.8,
           "impressions": 4,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
-          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
-          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "position": 4,
-          "impressions": 3,
           "clicks": 0,
           "top_query": ""
         },
@@ -318,6 +300,14 @@
           "url": "https://forsmartlife.com/stomach-cramp-emergency-relief-pose-tea/",
           "title": "",
           "position": 8.7,
+          "impressions": 3,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/turtle-neck-correction-routine/",
+          "title": "",
+          "position": 6.3,
           "impressions": 3,
           "clicks": 0,
           "top_query": ""
@@ -342,14 +332,6 @@
           "url": "https://forsmartlife.com/hiking-shoes-knee-cartilage-protection-guide/",
           "title": "",
           "position": 8.5,
-          "impressions": 2,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
-          "url": "https://forsmartlife.com/magnesium-dosage-timing-guide/",
-          "title": "",
-          "position": 6.5,
           "impressions": 2,
           "clicks": 0,
           "top_query": ""
@@ -499,16 +481,6 @@
       ],
       "page2": [
         {
-          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
-          "title": "",
-          "dir": "",
-          "position": 13.8,
-          "impressions": 6,
-          "clicks": 0,
-          "ctr": 0,
-          "top_query": "ru21 복용법"
-        },
-        {
           "url": "https://forsmartlife.com/biumhwan-med-interaction-check/",
           "title": "",
           "dir": "",
@@ -517,24 +489,34 @@
           "clicks": 1,
           "ctr": 20.0,
           "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
+          "title": "",
+          "dir": "",
+          "position": 14.6,
+          "impressions": 5,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": "ru21 복용법"
         }
       ],
       "low_ctr": [],
       "week": {
-        "clicks": 1,
-        "impressions": 79,
+        "clicks": 0,
+        "impressions": 73,
         "prev_clicks": 2,
-        "prev_impressions": 59,
-        "from": "2026-11-27",
-        "to": "2026-12-03"
+        "prev_impressions": 75,
+        "from": "2026-11-28",
+        "to": "2026-12-04"
       },
       "fix": [
-        "구글 색인 안 된 글 2편 → 관리화면 검색 색인에서 요청",
-        "'https://forsmartlife.com/aluyu21-hangover-use-check/' 13.8위 (검색어 'ru21 복용법') → 본문 보강하면 1페이지 가능"
+        "구글 색인 안 된 글 3편 → 관리화면 검색 색인에서 요청",
+        "'https://forsmartlife.com/biumhwan-med-interaction-check/' 11.4위 (검색어 '') → 본문 보강하면 1페이지 가능"
       ],
       "pages": 36,
       "clicks28": 6,
-      "impressions28": 220
+      "impressions28": 225
     },
     "infobay": {
       "top": [
@@ -555,11 +537,11 @@
         "impressions": 2,
         "prev_clicks": 0,
         "prev_impressions": 0,
-        "from": "2026-11-27",
-        "to": "2026-12-03"
+        "from": "2026-11-28",
+        "to": "2026-12-04"
       },
       "fix": [
-        "구글 색인 안 된 글 14편 → 관리화면 검색 색인에서 요청"
+        "구글 색인 안 된 글 15편 → 관리화면 검색 색인에서 요청"
       ],
       "pages": 1,
       "clicks28": 0,

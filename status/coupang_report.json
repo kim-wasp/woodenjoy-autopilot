@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05",
- "period": "2026-11-05 ~ 2026-12-04",
+ "updated": "2026-12-06",
+ "period": "2026-11-06 ~ 2026-12-05",
  "total_30d": {
-  "click": 4,
+  "click": 5,
   "order": 1,
   "cancel": 0,
   "commission": 413.0,
@@ -32,6 +32,14 @@
    "cancel": 0,
    "commission": 413.0,
    "gmv": 13760.0
+  },
+  {
+   "date": "20261205",
+   "click": 1,
+   "order": 0,
+   "cancel": 0,
+   "commission": 0.0,
+   "gmv": 0.0
   }
  ],
  "orders": [
@@ -49,12 +57,22 @@
    "orders": 0,
    "commission": 0
   },
-  "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터": {
-   "clicks": 2,
+  "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준": {
+   "clicks": 1,
    "orders": 0,
    "commission": 0
   },
   "아침마다 현관문 결로 줄줄? 습기보다 문틀 틈부터 보세요": {
+   "clicks": 1,
+   "orders": 0,
+   "commission": 0
+  },
+  "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터": {
+   "clicks": 1,
+   "orders": 0,
+   "commission": 0
+  },
+  "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터": {
    "clicks": 1,
    "orders": 0,
    "commission": 0
