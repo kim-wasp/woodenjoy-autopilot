@@ -2,7 +2,7 @@
   "id": "forsmartlife/2026-12-04-sleep-mask-bedroom-light-checklist-caution",
   "site": "forsmartlife",
   "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
-  "status": "ready",
+  "status": "published",
   "created_at": "2026-12-04T14:36+09:00",
   "requested_topic": "수면안대 쓰기 전 확인할 수면환경 기준과 주의할 점\n카테고리: 건강 루틴\n이 글이 답할 질문: 잠자리 빛을 줄이는 것이 수면 관리에 어떤 의미가 있고, 수면안대를 쓸 때 불편하거나 주의해야 할 점은 무엇인가요?\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 22,600회, 12월 시기 주제",
   "keywords": {
@@ -230,5 +230,10 @@
     "total_krw": 1510,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-04T15:37+09:00"
+  "approved_at": "2026-12-04T15:37+09:00",
+  "published": {
+    "blog": 1920,
+    "blog_url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
+    "blog_at": "2026-12-07T07:01:53+09:00"
+  }
 }
