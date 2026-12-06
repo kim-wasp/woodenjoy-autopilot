@@ -1,0 +1,24 @@
+[가구·인테리어 (우드엔조이)] 글 만들기 시작 · 주제: 자동 선택
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 0): 
+  출력 한도를 3000로 늘려 다시 받아요
+  키워드 후보: 주차스티커제거(480, 검색 +46%), 방한방풍커튼(360, 검색 +41%), 비닐하우스방충망(220), 아파트방충망교체(220), 차량스티커제거제(290), 미세방충망시공(300), 차량습기제거제(330), 스티커타르제거제(340), 자동차송진제거(340), 두꺼운커튼(450, 검색 +11%, 쇼핑 +80%), 방충망종류(250), 무인양품커튼(250)
+  대표 이미지 생성 (gemini)
+  홈피드 썸네일 완성 (스타일 0, 색 3) 커튼 끝이 창틀에서 / 끊기면 냉기 새요
+  쿠팡 링크 2개 자동으로 채웠어요 (관리화면 '쿠팡 링크'에서 확인)
+  쿠팡 링크 넣음: 방한커튼 누빔 암막 (바닥 길이)
+  쿠팡 링크 넣음: 줄자 5m
+  카드 7장 점검 통과 → content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap/cards
+  점검에 걸림 → 고치기:
+   - 블로그: 글자 수 3713자 (기준 1,200~2,800자)
+  카드 7장 점검 통과 → content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap/cards
+  점검에 걸림 → 고치기:
+   - 블로그: 글자 수 2903자 (기준 1,200~2,800자)
+  카드 7장 점검 통과 → content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap/cards
+  JSON 형식 오류 (stop=max_tokens, 글자수 0): 
+  출력 한도를 4000로 늘려 다시 받아요
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  비용 추정(누적): Claude $1.614 · Google AI Studio 94원
+완료: content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap · 점검 통과
+::set-output-dir::content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap
+이번 작업 비용(추정) [woodenjoy / 글 만들기]: Claude $1.614 · Google AI Studio 94원
