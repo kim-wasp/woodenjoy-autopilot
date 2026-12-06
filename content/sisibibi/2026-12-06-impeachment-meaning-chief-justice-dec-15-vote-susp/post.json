@@ -1,0 +1,259 @@
+{
+  "id": "sisibibi/2026-12-06-impeachment-meaning-chief-justice-dec-15-vote-susp",
+  "site": "sisibibi",
+  "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
+  "status": "draft",
+  "created_at": "2026-12-06T22:31+09:00",
+  "requested_topic": "대법원장 탄핵 절차, 15일 본회의 처리 관측…여야는 뭐라고 하나",
+  "keywords": {
+    "main": "탄핵소추 뜻",
+    "sub": [
+      "탄핵소추 정족수",
+      "탄핵소추안",
+      "탄핵소추권",
+      "탄핵소추 대상",
+      "탄핵소추안 발의",
+      "대법원장 탄핵",
+      "조희대 탄핵",
+      "탄핵소추 직무정지"
+    ]
+  },
+  "brief": {
+    "reader": "뉴스에서 '탄핵소추'라는 말을 계속 보는데 탄핵과 뭐가 다른지, 15일에 정말 표결하는지 궁금한 20~50대",
+    "question": "탄핵소추가 뭐고, 대법원장 탄핵소추안은 15일에 표결되나요?",
+    "answer": "탄핵소추는 국회가 헌재에 파면을 요구하는 절차예요. 대법원장은 재적 과반이 찬성하면 가결되고 직무가 바로 정지되지만, 15일 표결은 6일 기준 확정이 아니에요.",
+    "out_of_scope": "조희대 대법원장 개인의 위법 여부 판단, 헌재 결론 예측, 개별 재판 내용",
+    "next_action": "9일 의원총회 결과와 본회의 일정이 나오면 날짜부터 다시 확인해 보기"
+  },
+  "why_this_topic": "네이버 월 970회 '탄핵소추 뜻'(설명형 검색어). 6일 보도로 민주당이 9일 의총 보고 뒤 이르면 15일 본회의 처리를 거론해 다시 화제예요. 지난 글(조희대 탄핵 왜 지금, 절차 하자 2가지)과는 겹치지 않게 뜻·정족수·24시간 보고 규칙·직무정지·양쪽 근거에 집중했어요. 구글 트렌드 인기 검색어에는 직접 관련된 항목이 없었어요.",
+  "reader_research": {
+    "questions": [
+      "탄핵소추랑 탄핵은 뭐가 달라? (구글 자동완성: 탄핵소추 뜻)",
+      "탄핵소추 정족수가 몇 명이야? 대통령이랑 대법원장이 달라? (구글 자동완성: 탄핵소추 정족수)",
+      "탄핵소추안 가결되면 바로 직무정지야? 15일에 표결해? (자동완성: 탄핵소추안 발의, 6일 보도)"
+    ],
+    "reviews": [
+      "후기 형식 자료는 못 찾았어요. 제도 설명 글이라 해당이 약해요. (확인 못 함)",
+      "혼동 지점: 언론에서 '탄핵 가결'과 '탄핵소추안 가결'을 섞어 써서 가결 즉시 파면으로 오해하기 쉽다는 지적이 있어요. (더경남뉴스)"
+    ],
+    "issue": "6일 보도로 민주당이 9일 의원총회에서 조희대 대법원장 탄핵소추안을 보고받고, 이르면 15일 본회의 처리 가능성이 거론돼요. 전국법관대표회의·법원장회의 반대, 7일 서울중앙지법 판사회의도 이어져요."
+  },
+  "title_candidates": [
+    {
+      "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
+      "pattern": "결론 먼저",
+      "score": 9
+    },
+    {
+      "title": "탄핵소추 뜻, 가결돼도 파면은 아니에요…대법원장은 직무부터 멈춰요",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "탄핵소추 정족수, 대법원장은 과반이면 끝? 가결 뒤 헌재가 남아요",
+      "pattern": "숫자·기준",
+      "score": 8
+    },
+    {
+      "title": "탄핵소추 뜻 헷갈리면, 15일 표결이 확정 아닌 이유 24시간 규칙",
+      "pattern": "실수·손해",
+      "score": 8
+    },
+    {
+      "title": "탄핵소추 뜻, 민주당 161석이면 단독 가결…그래도 헌재 180일",
+      "pattern": "비교",
+      "score": 8
+    }
+  ],
+  "title_research": "상위 제목들은 '이르면 15일 본회의 처리' 속보와 법관 반발 중심이에요. 이 글은 '탄핵소추 뜻'으로 시작해 가결돼도 파면은 아니라는 점, 직무정지, 24시간 보고 규칙, 양쪽 근거를 한 번에 담아요.",
+  "meta_description": "대법원장 탄핵소추안은 재적 과반이면 가결, 민주당 161석. 15일 표결은 보고 뒤 24시간 규칙에 달렸고, 가결되면 직무는 바로 멈춰요. 헌재 180일을 채우면 정년 뒤예요.",
+  "hero_prompt": "Empty National Assembly plenary hall in Seoul, rows of vacant seats under soft daylight, wooden podium, documents stacked on a desk in the foreground, no people, no text, no party logos, documentary photo style",
+  "thumb_text": "",
+  "category": "국내정치",
+  "kind": "",
+  "summary": [],
+  "conclusion": "탄핵소추는 헌재에 파면을 요구하는 절차예요. 가결되면 직무가 바로 정지되고, 15일 표결은 6일 기준 확정이 아니에요.",
+  "opinion": "3권분립의 국가에서 너무 한쪽 방향의 인사들만 자리를 차지하고 있는 건 정말 위험한 일이라고 생각된다.\n그러나 이렇게 된 원인제공은 어디에 있었는가? 그리고 이렇게 되도록 뽑아준건 국민들 아닌가?\n투표를 한건 국민들이고 이 결과가 잘못되었으면 국민들이 고통을 받으면 되는 것이라고 본다.\n나조차도 통감하고 있으니...\n윤석렬처럼 불법을 저지르면 탄핵을 하면 된다. 그렇지 않으면 그들을 뽑아놓은 자신들의 손가락을 원망해야지 어쩌겠는가...",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "민주당, '조희대 탄핵' 9일 의총 보고… 이르면 15일 본회의 처리 가능성 (메트로서울)",
+      "url": "https://www.metroseoul.co.kr/article/20261206500243"
+    },
+    {
+      "title": "與, 조희대 탄핵 '완전한 내란청산'… 15일 본회의 표결 추진 (폴리뉴스)",
+      "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750099"
+    },
+    {
+      "title": "9일 의총 보고뒤 15일 국회 처리?…'조희대 탄핵 열차' 시동 임박 (SBS)",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879595"
+    },
+    {
+      "title": "조희대 대법원장 탄핵안 완성…민주당, 이르면 15일 표결 (재경일보)",
+      "url": "https://news.jkn.co.kr/post/1143032"
+    },
+    {
+      "title": "민주당, 조희대 대법원장 탄핵안 작성 마무리 (더퍼블릭)",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=329925"
+    },
+    {
+      "title": "예산 끝낸 與 '조희대 탄핵' 속도…추진단 완성안 보고 (스페셜타임스)",
+      "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=493683"
+    },
+    {
+      "title": "대한민국헌법 제65조 (국가법령정보센터)",
+      "url": "https://law.go.kr/LSW//lsSideInfoP.do?lsiSeq=61603&joBrNo=00&urlMode=lsScJoRltInfoR&docCls=jo&joNo=0065"
+    },
+    {
+      "title": "탄핵소추란? 뜻 & 정의 (KB Think)",
+      "url": "https://kbthink.com/dictionary/view.html?dictId=KED-00016170"
+    },
+    {
+      "title": "전국 법원장 46명 전원 '조희대 탄핵 부당' (시사매거진)",
+      "url": "https://www.sisamagazine.co.kr/article/1000000001353"
+    },
+    {
+      "title": "법관 집단 반발에 與 '조희대 탄핵' 시계 흔들리나 (뉴스1)",
+      "url": "https://www.news1.kr/politics/assembly/6371638"
+    },
+    {
+      "title": "조희대 대법원장 탄핵 추진에 사법부 반발 확산 (뉴닉)",
+      "url": "https://newneek.co/@newneek/article/49323"
+    },
+    {
+      "title": "‘조희대 탄핵 심판’…정년 전 헌재 결론 나올까 (경상매일신문)",
+      "url": "https://www.ksmnews.co.kr/news/view.php?idx=632486"
+    },
+    {
+      "title": "조희대 탄핵소추 추진, 실효성 있을까 (경향신문)",
+      "url": "https://www.khan.co.kr/article/202611231707001/"
+    },
+    {
+      "title": "민주당 탄핵 추진에 침묵한 조희대...직무정지 땐 혼란 불가피 (중앙이코노미뉴스)",
+      "url": "https://www.joongangenews.com/news/articleView.html?idxno=565785"
+    },
+    {
+      "title": "조희대 탄핵안 가결 시 직무정지...대법 공백 어떻게? (YTN)",
+      "url": "https://www.msn.com/ko-kr/news/other/%EC%A1%B0%ED%9D%AC%EB%8C%80-%ED%83%84%ED%95%B5%EC%95%88-%EA%B0%80%EA%B2%B0-%EC%8B%9C-%EC%A7%81%EB%AC%B4%EC%A0%95%EC%A7%80%EB%8C%80%EB%B2%95-%EA%B3%B5%EB%B0%B1-%EC%96%B4%EB%96%BB%EA%B2%8C-ytn/vi-AA2i2Xfq"
+    },
+    {
+      "title": "조희대 탄핵 명분 찾는 與…범여권 5당 연대 제안 (네이트뉴스)",
+      "url": "https://m.news.nate.com/view/20261126n01213"
+    },
+    {
+      "title": "법관들 집단 반발에 힘 싣는 국민의힘 (네이트뉴스)",
+      "url": "https://m.news.nate.com/view/20261204n05479"
+    },
+    {
+      "title": "'내란 청산' 한 목소리 낸 與…예산 매듭 짓자 '曺 탄핵' 고삐 (네이트뉴스)",
+      "url": "https://m.news.nate.com/view/20261203n34878"
+    },
+    {
+      "title": "[사설] 법관들 잇단 '정치적 탄핵' 반대, 헌재까지 압박하는 與 (서울신문)",
+      "url": "https://seoul.co.kr/news/editOpinion/editorial/2026/12/07/20261207027002"
+    },
+    {
+      "title": "[아하! 유레카] '탄핵'과 '탄핵소추' 차이 (더경남뉴스)",
+      "url": "https://thegnnews.com/View.aspx?No=3481177"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads"
+  ],
+  "blog_platform": "static",
+  "instagram": null,
+  "threads": {
+    "style": "자가 진단",
+    "hooks": [
+      "가결이면 바로 파면인 줄 알았지?",
+      "탄핵소추가 뭔지 아직도 못 물어봤어?",
+      "대법원장 표결 15일, 확정인 줄 알았지?"
+    ],
+    "posts": [
+      "가결이면 바로 파면인 줄 알았지?\n아래 중에 2개 이상 걸리면 탄핵 뉴스를 반만 이해하고 있는 거야.\n① 가결되면 그 사람 바로 잘리는 줄 알았다\n② 탄핵소추랑 탄핵심판이 같은 말인 줄 알았다\n③ 대법원장 15일 표결이 확정인 줄 알았다\n제일 오래 헷갈린 건 몇 번이야?",
+      "①② 탄핵소추는 국회가 헌재에 파면해 달라고 넘기는 거야. 파면은 헌재가 정해. 다만 가결되면 헌재 결정 때까지 직무는 정지돼.\n③ 15일은 관측이야. 발의 뒤 첫 본회의에 보고하고, 24시간 뒤부터 72시간 안에 표결해서 날짜는 아직 안 정해졌어. (6일 보도 기준)",
+      "정족수 표랑 양쪽 주장은 블로그에 따로 정리해 뒀어. {LINK}"
+    ],
+    "topic_tag": "정치"
+  },
+  "revision": 0,
+  "signature": {
+    "verdict": {
+      "issue": "조희대 대법원장 탄핵은 사법부 독립 침해일까, 내란 청산일까?",
+      "rows": [
+        {
+          "who": "더불어민주당 등 범여권 5당",
+          "claim": "이번 탄핵은 사법부 독립 침해가 아니라 내란 청산이다",
+          "check": "5당이 내란 청산을 강조하고 있고, 260쪽 소추안에 6가지 사유가 담긴 것으로 보도됐어요. 소추안은 아직 공개되지 않았고 헌재 판단 전이에요.",
+          "status": "의견"
+        },
+        {
+          "who": "더불어민주당",
+          "claim": "민주당 단독으로도 탄핵소추안을 의결할 수 있다",
+          "check": "대법원장은 재적 3분의 1 발의와 과반 찬성이 요건이고, 민주당은 161석이에요(11월 26일 보도 기준).",
+          "status": "사실"
+        },
+        {
+          "who": "국민의힘",
+          "claim": "대법원장 탄핵 추진은 삼권분립을 흔드는 정치적 압박이다",
+          "check": "대법원장도 직무집행에서 헌법·법률을 어기면 소추 대상이 될 수 있고, 파면 여부는 헌재가 정해요. 정치적 압박인지는 평가의 영역이에요.",
+          "status": "의견"
+        },
+        {
+          "who": "전국법관대표회의",
+          "claim": "탄핵 추진은 재판 독립을 뿌리째 흔드는 부당한 시도다",
+          "check": "11월 30일 재석 110명 중 91명이 반대 입장문 채택에 찬성했어요. 입장 채택은 사실이고, 탄핵의 부당성은 의견이에요.",
+          "status": "의견"
+        }
+      ],
+      "unknown": "소추안 최종 문안, 공동 발의 여부, 15일 보고·표결 여부는 6일 기준 확정되지 않았어요."
+    }
+  },
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 9.5,
+      "left": [
+        "관용구·결말 공식: '중대한'",
+        "AI 상투: 4"
+      ]
+    },
+    "sns": {
+      "스레드1": "A",
+      "스레드2": "A",
+      "스레드3": "A"
+    }
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-06T22:32+09:00"
+  },
+  "cost": {
+    "claude": {
+      "claude-sonnet-5-5": {
+        "input_tokens": 209768,
+        "output_tokens": 26874,
+        "web_searches": 6,
+        "calls": 3,
+        "usd": 0.7483
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 0.8153,
+    "claude_usd": 0.6282,
+    "google_usd": 0.067,
+    "other_usd": 0.0,
+    "google_krw": 94,
+    "total_usd": 0.8153,
+    "total_krw": 1140,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
