@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-06T13:29+09:00",
+  "updated": "2026-12-06T17:16+09:00",
   "items": [
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-10-night-shower-washing-machine-noise-rule-2026",
-      "title": "밤 10시 샤워·세탁기 층간소음일까? 법은 제외, 규약은 '자제'",
-      "platform": "threads",
-      "at": "2026-11-13T12:32:35+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1938,6 +1928,16 @@
       "title": "⚡ 육아휴직자 4개월 조기 복직, 계약 남은 대체인력은 부당해고 판단",
       "platform": "threads",
       "at": "2026-12-06T12:55:06+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-06-issue-1554",
+      "title": "⚡ 직장 조직문화 57.5점, 상사 69.5점 vs 중간관리자 52.9점",
+      "platform": "threads",
+      "at": "2026-12-06T17:16:38+09:00",
       "state": "done",
       "url": null
     },
