@@ -691,7 +691,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-27T16:13:56Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-06 17:35"
     },
     "https://sisibibinote.kr/posts/basic-pension-amount-2027-three-tiers-subcommittee/": {
       "site": "sisibibi",
@@ -709,7 +710,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-27T16:36:26Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-06 17:35"
     },
     "https://sisibibinote.kr/posts/cheonghae-unit-dispatch-national-assembly-consent-/": {
       "site": "sisibibi",
@@ -727,7 +729,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-27T19:20:45Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-06 17:35"
     },
     "https://sisibibinote.kr/posts/equal-pay-equal-work-law-labor-business-oppose/": {
       "site": "sisibibi",
@@ -745,7 +748,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-29T01:06:42Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-06 17:35"
     },
     "https://sisibibinote.kr/posts/jaechohwan-meaning-bundang-8-sites-repeal-stalled/": {
       "site": "sisibibi",
@@ -763,7 +767,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-29T13:22:12Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-06 17:35"
     },
     "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/": {
       "site": "sisibibi",
@@ -1080,20 +1085,6 @@
       "state": "네이버 검색에 안 나옴"
     },
     {
-      "url": "https://sisibibinote.kr/posts/jaechohwan-meaning-bundang-8-sites-repeal-stalled/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "재초환 뜻, 안 판 집에 2.2억 고지서…폐지법은 왜 2년째 멈췄나",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/equal-pay-equal-work-law-labor-business-oppose/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "동일노동 동일임금, 월급 194만원 차이인데 노사 둘 다 난색인 이유",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
       "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
       "engine": "naver",
       "site": "forsmartlife",
@@ -1101,31 +1092,10 @@
       "state": "네이버 검색에 안 나옴"
     },
     {
-      "url": "https://sisibibinote.kr/posts/cheonghae-unit-dispatch-national-assembly-consent-/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "청해부대 파병, 대통령 혼자 못 보낸다…오만 남방 2배·395명",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/basic-pension-amount-2027-three-tiers-subcommittee/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "기초연금 금액 2027년 4월부터 3단계…38만·35.9만·35만원",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
       "url": "https://forsmartlife.com/wrist-pain-numbness-after-housework-warning-signs/",
       "engine": "naver",
       "site": "forsmartlife",
       "title": "손목 통증·저림에 밤마다 깬다면: 집안일 뒤 병원 갈 신호 6가지",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
       "state": "네이버 검색에 안 나옴"
     }
   ],
