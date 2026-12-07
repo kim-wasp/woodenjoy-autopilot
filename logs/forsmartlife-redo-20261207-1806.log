@@ -1,0 +1,12 @@
+[건강 (forsmartlife.com)] 글 만들기 시작 · 주제: 노로바이러스 증상, 예방법
+  Claude 인증: WIF (키 없이 단기 토큰)
+  점검에 걸림 → 고치기:
+   - 블로그: 글자 수 4192자 (기준 2,500~3,500자)
+  점검에 걸림 → 고치기:
+   - 블로그: 글자 수 3881자 (기준 2,500~3,500자)
+  점검에 걸림 → 고치기:
+   - 블로그: 글자 수 3651자 (기준 2,500~3,500자)
+  비용 추정(누적): Claude $1.156 · Google AI Studio 0원
+완료: content/forsmartlife/2026-11-13-norovirus-symptoms-prevention-disinfection · 점검 실패 1건
+::set-output-dir::content/forsmartlife/2026-11-13-norovirus-symptoms-prevention-disinfection
+이번 작업 비용(추정) [forsmartlife / 글 만들기]: Claude $0.688 · Google AI Studio 0원
