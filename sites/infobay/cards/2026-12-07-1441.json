@@ -1,0 +1,217 @@
+{
+  "created": "2026-12-07T14:41+09:00",
+  "table": "cards",
+  "fields": [
+    "statement",
+    "track",
+    "category",
+    "region_scope",
+    "locale",
+    "source",
+    "correct_answer",
+    "is_event",
+    "status"
+  ],
+  "items": [
+    {
+      "row": {
+        "statement": "부모 쪽 하객이 낸 축의금은 부모 몫이다",
+        "track": "NORM",
+        "category": "관혼상제",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "결혼식 축의금이 누구 몫인지를 두고 예비 신부와 어머니가 갈등한 사연이 온라인에 올라와 갑론을박이 이어졌다.",
+      "source": {
+        "title": "\"내 결혼식인데 엄마손님 축의금 내놓으래요\"...결혼 앞둔 모녀의 '축의금 전쟁' [어떻게 생각하세요] - 파이낸셜뉴스",
+        "url": "https://www.fnnews.com/news/202611300953407631"
+      },
+      "why": "댓글은 대체로 어머니 편이었다. 부모 쪽 하객의 축의금은 부모가 그동안 낸 경조사비를 돌려받는 '상호 부조' 성격이 강하다는 이유다. 반면 자녀의 새 출발을 위해 부모가 양보하는 집도 적지 않다는 반론이 있었다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "식대를 정산하고 남은 축의금은 신혼 자금으로 자녀에게 준다",
+        "track": "NORM",
+        "category": "돈",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "결혼을 앞둔 자녀가 '어머니가 본인 손님의 축의금은 어머니 몫이라고 한다'며 어떻게 받아들일지 고민을 올렸다.",
+      "source": {
+        "title": "\"내 결혼식인데 엄마손님 축의금 내놓으래요\"...결혼 앞둔 모녀의 '축의금 전쟁' [어떻게 생각하세요] - 파이낸셜뉴스",
+        "url": "https://www.fnnews.com/news/202611300953407631"
+      },
+      "why": "식대를 정산하고 남은 돈을 신혼살림이나 신혼여행 경비에 보태라고 주는 집도 많다는 의견이 있었다. 결국 집안 형편과 분위기에 따라 달라지는 문제라는 의견도 있었다. 정해진 기준이 없어서 집안마다 답이 갈린다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "직장 송년회는 꼭 필요하다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "연말을 앞두고 1·2·3차로 이어지던 송년회 대신 한자리에서 마무리하는 '한자리 회식'이 직장가에 퍼지고 있다.",
+      "source": {
+        "title": "2차 없는 송년회 '한자리 회식'으로 바뀐다 - 쿡앤셰프",
+        "url": "https://cooknchefnews.com/news/view/1065570307964875"
+      },
+      "why": "기사가 인용한 조사에서 직장인 58.8%가 송년회가 필요하다고 답했다. '필요하다'는 응답은 20대 47.5%, 50대 이상 68.9%로 나이가 많을수록 높았다. 기사에는 조사 기관이 따로 적혀 있지 않다. 세대 차이가 뚜렷한 주제다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "송년회는 저녁 술자리보다 업무 시간 점심이 낫다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "송년회의 가치는 지키되 술의 양과 장소 이동은 줄이고 식사와 대화에 집중하는 흐름이 나타나고 있다.",
+      "source": {
+        "title": "2차 없는 송년회 '한자리 회식'으로 바뀐다 - 쿡앤셰프",
+        "url": "https://cooknchefnews.com/news/view/1065570307964875"
+      },
+      "why": "20·30대는 업무 시간에 식사만 하는 형태를, 40·50대는 저녁에 식사와 음주까지 하는 형태를 가장 선호했다. 같은 회식이라도 연령대별로 원하는 방식이 다르다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "회식에서 술을 안 마시겠다는 사람에게는 권하지 않는다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "진학사 캐치가 Z세대 구직자 1,347명에게 물은 결과 42%가 술을 전혀 마시지 않는다고 답했다.",
+      "source": {
+        "title": "요즘 트랜드 연말 모임, 2차 없는 송년회 ‘한자리 회식’ - 세정뉴스",
+        "url": "https://www.senews.kr/43245"
+      },
+      "why": "이들이 꼽은 최악의 회식 1위는 과도한 술 권유(41%), 2위는 2·3차로 길어지는 회식(17%)이었다. 그래도 회식이 필요하다는 응답은 64%였다. 회식은 하되 술 권유는 불편하다는 쪽이다. 윗세대는 분위기를 위한 권유로 보기도 한다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "영업 마감 15분 뒤에 온 손님에게도 음료 한 잔은 만들어 준다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "카페 사장이 마감한 지 15분이 지난 뒤 온 손님의 라테 주문을 거절하고 '내가 야박했나' 하고 의견을 구했다.",
+      "source": {
+        "title": "카페 마감한 지 15분 지났는데… '라테 한 잔' 거절하자 손님이 한 말 - 위키트리",
+        "url": "https://www.wikitree.co.kr/articles/1179594"
+      },
+      "why": "한 번 예외를 허용하면 비슷한 요구가 반복될 수 있다는 우려가 나왔다. 반대로 너무 야박해도 안 되니 융통성 있게 대응하면 좋았겠다는 의견도 있었다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "마감했다는 가게에는 더 조르지 않고 물러난다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "영업시간이 끝나고 청소까지 시작한 카페에서 주문이 어렵다고 하자 손님이 항의한 사연이다.",
+      "source": {
+        "title": "카페 마감한 지 15분 지났는데… '라테 한 잔' 거절하자 손님이 한 말 - 위키트리",
+        "url": "https://www.wikitree.co.kr/articles/1179594"
+      },
+      "why": "음료를 만들어 주느냐보다 거절당한 뒤 손님이 보인 태도가 문제라는 반응이 있었다. 라스트 오더와 종료 시간을 밝혀 두는 이유가 있다는 반응도 있었다. 한편 손님 입장에서는 '한 잔 정도는 되지 않나' 싶을 수 있다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "이중주차한 차는 이동 요청을 받으면 바로 내려와 옮긴다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "서울의 한 아파트 지하주차장은 공간이 좁아 이중주차가 잦은데, 이동 요청을 둘러싸고 주민 간 갈등이 생겼다.",
+      "source": {
+        "title": "'이중주차' 빼달라고 하자 \"싸가지 없게 몇 살인데 대드냐\"[영상] - 뉴스1",
+        "url": "https://news1.kr/society/general-society/6376350"
+      },
+      "why": "그 아파트 주민들은 이동 요청을 받으면 직접 내려와 차를 옮겨주며 서로 배려해 왔다. 좁은 주차장에서는 이게 암묵적 관례다. 그렇다고 이중주차를 당연하게 여겨도 되느냐는 의견이 갈린다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "전기차 충전 구역 앞에는 잠깐이라도 이중주차하지 않는다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "지하주차장의 전기차 충전 구역 바로 앞에 이중주차된 차 때문에 충전하려던 주민이 차주에게 전화로 이동을 요청했다.",
+      "source": {
+        "title": "'이중주차' 빼달라고 하자 \"싸가지 없게 몇 살인데 대드냐\"[영상] - 뉴스1",
+        "url": "https://news1.kr/society/general-society/6376350"
+      },
+      "why": "일반 구역과 달리 충전 구역 앞에 세운 차주가 이동을 요청한 주민에게 오히려 화를 내면서 갈등이 커졌다. 좁은 주차장이니 어쩔 수 없다는 쪽과 충전 구역은 예외라는 쪽이 갈릴 수 있다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "시부모님이 보내주신 음식은 지인에게 나누기 전에 배우자와 상의한다",
+        "track": "NORM",
+        "category": "가정/가족",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "시어머니가 직접 담가 보낸 김장김치의 절반을 아내가 남편과 상의 없이 지인들에게 나눠줘서 부부 갈등이 생겼다는 사연이 올라왔다.",
+      "source": {
+        "title": "\"그렇게 티 내야 속이 시원하냐\"…시어머니 김치 반 나눠준 아내에 눈치 보는 남편 [어떻게 생각하세요] - 네이트뉴스(파이낸셜뉴스)",
+        "url": "https://m.news.nate.com/view/20261207n01326"
+      },
+      "why": "일부 누리꾼은 서운한 건 양이 아니라 상의 한마디 없었던 태도라고 했고, 어머니의 정성을 생각하면 최소한 물어봤어야 한다고 했다. 누리꾼 의견은 팽팽하게 맞섰다. 받은 음식은 받은 사람 마음이라는 쪽과 보낸 사람의 마음을 생각해야 한다는 쪽이 갈린다.",
+      "status": "pending"
+    }
+  ]
+}
