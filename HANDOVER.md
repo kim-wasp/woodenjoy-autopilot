@@ -221,3 +221,10 @@
 ## 12/7 애드센스 신청 준비
 - 판단: 시시비비 먼저(색인 29/30, 필수 페이지 갖춤), forsmartlife 12월 말 이후(5월 '가치 없는 콘텐츠' 거절, 예전 wpflow 글 70여 편 정리 먼저, GSC 페이지 색인 캡처 받기), myinfobay 1월 이후(구글 색인 0, 소개·문의 없음)
 - 시시비비(kim-wasp/sisibibinote build.py): 문의 페이지 보강(정정 절차), /terms/ 이용약관 추가(푸터·사이트맵), 11/4 글 문장 오류 수정
+
+## 12/7 애드센스 게시자 ID (사장님 지정, 섞이지 않게)
+- forsmartlife.com: pub-5200246837055912 (wellnote0707 계정, 워드프레스 Site Kit. pub-1226089826247541 은 Site Kit 플랫폼 번호라 정상)
+- sisibibinote.kr, myinfobay.com: pub-5492603034209543
+- 시시비비: kim-wasp/sisibibinote site.yml ads.adsense_client 한 곳만 (build.py 환경변수 덮어쓰기 제거)
+- myinfobay: kim-wasp/commonsense app/layout.js, app/ads.txt/route.js 에 고정 (환경변수 덮어쓰기 제거)
+- 실제 사이트 화면, ads.txt 모두 확인 완료. 예전 9539… 번호가 남아 있던 옛 점검 사본(status/audit/*.html) 삭제
