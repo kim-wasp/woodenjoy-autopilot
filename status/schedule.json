@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-07T12:55+09:00",
+  "updated": "2026-12-07T13:30+09:00",
   "items": [
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-12-bad-service-review-star-rating-law-2026",
-      "title": "별점 1점 리뷰 고소당할까? 불친절은 의견, 거짓은 최대 7년",
-      "platform": "instagram",
-      "at": "2026-11-16T21:02:37+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1908,6 +1898,16 @@
       "title": "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준",
       "platform": "threads",
       "at": "2026-12-07T12:33:41+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-07-issue-1207",
+      "title": "⚡ 환경미화원 그랜저 주차 신고 논란, 경찰은 공무 수행 확인",
+      "platform": "threads",
+      "at": "2026-12-07T13:30:39+09:00",
       "state": "done",
       "url": null
     },
