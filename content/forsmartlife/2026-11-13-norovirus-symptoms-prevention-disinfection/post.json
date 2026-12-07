@@ -146,5 +146,9 @@
     "blog_url": "https://forsmartlife.com/norovirus-symptoms-prevention-disinfection/",
     "blog_at": "2026-11-16T07:01:41+09:00",
     "blog_updated_at": "2026-11-17T15:18:06+09:00"
+  },
+  "revise_request": {
+    "at": "2026-12-07",
+    "why": "구글 '크롤링됨 - 색인 안 됨' (12/3 크롤링). 질병청·병원 글과 겹쳐 이 글만의 내용이 부족"
   }
 }
