@@ -259,7 +259,8 @@
         "last_crawl": "2026-12-03T13:03:54Z",
         "checked": "2026-12-07T19:32+09:00"
       },
-      "g_requested": "2026-12-03 22:06"
+      "g_requested": "2026-12-03 22:06",
+      "n_requested": "2026-12-07 22:06"
     },
     "https://myinfobay.com/blog/doljanchi-gift-money-meal-cost-2026": {
       "site": "infobay",
@@ -318,7 +319,8 @@
         "last_crawl": "2026-12-06T08:28:18Z",
         "checked": "2026-12-07T19:32+09:00"
       },
-      "g_requested": "2026-12-06 17:27"
+      "g_requested": "2026-12-06 17:27",
+      "n_requested": "2026-12-07 22:06"
     },
     "https://sisibibinote.kr/posts/us-midterm-korea/": {
       "site": "sisibibi",
@@ -1117,24 +1119,10 @@
       "state": "네이버 검색에 안 나옴"
     },
     {
-      "url": "https://myinfobay.com/blog/year-end-greeting-suko-boss-2026",
-      "engine": "naver",
-      "site": "infobay",
-      "title": "연말인사말 상사에게 '수고하셨습니다' 써도 될까?",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
       "url": "https://forsmartlife.com/kimjang-back-pain-rest-posture-warning-signs/",
       "engine": "naver",
       "site": "forsmartlife",
       "title": "김장 후 허리 통증, 내내 누워 있으면 손해: 안정은 2~3일까지",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://myinfobay.com/blog/funeral-notice-text-reply-smishing-2026",
-      "engine": "naver",
-      "site": "infobay",
-      "title": "부고 문자 답장 예문 6개, 링크 한 번에 3000만원 빚 된 판결",
       "state": "네이버 검색에 안 나옴"
     }
   ],
