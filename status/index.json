@@ -625,7 +625,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-12-02T14:32:25Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-07 22:05"
     },
     "https://sisibibinote.kr/posts/cho-hee-dae-impeachment-party-line-why-now/": {
       "site": "sisibibi",
@@ -643,7 +644,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-22T14:13:49Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-07 22:05"
     },
     "https://sisibibinote.kr/posts/cho-hee-dae-impeachment-procedure-reasons-december/": {
       "site": "sisibibi",
@@ -661,7 +663,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-24T16:07:39Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-07 22:05"
     },
     "https://sisibibinote.kr/posts/livelihood-benefit-35-percent-2030-emergency-300k/": {
       "site": "sisibibi",
@@ -679,7 +682,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-24T16:02:07Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-07 22:05"
     },
     "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/": {
       "site": "sisibibi",
@@ -792,7 +796,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-30T05:22:19Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-07 22:05"
     },
     "https://sisibibinote.kr/posts/real-estate-bomb-passing-meaning-public-purchase/": {
       "site": "sisibibi",
@@ -810,7 +815,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-12-02T13:05:16Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-07 22:05"
     },
     "https://blog.naver.com/cafe_peanut/224472533940": {
       "site": "woodenjoy",
@@ -1111,31 +1117,10 @@
       "state": "네이버 검색에 안 나옴"
     },
     {
-      "url": "https://sisibibinote.kr/posts/real-estate-bomb-passing-meaning-public-purchase/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "부동산 폭탄 돌리기 뜻, 집값 급락 땐 정부가 산다? 매입 기준은 미정",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
       "url": "https://myinfobay.com/blog/year-end-greeting-suko-boss-2026",
       "engine": "naver",
       "site": "infobay",
       "title": "연말인사말 상사에게 '수고하셨습니다' 써도 될까?",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/livelihood-benefit-35-percent-2030-emergency-300k/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "생계급여 35%? 2027년엔 32% 그대로…30만원은 선지급",
       "state": "네이버 검색에 안 나옴"
     },
     {
@@ -1146,31 +1131,10 @@
       "state": "네이버 검색에 안 나옴"
     },
     {
-      "url": "https://sisibibinote.kr/posts/cho-hee-dae-impeachment-procedure-reasons-december/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "한덕수 판결 빼고 조희대 탄핵? 민주당이 든 '절차 하자' 2가지",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/cho-hee-dae-impeachment-party-line-why-now/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "조희대 탄핵 왜 지금? 한덕수 판결, 뺐다가 같은 날 ‘검토’",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
       "url": "https://myinfobay.com/blog/funeral-notice-text-reply-smishing-2026",
       "engine": "naver",
       "site": "infobay",
       "title": "부고 문자 답장 예문 6개, 링크 한 번에 3000만원 빚 된 판결",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-enforced-app/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "조작기소 특검법 시행, 국힘이 추천 안 해도 특검은 나온다…마감 11월 30일",
       "state": "네이버 검색에 안 나옴"
     }
   ],
