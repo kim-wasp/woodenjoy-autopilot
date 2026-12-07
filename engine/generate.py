@@ -764,7 +764,8 @@ def write_post(site, res, d, topic):
         "instagram": res.get("instagram") if "instagram" in platforms else None,
         "threads": res.get("threads") if "threads" in platforms else None,
         "revision": old.get("revision", 0) + (1 if old else 0),
-        **({"published": old["published"]} if old.get("published") else {}),  # 12/7: 발행된 글을 다시 만들 때 같은 글(같은 주소)을 고치도록 발행 기록 유지
+        **({"published": old["published"]} if old.get("published") else {}),
+        **({"revise_request": old["revise_request"]} if old.get("revise_request") else {}),  # 12/7: 발행된 글을 다시 만들 때 같은 글(같은 주소)을 고치도록 발행 기록 유지
     }
     wish = [w for w in (res.get("coupang_wish") or []) if w.get("name")]
     if wish:

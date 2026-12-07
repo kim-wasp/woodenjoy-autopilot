@@ -644,6 +644,10 @@ def publish(d, platform, dry=False):
     import usage
     usage.SITE = post["site"]
     pub = post.setdefault("published", {})
+    # 12/7: 발행된 글을 '다시 만들기'로 보강해 승인하면(revise_request) 블로그는 같은 글을 고쳐 올려요 (FORCE 와 같게)
+    revise = platform == "blog" and post.get("revise_request") and not post["revise_request"].get("done") and pub.get("blog")
+    if revise and not dry:
+        os.environ["FORCE"] = "1"
     if pub.get(platform) and not dry and not os.environ.get("FORCE"):
         log("이미 올라갔어요")
         return
@@ -682,6 +686,8 @@ def publish(d, platform, dry=False):
         pub[f"{platform}_at"] = now_kst().isoformat(timespec="seconds")
     if platform == "blog" and res.get("blog_url"):
         indexnow(site, [res["blog_url"]])
+    if revise:
+        post["revise_request"]["done"] = now_kst().isoformat(timespec="minutes")
     if all(pub.get(p) for p in post["platforms"]):
         post["status"] = "published"
     save_json(d / "post.json", post)

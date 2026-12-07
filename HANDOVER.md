@@ -228,3 +228,8 @@
 - 시시비비: kim-wasp/sisibibinote site.yml ads.adsense_client 한 곳만 (build.py 환경변수 덮어쓰기 제거)
 - myinfobay: kim-wasp/commonsense app/layout.js, app/ads.txt/route.js 에 고정 (환경변수 덮어쓰기 제거)
 - 실제 사이트 화면, ads.txt 모두 확인 완료. 예전 9539… 번호가 남아 있던 옛 점검 사본(status/audit/*.html) 삭제
+
+## 12/7 forsmartlife 애드센스 준비 (12/14쯤 신청 목표, wellnote0707 계정)
+- GSC: 색인 154, 품질 문제 '크롤링됨-색인 안 됨'은 실제 글 2편뿐(노로바이러스, 황사 마스크 재사용). 나머지는 ?query 목록 주소, wp 파일, /feed/ 차단 등 정상
+- 미세먼지·황사 글 6편 끝에 '같이 보면 좋은 글' 묶음 링크(WP 직접 수정, <!-- dust-cluster -->). 주의: 12/2 KF80 글을 FORCE로 다시 올리면 이 묶음이 지워짐 → article.md 에도 넣거나 다시 넣기
+- 노로바이러스 글 보강: PR #176 (studio/forsmartlife/2026-11-13-norovirus-...). post.json revise_request → 승인 후 발행 때 같은 글(WP id 1520)을 고쳐 올림 (publish.py revise 처리, generate 가 published/revise_request 유지)
