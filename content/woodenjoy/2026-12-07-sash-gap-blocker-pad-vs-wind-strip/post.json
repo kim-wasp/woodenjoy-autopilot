@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-07-sash-gap-blocker-pad-vs-wind-strip",
   "site": "woodenjoy",
   "title": "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-07T20:13+09:00",
   "requested_topic": "",
   "keywords": {
@@ -227,7 +227,7 @@
     "usd": 2.1645,
     "claude_usd": 1.4631,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 2.1645,
     "total_krw": 3030,
