@@ -174,8 +174,31 @@ def sitemap_urls(home):
     return out or None
 
 
+# 12/7 사장님 확정: 사이트별 애드센스 게시자 ID (바뀔 일 없음). 다른 번호가 섞이면 할 일·알림
+ADS_PUB = {"forsmartlife.com": "pub-5200246837055912", "sisibibinote.kr": "pub-5492603034209543", "myinfobay.com": "pub-5492603034209543"}
+ADS_IGNORE = {"pub-1226089826247541"}  # 워드프레스 Site Kit 플랫폼 번호 (정상)
+
+
+def ads_check():
+    bad = {}
+    for host, want in ADS_PUB.items():
+        found = set()
+        for path in ("/ads.txt", "/"):
+            try:
+                r = requests.get(f"https://{host}{path}", timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+                found |= set(re.findall(r"pub-\d{16}", r.text))
+            except Exception:  # noqa: BLE001
+                pass
+        wrong = sorted(found - {want} - ADS_IGNORE)
+        if wrong or (found and want not in found):
+            bad[host] = {"want": want, "found": sorted(found)}
+            print(f"  애드센스 번호 이상 {host}: {sorted(found)} (맞는 번호 {want})")
+    return bad
+
+
 def main():
     data = j(OUT, {"posts": {}, "props": {}})
+    data["ads_mismatch"] = ads_check()
     data.setdefault("props", {})
     try:
         tok = google_token()

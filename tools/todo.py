@@ -59,6 +59,8 @@ def items():
         g = sum(1 for x in late if x["engine"] == "google"); n = len(late) - g
         out.append({"id": "index", "title": "검색에 안 들어간 글 " + ", ".join(t for t in [f"구글 {g}편" if g else "", f"네이버 {n}편" if n else ""] if t),
                     "how": "관리화면 네이버 키우기 → 검색 색인에서 주소 복사 → 서치 콘솔(또는 서치어드바이저)에 붙여 넣고 요청 → 요청함", "link": "#/grow"})
+    for host, x in (ix.get("ads_mismatch") or {}).items():
+        out.append({"id": "ads-" + host, "title": f"{host} 애드센스 번호가 섞임: {', '.join(x['found'])}", "how": f"맞는 번호는 {x['want']}. Claude 에게 알려 주세요", "urgent": True})
     for sid, m in (ix.get("sitemap_missing") or {}).items():
         out.append({"id": "sitemap-" + sid, "title": f"{sid} 사이트맵에 최근 글 {len(m)}편이 빠짐", "how": "워드프레스면 Rank Math → 사이트맵 설정 → 사이트당 링크 수를 1 바꿔 저장, 설정 → 고유주소 저장. Claude 에게 알려 주세요", "urgent": True})
     exp = (ROOT / "topics/experience.md").read_text(encoding="utf-8") if (ROOT / "topics/experience.md").exists() else ""
