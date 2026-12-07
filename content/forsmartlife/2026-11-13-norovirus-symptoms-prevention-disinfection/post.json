@@ -1,105 +1,141 @@
 {
   "id": "forsmartlife/2026-11-13-norovirus-symptoms-prevention-disinfection",
   "site": "forsmartlife",
-  "title": "노로바이러스 증상·예방법: 손소독제 말고 비누, 굴은 85℃에서 1분",
-  "status": "published",
-  "created_at": "2026-11-13T00:57+09:00",
-  "requested_topic": "노로바이러스 증상과 예방법: 손 씻기·굴 익혀 먹기, 알코올 소독이 안 통하는 이유\n카테고리: 계절 건강\n이 글이 답할 질문: 노로바이러스 감염 시 나타나는 증상, 전염 경로, 가정에서 할 수 있는 예방·소독법, 병원에 가야 하는 탈수 신호는 무엇인가.\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 13,410회, 11월 시기 주제",
+  "title": "노로바이러스 증상, 구토 멎은 뒤에도 48시간은 쉬세요",
+  "status": "draft",
+  "created_at": "2026-12-07T18:06+09:00",
+  "requested_topic": "노로바이러스 증상, 예방법",
   "keywords": {
     "main": "노로바이러스 증상",
     "sub": [
-      "노로바이러스 예방법",
       "노로바이러스 잠복기",
-      "노로바이러스 소독 락스 희석",
-      "노로바이러스 손소독제",
-      "굴 노로바이러스",
-      "노로바이러스 탈수",
-      "노로바이러스 등원 출근"
+      "노로바이러스 락스 희석 비율",
+      "노로바이러스 등원 기준",
+      "노로바이러스 장염 차이",
+      "구토물 소독"
     ]
   },
   "brief": {
-    "reader": "11~12월 굴을 먹거나 아이·부모를 돌보다 가족 중 구토·설사 환자가 생겨 걱정하는 30~60대",
-    "question": "노로바이러스 증상과 전염 경로는 무엇이고, 집에서는 어떻게 예방·소독하며, 언제 병원에 가야 하나요?",
-    "answer": "12~48시간 뒤 구토·설사가 갑자기 시작되고, 알코올 손소독제보다 비누로 30초 이상 손 씻기, 굴은 85℃에서 1분 이상 익히기, 구토물은 락스 1:물 39로 닦기가 핵심이에요. 소변이 줄거나 물을 못 마시면 진료를 받아야 해요.",
-    "out_of_scope": "약 이름·용량 추천, 검사 방법, 집단급식소 법정 관리 절차, 다른 장염 원인균 상세",
-    "next_action": "집에 있는 락스 농도를 확인해 희석 비율을 메모하고, 가족 중 고위험군(65세 이상·5세 미만·면역저하자)의 탈수 신호를 확인해 두기"
+    "reader": "집이나 아이 어린이집에서 구토·설사 환자가 나와 노로바이러스를 의심하는 30~60대 보호자",
+    "question": "노로바이러스 증상은 며칠 가고, 집 소독과 등원·출근은 언제 어떻게 해야 하나요?",
+    "answer": "증상은 보통 2~3일이고, 구토·설사가 멎은 뒤에도 최소 48시간은 등원·등교·출근을 미루며, 구토물은 락스 1 : 물 39(4% 락스 기준)로 닦아요.",
+    "out_of_scope": "진단·약 처방, 개별 수액·약 복용법, 굴 요리법과 식재료별 조리 레시피",
+    "next_action": "집 락스 라벨에서 차아염소산나트륨 농도(4%인지)를 확인하고, 희석 비율을 메모해 두기"
   },
-  "why_this_topic": "네이버 월간 검색 13,410회, 11월 시기 주제. 질병관리청은 2026년 11월 12일 노로바이러스가 주로 11월~이듬해 4월에 생기고 12~1월에 환자가 몰린다고 안내했어요. 2026년 42주차 표본감시 환자도 전주보다 38.1% 늘었어요.",
-  "meta_description": "노로바이러스 증상과 잠복기(12~48시간), 손소독제가 잘 듣지 않는 이유, 굴 85℃ 1분 익히기, 락스 1:39 희석 소독, 증상 소실 후 48시간 출근 자제, 병원 가야 하는 탈수 신호까지 공식 자료로 정리했어요.",
-  "hero_prompt": "Realistic documentary photo of a Korean adult washing hands thoroughly with soap lather under running water at a kitchen sink in a Korean home, early winter, soft natural light, close-up on hands and foam, candid, no text, no brand labels",
+  "why_this_topic": "질병관리청 병원급 표본감시에서 2026년 11월 4주(11.22~28) 환자가 176명으로 전주 128명보다 48명 늘고 전년 같은 주 127명보다 많음(2026-12-04~05 보도). 이미 발행했지만 구글 색인이 안 되어, 최신 수치·소독 표·식중독 구분표·등원 기준으로 보강. 네이버 연관 검색어에서 '노로바이러스'는 97,300회.",
+  "reader_research": {
+    "questions": [
+      "노로바이러스 잠복기는 몇 시간이에요?",
+      "노로바이러스 락스 희석 비율은 얼마예요?",
+      "노로바이러스 걸린 아이 어린이집은 언제부터 보내요?"
+    ],
+    "reviews": [
+      "굴을 안 먹었는데 걸려서 어디서 옮았는지 모르겠다는 혼선이 많음. 검색 결과 기사(이데일리 2026-12-06)도 이 의문을 제목으로 다룸. 사람 간 전파 비중이 높다는 점을 본문에 반영.",
+      "락스 희석 비율이 자료마다 다르게 적혀 헷갈린다는 정리 글이 검색에 나옴(질병관리청 1:39, 지자체 5% 락스는 1:49 안내). 제품 농도 확인법을 본문에 반영."
+    ],
+    "issue": "2026년 11월 4주 환자 176명으로 전주보다 48명 증가, 0~6세 영유아 비중 40.9%로 5주 연속 증가(질병관리청 표본감시, 2026-12-04~05 보도)."
+  },
+  "title_candidates": [
+    {
+      "title": "노로바이러스 증상, 구토 멎은 뒤에도 48시간은 쉬세요",
+      "pattern": "결론 먼저",
+      "score": 8
+    },
+    {
+      "title": "노로바이러스 증상, 굴 안 먹었는데 걸린 이유와 락스 1:39",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "노로바이러스 증상 176명, 전주보다 48명 늘었어요",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "노로바이러스 증상 vs 세균성 장염, 혈변이면 다릅니다",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "노로바이러스 증상 아이 등원, 설사 멎고 이틀 뒤부터",
+      "pattern": "대상·상황",
+      "score": 7
+    }
+  ],
+  "title_research": "상위 제목들은 '총정리·잠복기·격리 기준·소독 순서'로 비슷하게 묶여 있고 올겨울 수치와 세균성 식중독 구분이 빠져 있어요. 이 글은 '멎은 뒤 48시간'이라는 구체 기준을 제목에 두고, 11월 4주 환자 수, 락스 1:39 소독 표, 식중독 구분표, 등원 기준을 한 글에 넣어요.",
+  "meta_description": "2026년 11월 4주 환자 176명(전주 128명). 잠복기 12~48시간, 구토물은 락스 1:39, 멎은 뒤 48시간 등원 기준과 세균성 식중독 구분표까지 정리했어요.",
+  "hero_prompt": "Candid smartphone photo of a Korean home kitchen and entrance in winter morning light, a cloth and a bucket of cleaning water near a door handle, lived-in surroundings, no people in close-up, no text",
   "thumb_text": "",
   "category": "계절 건강",
+  "kind": "",
   "summary": [],
   "conclusion": "",
   "opinion": "",
   "photos": [
     {
       "file": "photo1.jpg",
-      "alt": "집 주방에서 굴을 냄비에 넣고 충분히 끓여 익히는 모습",
-      "prompt": "Realistic documentary photo of a Korean middle-aged adult cooking oysters in a boiling pot of soup on a stove in a typical Korean apartment kitchen, steam rising, natural light from the window, candid, no text, no medical gore, no pills or products as the main subject"
+      "alt": "장갑과 마스크를 끼고 집 안 문손잡이를 닦아 소독하는 모습",
+      "prompt": "Candid smartphone snapshot of a Korean adult in rubber gloves and a mask wiping a bathroom door handle and floor with a cloth at home in Korea; natural uneven light, slightly off-center framing, real lived-in surroundings, not a stock photo, no glossy CGI look, face not in close-up, no text, no medical gore, no pills or products as the main subject"
     },
     {
       "file": "photo2.jpg",
-      "alt": "고무장갑과 마스크를 쓰고 천으로 화장실 문손잡이를 닦는 모습",
-      "prompt": "Realistic documentary photo of a Korean adult wearing rubber gloves and a mask wiping a bathroom door handle with a cloth at home in Korea, natural light, candid, no text, no visible brand labels, no medical gore, no pills or products as the main subject"
+      "alt": "거실 소파에서 담요를 덮고 쉬는 아이 곁을 지키는 보호자",
+      "prompt": "Candid smartphone snapshot of a Korean parent sitting beside a child resting on a living room sofa under a blanket, a cup of water on the table, in an apartment in Korea; natural uneven light, slightly off-center framing, real lived-in surroundings, not a stock photo, no glossy CGI look, faces not in close-up, no text, no medical gore, no pills or products as the main subject"
     }
   ],
+  "real_photos": [],
   "sources": [
     {
-      "title": "질병관리청 보도자료 - 노로바이러스 감염증 환자 증가, 영유아 예방수칙 준수 당부(2026.1.16.)",
-      "url": "https://www.kdca.go.kr/bbs/kdca/42/309764/artclView.do?layout=unknown"
-    },
-    {
-      "title": "질병관리청 보도참고자료 PDF(2026.1.16.) - 증상·예방·락스 희석",
+      "title": "질병관리청 보도참고자료(2026-01-16) 노로바이러스 감염증 환자 증가",
       "url": "https://www.kdca.go.kr/bbs/kdca/42/304658/download.do"
     },
     {
-      "title": "정책브리핑 - 노로바이러스 감염증 10주 연속 증가(질병관리청, 2026.1.23.)",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156741066"
+      "title": "질병관리청 보도참고자료(2026-01-23) 노로바이러스 10주 연속 증가",
+      "url": "https://www.kdca.go.kr/bbs/kdca/42/304813/download.do"
     },
     {
-      "title": "질병관리청 보도자료 - 겨울철 노로바이러스 감염증 주의 당부(12.8.)",
-      "url": "https://www.kdca.go.kr/bbs/kdca/42/215511/artclView.do?layout=unknown"
+      "title": "질병관리청 표본감시 11월 4주 발표 보도(연합뉴스, 2026-12-05)",
+      "url": "https://m.news.nate.com/view/20261205n09090"
     },
     {
-      "title": "질병관리청 국가건강정보포털 - 탈수",
-      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6551"
+      "title": "질병관리청 표본감시·집단발생 분석 보도(비건뉴스, 2026-12-04)",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=416206"
     },
     {
-      "title": "정책브리핑(식약처) - 어패류 85도 1분 이상 익혀 먹어야",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148925536"
+      "title": "식품안전나라 식중독이란(세균·바이러스 비교표)",
+      "url": "https://www.foodsafetykorea.go.kr/portal/board/boardDetail.do?menu_no=4418&menu_grp=MENU_NEW02&bbs_no=bbs400"
     },
     {
-      "title": "정책브리핑(식약처) - 겨울철 노로바이러스 식중독 주의, 어패류 완전히 익혀먹어야",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148923174&pWise=sub&pWiseSub=J2"
+      "title": "식품안전나라 노로바이러스 식중독 예방하기",
+      "url": "https://www.foodsafetykorea.go.kr/portal/board/boardDetail.do?menu_no=3120&menu_grp=MENU_NEW01&bbs_no=bbs001&ntctxt_no=1097417"
     },
     {
-      "title": "식품안전나라 - 노로바이러스 예방수칙(락스 40배·200배 희석, 조리자 1주일 제한)",
-      "url": "https://www.foodsafetykorea.go.kr/hazard/rspnsPlanInfo/rspnsPlanInfoDetail.do?start_idx=1&show_cnt=10&rspns_plan_seq=61"
+      "title": "서울대학교병원 의학정보 노로 바이러스",
+      "url": "https://www.snuh.org/health/nMedInfo/nView.do?category=DIS&medid=AA000005"
     },
     {
-      "title": "식품안전나라 - 노로바이러스 자료(지사제 관련 안내)",
-      "url": "https://www.foodsafetykorea.go.kr/upload/20150206/20150206053427_1423211667930.pdf"
+      "title": "대한소아청소년과학회 노로 바이러스 감염",
+      "url": "https://www.pediatrics.or.kr/bbs/index.html?code=disease_info&category=A&gubun=&page=2&number=8877&mode=view&keyfield=&key="
     },
     {
-      "title": "전남교육청 가정통신문 - 노로바이러스 세탁물 70℃·락스 1:330 안내",
-      "url": "https://www.jnei.go.kr/data/attach_data/jangsung/damyangnam_es/k2board/na/bbs_55547/ntt_1800845201/doc_0f03v2cbe=ebv1c=4dvf3=a8v28=e720v1118v2995_v634.pdf"
+      "title": "세브란스 건강정보 노로바이러스 장염",
+      "url": "https://sev.severance.healthcare/health/encyclopedia/disease/body_board.do?mode=view&articleNo=65541&article.offset=0&articleLimit=12"
     },
     {
-      "title": "명지병원 소화기센터 - 노로바이러스(혈변 없음·입원 필요 경우)",
-      "url": "https://mjh.or.kr/digestion/health/class/norovirus-infection.do"
+      "title": "국민건강보험공단 더운 여름, 설사감염병 주의보",
+      "url": "https://www.nhis.or.kr/magazin/159/html/sub2.html"
     },
     {
-      "title": "아시아경제 - 질병관리청 11월 12일 안내(11~4월 발생, 12~1월 집중, 레몬즙·술 살균 효과 없음)",
-      "url": "https://view.asiae.co.kr/article/2026111210524329911"
+      "title": "금천구 보건소 노로바이러스감염증",
+      "url": "https://www.geumcheon.go.kr/health/contents.do?key=2314"
     },
     {
-      "title": "서울경제 - 2026년 42주차 노로바이러스 환자 전주 대비 38.1% 증가(질병관리청 표본감시)",
-      "url": "https://www.sedaily.com/article/20110057"
+      "title": "진주시 노로바이러스 감염증 확산 차단 보도(2026-12-02)",
+      "url": "https://m.news.nate.com/view/20261202n06232"
     },
     {
-      "title": "매일신문 - 노로바이러스 비외피 구조·락스 분무 금지 안내(질병관리청·화학물질안전원)",
-      "url": "https://www.imaeil.com/page/view/2026100916561947883"
+      "title": "노로바이러스 손소독제·소독 안내 보도(이데일리, 2026-12-06)",
+      "url": "https://m.news.nate.com/view/20261206n09813"
     }
   ],
   "platforms": [
@@ -108,47 +144,75 @@
   "blog_platform": "wordpress",
   "instagram": null,
   "threads": null,
-  "revision": 0,
-  "dead_links_removed": [
-    "https://busan.go.kr/bsi/legalinf/1632890"
-  ],
-  "checks": {
-    "ok": true,
-    "issues": [],
-    "at": "2026-11-13T00:57+09:00"
-  },
-  "cost": {
-    "claude": {
-      "claude-sonnet-5-5": {
-        "input_tokens": 4110,
-        "output_tokens": 2715,
-        "web_searches": 0,
-        "calls": 1,
-        "usd": 0.0707
-      },
-      "claude-opus-5-5": {
-        "input_tokens": 17171,
-        "output_tokens": 13449,
-        "web_searches": 6,
-        "calls": 2,
-        "usd": 0.3977
-      }
-    },
-    "images": {},
-    "usd": 0.4684,
-    "total_usd": 0.4684,
-    "total_krw": 660,
-    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
-  },
-  "approved_at": "2026-11-13T08:10+09:00",
+  "revision": 3,
   "published": {
     "blog": 1520,
     "blog_url": "https://forsmartlife.com/norovirus-symptoms-prevention-disinfection/",
     "blog_at": "2026-11-16T07:01:41+09:00",
     "blog_updated_at": "2026-11-17T15:18:06+09:00"
   },
-  "revise_request": {
-    "at": "2026-12-07",
-    "why": "구글 '크롤링됨 - 색인 안 됨' (12/3 크롤링). 질병청·병원 글과 겹쳐 이 글만의 내용이 부족"
+  "signature": {
+    "myth_check": [
+      {
+        "myth": "손소독제만 쓰면 충분해요",
+        "fact": "비누로 흐르는 물에 30초 이상 손 씻기가 우선이에요",
+        "source": "질병관리청 보도참고자료(2026-01-16)"
+      },
+      {
+        "myth": "굴만 안 먹으면 안 걸려요",
+        "fact": "경로 확인된 집단발생 264건 중 181건이 사람 간 전파예요",
+        "source": "질병관리청 집단발생 분석(2026-12-04 보도)"
+      },
+      {
+        "myth": "설사 멎으면 바로 등교해도 돼요",
+        "fact": "증상이 사라진 뒤 48시간 이상 등원·등교·출근을 제한해요",
+        "source": "질병관리청 보도참고자료(2026-01-23)"
+      }
+    ]
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 글자 수 3651자 (기준 2,500~3,500자)"
+    ],
+    "at": "2026-12-07T18:06+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-07T18:05+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 4192자 (기준 2,500~3,500자)"
+    },
+    {
+      "at": "2026-12-07T18:06+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3881자 (기준 2,500~3,500자)"
+    },
+    {
+      "at": "2026-12-07T18:06+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3651자 (기준 2,500~3,500자)"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-sonnet-5-5": {
+        "input_tokens": 180404,
+        "output_tokens": 38223,
+        "web_searches": 6,
+        "calls": 3,
+        "usd": 0.803
+      }
+    },
+    "images": {},
+    "usd": 0.803,
+    "claude_usd": 1.156,
+    "google_usd": 0.0,
+    "other_usd": 0.0,
+    "google_krw": 0,
+    "previous_usd": 0.4684,
+    "total_usd": 1.2714,
+    "total_krw": 1780,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
