@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:02+09:00",
+  "updated": "2026-12-07T12:33+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1892,13 +1892,24 @@
       "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/"
     },
     {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-06-average-funeral-cost-estimate-check-2026",
+      "title": "평균 장례비용 1,500만원, 1,000만원 안내받고 1,600만원 청구",
+      "platform": "threads",
+      "at": "2026-12-07T12:32:59+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-03-mold-remover-spray-gel-wallpaper-guide",
       "title": "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준",
       "platform": "threads",
-      "at": "2026-12-07T12:30+09:00",
-      "state": "planned"
+      "at": "2026-12-07T12:33:41+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "infobay",
@@ -1961,15 +1972,6 @@
       "title": "대상포진 증상, 옆구리 통증만 있을 때 72시간은 언제부터?",
       "platform": "blog",
       "at": "2026-12-09T07:00+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-06-average-funeral-cost-estimate-check-2026",
-      "title": "평균 장례비용 1,500만원, 1,000만원 안내받고 1,600만원 청구",
-      "platform": "threads",
-      "at": "2026-12-09T12:30+09:00",
       "state": "planned"
     },
     {
