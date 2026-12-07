@@ -70,7 +70,8 @@
         "last_crawl": "2026-12-03T12:45:33Z",
         "checked": "2026-12-05T18:47+09:00"
       },
-      "g_requested": "2026-12-03 21:47"
+      "g_requested": "2026-12-03 21:47",
+      "n_requested": "2026-12-07 22:08"
     },
     "https://forsmartlife.com/wrist-pain-numbness-after-housework-warning-signs/": {
       "site": "forsmartlife",
@@ -925,7 +926,8 @@
       "naver": {
         "ok": false,
         "checked": "2026-12-04T11:33+09:00"
-      }
+      },
+      "n_requested": "2026-12-07 22:08"
     },
     "https://myinfobay.com/blog/wedding-gift-money-how-much-2026": {
       "site": "infobay",
@@ -1110,22 +1112,7 @@
     "myinfobay.com": "sc-domain:myinfobay.com",
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
-  "late": [
-    {
-      "url": "https://forsmartlife.com/standing-up-dizziness-orthostatic-hypotension-warn/",
-      "engine": "naver",
-      "site": "forsmartlife",
-      "title": "일어설 때 어지럼증, 눈앞이 캄캄해지면 걷지 말고 먼저 앉으세요",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://forsmartlife.com/kimjang-back-pain-rest-posture-warning-signs/",
-      "engine": "naver",
-      "site": "forsmartlife",
-      "title": "김장 후 허리 통증, 내내 누워 있으면 손해: 안정은 2~3일까지",
-      "state": "네이버 검색에 안 나옴"
-    }
-  ],
+  "late": [],
   "blog_missing": [],
   "updated": "2026-12-07T19:32+09:00",
   "google_on": true,
