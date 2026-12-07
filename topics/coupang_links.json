@@ -429,6 +429,32 @@
       "picked": "탐사 고급 오토락 자동 줄자 5m",
       "price": 3140,
       "rocket": true
+    },
+    {
+      "key": "1m",
+      "name": "샤시 틈막이 패드 1M",
+      "search": "샤시 틈막이 패드 1M 넓은틈용",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8284365928&itemId=23886387897&vendorItemId=90909185451&traceid=V0-153-21b60906907a8448&clickBeacon=ff9888c0-f22e-11f1-8c48-0508c2a94614%7E3&requestid=20261207201149477114057420&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (12/07) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-07-sash-gap-blocker-pad-vs-wind-strip",
+      "after": "교차 지점 틈 크기를 재고 고르세요",
+      "site": "woodenjoy",
+      "picked": "ZERONE 스펀지 창문 틈막이 창틀 바람막이 패드 1m 5p, 5개",
+      "price": 18870,
+      "rocket": true
+    },
+    {
+      "key": "post-15",
+      "name": "잘라쓰는 풍지판",
+      "search": "샷시 풍지판 잘라쓰는 날개형",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=130164876&itemId=21326386046&vendorItemId=4949572331&traceid=V0-153-f0e7e0b4d5b695e9&pt=0&requestid=20261207201149877259151000&slot=1",
+      "status": "API 자동 (12/07) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-07-sash-gap-blocker-pad-vs-wind-strip",
+      "after": "교차 지점 틈 크기를 재고 고르세요",
+      "site": "woodenjoy",
+      "picked": "듀라셀 알카라인 AA 건전지",
+      "price": 14900.0,
+      "rocket": true
     }
   ]
 }
