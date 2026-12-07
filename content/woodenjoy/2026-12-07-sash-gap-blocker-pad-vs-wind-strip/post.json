@@ -1,0 +1,236 @@
+{
+  "id": "woodenjoy/2026-12-07-sash-gap-blocker-pad-vs-wind-strip",
+  "site": "woodenjoy",
+  "title": "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판",
+  "status": "ready",
+  "created_at": "2026-12-07T20:13+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "샤시틈막이",
+    "sub": [
+      "풍지판",
+      "샷시 모헤어",
+      "창문 틈새막이",
+      "베란다외풍차단"
+    ]
+  },
+  "brief": {
+    "reader": "겨울 들어 창문 가운데 틈으로 찬바람이 들어와서 샤시 틈막이를 사려는 사람",
+    "question": "샤시 틈막이 패드, 풍지판, 모헤어 중 우리 창에는 뭘 사야 하나?",
+    "answer": "겨울 내내 안 여는 창은 끼우는 패드, 매일 여는 창은 날개형 풍지판, 털이 삭은 창은 모헤어 교체가 맞아요.",
+    "out_of_scope": "창호 전체 교체, 유리 단열(뽁뽁이·방풍비닐) 시공법, 롤러 교체 방법",
+    "next_action": "휴지 한 장을 창 가운데 틈에 대 보고, 그 창을 겨울에 여는지부터 정하기"
+  },
+  "why_this_topic": "메인 키워드 '샤시틈막이' 월 검색 470회, 최근 2주 검색 +56%(데이터랩), 쇼핑 클릭 +41%, 12월이 검색 최고치(현재 최고치의 100%). 사기 직전 검색어라 구매 가이드에 맞고, 연관 검색어 외풍차단(2,520회)·외풍차단커튼(+57%)도 오르는 중. 최근 글은 문풍지·모헤어 뻑뻑함·방풍비닐이라 '교차 지점 틈막이 패드 vs 풍지판 vs 모헤어 교체' 비교는 겹치지 않음.",
+  "reader_research": {
+    "questions": [
+      "샤시 틈막이 어디에 끼우는 건가요? 가운데 위아래 틈 말하는 건가요?",
+      "창문 틈막이 끼우면 창문 못 여나요?",
+      "창틀 아래쪽에 구멍이 왜 있는 건가요? 이것도 막아야 하나요?"
+    ],
+    "reviews": [
+      "11번가 샤시 틈막이 패드 후기: 설치는 쉬운데 끼우면 창(문)을 못 연다, 환기할 때 빼고 끼우는 게 귀찮다, 외풍이 완전히 막히진 않지만 도움은 된다",
+      "11번가 샤시 모헤어 후기: 끼우는 건 쉽지만 낡은 모헤어 뜯기가 어렵고, 교체 후 창문이 조금 뻑뻑하다"
+    ],
+    "issue": "계절: 12월이 샤시틈막이 검색 최고치(데이터랩), 최근 2주 검색 +56%"
+  },
+  "title_candidates": [
+    {
+      "title": "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판",
+      "pattern": "결론 먼저",
+      "score": 9
+    },
+    {
+      "title": "샤시 틈막이 끼웠더니 환기할 때 창이 안 밀린다면",
+      "pattern": "짜증 장면",
+      "score": 8
+    },
+    {
+      "title": "샤시 틈막이 1M 1천원대 패드 vs 풍지판 vs 모헤어, 우리 창엔?",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "샤시 틈막이 사도 바람 그대로인 창, 위쪽 틈부터 보세요",
+      "pattern": "반전",
+      "score": 7
+    },
+    {
+      "title": "샤시 틈막이 고르기 전에, 털 삭은 창은 모헤어 교체가 먼저",
+      "pattern": "대상·상황",
+      "score": 7
+    }
+  ],
+  "title_research": "상위 제목은 '창문 틈새막이 후기', '샷시 사이 외풍차단 후기'처럼 후기와 외풍차단만 말함 / 우리는 '그 창을 겨울에 여는지'로 패드·풍지판·모헤어 중 하나를 고르게 하고, 패드를 끼우면 창이 안 열린다는 불편을 제목 앞에 둠",
+  "meta_description": "끼우는 틈막이 패드는 1M 1천원대인데, 끼운 채로는 창을 밀 수 없어요. 안 여는 창, 매일 여는 창, 털 삭은 창에 각각 맞는 종류와 물구멍을 막으면 안 되는 이유까지 정리했어요.",
+  "hero_prompt": "Close-up phone snapshot of the meeting point of two white PVC sliding windows in an old Korean apartment veranda in winter, a visible finger-wide gap at the top and bottom where the two sashes overlap, worn grey mohair strip along the frame, dust and small debris in the bottom track, slightly tilted framing, mixed indoor warm light and cold daylight from outside, a corner of a drying rack at the edge of the frame, center of image relatively plain, realistic and unpolished, no text, no people",
+  "thumb_text": "틈막이 끼웠더니\n창문이 안 열려요",
+  "category": "",
+  "kind": "buy",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "샤시24 풍지판·틈막이 패드 판매 목록",
+      "url": "https://sash24.com/category/%ED%92%8D%EC%A7%80%ED%8C%90/53/"
+    },
+    {
+      "title": "샤시24 회색 샤시 틈막이 패드 리뷰",
+      "url": "https://sash24.com/article/%EB%A6%AC%EB%B7%B0/4/11674"
+    },
+    {
+      "title": "신세계몰 창문틈새막이 검색 결과 (잘라쓰는 풍지판)",
+      "url": "https://shinsegaemall.ssg.com/search.ssg?query=%EC%B0%BD%EB%AC%B8%ED%8B%88%EC%83%88%EB%A7%89%EC%9D%B4"
+    },
+    {
+      "title": "잘라쓰는 풍지판 설치방법 (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ZD-KBXPYVb8"
+    },
+    {
+      "title": "창문 외풍 막는 풍지판 효과, 창호 기밀성 등급의 의미 (coreant)",
+      "url": "https://cal.coreant.com/blog/window-draft-stopper-airtightness"
+    },
+    {
+      "title": "창문 문풍지 붙이기, 종류별 위치와 금지 자리 (온담창호)",
+      "url": "https://www.ondamwindow.co.kr/guides/weatherstrip-tape-diy"
+    },
+    {
+      "title": "창틀 아래쪽에 구멍이 왜 있는건가요? (아하)",
+      "url": "https://www.a-ha.io/questions/435566b9c8ec9d7c89921375cd99bf12"
+    },
+    {
+      "title": "샷시 위쪽 구멍에서 물이 샙니다 (피코)",
+      "url": "https://www.phiko.kr/bbs/board.php?bo_table=z4_03&wr_id=16480"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "모음형",
+    "ending": "보내기",
+    "cover_hooks": [
+      "샤시 틈막이\n*사기 전 5가지*",
+      "틈막이 끼웠더니\n*창이 안 열려?*",
+      "1천원대 패드\n*vs 풍지판*"
+    ],
+    "caption": "환기하려고 창을 밀었는데 꿈쩍도 안 하는 이유.\n\n창 가운데 틈에 끼우는 샤시 틈막이 패드는 끼운 채로는 창이 안 밀려요.\n매일 여는 창은 날개형 풍지판, 털이 삭아 가루 날리는 창은 모헤어 교체 쪽이에요.\n창틀 아래 물구멍은 막지 마세요. 빗물이 빠지는 구멍이에요.\n\n베란다 창 춥다고 매일 말하는 엄마나 첫 자취 시작한 동생한테 이 카드 보내 주세요.\n\n집수리 노트 #17\n#셀프집수리 #샤시틈막이 #외풍차단 #풍지판"
+  },
+  "threads": {
+    "style": "공감 투덜",
+    "hooks": [
+      "천 원대 틈막이에 창문 감금당함 ㅋㅋ",
+      "창문 가운데 틈에 손가락이 쑥 들어가",
+      "틈막이 끼우고 환기하려니 창이 안 밀려"
+    ],
+    "posts": [
+      "천 원대 틈막이에 창문 감금당함 ㅋㅋ\n바람 막겠다고 창 가운데 틈에 스펀지 꾹 끼우면\n다음 날 환기할 때 창이 꿈쩍을 안 해. 후기에도 '설치하면 문을 못 열어요' 있더라.\n너네 집 그 창, 겨울에 열어 아니면 봄까지 봉인이야?",
+      "1. 겨울 내내 안 여는 창이면 끼우는 패드로 충분해 (1M 1천원대)\n2. 매일 여는 창은 날개형 풍지판. 창이 움직여도 날개가 휘면서 틈을 덮어\n3. 털이 삭아서 가루 날리면 틈막이 말고 모헤어 교체\n4. 창틀 아래 물구멍은 막지 마. 막으면 창틀 속에 물 찰 수 있어",
+      "창마다 뭘 사야 하는지 표랑 체크리스트로 정리해 놨어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "coupang_wish": [
+    {
+      "name": "샤시 틈막이 패드 1M",
+      "search": "샤시 틈막이 패드 1M 넓은틈용",
+      "why": "겨울 내내 안 여는 창의 교차 지점 위·아래 틈을 막을 사람",
+      "after": "교차 지점 틈 크기를 재고 고르세요"
+    },
+    {
+      "name": "잘라쓰는 풍지판",
+      "search": "샷시 풍지판 잘라쓰는 날개형",
+      "why": "매일 여닫는 거실·베란다 창의 교차 지점 틈을 막을 사람",
+      "after": "교차 지점 틈 크기를 재고 고르세요"
+    }
+  ],
+  "dead_links_removed": [
+    "https://www.11st.co.kr/products/1596541514",
+    "https://www.11st.co.kr/products/1714244906"
+  ],
+  "checks": {
+    "ok": false,
+    "issues": [
+      "카드: 7장: 안 여는 창→끼우는 패드, 매일 여는 창→날개형 풍지판이 3장의 4칸 그림과 같은 내용을 되풀이함. 새 정보는 '털 삭은 창→모헤어 교체'와 물구멍 안내뿐임"
+    ],
+    "at": "2026-12-07T20:13+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-07T20:11+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3607자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-07T20:11+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 7장: 아래 빈 공간 큼 (472px)"
+    },
+    {
+      "at": "2026-12-07T20:12+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3013자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-07T20:12+09:00",
+      "kind": "카드: N장: 계정명 자리 침범: \"막지 않기\"",
+      "text": "카드: 7장: 계정명 자리 침범: \"막지 않기\""
+    },
+    {
+      "at": "2026-12-07T20:12+09:00",
+      "kind": "카드: N장: 본문이 계정명 자리까지 내려옴",
+      "text": "카드: 7장: 본문이 계정명 자리까지 내려옴"
+    },
+    {
+      "at": "2026-12-07T20:13+09:00",
+      "kind": "카드: N장: 안 여는 창→끼우는 패드, 매일 여는 창→날개형 풍지판이 N장의 N칸 그림과 같은 내용을 되풀이함. 새 정보는 '털 삭은 창→모헤어 교체'와 물구멍 안내뿐임",
+      "text": "카드: 7장: 안 여는 창→끼우는 패드, 매일 여는 창→날개형 풍지판이 3장의 4칸 그림과 같은 내용을 되풀이함. 새 정보는 '털 삭은 창→모헤어 교체'와 물구멍 안내뿐임"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 9894,
+        "output_tokens": 3525,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0028
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 308735,
+        "output_tokens": 38465,
+        "web_searches": 5,
+        "calls": 3,
+        "usd": 2.0542
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 10755,
+        "output_tokens": 1896,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0405
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 2.1645,
+    "claude_usd": 1.4631,
+    "google_usd": 0.067,
+    "other_usd": 0,
+    "google_krw": 94,
+    "total_usd": 2.1645,
+    "total_krw": 3030,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
