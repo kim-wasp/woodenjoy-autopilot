@@ -214,5 +214,9 @@
     "total_usd": 1.2714,
     "total_krw": 1780,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  },
+  "revise_request": {
+    "at": "2026-12-07",
+    "why": "구글 '크롤링됨 - 색인 안 됨' (12/3 크롤링). 이 글만의 내용 보강"
   }
 }
