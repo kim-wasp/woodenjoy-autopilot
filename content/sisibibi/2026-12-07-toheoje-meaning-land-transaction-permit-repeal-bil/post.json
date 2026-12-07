@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-07-toheoje-meaning-land-transaction-permit-repeal-bil",
   "site": "sisibibi",
   "title": "토허제 뜻, 허가 없는 계약은 무효…폐지법 쟁점 2가지",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-07T21:15+09:00",
   "requested_topic": "토허제 뜻, 토지거래허가제 폐지법이 국회로 간 이유와 양쪽 논리",
   "keywords": {
@@ -211,7 +211,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -244,7 +244,7 @@
     "usd": 0.8042,
     "claude_usd": 0.6102,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 0.8042,
     "total_krw": 1130,
