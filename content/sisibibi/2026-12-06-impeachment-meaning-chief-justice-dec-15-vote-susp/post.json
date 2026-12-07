@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-06-impeachment-meaning-chief-justice-dec-15-vote-susp",
   "site": "sisibibi",
   "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
-  "status": "ready",
+  "status": "published",
   "created_at": "2026-12-06T22:31+09:00",
   "requested_topic": "대법원장 탄핵 절차, 15일 본회의 처리 관측…여야는 뭐라고 하나",
   "keywords": {
@@ -260,6 +260,12 @@
   "published": {
     "blog": "posts/2026-12-07-impeachment-meaning-chief-justice-dec-15-vote-susp",
     "blog_url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
-    "blog_at": "2026-12-07T12:02:06+09:00"
+    "blog_at": "2026-12-07T12:02:06+09:00",
+    "threads": [
+      "18109674971347062",
+      "18119032955121895",
+      "18291232768292113"
+    ],
+    "threads_at": "2026-12-07T20:03:02+09:00"
   }
 }
