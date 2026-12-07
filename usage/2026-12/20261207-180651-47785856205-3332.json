@@ -1,0 +1,61 @@
+{
+"workflow": "스튜디오 글 만들기",
+"event": "workflow_dispatch",
+"run_id": "47785856205",
+"argv": [
+"engine/generate.py",
+"forsmartlife",
+"--topic",
+"노로바이러스 증상, 예방법"
+],
+"entries": [
+{
+"t": "2026-12-07T18:05:33+09:00",
+"kind": "claude",
+"site": "forsmartlife",
+"task": "글 만들기",
+"purpose": "글 쓰기(본문·SNS)",
+"where": "generate.generate",
+"model": "claude-sonnet-5-5",
+"input": 8,
+"cache_write": 79611,
+"cache_read": 86234,
+"output": 23908,
+"web_searches": 6,
+"sec": 173.5,
+"usd": 0.51537
+},
+{
+"t": "2026-12-07T18:06:11+09:00",
+"kind": "claude",
+"site": "forsmartlife",
+"task": "글 만들기",
+"purpose": "글 쓰기(본문·SNS)",
+"where": "generate.generate",
+"model": "claude-sonnet-5-5",
+"input": 7738,
+"cache_write": 0,
+"cache_read": 0,
+"output": 7414,
+"web_searches": 0,
+"sec": 37.4,
+"usd": 0.08962
+},
+{
+"t": "2026-12-07T18:06:48+09:00",
+"kind": "claude",
+"site": "forsmartlife",
+"task": "글 만들기",
+"purpose": "글 쓰기(본문·SNS)",
+"where": "generate.generate",
+"model": "claude-sonnet-5-5",
+"input": 6813,
+"cache_write": 0,
+"cache_read": 0,
+"output": 6901,
+"web_searches": 0,
+"sec": 36.8,
+"usd": 0.08264
+}
+]
+}
