@@ -1,181 +1,179 @@
 {
   "ideas": [
     {
-      "title": "대법원장 탄핵 절차, 15일 본회의 처리 관측…여야는 뭐라고 하나",
-      "keyword": "조희대 탄핵",
-      "search_query": "탄핵소추 뜻",
+      "title": "의무공개매수 뜻, '50%+1주' 제도에 자본시장대전환위가 제동 건 이유",
+      "keyword": "의무공개매수 50%+1주",
+      "search_query": "공개매수 제도",
       "search_alts": [
-        "탄핵소추 뜻",
-        "탄핵안 표결 방법"
+        "공개매수 제도",
+        "의무공개매수 50%+1주"
       ],
       "trend_keyword": "",
-      "facts": "연합뉴스와 부산일보 보도에 따르면 여당은 9일 의원총회에 탄핵안을 보고하고, 15일 국회 본회의에서 처리하는 안을 두고 움직이고 있어요. 혁신당은 10일 표결을 하자고 했고, 국민의힘과 개혁신당은 탄핵을 막기 위해 공조하기로 했어요.",
-      "sides": "추진 측: 연내 처리하고 사법 개혁을 서둘러야 한다 / 반대 측: 사법부 압박이고 대통령 재판을 즉시 재개해야 한다(정점식 의원 발언)",
-      "question": "대법원장 탄핵 추진을 어떻게 보세요? 사법부 견제 수단이라고 보는지, 사법부 압박이라고 보는지 한 줄로 알려 주세요.",
+      "facts": "자본시장대전환위원회가 '50%+1주' 의무공개매수 도입에 제동을 걸었고, 국회 입법이 변수가 됐다고 연합뉴스와 뉴데일리가 보도했어요. 의무공개매수는 기업 경영권을 사려는 사람이 일정 지분을 넘기면 다른 주주에게도 같은 조건으로 주식을 사도록 하는 제도예요.",
+      "sides": "도입 측: 소액주주도 경영권 프리미엄을 나눠 가져야 한다 / 반대 측: 인수 비용이 커져 기업 인수·합병이 줄어들 수 있다",
+      "question": "회사를 사는 큰손이 소액주주 주식도 같은 값에 사도록 하는 규칙, 의무로 해야 할까요?",
       "metrics": {
-        "news_24h": 100,
-        "news_6h": 72,
-        "news_capped": true,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
-        "naver_month": 49000,
-        "naver_spike": 0.8,
-        "naver_spike_last": "2026-12-05",
-        "search_query": "탄핵소추 뜻",
-        "search_naver_month": 970,
-        "in_google_suggest": true
-      },
-      "google_suggest": [
-        "탄핵소추",
-        "탄핵소추권",
-        "탄핵소추 뜻",
-        "탄핵소추안",
-        "탄핵소추권 뜻",
-        "탄핵소추 정족수",
-        "탄핵소추 대상",
-        "탄핵소추안 발의"
-      ],
-      "links": [
-        {
-          "title": "사법부 반대에…민주 “조희대 탄핵 시계 급박하게 돌아갈 것” - 한겨레",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZFdObnA1UEM4R3dwYmJ1cXlvT3VuNk9xTUJNMER5X2pSTGRyRi1XalctMTJaMWVMcUJQOVFqRXlydWhsTEJLZVYtd09TRFU3U3o2UmhYNzRZRVJ3ZGw3RUVuMnlFbE5VT052Z3pib2NfV1gx?oc=5"
-        },
-        {
-          "title": "확산하는 ’조희대 탄핵 규탄’…중앙지법도 판사회의 - 연합뉴스TV",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZTExJZF9hTlo0RTBSUWd4dk91bzM5ZXdzbmhoMzY5NnVqNTdIeF9YbVJGdnJ4TzcwUFd5UDdpSUZaMFJPcHhYZDVLc2t0Wmt4eFFiRXZ4d3hYZnhvMkUzRFdsUzRaOEk?oc=5"
-        },
-        {
-          "title": "서울중앙지법 등 판사회의 잇따라…‘조희대 탄핵’ 의견 낼까 - KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zeXZrdUZWdXZJVHFSOHBVc2xBMExqd20wUTFJME1YWGNXcG5fMVBLeEU4M0k3RlotbkNNYVRXWTg2U3g0UERzR3F1YkN5dnd5bUxSMUpwajVfN2Y2VFRpdTIwSnB4dw?oc=5"
-        }
-      ],
-      "why": "검색어 '탄핵소추 뜻' 네이버 월 970회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 72건) · 네이버 검색 최근 2일 0.8배 (데이터랩, 12-05까지)",
-      "score": 223.4
-    },
-    {
-      "title": "인사청문회 뜻과 절차, 10~11일 후보자 4명…한준호 학력 논란은 '의혹' 단계",
-      "keyword": "인사청문회 한준호",
-      "search_query": "인사청문회 뜻",
-      "search_alts": [
-        "인사청문회 절차",
-        "인사청문회 후 임명"
-      ],
-      "trend_keyword": "",
-      "facts": "한스경제 보도에 따르면 임웅순·한준호·강유정·강금실 후보자의 국회 인사청문회가 10~11일에 몰려 있어요. 한준호 후보자는 학력 누락과 허위 이력 의혹이 최대 쟁점으로 꼽히고, 국민의힘은 지명 철회를 촉구하고 있어요.",
-      "sides": "야당 측: 허위 이력 의혹이 있으니 지명을 철회해야 한다 / 후보자·여당 측: 해명과 청문회 검증을 보자는 입장일 수 있으나, 자료에 없어 본문 작성 때 검색으로 확인 필요",
-      "question": "후보자 의혹은 어디까지 따져야 한다고 보세요? 임명 여부를 가르는 기준이 있다면 한 줄로 알려 주세요.",
-      "metrics": {
-        "news_24h": 97,
+        "news_24h": 87,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 15,
-        "search_query": "인사청문회 뜻",
-        "search_naver_month": 80,
+        "naver_month": 10,
+        "search_query": "공개매수 제도",
+        "search_naver_month": 30,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "인사청문회",
-        "인사청문회 일정",
-        "인사청문회법",
-        "인사청문회 뜻",
-        "인사청문회 대상",
-        "인사청문회 절차",
-        "인사청문회 기간",
-        "인사청문회 채택"
+        "공개매수",
+        "공개매수 뜻",
+        "공개매수제도",
+        "공개매수란",
+        "공개매수 절차",
+        "공개매수 상장폐지",
+        "공개매수 영어로",
+        "공개매수 양도소득세"
       ],
       "links": [
         {
-          "title": "이번주 인사청문회 시작...'한준호 후보자' 최대 쟁점 - YTN",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLUDRPZFpqa0xiYUF1Z185dXZ5WjZOOTZJS0hCeVFnandwdjJtekJsQzVjbDhHZVFjTHM3UjVkVnZ6SXEzLWs0ZDNSUGxLRC00Qzl1WlBNamloM1VKbGc?oc=5"
+          "title": "자본시장대전환위, '의무공개매수 50%+1주' 제동…입법 변수 - 연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByUy1GY0FQeDBoM0RkU0xpOHFGaE5VNERKSE5VT3VtamhnVjNQYzczd0ZmNjkwcDVoNkpEeWdmR0hhZ1c5Zm4wNU81SXdhT0JxUUtrT3AxV2xuMEHSAWBBVV95cUxOZXJ4cjNFODNkbnhTV05SblJTeTZ6cFJKTndwNTVQU3FPWl92eU52SW9Cek9zbWN2eFBCVFZGTEQwdjhZcENydjJFc0IyUS03T254eHY4Rm5BWGtMR1BNUzY?oc=5"
         },
         {
-          "title": "한준호 학력누락·허위이력 논란, 인사청문회 최대 쟁점으로 - 한겨레",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QMjFmOUFZSjVFbmtFU0tqa1RsX3BIdHZHa1NwMTcwZGkzb3FzSlY3NGx3cDJiMGFNTThSX0dNMHNHVmpSOW9tOUdYNlNOb1NsSDF1bGZXWGh3T1ZZUE8teUhMck5jUElELVE?oc=5"
+          "title": "자본시장대전환위, '50%+1주' 의무공개매수 제동 … 국회 입법 변수로 - 뉴데일리 경제",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtMExrWDg3T1p4azdtSnVEMjR0LWVNMUhfQmdvX2YwaWdjTUViSXdZQWtfQzNhS1NfV3U3bnNLaWxtMjgtOW1NZG1WVWlHM1VZRUpVZkl3LTRUWGhqb0FHenFmemN1emRWV1NWQjdvcTZWOVFOYUZwU2RvTdIBgAFBVV95cUxNN3I4N2p3MXYwdjQ3RUhaMTBzN3VpZkdXREpLMzFRNDFKOF84Z0R5MXByQi12dGVxbW93eUZxYVlqNjNtdkRNbkQwYmRTWGl1QUdNUVJtaUlWM1ZZZzFUYWJYS2NSTDl6cG94MUxqb2ZJdjlvR3VoYjczcXJNbGNmWg?oc=5"
         },
         {
-          "title": "‘학력 누락’으로 고발당한 한준호···법조계 “범죄 혐의 성립 쉽지 않을듯” - 경향신문",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vR1JSanFvN2JLWlBqREt4QS1KS29FaGdCR2dhaUpYNkpOcTdKWURQMVM1bldaRHZhcHZqRlEtUVl5eDhBQ2phMVpsYWtvLTIwQTlleHkwM0c4QdIBX0FVX3lxTFA3QkVrSHo0dkV1a2NWSEZxMlk1VVFobWEtckdrNWMtNi1tMU1veDQwcnFQem5keUZMZHo1VGVHVnRSTFJjczl1YjQ0Q09hRHpYaHlLeXBPT2dlSFNRUXN3?oc=5"
+          "title": "‘50%+1주’ 의무공개매수제에 자본시장대전환委 반대…“보완책 내놓을 것” - 중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zN1FXTkpxRU01ZC1tckl1R0VjVm1XTnhfb0Rxd1lZa1JwZnJDZDh1Q1FJbmVlT1U2cWE2LUpMaEZRaVZZS0NsRXNfR2x6b3hzNWttaVJn?oc=5"
         }
       ],
-      "why": "검색어 '인사청문회 뜻' 네이버 월 80회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 97건",
-      "score": 158.6
+      "why": "검색어 '공개매수 제도' 네이버 월 30회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 87건",
+      "score": 147.6
     },
     {
-      "title": "대통령 관저 청와대 이전, 6일 입주…1,672일 만에 용산 시대 끝",
-      "keyword": "청와대 관저 입주",
-      "search_query": "대통령 관저 어디",
+      "title": "임시국회 뜻, 9일 끝나는 정기국회 뒤 10일부터 또 여는 이유",
+      "keyword": "12월 임시국회",
+      "search_query": "임시국회 뜻",
       "search_alts": [
-        "대통령실 청와대 이전",
-        "한남동 관저 활용"
+        "정기국회 임시국회 차이",
+        "임시국회 소집 요건"
       ],
       "trend_keyword": "",
-      "facts": "이재명 대통령 부부가 6일 한남동 관저를 떠나 청와대 관저에 입주했다고 여러 언론이 보도했어요. 집무와 주거가 모두 청와대로 합쳐졌고, 비어 있는 한남동 관저 활용안은 논의 중이에요.",
-      "sides": "대통령실 측: 걸어서 출근하고 위기 대응이 빨라진다 / 신중론 측: 이전 비용과 한남동 관저 활용 방식을 따져야 한다는 시각이 있을 수 있으나, 자료에 없어 검색으로 확인 필요",
-      "question": "대통령이 일하는 곳과 사는 곳이 청와대로 합쳐진 걸 어떻게 보세요? 장점과 걱정 중 하나만 골라 주세요.",
+      "facts": "정기국회는 9일에 끝나고, 10일부터 12월 임시국회가 소집된다고 보도됐어요. 더불어민주당은 민생법안 처리와 함께 조희대 대법원장 탄핵안을 9일 본회의 전에 발의하는 것을 목표로 한다고 전해졌어요(한겨레, 이데일리 12월 7일 보도).",
+      "sides": "여당(더불어민주당) 측: 처리할 민생법안이 남았고 국민의힘이 국회로 돌아와야 한다 / 국민의힘 측: 탄핵 추진에 반대하며 여야가 맞서는 중. 세부 입장은 본글 작성 때 확인",
+      "question": "연말 임시국회를 '민생법안 처리의 시간'으로 보세요, 아니면 '탄핵 대결의 무대'로 보세요?",
       "metrics": {
-        "news_24h": 100,
-        "news_6h": 100,
-        "news_capped": true,
+        "news_24h": 51,
+        "news_6h": 0,
+        "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 50,
-        "search_query": "대통령 관저 어디",
+        "naver_month": 10,
+        "search_query": "임시국회 뜻",
         "search_naver_month": 10,
-        "in_google_suggest": false
+        "in_google_suggest": true
       },
       "google_suggest": [
-        "대통령",
-        "대통령 지지율",
-        "대통령 순서",
-        "대통령 지지율 여론조사",
-        "대통령 임기",
-        "대통령 비서실장",
-        "대통령 선거",
-        "대통령 영어로"
+        "임시국회",
+        "임시국회 일정",
+        "임시국회 본회의",
+        "임시국회 뜻",
+        "임시국회 기간",
+        "임시국회 업무보고",
+        "임시국회 영어로",
+        "임시국회 회기"
       ],
       "links": [
         {
-          "title": "이 대통령, 청와대 관저 입주…1,672일만에 완전 복귀 - 연합뉴스TV",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oanpoaGdDNEdzTVNNdjNoNHdWeVI0bTczMl9OVGxpak9sRWF1U3pGWVBEWG1nZFphWGVxUkVwUm1fTkNzakxVSjVxYkdNUGpyWWM4bWtsQUJpenBvcm5jYWpGbWIweFU?oc=5"
+          "title": "10일부터 12월 임시국회 소집…與, 입법 속도전·曺탄핵 추진 - 이데일리",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QT2NXTmlBN1BGVmJZaDFyX1ZNNlM2Rllsc3pabE03YkdOZUdrQXg3YmRZUTJRSlAzeTlhX2lkVVFBVG1qOVVlMG9XNUVNbGJBQkJXeFJObmpxRUthaUt3ZWl3TXg1RFhjNVhF?oc=5"
         },
         {
-          "title": "이 대통령 부부 청와대 관저 입주...4년 7개월 만 - YTN",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1McV9ZRUNJYkhaRTAwelFSaDk1UkNmQmtVR1N6TDhxTC14MDdmWmdBa3N3a1dMSGl6RFJCTmlsY1JWR1BxU29remFDcTd0ckJhcFRKYkt1Skg2Ny1RaVE?oc=5"
+          "title": "조희대 탄핵·12월 임시국회 놓고 여야 대립… 개혁신당 \"사법부 수호 연대\" 호소 - 에브리뉴스 EveryNews",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oSFlJVFVEcHlYZjc5NWNJNTlZWWw4R2ZRQ0UzS25CcnZIbmxCOHpMQnprSW15LVVkSkRxT19oemtfTDdiU1AxbWZUYmtwVVYtU1JDY2NKZ2FzWDg5QjBDNHRoVkl5SFA2RUlsWDdB?oc=5"
         },
         {
-          "title": "\"이 대통령 부부, 청와대 관저 입주\"…한남동 시대 마침표 - JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iUV9SYXhkaXZqMkc0cVkzZ2swSHdlRkZpbS1vck5MUm8zQVRkdEdtbTgwcVpGZDV1ZGl5d0pfOGRCVTQ3NUc0VkVEVEl0Vks0TkhzVw?oc=5"
+          "title": "9일 끝나는 정기국회, 10일부터 임시국회…민생법안 어디까지 처리하나 - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJXzB2WEpoMGRVbW9qaW5ET0lDbmpiVmk0ZjFHZzJDbFBvOE93eXhJTWI3R3J5eFZCeDQyQ2c4TkR2czloRkxKQW5XZGV4N3BSVk9VX1h4cGh2QQ?oc=5"
         }
       ],
-      "why": "검색어 '대통령 관저 어디' 네이버 월 10회 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 100건)",
-      "score": 150.2
+      "why": "검색어 '임시국회 뜻' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 51건",
+      "score": 111.2
+    },
+    {
+      "title": "토허제 뜻, 토지거래허가제 폐지법이 국회로 간 이유와 양쪽 논리",
+      "keyword": "토허제 폐지법",
+      "search_query": "토허제 뜻",
+      "search_alts": [
+        "토지거래허가제 폐지",
+        "토지거래허가구역 지정 기준"
+      ],
+      "trend_keyword": "",
+      "facts": "토허제(토지거래허가제) 폐지법이 국회에 올라왔다고 녹색경제신문이 보도했어요. 토지거래허가제는 허가를 받아야만 땅이나 집을 사고팔 수 있게 하는 제도예요.",
+      "sides": "폐지 측: 규제를 뿌리 뽑아야 한다 / 유지 측: 투기 과열을 막아야 한다",
+      "question": "집값 불안 때 거래를 허가받게 하는 제도, 계속 두는 게 맞을까요?",
+      "metrics": {
+        "news_24h": 3,
+        "news_6h": 0,
+        "news_capped": false,
+        "trend": "",
+        "trend_traffic": 0,
+        "trend_label": "",
+        "naver_month": 10,
+        "search_query": "토허제 뜻",
+        "search_naver_month": 1010,
+        "in_google_suggest": true
+      },
+      "google_suggest": [
+        "토허제",
+        "토허제 지역",
+        "토허제 뜻",
+        "토허제 실거주 의무",
+        "토허제 실거주",
+        "토허제 구역",
+        "토허제 해제",
+        "토허제 자금조달계획서"
+      ],
+      "links": [
+        {
+          "title": "‘토허제 폐지법’ 국회로…”규제 뿌리뽑자“ VS ”투기 과열 막아야“ - 녹색경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVQVI0Q1YxcGhOb0VVcU1RV2VjMGM2bkJ2NXlTUElBeE5ucnMyaHRTR0RJamNyS190TE14VGZPTnVxUTNfRWRqc1doM1hESkhsRFEwNzFqZkp5b3NHVDF2V3lCQUJtQy11?oc=5"
+        },
+        {
+          "title": "\"집 한 채 사는 데 나라 허가 받아라?\"…고동진, 토지거래허가제 폐지 법안 발의 - 월요신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NZm9FX0RrdTgyU0lnTGVadGZUTjNQZkowSnFmMzlDT0JOaG1DbEdjVFJZUjdrcDMxLThLS29qeWtyM2N3bmNGUlNYUXQwMjV6eUdoSk5lRktIVzZkYXpWTkJIekc5VnZEbUE?oc=5"
+        },
+        {
+          "title": "\"집 한 채 사는데 왜 국가 허가?\" 고동진, 토지거래허가제 폐지 추진 - 국제뉴스",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84ZU1rOXVPc1QyejNkLTFsUEVnS0RFcFhweFhBV3BkSWhHWEtXc3lVTXhiOHVrU0xQMEJwNGhEb3BfcUFNYWhXOW5tY29YNEs3M1ZLVTJkNUtVX2RndmFGd0pGczFTY3ZBRkU2WDV3?oc=5"
+        }
+      ],
+      "why": "검색어 '토허제 뜻' 네이버 월 1,010회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 3건",
+      "score": 83.2
     }
   ],
-  "updated": "2026-12-06T22:22+09:00",
+  "updated": "2026-12-07T20:56+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 26042,
-        "output_tokens": 11403,
+        "input_tokens": 25746,
+        "output_tokens": 10464,
         "web_searches": 0,
         "calls": 2,
-        "usd": 0.1661
+        "usd": 0.1561
       }
     },
     "images": {},
-    "usd": 0.1661,
-    "claude_usd": 0.1661,
+    "usd": 0.1561,
+    "claude_usd": 0.1561,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.1661,
-    "total_krw": 230,
+    "total_usd": 0.1561,
+    "total_krw": 220,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
