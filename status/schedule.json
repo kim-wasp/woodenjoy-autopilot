@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:54+09:00",
+  "updated": "2026-12-07T21:03+09:00",
   "items": [
     {
       "site": "woodenjoy",
@@ -1897,17 +1897,9 @@
       "dir": "content/infobay/2026-12-06-average-funeral-cost-estimate-check-2026",
       "title": "평균 장례비용 1,500만원, 1,000만원 안내받고 1,600만원 청구",
       "platform": "instagram",
-      "at": "2026-12-07T21:00+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-01-front-door-gasket-gap-check",
-      "title": "현관문 패킹 새로 끼워도 바람 새는 집, 양쪽 문틈 폭부터 확인",
-      "platform": "instagram",
-      "at": "2026-12-07T21:00+09:00",
-      "state": "planned"
+      "at": "2026-12-07T21:03:11+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "woodenjoy",
@@ -1930,8 +1922,8 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-03-sofa-sagging-hand-stapler-band-repair",
-      "title": "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터",
+      "dir": "content/woodenjoy/2026-12-01-front-door-gasket-gap-check",
+      "title": "현관문 패킹 새로 끼워도 바람 새는 집, 양쪽 문틈 폭부터 확인",
       "platform": "instagram",
       "at": "2026-12-08T21:00+09:00",
       "state": "planned"
@@ -1966,10 +1958,19 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-03-sofa-sagging-hand-stapler-band-repair",
+      "title": "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터",
+      "platform": "instagram",
+      "at": "2026-12-09T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-03-mold-remover-spray-gel-wallpaper-guide",
       "title": "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준",
       "platform": "instagram",
-      "at": "2026-12-09T21:00+09:00",
+      "at": "2026-12-10T21:00+09:00",
       "state": "planned"
     },
     {
@@ -1978,7 +1979,7 @@
       "dir": "content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap",
       "title": "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓",
       "platform": "instagram",
-      "at": "2026-12-10T21:00+09:00",
+      "at": "2026-12-11T21:00+09:00",
       "state": "planned"
     },
     {
@@ -1987,7 +1988,7 @@
       "dir": "content/woodenjoy/2026-12-07-sash-gap-blocker-pad-vs-wind-strip",
       "title": "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판",
       "platform": "instagram",
-      "at": "2026-12-11T21:00+09:00",
+      "at": "2026-12-14T21:00+09:00",
       "state": "planned"
     }
   ]
