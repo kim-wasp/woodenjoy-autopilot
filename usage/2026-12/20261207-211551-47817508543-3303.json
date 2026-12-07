@@ -1,0 +1,74 @@
+{
+"workflow": "스튜디오 글 만들기",
+"event": "workflow_dispatch",
+"run_id": "47817508543",
+"argv": [
+"engine/generate.py",
+"sisibibi",
+"--topic",
+"토허제 뜻, 토지거래허가제 폐지법이 국회로 간 이유와 양쪽 논리"
+],
+"entries": [
+{
+"t": "2026-12-07T21:15:33+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "글 쓰기(본문·SNS)",
+"where": "generate.generate",
+"model": "claude-sonnet-5-5",
+"input": 8,
+"cache_write": 103601,
+"cache_read": 99281,
+"output": 23295,
+"web_searches": 6,
+"sec": 167.2,
+"usd": 0.57182
+},
+{
+"t": "2026-12-07T21:15:43+09:00",
+"kind": "image",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 만들기",
+"where": "imagegen.generate",
+"model": "gemini-3.1-flash-image",
+"provider": "gemini",
+"count": 1,
+"usd": 0.067,
+"krw": 94
+},
+{
+"t": "2026-12-07T21:15:44+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 방향 검수",
+"where": "imagegen.orientation",
+"model": "claude-sonnet-5-5",
+"input": 481,
+"cache_write": 0,
+"cache_read": 0,
+"output": 77,
+"web_searches": 0,
+"sec": 1.1,
+"usd": 0.00173
+},
+{
+"t": "2026-12-07T21:15:50+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "AI 티 다듬기",
+"where": "generate.humanize",
+"model": "claude-sonnet-5-5",
+"input": 14356,
+"cache_write": 0,
+"cache_read": 0,
+"output": 798,
+"web_searches": 0,
+"sec": 5.6,
+"usd": 0.03669
+}
+]
+}
