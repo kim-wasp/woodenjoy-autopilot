@@ -66,7 +66,12 @@ def _gnews(query, window="1d"):
     out = []
     for it in re.findall(r"<item>(.*?)</item>", r.text, re.S):
         g = lambda tag: (re.search(rf"<{tag}[^>]*>(.*?)</{tag}>", it, re.S) or [None, ""])[1]  # noqa: E731
-        out.append({"title": g("title"), "link": _txt(g("link")), "pubDate": _txt(g("pubDate")), "description": ""})
+        title = _txt(g("title"))
+        # 12/7: 구글 뉴스 RSS 기사 주소(news.google.com/rss/articles/…)는 브라우저에서 열면 구글이 'Sorry(자동 요청)' 화면을 띄우는 일이 있어요.
+        # 관리화면에서 누르는 링크는 기사 제목으로 찾는 네이버 뉴스 검색으로 바꾸고, 원래 주소는 gnews 에 남겨요
+        q = re.sub(r"\s+-\s+[^-]+$", "", title)  # 끝의 ' - 언론사' 떼기
+        out.append({"title": g("title"), "link": "https://search.naver.com/search.naver?where=news&query=" + requests.utils.quote(q),
+                    "gnews": _txt(g("link")), "pubDate": _txt(g("pubDate")), "description": ""})
     return out
 
 
