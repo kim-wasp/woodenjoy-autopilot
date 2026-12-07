@@ -991,7 +991,8 @@
       "naver": {
         "ok": false,
         "checked": "2026-12-04T11:33+09:00"
-      }
+      },
+      "g_requested": "2026-12-07 21:54"
     },
     "https://sisibibinote.kr/posts/party-approval-gallup-realmeter-gap-yoo-si-min-maj/": {
       "site": "sisibibi",
@@ -1102,13 +1103,6 @@
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
   "late": [
-    {
-      "url": "https://myinfobay.com/blog/wedding-guest-blouse-white-etiquette-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "하객블라우스 흰색 괜찮을까? 민폐 1위는 흰 원피스 25.5%",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    },
     {
       "url": "https://forsmartlife.com/standing-up-dizziness-orthostatic-hypotension-warn/",
       "engine": "naver",
