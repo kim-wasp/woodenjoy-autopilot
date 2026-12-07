@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-08T08:15+09:00",
+  "updated": "2026-12-08T08:16+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-15-suneung-ai-glasses-cheating-1312-sites-tax-account",
-      "title": "수능 AI 안경 부정행위, 1312곳 눈으로 본다…세무사 수석은 카메라",
-      "platform": "threads",
-      "at": "2026-11-17T20:02:53+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1904,6 +1894,16 @@
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-08-issue-0701",
+      "title": "⚡ KDI 주52시간 보고서: 300인 이상 제조업 매출 13.7%↓, 한계와 반론까지",
+      "platform": "threads",
+      "at": "2026-12-08T08:16:42+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
       "dir": "content/sisibibi/2026-12-07-toheoje-meaning-land-transaction-permit-repeal-bil",
       "title": "토허제 뜻, 허가 없는 계약은 무효…폐지법 쟁점 2가지",
       "platform": "blog",
@@ -1917,15 +1917,6 @@
       "title": "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓",
       "platform": "threads",
       "at": "2026-12-08T12:30+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-07-toheoje-meaning-land-transaction-permit-repeal-bil",
-      "title": "토허제 뜻, 허가 없는 계약은 무효…폐지법 쟁점 2가지",
-      "platform": "threads",
-      "at": "2026-12-08T19:30+09:00",
       "state": "planned"
     },
     {
@@ -1962,6 +1953,15 @@
       "title": "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판",
       "platform": "threads",
       "at": "2026-12-09T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-07-toheoje-meaning-land-transaction-permit-repeal-bil",
+      "title": "토허제 뜻, 허가 없는 계약은 무효…폐지법 쟁점 2가지",
+      "platform": "threads",
+      "at": "2026-12-09T19:30+09:00",
       "state": "planned"
     },
     {
