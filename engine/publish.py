@@ -540,6 +540,38 @@ def publish_instagram(site, d, post, dry):
     return {"instagram": _post(dry, f"{IG}/me/media_publish", {"creation_id": car["id"], "access_token": tok})["id"]}
 
 
+THREADS_CP_NOTE = "이 글엔 쿠팡 파트너스 링크가 있어서 구매하면 수수료를 받을 수 있어요"
+
+
+def threads_coupang(site, d, post, texts):
+    """12/7 사장님 결정: 쿠팡 필수 사이트(우드엔조이)의 구매 가이드 글(kind=buy)만, 링크 대댓글(마지막)에
+    대가성 문구(첫 줄) + 쿠팡 상품 1개 + 블로그 링크. 본문·댓글에는 링크를 넣지 않아요(노출 보호). 스레드 글자 수 500자 안."""
+    need = ((site.get("monetization") or {}).get("coupang") or {}).get("require") and post.get("kind") == "buy"
+    if not need or not texts or "{LINK}" not in texts[-1]:
+        return texts
+    try:
+        md = (d / "article.md").read_text(encoding="utf-8")
+    except OSError:
+        return texts
+    m = re.search(r"\[([^\]]{2,40})\]\((https://link\.coupang\.com/[^)\s]+)\)", md)
+    if not m:
+        return texts
+    name, url = m.group(1).strip(), m.group(2)
+    try:  # 짧은 주소가 되면 짧게
+        sys.path.insert(0, str(ROOT / "engine"))
+        import coupang
+        short = (coupang.deeplink([url]) or {}).get(url)
+        url = short or url
+    except Exception:  # noqa: BLE001
+        pass
+    last = f"{THREADS_CP_NOTE}\n\n{name} 바로 보기 👉 {url}\n\n" + texts[-1]
+    if len(last.replace("{LINK}", "https://blog.naver.com/cafe_peanut/000000000000")) > 495:
+        log("  스레드 쿠팡 링크: 글자 수가 넘쳐서 넣지 않아요")
+        return texts
+    log(f"  스레드 링크 대댓글에 쿠팡 상품 1개: {name}")
+    return texts[:-1] + [last]
+
+
 def publish_threads(site, d, post, dry):
     """본문 → 댓글 → 대댓글. 중간에 실패해도 올린 것까지 기록해서, 다음 실행 때 본문을 또 올리지 않고 이어서 올려요."""
     tok = "DRY" if dry else secret(site["threads"]["token_secret"])
@@ -547,7 +579,8 @@ def publish_threads(site, d, post, dry):
     prog = post.setdefault("threads_progress", {"ids": []})
     ids = list(prog.get("ids") or [])
     reply_to = ids[-1] if ids else None
-    for i, text in enumerate(post["threads"]["posts"]):
+    texts = threads_coupang(site, d, post, list(post["threads"]["posts"]))
+    for i, text in enumerate(texts):
         if i < len(ids):
             continue
         data = {"text": text.replace("{LINK}", link), "access_token": tok, "media_type": "TEXT"}  # 글만 (사장님 지시)

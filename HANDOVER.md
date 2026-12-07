@@ -233,3 +233,7 @@
 - GSC: 색인 154, 품질 문제 '크롤링됨-색인 안 됨'은 실제 글 2편뿐(노로바이러스, 황사 마스크 재사용). 나머지는 ?query 목록 주소, wp 파일, /feed/ 차단 등 정상
 - 미세먼지·황사 글 6편 끝에 '같이 보면 좋은 글' 묶음 링크(WP 직접 수정, <!-- dust-cluster -->). 주의: 12/2 KF80 글을 FORCE로 다시 올리면 이 묶음이 지워짐 → article.md 에도 넣거나 다시 넣기
 - 노로바이러스 글 보강: PR #176 (studio/forsmartlife/2026-11-13-norovirus-...). post.json revise_request → 승인 후 발행 때 같은 글(WP id 1520)을 고쳐 올림 (publish.py revise 처리, generate 가 published/revise_request 유지)
+
+## 12/7 스레드 쿠팡 링크 (사장님 결정)
+- 우드엔조이(쿠팡 필수) + 구매 가이드 글(kind=buy)만: 링크 대댓글(마지막)에 대가성 문구 첫 줄 + 쿠팡 상품 1개(본문 첫 쿠팡 링크, 짧은 주소 되면 짧게) + 블로그 링크. publish.threads_coupang
+- 본문·댓글에는 링크 안 넣음(노출 보호). 정보 글은 그대로 블로그 링크만. 인스타는 넣지 않음(캡션 링크 안 눌림)
