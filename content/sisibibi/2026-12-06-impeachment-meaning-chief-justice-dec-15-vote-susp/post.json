@@ -256,5 +256,10 @@
     "total_krw": 1140,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-06T22:35+09:00"
+  "approved_at": "2026-12-06T22:35+09:00",
+  "published": {
+    "blog": "posts/2026-12-07-impeachment-meaning-chief-justice-dec-15-vote-susp",
+    "blog_url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
+    "blog_at": "2026-12-07T12:02:06+09:00"
+  }
 }
