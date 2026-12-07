@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-08T07:37+09:00",
+  "updated": "2026-12-08T08:15+09:00",
   "items": [
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-17-issue-1229",
-      "title": "⚡ 임현주 아나 육휴 후 MBC 퇴사 논란, 권리 vs 민폐",
-      "platform": "threads",
-      "at": "2026-11-17T12:47:18+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
@@ -1892,13 +1882,24 @@
       "url": null
     },
     {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-08-issue-0701",
+      "title": "⚡ 주차선 무시 차 옆에 바짝 붙인 '참교육', 어디까지 괜찮을까",
+      "platform": "threads",
+      "at": "2026-12-08T08:14:32+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap",
       "title": "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓",
       "platform": "blog",
-      "at": "2026-12-08T08:00+09:00",
-      "state": "planned"
+      "at": "2026-12-08T08:15:28+09:00",
+      "state": "done",
+      "url": "https://blog.naver.com/cafe_peanut/224508098784"
     },
     {
       "site": "sisibibi",
