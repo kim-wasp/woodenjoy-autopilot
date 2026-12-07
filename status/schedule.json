@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-07T20:03+09:00",
+  "updated": "2026-12-07T20:54+09:00",
   "items": [
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-11-10-door-hinge-screw-stripped-hole-fix",
-      "title": "방문경첩 나사 헛돌 때, 구멍 꽉 채우고 본드 굳히면 안 들어가요",
-      "platform": "instagram",
-      "at": "2026-11-16T21:03:13+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-15-fabricated-indictment-special-counsel-cabinet-dead",
-      "title": "조작기소 특검법 17일 국무회의 유력…21일 대구 집회 날이 거부권 마감",
-      "platform": "threads",
-      "at": "2026-11-16T23:34:29+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-16-ai-glasses-suneung-education-committee-report",
-      "title": "AI 안경 수능 대책, 매 교시 안경 점검…초소형 카메라는 ‘100% 못 잡아’",
-      "platform": "blog",
-      "at": "2026-11-17T12:02:04+09:00",
-      "state": "done",
-      "url": "https://sisibibinote.kr/posts/ai-glasses-suneung-education-committee-report/"
-    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1978,6 +1948,24 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-07-sash-gap-blocker-pad-vs-wind-strip",
+      "title": "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판",
+      "platform": "blog",
+      "at": "2026-12-09T08:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-07-sash-gap-blocker-pad-vs-wind-strip",
+      "title": "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판",
+      "platform": "threads",
+      "at": "2026-12-09T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-03-mold-remover-spray-gel-wallpaper-guide",
       "title": "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준",
       "platform": "instagram",
@@ -1991,6 +1979,15 @@
       "title": "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓",
       "platform": "instagram",
       "at": "2026-12-10T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-07-sash-gap-blocker-pad-vs-wind-strip",
+      "title": "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판",
+      "platform": "instagram",
+      "at": "2026-12-11T21:00+09:00",
       "state": "planned"
     }
   ]
