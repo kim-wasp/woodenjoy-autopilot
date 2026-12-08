@@ -1059,7 +1059,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-06T18:28+09:00"
-      }
+      },
+      "g_requested": "2026-12-08 22:36"
     },
     "https://myinfobay.com/blog/ex-boyfriend-wedding-gift-money-2026": {
       "site": "infobay",
@@ -1113,13 +1114,6 @@
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
   "late": [
-    {
-      "url": "https://forsmartlife.com/fine-dust-bad-day-outing-kf80-kf94-mask/",
-      "engine": "google",
-      "site": "forsmartlife",
-      "title": "미세먼지 나쁨 외출에 방한 마스크? 평균 40%만 걸렀어요",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    },
     {
       "url": "https://myinfobay.com/blog/ex-boyfriend-wedding-gift-money-2026",
       "engine": "google",
