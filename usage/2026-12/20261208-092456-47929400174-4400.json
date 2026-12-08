@@ -1,0 +1,27 @@
+{
+"workflow": "스레드 댓글 답글",
+"event": "workflow_dispatch",
+"run_id": "47929400174",
+"argv": [
+"engine/threads_extra.py",
+"due"
+],
+"entries": [
+{
+"t": "2026-12-08T09:24:33+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "threads_extra",
+"purpose": "make",
+"where": "threads_extra.make",
+"model": "claude-opus-5-5",
+"input": 8451,
+"cache_write": 0,
+"cache_read": 0,
+"output": 1658,
+"web_searches": 0,
+"sec": 17.5,
+"usd": 0.06696
+}
+]
+}
