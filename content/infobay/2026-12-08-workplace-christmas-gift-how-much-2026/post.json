@@ -1,0 +1,254 @@
+{
+  "id": "infobay/2026-12-08-workplace-christmas-gift-how-much-2026",
+  "site": "infobay",
+  "title": "직장 크리스마스 선물 얼마? 동료 1~3만원, 상사는 팀 이름이 편해요",
+  "status": "draft",
+  "created_at": "2026-12-08T20:18+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "직장 크리스마스 선물",
+    "sub": [
+      "연말",
+      "크리스마스파티"
+    ]
+  },
+  "brief": {
+    "reader": "연말에 팀 크리스마스 선물이나 교환선물(마니또)을 앞두고 얼마를 해야 할지, 상사 몫은 어떻게 할지 막막한 직장인",
+    "question": "직장 크리스마스 선물은 줘야 하고, 줄 거면 얼마가 적당한가?",
+    "answer": "정해진 의무와 공식 금액은 없고 가이드 글마다 1~5만원대로 갈려요. 동료 1~3만원대, 상사는 개인보다 팀 이름이 부담이 덜하다는 안내가 있고, 공공기관이면 금액보다 직무 관련 여부를 먼저 봐야 해요.",
+    "out_of_scope": "거래처 선물 세부 기준, 세금·회계 처리, 선물 품목 추천 리스트, 개별 사건의 법률 판단",
+    "next_action": "팀 단톡에 올리기 전에 선임 한 명에게 작년에 어떻게 했는지 물어보기"
+  },
+  "why_this_topic": "메인 키워드 '직장크리스마스선물'은 월 검색 320회, 최근 2주 검색 +101%(데이터랩). 위쪽 후보 중 '새해인사말'(월 990회, +305%)은 최근 글 '연말인사말 상사에게 수고하셨습니다'와 겹치고, '겨울여성하객룩'(월 1,390회, +45%)은 최근 글 '하객블라우스 흰색'과 승인 대기 주제와 겹쳐 제외했어요. 연관 급등어 '연말' 월 8,280회(+31%), '크리스마스파티' 월 5,900회(+31%)로 시즌 수요도 있어요. 12월 7일 코리아데일리가 크리스마스 선물 부담 설문(미국)을 보도한 시기예요.",
+  "reader_research": {
+    "questions": [
+      "직장 선물은 얼마 정도가 적당한가요?",
+      "상사와 동료에게 다른 선물을 준비해야 할까요?",
+      "마니또 선물 뭐사까?"
+    ],
+    "reviews": [
+      "블라인드: 동기끼리 하는 마니또가 원래 5만원선이었는데 다들 부담을 느껴 2만원으로 크게 줄였다는 글. 또 다른 블라인드 글에서는 인사팀 주관 크리스마스 마니또에 사비 1~3만원을 내는데 이름도 얼굴도 제대로 모르는 사람에게 주는 게 아깝다는 불만이 나옴",
+      "82쿡: 팀장이 명절마다 팀원 20~30명에게 5천원씩 걷어 윗상사 선물을 샀고, 처음엔 말없이 냈지만 점점 거부하는 사람이 생겼다는 글(2021년)"
+    ],
+    "issue": "12월 7일 코리아데일리가 미국 월렛허브 10월 설문을 소개함. 응답자 67%가 선물을 주고받지 않으면 연말 연휴가 더 즐거울 것이라고 답함(한국 직장인 조사는 아님)"
+  },
+  "title_candidates": [
+    {
+      "title": "직장 크리스마스 선물 얼마? 동료 1~3만원, 상사는 팀 이름이 편해요",
+      "pattern": "결론 먼저",
+      "score": 8
+    },
+    {
+      "title": "직장 크리스마스 선물 6만원, 동료에게 주면 법 위반일까?",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "직장 크리스마스 선물 안 줘도 될까? 마니또 5만원이 2만원 된 사연",
+      "pattern": "짜증 장면",
+      "score": 7
+    },
+    {
+      "title": "직장 크리스마스 선물 5천원 걷기 vs 개인 선물, 상사는 뭐가 편할까",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "직장 크리스마스 선물 공공기관이라면 금액보다 먼저 볼 것",
+      "pattern": "대상·상황",
+      "score": 6
+    }
+  ],
+  "title_research": "상위 글은 '크리스마스 직장인 선물 추천', '대상별 예산별 추천', '선물 매너 금액선'처럼 품목과 예산 나열이 공통 / 우리는 '줘야 하나' 질문과 가이드마다 금액이 갈리는 점, 상사 개인·팀 명의 차이, 마니또 상한, 공공기관 직원이 확인할 청탁금지법 경계를 표로 보여 줌",
+  "meta_description": "동료 1~3만원, 상사 개인 3~5만원, 마니또 5천~2만원. 가이드마다 갈리는 직장 크리스마스 선물 금액과, 공공기관 직원이 먼저 볼 청탁금지법 기준을 표로 정리했어요.",
+  "hero_prompt": "Candid smartphone snapshot of a Korean office desk in December with a few small wrapped gift boxes, a mug and a laptop, softly out-of-focus coworkers in the background, slightly off-center framing, mixed fluorescent and window light, ordinary clutter, no readable text",
+  "thumb_text": "",
+  "category": "직장",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "연말 사무실 책상 위에 작은 선물 상자와 탁상 트리가 놓인 모습",
+      "prompt": "Candid smartphone snapshot of a Korean office open-plan desk area in December, a few small wrapped gift boxes and paper cups on desks, a small tabletop Christmas tree on a shelf in the background, slightly off-center framing, mixed fluorescent and window lighting, ordinary clutter like cables and sticky notes, no people's faces in close-up, not a stock photo, no glossy CGI look, no text"
+    },
+    {
+      "file": "photo2.jpg",
+      "alt": "사무실 탕비실 선반 위 교환선물이 담긴 상자",
+      "prompt": "Candid smartphone snapshot of a Korean office pantry counter with a cardboard box holding several small wrapped gifts for a gift exchange, a coffee machine and paper cups nearby, taken casually from a slight angle, mixed real lighting, ordinary clutter, no faces visible, not a stock photo, no glossy CGI look, no text"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "국민권익위원회 2024년 설 명절 청탁금지법 선물 Q&A",
+      "url": "https://www.acrc.go.kr/board.es?act=view&bid=128&list_no=64381&mid=a10106000000"
+    },
+    {
+      "title": "정책브리핑 2023년 추석 청탁금지법 선물 바로알기",
+      "url": "https://www2.korea.kr/news/policyNewsView.do?newsId=148920525"
+    },
+    {
+      "title": "데일리안 명절 선물도 잘못 주면 뇌물?…현행 청탁금지법 살펴보니",
+      "url": "https://www.dailian.co.kr/news/view/1694038/%EB%AA%85%EC%A0%88-%EC%84%A0%EB%AC%BC%EB%8F%84-%EC%9E%98%EB%AA%BB-%EC%A3%BC%EB%A9%B4-%EB%87%8C%EB%AC%BC%ED%98%84%ED%96%89-%EC%B2%AD%ED%83%81-2026"
+    },
+    {
+      "title": "Pickr 직장 선물 매너 금액선과 피해야 할 품목",
+      "url": "https://pickr.shop/guide/office-gift-manner"
+    },
+    {
+      "title": "시스터엠 크리스마스 직장인 선물 추천",
+      "url": "https://sisterm.suleesuleemasulee.com/2025/11/17/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%A7%81%EC%9E%A5%EC%9D%B8-%EC%84%A0%EB%AC%BC-%EC%B6%94%EC%B2%9C/"
+    },
+    {
+      "title": "사노 센스있는연말선물 고르는 법 대상별 예산별 추천 2026",
+      "url": "https://www.sano.co.kr/%EC%84%BC%EC%8A%A4%EC%9E%88%EB%8A%94%EC%97%B0%EB%A7%90%EC%84%A0%EB%AC%BC-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EB%B2%95-%EB%8C%80%EC%83%81%EB%B3%84-%EC%98%88%EC%82%B0%EB%B3%84-%EC%B6%94%EC%B2%9C-2026"
+    },
+    {
+      "title": "스냅스 크리스마스 교환선물 마니또 선물 추천 2026",
+      "url": "https://www.snaps.com/blog/christmas-exchange-manito-gift-budget-2026/"
+    },
+    {
+      "title": "코리아데일리 크리스마스 선물도 부담…67% 안 주고받으면 더 즐겁다",
+      "url": "https://www.koreadaily.com/article/20261207151032717"
+    },
+    {
+      "title": "블라인드 가장 노이해던 회사 문화",
+      "url": "https://www.teamblind.com/kr/post/%EA%B0%80%EC%9E%A5-%EB%85%B8%EC%9D%B4%ED%95%B4%EB%8D%98-%F0%9F%90%B6%ED%9A%8C%EC%82%AC-%EB%AC%B8%ED%99%94-rtggg5yb"
+    },
+    {
+      "title": "82쿡 직장에서 돈걷어 상사에게 주는거",
+      "url": "https://www.82cook.com/entiz/read.php?bn=15&num=3165669&page=1"
+    },
+    {
+      "title": "아하 직장에서 설날 명절시 선물을 하시나요",
+      "url": "https://www.a-ha.io/questions/457a8b6e89ba5265ab25dfea30b0a896"
+    },
+    {
+      "title": "픽플리 직장인 991명 명절 복지 설문",
+      "url": "https://pickply.com/blog/chuseok-corporate-gift-cash-preference-2026"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "appblog",
+  "instagram": {
+    "framework": "퀴즈형",
+    "ending": "의견",
+    "cover_hooks": [
+      "동료에게 6만원 선물하면 법 위반?",
+      "선물 5만원 넘으면 안 된다? 받는 사람이 누구냐가 먼저예요",
+      "회사 마니또 5만원이 2만원으로 줄어든 이유"
+    ],
+    "caption": "5만원 넘는 선물은 안 된다던데, 누구 얘기일까요\n\n청탁금지법의 선물 한도는 받는 사람이 공직자일 때 적용돼요. 공직자가 아닌 회사 동료에게는 법으로 정한 금액 제한이 없어요.\n공직자라도 직무와 관련 없으면 100만원까지고, 인허가·입찰·평가로 얽힌 사이는 금액이 낮아도 막혀요.\n일반 회사의 관례는 가이드 글마다 달라서 동료 1~3만원대부터 3~5만원까지 나뉘어요.\n\n교환선물 상한은 몇 만원부터 부담됐는지 궁금해요.\n\n갈리는 상식 17편\n\n#직장생활 #직장인선물 #크리스마스선물 #청탁금지법 #마니또선물"
+  },
+  "threads": {
+    "style": "손해 경고",
+    "hooks": [
+      "이름도 얼굴도 모르는 사람한테 사비 1~3만원",
+      "동료한테 6만원 선물, 법에 걸릴까?",
+      "마니또 5만원 → 2만원, 줄인 게 맞지?"
+    ],
+    "posts": [
+      "이름도 얼굴도 모르는 사람한테 사비 1~3만원.\n블라인드에 인사팀이 걷는 크리스마스 마니또가 아깝다는 글이 올라왔어.\n동기끼리 하던 마니또도 5만원선이 부담돼서 2만원으로 줄였다는 글이 있고.\n너희 교환선물은 상한이 몇 만원부터 아까워?",
+      "교환선물 예산 안내는 5천원, 1만원, 2만원대로 나뉘는 글이 많아.\n상사 개인 선물은 3~5만원, 여럿이 모으면 1인 1~2만원을 권하는 가이드가 있어.\n공공기관이면 얘기가 달라. 직무 관련 있는 공직자한테는 5만원 이하고, 인허가·입찰·평가로 얽힌 사이는 금액 안이어도 안 돼.",
+      "금액표랑 공직자 기준은 블로그에 표로 정리해 놨어. {LINK}"
+    ],
+    "topic_tag": "직장생활"
+  },
+  "revision": 2,
+  "dead_links_removed": [
+    "https://www.teamblind.com/kr/post/%EB%A7%88%EB%8B%88%EB%98%90-%EC%84%A0%EB%AC%BC-%EB%AD%90%EC%82%AC%EA%B9%8C-Hrf4agFp"
+  ],
+  "checks": {
+    "ok": false,
+    "issues": [
+      "카드: 7장: 3번 항목 '금액은 그 뒤에, 애매하면 기관에 문의'에서 '문의'가 '문 / 의'로 갈라져 한 글자가 다음 줄로 넘어감 (의도하지 않은 줄바꿈)"
+    ],
+    "at": "2026-12-08T20:18+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-08T20:17+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 4192자 (기준 1,500~3,200자)"
+    },
+    {
+      "at": "2026-12-08T20:17+09:00",
+      "kind": "인스타: 해시태그 N개 (N개 이하)",
+      "text": "인스타: 해시태그 6개 (5개 이하)"
+    },
+    {
+      "at": "2026-12-08T20:17+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 1장: 아래 빈 공간 큼 (488px)"
+    },
+    {
+      "at": "2026-12-08T20:17+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 7장: 아래 빈 공간 큼 (517px)"
+    },
+    {
+      "at": "2026-12-08T20:18+09:00",
+      "kind": "카드: N장: 위쪽 칩 '공직자 아님', '공직자·직무 무관', '공직자·직무 관련'이 칸 안에서 '공직자 아/님', '무/관', '관/련'처럼 한 글자씩 어색하게 줄바꿈됨",
+      "text": "카드: 3장: 위쪽 칩 '공직자 아님', '공직자·직무 무관', '공직자·직무 관련'이 칸 안에서 '공직자 아/님', '무/관', '관/련'처럼 한 글자씩 어색하게 줄바꿈됨"
+    },
+    {
+      "at": "2026-12-08T20:18+09:00",
+      "kind": "카드: N장: 위쪽 칩 N개와 아래 목록 N줄이 같은 구분을 두 번 보여줌(한 장 안에서 반복)",
+      "text": "카드: 3장: 위쪽 칩 3개와 아래 목록 3줄이 같은 구분을 두 번 보여줌(한 장 안에서 반복)"
+    },
+    {
+      "at": "2026-12-08T20:18+09:00",
+      "kind": "카드: N장: 위쪽 칩 '동료 N~N만/원', '상사 N~N만/원', '교환 N천~N만/원'이 '원'만 다음 줄로 넘어가고, 아래 목록 N줄과 내용이 그대로 반복됨",
+      "text": "카드: 5장: 위쪽 칩 '동료 1~3만/원', '상사 3~5만/원', '교환 5천~2만/원'이 '원'만 다음 줄로 넘어가고, 아래 목록 3줄과 내용이 그대로 반복됨"
+    },
+    {
+      "at": "2026-12-08T20:18+09:00",
+      "kind": "카드: N장: 요약 N줄이 N장의 한도 목록(공직자 아님 제한 없음·직무 무관 N만원·직무 관련 N만원)과 같은 내용의 반복이라 새 정보가 없음",
+      "text": "카드: 7장: 요약 3줄이 3장의 한도 목록(공직자 아님 제한 없음·직무 무관 100만원·직무 관련 5만원)과 같은 내용의 반복이라 새 정보가 없음"
+    },
+    {
+      "at": "2026-12-08T20:18+09:00",
+      "kind": "카드: N장: N번 항목 '금액은 그 뒤에, 애매하면 기관에 문의'에서 '문의'가 '문 / 의'로 갈라져 한 글자가 다음 줄로 넘어감 (의도하지 않은 줄바꿈)",
+      "text": "카드: 7장: 3번 항목 '금액은 그 뒤에, 애매하면 기관에 문의'에서 '문의'가 '문 / 의'로 갈라져 한 글자가 다음 줄로 넘어감 (의도하지 않은 줄바꿈)"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 5135,
+        "output_tokens": 1484,
+        "web_searches": 0,
+        "calls": 1,
+        "usd": 0.0013
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 440931,
+        "output_tokens": 86249,
+        "web_searches": 11,
+        "calls": 9,
+        "usd": 1.8544
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 3,
+        "usd": 0.201
+      }
+    },
+    "usd": 2.0566,
+    "claude_usd": 1.4969,
+    "google_usd": 0.201,
+    "other_usd": 0.0,
+    "google_krw": 281,
+    "total_usd": 2.0566,
+    "total_krw": 2880,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
