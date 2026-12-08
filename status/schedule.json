@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-09T07:37+09:00",
+  "updated": "2026-12-09T08:12+09:00",
   "items": [
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-15-funeral-condolence-etiquette-mistakes-2026",
-      "title": "장례식 조문 예절 실수 6가지, 절은 영정 2번·상주 1번",
-      "platform": "threads",
-      "at": "2026-11-18T12:32:53+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1887,8 +1877,9 @@
       "dir": "content/woodenjoy/2026-12-07-sash-gap-blocker-pad-vs-wind-strip",
       "title": "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판",
       "platform": "blog",
-      "at": "2026-12-09T08:00+09:00",
-      "state": "planned"
+      "at": "2026-12-09T08:12:45+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "sisibibi",
@@ -1969,6 +1960,15 @@
       "title": "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓",
       "platform": "instagram",
       "at": "2026-12-10T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "forsmartlife",
+      "site_name": "건강 (forsmartlife.com)",
+      "dir": "content/forsmartlife/2026-12-09-frequent-headache-lifestyle-check-painkiller-days-",
+      "title": "두통 자주 와서 진통제 먹는다면 '주 2일'부터 세어 보세요",
+      "platform": "blog",
+      "at": "2026-12-11T07:00+09:00",
       "state": "planned"
     },
     {
