@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-08T12:02+09:00",
+  "updated": "2026-12-08T12:03+09:00",
   "items": [
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-11-12-door-hinge-easy-hinge-replacement-check",
-      "title": "방문경첩 교체, 이지경첩 거꾸로 달면 나사 자국 드러나요",
-      "platform": "instagram",
-      "at": "2026-11-17T21:03:13+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "forsmartlife",
       "site_name": "건강 (forsmartlife.com)",
@@ -1910,6 +1900,16 @@
       "at": "2026-12-08T12:02:06+09:00",
       "state": "done",
       "url": "https://sisibibinote.kr/posts/toheoje-meaning-land-transaction-permit-repeal-bil/"
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-08-issue-1044",
+      "title": "⚡ 초과근무 허위 작성 교직원 10명 송치, 야근 기록 관행과 부정의 경계",
+      "platform": "threads",
+      "at": "2026-12-08T12:03:36+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "woodenjoy",
