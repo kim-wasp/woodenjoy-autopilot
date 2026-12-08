@@ -1,0 +1,22 @@
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 0): 
+  출력 한도를 6000로 늘려 다시 받아요
+  주제 자동 선택: 두통이 자주 반복될 때 생활습관부터 확인할 것과 병원 신호 (네이버 월간 검색 9,690회, 12월 시기 주제, 네이버 검색 최근 2주 -2%(데이터랩)) · 다른 후보: 한파 때 저체온증과 동상, 이런 신호면 바로 병원 | 건강검진은 몇 년마다 받아야 할까? 나이별 주기 정리 | 멜라토닌 먹기 전에 확인할 것: 복용 전 상담이 필요한 경우
+[건강 (forsmartlife.com)] 글 만들기 시작 · 주제: 두통이 자주 반복될 때 생활습관부터 확인할 것과 병원 신호
+카테고리: 증상 관리
+이 글이 답할 질문: 잦은 두통에서 수면·식사·스트레스 같은 생활 요인을 어떻게 점검하고, 언제 진료를 받아야 하는가?
+고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 9,690회, 12월 시기 주제, 네이버 검색 최근 2주 -2%(데이터랩)
+  대표 이미지 생성 (gemini)
+  대표 이미지 생성 (gemini)
+  대표 이미지 생성 (gemini)
+  점검에 걸림 → 고치기:
+   - 블로그: 글자 수 4082자 (기준 2,500~3,500자)
+  점검에 걸림 → 고치기:
+   - 블로그: 글자 수 3519자 (기준 2,500~3,500자)
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  AI 티 측정 A 10.0 → 걸린 자리 2곳 고치기
+  AI 티 측정 A → A
+  비용 추정(누적): Claude $0.782 · Google AI Studio 281원
+완료: content/forsmartlife/2026-12-09-frequent-headache-lifestyle-check-painkiller-days- · 점검 통과
+::set-output-dir::content/forsmartlife/2026-12-09-frequent-headache-lifestyle-check-painkiller-days-
+이번 작업 비용(추정) [forsmartlife / 글 만들기]: Claude $0.782 · Google AI Studio 281원
