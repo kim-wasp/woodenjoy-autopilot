@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-08-sanggo-meaning-pyongyang-drone-yoon-kim-supreme-co",
   "site": "sisibibi",
   "title": "상고 뜻, 윤석열·김용현 징역 23년 불복…대법원은 법리만 봐요",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-08T22:27+09:00",
   "requested_topic": "상고 뜻, 윤석열·김용현 '평양 무인기' 징역 23년 불복…대법원 판단 받는다",
   "keywords": {
@@ -200,7 +200,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -233,7 +233,7 @@
     "usd": 0.8573,
     "claude_usd": 0.5642,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 0.8573,
     "total_krw": 1200,
