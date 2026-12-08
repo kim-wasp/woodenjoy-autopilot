@@ -455,6 +455,32 @@
       "picked": "듀라셀 알카라인 AA 건전지",
       "price": 14900.0,
       "rocket": true
+    },
+    {
+      "key": "300ml",
+      "name": "욕실용 바이오 실리콘 300ml + 실리콘건 + 헤라 세트",
+      "search": "욕실용 바이오 실리콘 비초산 300ml 실리콘건 헤라 세트",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=7941582694&itemId=21875216599&vendorItemId=88601990288&traceid=V0-153-9f5ce86d9fd177ac&clickBeacon=dde77cb0-f2f9-11f1-a203-39eba57fe695%7E3&requestid=20261208202400790042549729&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (12/08) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-08-sink-silicone-recaulk-wobble-check",
+      "after": "300ml 한 통이면 3~5m쯤 쏠 수 있어요",
+      "site": "woodenjoy",
+      "picked": "퀵마켓 욕실용 바이오 실리콘 (백색+건+양날헤라+마스킹) 보수 세트 1개, 1개",
+      "price": 14600,
+      "rocket": true
+    },
+    {
+      "key": "post-16",
+      "name": "실리콘 제거기 스크래퍼 헤라",
+      "search": "실리콘 제거기 스크래퍼 욕실",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8300309571&itemId=23944140631&vendorItemId=84146051103&traceid=V0-153-13a6f0f4ed8b0321&clickBeacon=de3f1290-f2f9-11f1-bdbd-a7d54ce04765%7E3&requestid=20261208202401400280970766&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (12/08) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-08-sink-silicone-recaulk-wobble-check",
+      "after": "커터칼만 쓰면 도기와 타일에 흠집이 나기 쉬워요",
+      "site": "woodenjoy",
+      "picked": "욕실의여왕 실리콘 스크래퍼 헤라 타일 줄눈 제거기/스크래퍼 1개+이지실리콘 2개, 1세트",
+      "price": 15900,
+      "rocket": false
     }
   ]
 }
