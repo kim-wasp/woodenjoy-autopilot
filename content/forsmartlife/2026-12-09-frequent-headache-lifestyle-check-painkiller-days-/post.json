@@ -1,0 +1,207 @@
+{
+  "id": "forsmartlife/2026-12-09-frequent-headache-lifestyle-check-painkiller-days-",
+  "site": "forsmartlife",
+  "title": "두통 자주 와서 진통제 먹는다면 '주 2일'부터 세어 보세요",
+  "status": "draft",
+  "created_at": "2026-12-09T07:24+09:00",
+  "requested_topic": "두통이 자주 반복될 때 생활습관부터 확인할 것과 병원 신호\n카테고리: 증상 관리\n이 글이 답할 질문: 잦은 두통에서 수면·식사·스트레스 같은 생활 요인을 어떻게 점검하고, 언제 진료를 받아야 하는가?\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 9,690회, 12월 시기 주제, 네이버 검색 최근 2주 -2%(데이터랩)",
+  "keywords": {
+    "main": "두통 자주",
+    "sub": [
+      "두통 원인",
+      "머리 자주 아픈 이유",
+      "두통 일기",
+      "긴장형 두통",
+      "편두통",
+      "두통 병원 가야 할 때",
+      "두통약 자주 먹으면"
+    ]
+  },
+  "brief": {
+    "reader": "한 달에 여러 번 머리가 아파 진통제를 자주 찾는 30~60대",
+    "question": "잦은 두통에서 수면·식사·스트레스 같은 생활 요인을 어떻게 점검하고, 언제 진료를 받아야 하는가?",
+    "answer": "응급 신호를 먼저 거르고, 수면·끼니·카페인·술을 두통 일기로 점검하며, 진통제 먹은 날이 주 2일 이상이면 진료에서 상담해요.",
+    "out_of_scope": "개별 약 이름과 용량, 진단, 영상검사 필요 여부 판단, 소아·임신 중 두통, 영양제·건강식품 추천",
+    "next_action": "이번 주 두통이 온 날과 진통제 먹은 날을 달력에 표시하고, 전날 잠·끼니·커피를 한 줄씩 적어 두기"
+  },
+  "why_this_topic": "네이버 월간 검색 9,690회, 12월 시기 주제, 네이버 검색 최근 2주 -2%(데이터랩). 최근 점검에서 12월 시기 글이 필요했고, 2026년 11월 28일 진통제 번갈아 복용 관련 보도도 있어 시기상 맞아요.",
+  "reader_research": {
+    "questions": [
+      "머리가 자주 아픈 이유는 무엇인가요? 일시적인 것인지 걱정해야 할까요? (굿닥 Q&A 질문)",
+      "주말마다 머리가 아픈데 왜 그런가요? (하이닥 기사 제목, 카페인·수면 변화 질문)",
+      "두통약을 먹어도 낫지 않으면 어떻게 해야 하나요? (두통 안내 글 FAQ)"
+    ],
+    "reviews": [
+      "두통일기를 쓰게 해서 원인을 알아냈고 생리 전후였다는 후기 (82cook 자유게시판). 잘 된 점: 기록으로 패턴을 찾음",
+      "편두통약을 빨리 들게 하려고 카페인과 같이 먹었더니 손 떨림이 있었다는 후기 (82cook 자유게시판). 실패한 점: 약과 카페인을 임의로 같이 먹음"
+    ],
+    "issue": "2026년 11월 28일 네이트 뉴스: 약국 진통제를 종류만 바꿔 번갈아 먹으면 약물과용두통 위험이 커질 수 있다는 보도"
+  },
+  "title_candidates": [
+    {
+      "title": "두통 자주 와서 진통제 먹는다면 '주 2일'부터 세어 보세요",
+      "pattern": "숫자·기준",
+      "score": 8
+    },
+    {
+      "title": "두통 자주 오는 이유, 주말에만 아프다면 평일과 다른 점부터",
+      "pattern": "짜증 장면",
+      "score": 7
+    },
+    {
+      "title": "두통 자주 반복될 때 응급실 가야 하는 신호 7가지",
+      "pattern": "결론 먼저",
+      "score": 7
+    },
+    {
+      "title": "두통 원인 찾는다며 진통제만 바꿔 먹으면 생기는 일",
+      "pattern": "실수·손해",
+      "score": 6
+    },
+    {
+      "title": "긴장형 두통 vs 편두통, 자주 아플 때 구분하는 4가지 기준",
+      "pattern": "비교",
+      "score": 6
+    }
+  ],
+  "title_research": "상위 제목(두통이 자주 생기는 이유 총정리, 언제 병원에 가야 할까, 어느 과를 가야 할까)은 원인 나열이나 병원 안내에 치우쳐 있어요 / 우리는 진통제 먹은 날을 세는 기준(주 2일)과 생활 점검 → 일기 → 약 날짜 → 위험 신호 순서로 가요.",
+  "meta_description": "두통이 잦을 때 수면·끼니·카페인·술을 점검하는 순서, 두통 일기 6칸, 진통제 먹은 날이 주 2일 넘을 때의 기준, 응급실로 가는 신호 7가지를 표로 정리했어요.",
+  "hero_prompt": "Candid smartphone snapshot of a Korean man in his 40s sitting on a living room sofa in the evening, one hand resting near his temple while looking at a phone calendar, a coffee mug on the side table, natural uneven lamp light, slightly off-center framing, lived-in home surroundings, face not in close-up, no text anywhere in the image",
+  "thumb_text": "",
+  "category": "증상 관리",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "아침 식탁에서 수첩에 두통 기록을 적는 중년 여성",
+      "prompt": "Candid smartphone snapshot of a Korean middle-aged woman at a kitchen table in the morning, writing in a small notebook next to a mug and a calendar on the wall, taken casually by a family member; natural uneven window light, slightly off-center framing, real lived-in surroundings, not a stock photo, no glossy CGI look, face not in close-up, no text, no pills or products as the main subject"
+    },
+    {
+      "file": "photo2.jpg",
+      "alt": "신경과 진료 대기실에서 기록 수첩을 들고 기다리는 사람들",
+      "prompt": "Candid smartphone snapshot of Korean adults sitting in a hospital neurology clinic waiting room in Korea, one person holding a small notebook, taken casually by a family member; natural uneven light, slightly off-center framing, real lived-in surroundings, not a stock photo, no glossy CGI look, faces not in close-up, no text, no medical gore"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "질병관리청 국가건강정보포털 두통",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5830"
+    },
+    {
+      "title": "질병관리청 국가건강정보포털 편두통(5449)",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5449"
+    },
+    {
+      "title": "질병관리청 국가건강정보포털 편두통(6557)",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6557"
+    },
+    {
+      "title": "질병관리청 국가건강정보포털 치통 및 만성 통증(구강안면부의 만성 통증)",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6321"
+    },
+    {
+      "title": "국민건강보험공단 일차성 두통과 이차성 두통",
+      "url": "https://www.nhis.or.kr/magazin/127/html/c05.html"
+    },
+    {
+      "title": "국민건강보험공단 건강 상식 노트 지끈지끈 괴로운 편두통",
+      "url": "https://www.nhis.or.kr/static/alim/paper/oldpaper/202405/sub/section2_2.html"
+    },
+    {
+      "title": "네이트 뉴스 약국 진통제 번갈아 먹다 두통 더 심해진다?…약물 과용 두통 주의(2026-11-28)",
+      "url": "https://news.nate.com/view/20261128n02657"
+    }
+  ],
+  "platforms": [
+    "blog"
+  ],
+  "blog_platform": "wordpress",
+  "instagram": null,
+  "threads": null,
+  "revision": 2,
+  "signature": {
+    "myth_check": [
+      {
+        "myth": "두통약은 아플 때마다 먹어도 돼요",
+        "fact": "편두통 급성기 약을 주 2일 이상 쓰면 약물 과용으로 보고 예방 치료를 고려해요",
+        "source": "질병관리청 국가건강정보포털 편두통"
+      },
+      {
+        "myth": "주말에만 아픈 건 피곤해서예요",
+        "fact": "수면 과다·부족과 카페인 금단이 모두 편두통 유발 요인에 들어가요",
+        "source": "질병관리청 국가건강정보포털 편두통"
+      },
+      {
+        "myth": "원래 두통이 있으니 새 두통도 같아요",
+        "fact": "평소 두통이 있어도 양상이 변하면 즉시 병원에 가야 해요",
+        "source": "질병관리청 국가건강정보포털 편두통"
+      },
+      {
+        "myth": "두통이 잦으면 뇌에 이상이 있는 거예요",
+        "fact": "흔한 긴장형 두통과 편두통은 뇌의 구조에 이상이 없다고 해요",
+        "source": "질병관리청 국가건강정보포털 편두통"
+      }
+    ]
+  },
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 10.0,
+      "left": []
+    },
+    "sns": {}
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-09T07:24+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-09T07:23+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 4082자 (기준 2,500~3,500자)"
+    },
+    {
+      "at": "2026-12-09T07:23+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3519자 (기준 2,500~3,500자)"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 9888,
+        "output_tokens": 7930,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.005
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 218011,
+        "output_tokens": 40206,
+        "web_searches": 6,
+        "calls": 8,
+        "usd": 0.8981
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 3,
+        "usd": 0.201
+      }
+    },
+    "usd": 1.104,
+    "claude_usd": 0.7823,
+    "google_usd": 0.201,
+    "other_usd": 0.0,
+    "google_krw": 281,
+    "total_usd": 1.104,
+    "total_krw": 1550,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
