@@ -34,7 +34,8 @@
         "last_crawl": "2026-12-07T09:19:35Z",
         "checked": "2026-12-07T19:32+09:00"
       },
-      "g_requested": "2026-12-03 21:51"
+      "g_requested": "2026-12-03 21:51",
+      "n_requested": "2026-12-08 22:36"
     },
     "https://forsmartlife.com/postmeal-bloating-indigestion-eating-habits-warnin/": {
       "site": "forsmartlife",
@@ -52,7 +53,8 @@
         "last_crawl": "2026-12-03T12:47:34Z",
         "checked": "2026-12-05T18:47+09:00"
       },
-      "g_requested": "2026-12-03 21:51"
+      "g_requested": "2026-12-03 21:51",
+      "n_requested": "2026-12-08 22:36"
     },
     "https://forsmartlife.com/kimjang-back-pain-rest-posture-warning-signs/": {
       "site": "forsmartlife",
@@ -1129,13 +1131,6 @@
       "state": "네이버 검색에 안 나옴"
     },
     {
-      "url": "https://forsmartlife.com/postmeal-bloating-indigestion-eating-habits-warnin/",
-      "engine": "naver",
-      "site": "forsmartlife",
-      "title": "식후 더부룩함·소화불량, 먼저 바꿀 식사 습관 5가지와 병원 갈 신호",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
       "url": "https://myinfobay.com/blog/buzo-envelope-how-to-write-2026",
       "engine": "naver",
       "site": "infobay",
@@ -1154,13 +1149,6 @@
       "engine": "naver",
       "site": "sisibibi",
       "title": "AI 안경 수능 대책, 매 교시 안경 점검…초소형 카메라는 ‘100% 못 잡아’",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://forsmartlife.com/norovirus-symptoms-prevention-disinfection/",
-      "engine": "naver",
-      "site": "forsmartlife",
-      "title": "노로바이러스 증상·예방법: 손소독제 말고 비누, 굴은 85℃에서 1분",
       "state": "네이버 검색에 안 나옴"
     },
     {
