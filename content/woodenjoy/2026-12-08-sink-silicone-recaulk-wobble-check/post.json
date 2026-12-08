@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-08-sink-silicone-recaulk-wobble-check",
   "site": "woodenjoy",
   "title": "세면대 실리콘 다시 쐈는데 또 갈라져요? 세면대부터 흔들어 보세요",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-08T20:25+09:00",
   "requested_topic": "",
   "keywords": {
@@ -235,7 +235,7 @@
     "usd": 1.9766,
     "claude_usd": 1.5793,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 1.9766,
     "total_krw": 2770,
