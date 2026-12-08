@@ -224,7 +224,8 @@
         "last_crawl": "2026-12-03T13:05:54Z",
         "checked": "2026-12-07T19:32+09:00"
       },
-      "g_requested": "2026-12-03 22:06"
+      "g_requested": "2026-12-03 22:06",
+      "n_requested": "2026-12-08 22:39"
     },
     "https://myinfobay.com/blog/buzo-envelope-how-to-write-2026": {
       "site": "infobay",
@@ -243,7 +244,8 @@
         "last_crawl": "2026-12-03T13:03:55Z",
         "checked": "2026-12-07T19:32+09:00"
       },
-      "g_requested": "2026-12-03 22:06"
+      "g_requested": "2026-12-03 22:06",
+      "n_requested": "2026-12-08 22:39"
     },
     "https://myinfobay.com/blog/funeral-notice-text-reply-smishing-2026": {
       "site": "infobay",
@@ -1125,13 +1127,6 @@
       "state": "네이버 검색에 안 나옴"
     },
     {
-      "url": "https://myinfobay.com/blog/buzo-envelope-how-to-write-2026",
-      "engine": "naver",
-      "site": "infobay",
-      "title": "부조봉투 쓰는법, '삼가 고인의 명복을 빕니다'는 봉투에 안 써요",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
       "url": "https://sisibibinote.kr/posts/suneung-ban-10-years-bills-5-years-retroactive/",
       "engine": "naver",
       "site": "sisibibi",
@@ -1143,13 +1138,6 @@
       "engine": "naver",
       "site": "sisibibi",
       "title": "AI 안경 수능 대책, 매 교시 안경 점검…초소형 카메라는 ‘100% 못 잡아’",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://myinfobay.com/blog/funeral-condolence-etiquette-mistakes-2026",
-      "engine": "naver",
-      "site": "infobay",
-      "title": "장례식 조문 예절 실수 6가지, 절은 영정 2번·상주 1번",
       "state": "네이버 검색에 안 나옴"
     },
     {
