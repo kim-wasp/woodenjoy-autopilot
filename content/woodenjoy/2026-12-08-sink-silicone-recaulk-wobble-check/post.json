@@ -1,0 +1,244 @@
+{
+  "id": "woodenjoy/2026-12-08-sink-silicone-recaulk-wobble-check",
+  "site": "woodenjoy",
+  "title": "세면대 실리콘 다시 쐈는데 또 갈라져요? 세면대부터 흔들어 보세요",
+  "status": "draft",
+  "created_at": "2026-12-08T20:25+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "세면대 실리콘",
+    "sub": [
+      "욕실실리콘곰팡이",
+      "실리콘곰팡이제거제",
+      "세면대 실리콘 교체",
+      "세면대 흔들림"
+    ]
+  },
+  "brief": {
+    "reader": "세면대와 벽 사이 실리콘이 까매지거나 갈라져서 직접 다시 쏘려는 사람",
+    "question": "세면대 실리콘을 새로 쐈는데 왜 또 까매지거나 갈라지고, 셀프로 해도 되는 상태는 어떻게 아나요?",
+    "answer": "세면대를 밀어 봐서 안 움직이면 기존 실리콘을 다 뜯고 반나절 넘게 말린 뒤 욕실용 실리콘을 쏘고 24시간 물을 안 쓰면 되고, 벽에서 들썩이면 실리콘보다 벽 고정이 먼저예요.",
+    "out_of_scope": "세면대 본체 교체, 수전·배수 부속 교체 방법, 욕조·타일 전체 실리콘",
+    "next_action": "실리콘을 사기 전에 세면대 앞쪽을 두 손으로 잡고 살짝 밀어 보기"
+  },
+  "why_this_topic": "키워드 후보 중 '세면대실리콘'이 월 검색 580회에 최근 2주 검색 +27%(데이터랩)로 오르는 중이에요. 1순위 '욕실실리콘곰팡이'(490회, +22%)는 최근 글 '창틀 곰팡이 제거, 락스 덮어도 검은 줄 남으면 실리콘 속이에요'와 각도가 겹쳐서 세면대로 좁혔어요. 연관 급등어 '곰팡이제거스프레이'(+44%)와 '창틀곰팡이제거'(+53%)를 보면 겨울철 실리콘 곰팡이 관심이 같이 오르고 있어요. 상위 글은 순서만 다루고 흔들림 때문에 다시 갈라지는 경우는 거의 안 다뤄서, 그 빈 곳을 채우는 글로 잡았어요.",
+  "reader_research": {
+    "questions": [
+      "기존 실리콘 위에 그냥 덧쏘면 안 되나요?",
+      "실리콘 쏘고 나서 언제부터 샤워(물 사용)할 수 있나요?",
+      "락스 발라도 안 빠지고 안쪽에서 다시 생기는데 다 뜯어내고 새로 해야 하나요? 어떤 실리콘 사야 하나요?"
+    ],
+    "reviews": [
+      "TILNOTE 셀프 재시공 후기: 세면대 아래 실리콘을 커터칼로 뜯는 단계가 작업의 절반이었고, 대충 떼고 덧쏘면 며칠 안 가 곰팡이가 다시 올라왔다고 함",
+      "클리앙 사무실 세면대 실리콘 곰팡이 글: 락스 휴지, 곰팡이 제거 젤로 어느 정도 지워지지만 오염이 심하면 안 되니 긁어내고 다시 바르라는 댓글"
+    ],
+    "issue": "겨울 들어 환기가 줄면서 욕실 실리콘 곰팡이가 더 눈에 띈다는 글이 늘었고, '세면대실리콘' 검색도 최근 2주 +27%"
+  },
+  "title_candidates": [
+    {
+      "title": "세면대 실리콘 다시 쐈는데 또 갈라져요? 세면대부터 흔들어 보세요",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "세면대 실리콘 위에 덧쏘면 곰팡이 갇혀요… 뜯고 24시간 물 금지",
+      "pattern": "실수·손해",
+      "score": 8
+    },
+    {
+      "title": "세면대 실리콘 곰팡이, 제거제 2~3번에도 남으면 뜯을 차례",
+      "pattern": "숫자·기준",
+      "score": 8
+    },
+    {
+      "title": "세면대 실리콘으로 흔들림 못 잡아요, 셀프·업체 가르는 손 테스트",
+      "pattern": "반전",
+      "score": 7
+    },
+    {
+      "title": "세면대 실리콘 교체, 화장실 하나인 집은 24시간 일정부터",
+      "pattern": "대상·상황",
+      "score": 7
+    }
+  ],
+  "title_research": "상위 제목들은 '세면대 실리콘 셀프교체 방법·마감 요령 정리', '셀프 재시공 난이도'처럼 순서 설명에 머물러요. 우리는 새로 쏴도 다시 갈라지는 원인(덧쏘기, 덜 마른 바닥, 흔들리는 세면대)과 손으로 밀어 보는 셀프·업체 경계, 24시간 기준을 앞에 내세워요.",
+  "meta_description": "제거제 2~3번에도 검은 줄이 남으면 뜯을 차례예요. 덧쏘기가 안 되는 이유, 손으로 밀어 보는 셀프·업체 경계표, 반나절 말리고 24시간 물 안 쓰는 순서까지 담았어요.",
+  "hero_prompt": "Close-up of the joint where a white ceramic wall-mounted bathroom sink meets white wall tiles in a Korean apartment bathroom, the silicone caulk bead along the back edge blackened with mold spots and slightly peeling and cracked at one corner, a few water droplets on the sink rim, a toothbrush cup and a half-used soap bar slightly out of focus at the frame edge, casual smartphone photo, slightly tilted framing, mixed warm ceiling light and cool daylight, faint water stains on tiles, center of frame kept simple, no text, no people, not a showroom, no HDR, no heavy background blur",
+  "thumb_text": "실리콘 위에 덧쏘면\n곰팡이 그대로 갇혀요",
+  "category": "",
+  "kind": "main",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "씨카 코리아, 내곰팡이성 욕실용 실리콘 씨카실 바이오",
+      "url": "https://kor.sika.com/ko/46012/46884/46895/sikasil-bio.html"
+    },
+    {
+      "title": "TILNOTE, 원룸 욕실 실리콘 곰팡이, 제거제 vs 재시공",
+      "url": "https://tilnote.io/en/pages/6afb7b937dd76b62dfb07990"
+    },
+    {
+      "title": "TILNOTE, 화장실 실리콘 곰팡이 셀프 재시공, 난이도 솔직하게 알려드립니다",
+      "url": "https://tilnote.io/en/pages/6a710784dc356629a88a128d"
+    },
+    {
+      "title": "allzip, 욕실 실리콘 곰팡이, 셀프로 다시 쏘는 법",
+      "url": "https://allzip.kr/posts/%EC%8B%A4%EB%A6%AC%EC%BD%98-%EA%B3%B0%ED%8C%A1%EC%9D%B4-%EB%B3%B4%EC%88%98/"
+    },
+    {
+      "title": "용인119, 성남 분당 반다리 세면대 재시공(앙카 재고정·팝업 트랩 교체)",
+      "url": "https://value119.com/blog/%EC%84%B1%EB%82%A8-%EB%B6%84%EB%8B%B9-%EC%9D%B4%EB%A7%A4%EB%8F%99-%EC%9D%B4%EB%A7%A4%EC%B4%8C-%EC%82%BC%ED%99%98-%EC%95%84%ED%8C%8C%ED%8A%B8-%EB%B0%98%EB%8B%A4%EB%A6%AC-%EC%84%B8%EB%A9%B4%EB%8C%80-%EC%9E%AC%EC%8B%9C%EA%B3%B5-%EC%95%99%EC%B9%B4-%EC%9E%AC%EA%B3%A0%EC%A0%95%ED%8C%9D%EC%97%85-%ED%8A%B8%EB%9E%A9-%EA%B5%90%EC%B2%B4-562"
+    },
+    {
+      "title": "용인119, 세면대 재시공 흔들림·물 고임·실리콘 곰팡이 판단 기준",
+      "url": "https://value119.com/blog/%EA%B2%BD%EA%B8%B0%EA%B4%91%EC%A3%BC-%EB%AA%A9%ED%98%84%EB%8F%99-%EC%84%B8%EB%A9%B4%EB%8C%80-%EC%9E%AC%EC%8B%9C%EA%B3%B5-%ED%9D%94%EB%93%A4%EB%A6%BC%EB%AC%BC-%EA%B3%A0%EC%9E%84%EC%8B%A4%EB%A6%AC%EC%BD%98-%EA%B3%B0%ED%8C%A1%EC%9D%B4-%ED%8C%90%EB%8B%A8-%EA%B8%B0%EC%A4%80-571"
+    },
+    {
+      "title": "용인119, 수원 세면대 재시공(흔들림과 물기, 재고정과 교체의 갈림)",
+      "url": "https://value119.com/blog/%EC%88%98%EC%9B%90-%EA%B6%8C%EC%84%A0-%EA%B8%88%EA%B3%A1%EB%8F%99-%EC%84%B8%EB%A9%B4%EB%8C%80-%EC%9E%AC%EC%8B%9C%EA%B3%B5-%ED%9D%94%EB%93%A4%EB%A6%BC%EA%B3%BC-%EB%AC%BC%EA%B8%B0-%EC%9E%AC%EA%B3%A0%EC%A0%95%EA%B3%BC-%EA%B5%90%EC%B2%B4%EC%9D%98-%EA%B0%88%EB%A6%BC-628"
+    },
+    {
+      "title": "용인119, 욕실 실리콘 재시공 곰팡이와 갈라짐, 덧발라도 되나",
+      "url": "https://value119.com/blog/%EA%B2%BD%EA%B8%B0%EA%B4%91%EC%A3%BC-%EC%86%A1%EC%A0%95%EB%8F%99-%EC%9A%95%EC%8B%A4-%EC%8B%A4%EB%A6%AC%EC%BD%98-%EC%9E%AC%EC%8B%9C%EA%B3%B5-%EA%B3%B0%ED%8C%A1%EC%9D%B4%EC%99%80-%EA%B0%88%EB%9D%BC%EC%A7%90-%EB%8D%A7%EB%B0%9C%EB%9D%BC%EB%8F%84-%EB%90%98%EB%82%98-631"
+    },
+    {
+      "title": "위키트리, 락스를 부어도 검은 선이 그대로라면…속 곰팡이를 잘라내야 하는 실리콘",
+      "url": "https://www.wikitree.co.kr/articles/1173238"
+    },
+    {
+      "title": "lojatt, 욕실 실리콘 셀프 재시공 제거 툴 사용법과 바이오 실리콘 쏘는 법",
+      "url": "https://lojatt.com/%EC%9A%95%EC%8B%A4-%EC%8B%A4%EB%A6%AC%EC%BD%98-%EC%85%80%ED%94%84-%EC%9E%AC%EC%8B%9C%EA%B3%B5-%EA%B8%B0%EC%A1%B4-%EA%B3%B0%ED%8C%A1%EC%9D%B4-%EC%8B%A4%EB%A6%AC%EC%BD%98-%EC%A0%9C%EA%B1%B0-%ED%88%B4/"
+    },
+    {
+      "title": "roombyus, 욕실 실리콘 교체 셀프로 어떻게 하나요? 곰팡이가 너무 심해요",
+      "url": "https://roombyus.com/community/-134"
+    },
+    {
+      "title": "클리앙, 사무실 세면대 실리콘 마감에 곰팡이가 많아서",
+      "url": "https://www.clien.net/service/board/park/14924388"
+    },
+    {
+      "title": "다나와, 욕실용 바이오 실리콘 300ml + 실리콘건 + 헤라 세트(비초산형)",
+      "url": "https://prod.danawa.com/info/?pcode=20739929"
+    },
+    {
+      "title": "G마켓, 실리콘제거기 검색결과(상품명 표기 확인)",
+      "url": "https://www.gmarket.co.kr/n/search?keyword=%EC%8B%A4%EB%A6%AC%EC%BD%98%EC%A0%9C%EA%B1%B0%EA%B8%B0"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "오해와 진실형",
+    "ending": "한 줄 결론",
+    "cover_hooks": [
+      "세면대 실리콘\n덧쏘면 끝?",
+      "흔들리는 세면대\n실리콘으론 못 잡아요",
+      "실리콘 쏘고\n2시간 뒤 세수?"
+    ],
+    "caption": "새로 쏜 세면대 실리콘이 몇 달 만에 또 거뭇하다면\n\n제거제를 2~3번 써도 검은 줄이 남는다면 곰팡이가 속까지 번진 거라 뜯고 새로 쏴야 해요.\n헌 실리콘 위에 덧쏘면 곰팡이를 덮어 가두는 꼴이에요.\n세면대를 밀었을 때 벽에서 들썩이면 실리콘으로는 못 잡아요. 벽 고정부터 봐야 해요.\n화장실 하나인 집이면 주말 작업 전에 저장해 두고 순서대로 따라 해 보세요.\n\n뜯고, 반나절 말리고, 하루는 물 금지. 하나만 건너뛰어도 또 뜯게 돼요.\n\n집수리 노트 #18\n#셀프인테리어 #세면대실리콘 #욕실실리콘곰팡이 #실리콘재시공"
+  },
+  "threads": {
+    "style": "편 가르기",
+    "hooks": [
+      "락스 휴지 세 번째, 아직도 까매? (손가락 멈춤 8점)",
+      "젤 또 바를래, 칼로 뜯을래? (7점)",
+      "실리콘 위에 실리콘, 이거 반칙이야? (7점)"
+    ],
+    "posts": [
+      "락스 휴지 세 번째, 아직도 까매?\n세면대 실리콘 곰팡이 앞에서 다들 딱 갈리더라. 젤 한 통 더 사서 버티는 파, 커터칼 들고 싹 뜯는 파.\n젤파는 뜯다가 세면대 긁을까 봐 무섭고, 뜯는 파는 어차피 속까지 먹었대.\n너는 젤 한 번 더야, 오늘 칼 들어?",
+      "판정 기준 적어 둘게.\n1. 제거제 2~3번 해도 검은 줄 남으면 속까지 번진 거라 뜯는 파가 맞아\n2. 헌 실리콘 위에 덧쏘는 건 곰팡이 가두는 거라 비추\n3. 새로 쏘면 반나절 바짝 말리고, 쏜 뒤엔 최소 24시간 물 쓰지 마\n4. 세면대를 밀어 봐서 벽에서 들썩이면 실리콘으론 못 잡아. 벽 고정부터 봐야 해",
+      "손으로 밀어 보고 셀프랑 업체 가르는 표는 블로그에 정리해 놨어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "coupang_wish": [
+    {
+      "name": "욕실용 바이오 실리콘 300ml + 실리콘건 + 헤라 세트",
+      "search": "욕실용 바이오 실리콘 비초산 300ml 실리콘건 헤라 세트",
+      "why": "실리콘건이 없는 집에서 세면대 한 줄을 처음 다시 쏠 때",
+      "after": "300ml 한 통이면 3~5m쯤 쏠 수 있어요"
+    },
+    {
+      "name": "실리콘 제거기 스크래퍼 헤라",
+      "search": "실리콘 제거기 스크래퍼 욕실",
+      "why": "커터칼만으로 헌 실리콘을 긁다가 도기·타일에 흠집 낼까 걱정되는 사람",
+      "after": "커터칼만 쓰면 도기와 타일에 흠집이 나기 쉬워요"
+    }
+  ],
+  "dead_links_removed": [
+    "https://xn--oy2b97bf3glpfsqcl9wm9f.kr/guides/silicone/types/"
+  ],
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 글자 수 3361자 (기준 1,200~2,800자)"
+    ],
+    "at": "2026-12-08T20:26+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-08T20:24+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 4360자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-08T20:25+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3531자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-08T20:25+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3361자 (기준 1,200~2,800자)"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 4698,
+        "output_tokens": 1500,
+        "web_searches": 0,
+        "calls": 1,
+        "usd": 0.0012
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 232265,
+        "output_tokens": 41023,
+        "web_searches": 5,
+        "calls": 3,
+        "usd": 1.7995
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 33077,
+        "output_tokens": 4268,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.1088
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 1.9766,
+    "claude_usd": 1.5793,
+    "google_usd": 0.067,
+    "other_usd": 0.0,
+    "google_krw": 94,
+    "total_usd": 1.9766,
+    "total_krw": 2770,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
