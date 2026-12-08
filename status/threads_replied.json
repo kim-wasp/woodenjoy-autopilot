@@ -576,15 +576,7 @@
         "why": "같은 사람 2번 한도"
       }
     },
-    "follow_back": {
-      "365fun_official": "2026-12-07T21:29+09:00",
-      "pyeolchimdotcom": "2026-12-07T21:30+09:00",
-      "pspd_studio": "2026-12-07T22:31+09:00",
-      "design_gakkum": "2026-12-07T22:31+09:00",
-      "bluecollar__official": "2026-12-07T23:31+09:00",
-      "brian6266": "2026-12-08T07:24+09:00",
-      "jeongjikphone_jeonju": "2026-12-08T20:19+09:00"
-    },
+    "follow_back": {},
     "followed_back": {
       "mobssi44": "2026-12-02 21:14",
       "somaworks_studio": "2026-12-02 21:21",
@@ -600,7 +592,7 @@
       "jang.sungwook1219": "2026-12-06 18:21",
       "ha.ha676": "2026-12-06 18:21",
       "jjeongs_f": "2026-12-06 18:21",
-      "bluecollar__official": "2026-12-06 18:21",
+      "bluecollar__official": "2026-12-08 22:44",
       "hd_hks0219": "2026-12-06 18:21",
       "kimbugak93": "2026-12-06 18:21",
       "madware_official": "2026-12-06 18:21",
@@ -609,7 +601,13 @@
       "jiyun1269": "2026-12-06 18:21",
       "kang_jokbal_official": "2026-12-06 18:21",
       "bzb_lividus": "2026-12-06 18:21",
-      "neogseseutetig": "2026-12-06 18:21"
+      "neogseseutetig": "2026-12-06 18:21",
+      "365fun_official": "2026-12-08 22:44",
+      "pyeolchimdotcom": "2026-12-08 22:44",
+      "pspd_studio": "2026-12-08 22:44",
+      "design_gakkum": "2026-12-08 22:44",
+      "brian6266": "2026-12-08 22:44",
+      "jeongjikphone_jeonju": "2026-12-08 22:44"
     }
   },
   "updated": "2026-12-08T22:18+09:00",
