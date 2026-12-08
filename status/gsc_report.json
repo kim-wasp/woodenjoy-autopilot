@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:15+09:00",
+  "updated": "2026-12-09T02:12+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -87,6 +87,14 @@
           "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-enforced-app/",
           "title": "조작기소 특검법 시행, 국힘이 추천 안 해도 특검은 나온다…마감 11월 30일",
           "position": 9,
+          "impressions": 1,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/party-approval-gallup-realmeter-gap-yoo-si-min-maj/",
+          "title": "정당 지지율, 갤럽 민주 7%p·리얼미터 국힘 10.8%p…국힘 압승 맞나",
+          "position": 2,
           "impressions": 1,
           "clicks": 0,
           "top_query": ""
@@ -189,7 +197,7 @@
       ],
       "week": {
         "clicks": 1,
-        "impressions": 33,
+        "impressions": 34,
         "prev_clicks": 0,
         "prev_impressions": 11,
         "from": "2026-11-30",
@@ -200,9 +208,9 @@
         "'조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리' 노출 28회인데 클릭 0회 → 제목을 '이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과' 찾는 사람에 맞게",
         "'추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다' 11.3위 (검색어 '추경호 1심 무죄') → 본문 보강하면 1페이지 가능"
       ],
-      "pages": 14,
+      "pages": 15,
       "clicks28": 3,
-      "impressions28": 92
+      "impressions28": 93
     },
     "forsmartlife": {
       "top": [
@@ -210,15 +218,15 @@
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
           "position": 7.7,
-          "impressions": 130,
+          "impressions": 139,
           "clicks": 4,
           "top_query": "석류 씨 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "position": 18.9,
-          "impressions": 21,
+          "position": 14.2,
+          "impressions": 30,
           "clicks": 0,
           "top_query": "대봉감효능"
         },
@@ -234,7 +242,7 @@
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
           "title": "",
           "position": 67.9,
-          "impressions": 11,
+          "impressions": 12,
           "clicks": 0,
           "top_query": "역삼역 신경과 오른쪽 눈떨림 원인"
         },
@@ -295,6 +303,14 @@
           "top_query": ""
         },
         {
+          "url": "https://forsmartlife.com/dementia-prevention-bad-habits/",
+          "title": "",
+          "position": 7,
+          "impressions": 3,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
           "url": "https://forsmartlife.com/diabetes-symptoms-thirst-urination/",
           "title": "",
           "position": 10,
@@ -317,30 +333,22 @@
           "impressions": 3,
           "clicks": 0,
           "top_query": ""
-        },
-        {
-          "url": "https://forsmartlife.com/turtle-neck-correction-routine/",
-          "title": "",
-          "position": 6.3,
-          "impressions": 3,
-          "clicks": 0,
-          "top_query": ""
         }
       ],
       "queries": [
         {
           "query": "석류 씨 먹어도 되나요",
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "impressions": 5,
+          "impressions": 6,
           "clicks": 0,
-          "position": 16.2
+          "position": 16.5
         },
         {
           "query": "역삼역 신경과 오른쪽 눈떨림 원인",
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
-          "impressions": 4,
+          "impressions": 5,
           "clicks": 0,
-          "position": 63.2
+          "position": 64.2
         },
         {
           "query": "독감 출근",
@@ -474,8 +482,8 @@
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
           "dir": "content/forsmartlife/2026-11-25-daebong-persimmon-sugar-portion-diabetes-stomach",
-          "position": 18.9,
-          "impressions": 21,
+          "position": 14.2,
+          "impressions": 30,
           "clicks": 0,
           "ctr": 0,
           "top_query": "대봉감효능"
@@ -494,7 +502,7 @@
       "low_ctr": [],
       "week": {
         "clicks": 0,
-        "impressions": 93,
+        "impressions": 114,
         "prev_clicks": 2,
         "prev_impressions": 72,
         "from": "2026-11-30",
@@ -502,11 +510,11 @@
       },
       "fix": [
         "구글 색인 안 된 글 3편 → 관리화면 검색 색인에서 요청",
-        "'대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배' 18.9위 (검색어 '대봉감효능') → 본문 보강하면 1페이지 가능"
+        "'대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배' 14.2위 (검색어 '대봉감효능') → 본문 보강하면 1페이지 가능"
       ],
       "pages": 52,
       "clicks28": 6,
-      "impressions28": 274
+      "impressions28": 295
     },
     "infobay": {
       "top": [

@@ -2,7 +2,7 @@
  "updated": "2026-12-08",
  "period": "2026-11-08 ~ 2026-12-07",
  "total_30d": {
-  "click": 5,
+  "click": 8,
   "order": 1,
   "cancel": 0,
   "commission": 413.0,
@@ -40,6 +40,14 @@
    "cancel": 0,
    "commission": 0.0,
    "gmv": 0.0
+  },
+  {
+   "date": "20261207",
+   "click": 3,
+   "order": 0,
+   "cancel": 0,
+   "commission": 0.0,
+   "gmv": 0.0
   }
  ],
  "orders": [
@@ -58,7 +66,7 @@
    "commission": 0
   },
   "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터": {
-   "clicks": 2,
+   "clicks": 3,
    "orders": 0,
    "commission": 0
   },
@@ -68,7 +76,7 @@
    "commission": 0
   },
   "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터": {
-   "clicks": 1,
+   "clicks": 3,
    "orders": 0,
    "commission": 0
   }
