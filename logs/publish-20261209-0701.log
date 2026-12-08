@@ -1,0 +1,31 @@
+[건강 (forsmartlife.com)] 대상포진 증상, 옆구리 통증만 있을 때 72시간은 언제부터? → blog
+Traceback (most recent call last):
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/publish.py", line 751, in <module>
+    publish(sys.argv[1], sys.argv[2], "--dry-run" in sys.argv)
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/publish.py", line 693, in publish
+    res = publish_wordpress(site, d, post, dry)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/publish.py", line 302, in publish_wordpress
+    urls[key] = wp.media(f, alt)["source_url"]
+                ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/publish.py", line 275, in media
+    m = self.req("POST", "/media", data=f.read_bytes() if not self.dry else b"",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/publish.py", line 271, in req
+    raise RuntimeError(f"워드프레스 오류 {r.status_code} {path}: {r.text[:300]}")
+RuntimeError: 워드프레스 오류 503 /media: <!DOCTYPE html>
+<html dir='ltr'>
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+			<title>유지 보수</title>
+	<style>
+		html {
+			background: #f1f1f1;
+		}
+		body {
+			background: #fff;
+			border: 1px so
+[상식 (커먼센스 · 블로그 + infobay_kr)] 직장 크리스마스 선물 얼마? 동료 1~3만원, 상사는 팀 이름이 편해요 → blog
+  IndexNow 알림 1건: 200
+완료: {'blog': 'workplace-christmas-gift-how-much-2026', 'blog_url': 'https://myinfobay.com/blog/workplace-christmas-gift-how-much-2026'}
