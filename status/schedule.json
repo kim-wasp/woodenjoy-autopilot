@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T07:01+09:00",
+  "updated": "2026-12-09T07:37+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1872,6 +1872,16 @@
       "url": "https://myinfobay.com/blog/workplace-christmas-gift-how-much-2026"
     },
     {
+      "site": "forsmartlife",
+      "site_name": "건강 (forsmartlife.com)",
+      "dir": "content/forsmartlife/2026-12-07-shingles-symptoms-flank-pain-before-rash-72-hours",
+      "title": "대상포진 증상, 옆구리 통증만 있을 때 72시간은 언제부터?",
+      "platform": "blog",
+      "at": "2026-12-09T07:37:49+09:00",
+      "state": "done",
+      "url": "https://forsmartlife.com/shingles-symptoms-flank-pain-before-rash-72-hours/"
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-07-sash-gap-blocker-pad-vs-wind-strip",
@@ -1959,15 +1969,6 @@
       "title": "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓",
       "platform": "instagram",
       "at": "2026-12-10T21:00+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "forsmartlife",
-      "site_name": "건강 (forsmartlife.com)",
-      "dir": "content/forsmartlife/2026-12-07-shingles-symptoms-flank-pain-before-rash-72-hours",
-      "title": "대상포진 증상, 옆구리 통증만 있을 때 72시간은 언제부터?",
-      "platform": "blog",
-      "at": "2026-12-11T07:00+09:00",
       "state": "planned"
     },
     {
