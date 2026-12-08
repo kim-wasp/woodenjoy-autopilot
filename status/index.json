@@ -1075,7 +1075,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-06T18:28+09:00"
-      }
+      },
+      "g_requested": "2026-12-08 22:38"
     },
     "https://sisibibinote.kr/posts/national-sovereignty-day-ceremony-ppp-absent-holid/": {
       "site": "sisibibi",
@@ -1116,13 +1117,6 @@
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
   "late": [
-    {
-      "url": "https://myinfobay.com/blog/ex-boyfriend-wedding-gift-money-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "전남친 축의금 300만원, 쓰고 숨겼다가 이혼 요구까지",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    },
     {
       "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
       "engine": "naver",
