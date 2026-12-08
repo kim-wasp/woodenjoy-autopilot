@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-08T22:16+09:00",
+  "updated": "2026-12-08T22:35+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-17-suneung-ban-10-years-bills-5-years-retroactive",
-      "title": "수능 응시제한 10년? 낸 법안은 5년, 지금 법은 1년",
-      "platform": "blog",
-      "at": "2026-11-18T12:02:19+09:00",
-      "state": "done",
-      "url": "https://sisibibinote.kr/posts/suneung-ban-10-years-bills-5-years-retroactive/"
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-18-issue-1044",
-      "title": "⚡ 민주유공자법 19일 본회의 앞두고 필리버스터 대치, 찬반 핵심 정리",
-      "platform": "threads",
-      "at": "2026-11-18T12:27:31+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
@@ -1909,6 +1889,15 @@
       "state": "planned"
     },
     {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-08-sanggo-meaning-pyongyang-drone-yoon-kim-supreme-co",
+      "title": "상고 뜻, 윤석열·김용현 징역 23년 불복…대법원은 법리만 봐요",
+      "platform": "blog",
+      "at": "2026-12-09T12:00+09:00",
+      "state": "planned"
+    },
+    {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-08-workplace-christmas-gift-how-much-2026",
@@ -1924,6 +1913,15 @@
       "title": "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판",
       "platform": "threads",
       "at": "2026-12-09T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-08-sanggo-meaning-pyongyang-drone-yoon-kim-supreme-co",
+      "title": "상고 뜻, 윤석열·김용현 징역 23년 불복…대법원은 법리만 봐요",
+      "platform": "threads",
+      "at": "2026-12-09T19:30+09:00",
       "state": "planned"
     },
     {
