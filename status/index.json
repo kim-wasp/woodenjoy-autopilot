@@ -524,7 +524,8 @@
         "last_crawl": "",
         "checked": "2026-12-07T19:32+09:00"
       },
-      "g_requested": "2026-12-06 17:27"
+      "g_requested": "2026-12-06 17:27",
+      "n_requested": "2026-12-08 22:40"
     },
     "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-cabinet-dead/": {
       "site": "sisibibi",
@@ -542,7 +543,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-19T21:33:30Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-08 22:40"
     },
     "https://sisibibinote.kr/posts/suneung-ai-glasses-cheating-1312-sites-tax-account/": {
       "site": "sisibibi",
@@ -560,7 +562,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-18T12:43:03Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-08 22:40"
     },
     "https://sisibibinote.kr/posts/ai-glasses-suneung-education-committee-report/": {
       "site": "sisibibi",
@@ -578,7 +581,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-18T13:01:45Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-08 22:40"
     },
     "https://sisibibinote.kr/posts/suneung-ban-10-years-bills-5-years-retroactive/": {
       "site": "sisibibi",
@@ -596,7 +600,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-18T13:33:12Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-08 22:40"
     },
     "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/": {
       "site": "sisibibi",
@@ -614,7 +619,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-20T01:08:57Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-08 22:40"
     },
     "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-enforced-app/": {
       "site": "sisibibi",
@@ -1118,50 +1124,7 @@
     "myinfobay.com": "sc-domain:myinfobay.com",
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
-  "late": [
-    {
-      "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "추경호 1심 무죄, 구형 20년인데 왜? 법원 ‘국힘 빼도 가결’",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/suneung-ban-10-years-bills-5-years-retroactive/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "수능 응시제한 10년? 낸 법안은 5년, 지금 법은 1년",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/ai-glasses-suneung-education-committee-report/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "AI 안경 수능 대책, 매 교시 안경 점검…초소형 카메라는 ‘100% 못 잡아’",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/suneung-ai-glasses-cheating-1312-sites-tax-account/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "수능 AI 안경 부정행위, 1312곳 눈으로 본다…세무사 수석은 카메라",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-cabinet-dead/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "조작기소 특검법 17일 국무회의 유력…21일 대구 집회 날이 거부권 마감",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/president-approval-39-gallup-party-gap-margin-of-e/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "대통령 지지율 39%, 민주 39%·국힘 26%…'오차 밖' 13%p 진짜 뜻",
-      "state": "네이버 검색에 안 나옴"
-    }
-  ],
+  "late": [],
   "blog_missing": [],
   "updated": "2026-12-08T12:12+09:00",
   "google_on": true,
