@@ -1,188 +1,179 @@
 {
   "ideas": [
     {
-      "title": "의무공개매수 뜻, '50%+1주' 제도에 자본시장대전환위가 제동 건 이유",
-      "keyword": "의무공개매수 50%+1주",
-      "search_query": "공개매수 제도",
+      "title": "촉법소년 나이 13세 미만으로 하향 추진, 국무회의에서 법무부가 보고한 내용",
+      "keyword": "촉법소년 13세 하향",
+      "search_query": "촉법소년 뜻",
       "search_alts": [
-        "공개매수 제도",
-        "의무공개매수 50%+1주"
+        "촉법소년 뜻",
+        "촉법소년 처벌"
       ],
       "trend_keyword": "",
-      "facts": "자본시장대전환위원회가 '50%+1주' 의무공개매수 도입에 제동을 걸었고, 국회 입법이 변수가 됐다고 연합뉴스와 뉴데일리가 보도했어요. 의무공개매수는 기업 경영권을 사려는 사람이 일정 지분을 넘기면 다른 주주에게도 같은 조건으로 주식을 사도록 하는 제도예요.",
-      "sides": "도입 측: 소액주주도 경영권 프리미엄을 나눠 가져야 한다 / 반대 측: 인수 비용이 커져 기업 인수·합병이 줄어들 수 있다",
-      "question": "회사를 사는 큰손이 소액주주 주식도 같은 값에 사도록 하는 규칙, 의무로 해야 할까요?",
+      "facts": "국무회의에서 법무부가 촉법소년 기준을 13세 미만으로 낮추는 방안을 보고했어요. 이재명 대통령은 '한 살 하향, 일단 시행해 보자'고 말했다고 보도됐어요. 한겨레는 사설에서 국회에서 신중히 논의하라고 했어요.",
+      "sides": "찬성 측: 한 살 낮추는 것부터 일단 시행해 보자는 입장 / 신중론: 국회에서 충분히 논의가 필요하다는 입장",
+      "question": "촉법소년 나이를 한 살 낮추는 것, 사장님은 어떻게 보세요? 시행 후 효과를 보고 판단하자는 방식은 어떨까요?",
       "metrics": {
-        "news_24h": 87,
-        "news_6h": 0,
-        "news_capped": false,
+        "news_24h": 100,
+        "news_6h": 72,
+        "news_capped": true,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "공개매수 제도",
-        "search_naver_month": 30,
+        "search_query": "촉법소년 뜻",
+        "search_naver_month": 1800,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "공개매수",
-        "공개매수 뜻",
-        "공개매수제도",
-        "공개매수란",
-        "공개매수 절차",
-        "공개매수 상장폐지",
-        "공개매수 영어로",
-        "공개매수 양도소득세"
+        "촉법소년 나이",
+        "촉법소년 뜻",
+        "촉법소년 연령 하향 반대 근거",
+        "촉법소년 연령 하향 찬성 근거 3가지",
+        "촉법소년 범죄",
+        "촉법소년 폐지",
+        "촉법소년 범죄율 통계",
+        "촉법소년 연령 하향 찬성 주장 근거"
       ],
       "links": [
         {
-          "title": "자본시장대전환위, '의무공개매수 50%+1주' 제동…입법 변수 - 연합뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%90%EB%B3%B8%EC%8B%9C%EC%9E%A5%EB%8C%80%EC%A0%84%ED%99%98%EC%9C%84%2C%20%27%EC%9D%98%EB%AC%B4%EA%B3%B5%EA%B0%9C%EB%A7%A4%EC%88%98%2050%25%2B1%EC%A3%BC%27%20%EC%A0%9C%EB%8F%99%E2%80%A6%EC%9E%85%EB%B2%95%20%EB%B3%80%EC%88%98",
-          "gnews": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByUy1GY0FQeDBoM0RkU0xpOHFGaE5VNERKSE5VT3VtamhnVjNQYzczd0ZmNjkwcDVoNkpEeWdmR0hhZ1c5Zm4wNU81SXdhT0JxUUtrT3AxV2xuMEHSAWBBVV95cUxOZXJ4cjNFODNkbnhTV05SblJTeTZ6cFJKTndwNTVQU3FPWl92eU52SW9Cek9zbWN2eFBCVFZGTEQwdjhZcENydjJFc0IyUS03T254eHY4Rm5BWGtMR1BNUzY?oc=5"
+          "title": "정부, 촉법소년 연령 14세→13세 하향...\"국민 불안 고려\" - YTN",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EB%B6%80%2C%20%EC%B4%89%EB%B2%95%EC%86%8C%EB%85%84%20%EC%97%B0%EB%A0%B9%2014%EC%84%B8%E2%86%9213%EC%84%B8%20%ED%95%98%ED%96%A5...%22%EA%B5%AD%EB%AF%BC%20%EB%B6%88%EC%95%88%20%EA%B3%A0%EB%A0%A4%22"
         },
         {
-          "title": "자본시장대전환위, '50%+1주' 의무공개매수 제동 … 국회 입법 변수로 - 뉴데일리 경제",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9E%90%EB%B3%B8%EC%8B%9C%EC%9E%A5%EB%8C%80%EC%A0%84%ED%99%98%EC%9C%84%2C%20%2750%25%2B1%EC%A3%BC%27%20%EC%9D%98%EB%AC%B4%EA%B3%B5%EA%B0%9C%EB%A7%A4%EC%88%98%20%EC%A0%9C%EB%8F%99%20%E2%80%A6%20%EA%B5%AD%ED%9A%8C%20%EC%9E%85%EB%B2%95%20%EB%B3%80%EC%88%98%EB%A1%9C",
-          "gnews": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBtMExrWDg3T1p4azdtSnVEMjR0LWVNMUhfQmdvX2YwaWdjTUViSXdZQWtfQzNhS1NfV3U3bnNLaWxtMjgtOW1NZG1WVWlHM1VZRUpVZkl3LTRUWGhqb0FHenFmemN1emRWV1NWQjdvcTZWOVFOYUZwU2RvTdIBgAFBVV95cUxNN3I4N2p3MXYwdjQ3RUhaMTBzN3VpZkdXREpLMzFRNDFKOF84Z0R5MXByQi12dGVxbW93eUZxYVlqNjNtdkRNbkQwYmRTWGl1QUdNUVJtaUlWM1ZZZzFUYWJYS2NSTDl6cG94MUxqb2ZJdjlvR3VoYjczcXJNbGNmWg?oc=5"
+          "title": "[속보] 법무부 “촉법소년 연령 13세로 하향…형법·소년법 신속 개정” - 중앙일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%86%8D%EB%B3%B4%5D%20%EB%B2%95%EB%AC%B4%EB%B6%80%20%E2%80%9C%EC%B4%89%EB%B2%95%EC%86%8C%EB%85%84%20%EC%97%B0%EB%A0%B9%2013%EC%84%B8%EB%A1%9C%20%ED%95%98%ED%96%A5%E2%80%A6%ED%98%95%EB%B2%95%C2%B7%EC%86%8C%EB%85%84%EB%B2%95%20%EC%8B%A0%EC%86%8D%20%EA%B0%9C%EC%A0%95%E2%80%9D"
         },
         {
-          "title": "‘50%+1주’ 의무공개매수제에 자본시장대전환委 반대…“보완책 내놓을 것” - 중앙일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9850%25%2B1%EC%A3%BC%E2%80%99%20%EC%9D%98%EB%AC%B4%EA%B3%B5%EA%B0%9C%EB%A7%A4%EC%88%98%EC%A0%9C%EC%97%90%20%EC%9E%90%EB%B3%B8%EC%8B%9C%EC%9E%A5%EB%8C%80%EC%A0%84%ED%99%98%E5%A7%94%20%EB%B0%98%EB%8C%80%E2%80%A6%E2%80%9C%EB%B3%B4%EC%99%84%EC%B1%85%20%EB%82%B4%EB%86%93%EC%9D%84%20%EA%B2%83%E2%80%9D",
-          "gnews": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zN1FXTkpxRU01ZC1tckl1R0VjVm1XTnhfb0Rxd1lZa1JwZnJDZDh1Q1FJbmVlT1U2cWE2LUpMaEZRaVZZS0NsRXNfR2x6b3hzNWttaVJn?oc=5"
+          "title": "촉법소년 13살로 ‘한 살’ 낮춘다…모든 범죄 적용 - 한겨레",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%B4%89%EB%B2%95%EC%86%8C%EB%85%84%2013%EC%82%B4%EB%A1%9C%20%E2%80%98%ED%95%9C%20%EC%82%B4%E2%80%99%20%EB%82%AE%EC%B6%98%EB%8B%A4%E2%80%A6%EB%AA%A8%EB%93%A0%20%EB%B2%94%EC%A3%84%20%EC%A0%81%EC%9A%A9"
         }
       ],
-      "why": "검색어 '공개매수 제도' 네이버 월 30회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 87건",
-      "score": 147.6
+      "why": "검색어 '촉법소년 뜻' 네이버 월 1,800회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 72건)",
+      "score": 232.0
     },
     {
-      "title": "임시국회 뜻, 9일 끝나는 정기국회 뒤 10일부터 또 여는 이유",
-      "keyword": "12월 임시국회",
-      "search_query": "임시국회 뜻",
+      "title": "상고 뜻, 윤석열·김용현 '평양 무인기' 징역 23년 불복…대법원 판단 받는다",
+      "keyword": "무인기 사건 상고",
+      "search_query": "상고 뜻",
       "search_alts": [
-        "정기국회 임시국회 차이",
-        "임시국회 소집 요건"
+        "항소 상고 차이",
+        "대법원 상고심 절차"
       ],
-      "trend_keyword": "",
-      "facts": "정기국회는 9일에 끝나고, 10일부터 12월 임시국회가 소집된다고 보도됐어요. 더불어민주당은 민생법안 처리와 함께 조희대 대법원장 탄핵안을 9일 본회의 전에 발의하는 것을 목표로 한다고 전해졌어요(한겨레, 이데일리 12월 7일 보도).",
-      "sides": "여당(더불어민주당) 측: 처리할 민생법안이 남았고 국민의힘이 국회로 돌아와야 한다 / 국민의힘 측: 탄핵 추진에 반대하며 여야가 맞서는 중. 세부 입장은 본글 작성 때 확인",
-      "question": "연말 임시국회를 '민생법안 처리의 시간'으로 보세요, 아니면 '탄핵 대결의 무대'로 보세요?",
+      "trend_keyword": "김용대",
+      "facts": "평양 무인기 사건에서 윤석열 전 대통령과 김용현 전 국방부 장관이 징역 23년을 선고받고 상고했어요. 여인형, 김용대 등 다른 피고인들도 모두 상고해서 대법원이 판단하게 돼요. 구글 트렌드에서 '김용대' 검색이 100회 이상 늘었어요.",
+      "sides": "상고 측: 2심 판결에 불복해 대법원 판단을 받겠다는 입장 / 특검 측: 헤드라인에서는 입장을 확인할 수 없어 기사 확인이 필요",
+      "question": "대법원 상고심은 1·2심과 뭐가 다른지 독자들이 잘 모르는데, 어떤 점부터 짚어 줄까요?",
       "metrics": {
-        "news_24h": 51,
+        "news_24h": 8,
         "news_6h": 0,
         "news_capped": false,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
+        "trend": "김용대",
+        "trend_traffic": 100,
+        "trend_label": "100+",
         "naver_month": 10,
-        "search_query": "임시국회 뜻",
-        "search_naver_month": 10,
-        "in_google_suggest": true
+        "search_query": "상고 뜻",
+        "search_naver_month": 9560,
+        "in_google_suggest": false
       },
       "google_suggest": [
-        "임시국회",
-        "임시국회 일정",
-        "임시국회 본회의",
-        "임시국회 뜻",
-        "임시국회 기간",
-        "임시국회 업무보고",
-        "임시국회 영어로",
-        "임시국회 회기"
+        "상공회의소",
+        "상공회의소 자격평가사업단",
+        "상공회의소 컴활",
+        "상공",
+        "상공회의소 자격평가사업단 홈페이지",
+        "상고머리",
+        "상고",
+        "상고대"
       ],
       "links": [
         {
-          "title": "10일부터 12월 임시국회 소집…與, 입법 속도전·曺탄핵 추진 - 이데일리",
-          "url": "https://search.naver.com/search.naver?where=news&query=10%EC%9D%BC%EB%B6%80%ED%84%B0%2012%EC%9B%94%20%EC%9E%84%EC%8B%9C%EA%B5%AD%ED%9A%8C%20%EC%86%8C%EC%A7%91%E2%80%A6%E8%88%87%2C%20%EC%9E%85%EB%B2%95%20%EC%86%8D%EB%8F%84%EC%A0%84%C2%B7%E6%9B%BA%ED%83%84%ED%95%B5%20%EC%B6%94%EC%A7%84",
-          "gnews": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QT2NXTmlBN1BGVmJZaDFyX1ZNNlM2Rllsc3pabE03YkdOZUdrQXg3YmRZUTJRSlAzeTlhX2lkVVFBVG1qOVVlMG9XNUVNbGJBQkJXeFJObmpxRUthaUt3ZWl3TXg1RFhjNVhF?oc=5"
+          "title": "윤석열·김용현 '징역 23년' 무인기 사건 상고‥대법 판단 받는다 - MBC 뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A4%EC%84%9D%EC%97%B4%C2%B7%EA%B9%80%EC%9A%A9%ED%98%84%20%27%EC%A7%95%EC%97%AD%2023%EB%85%84%27%20%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%EC%82%AC%EA%B1%B4%20%EC%83%81%EA%B3%A0%E2%80%A5%EB%8C%80%EB%B2%95%20%ED%8C%90%EB%8B%A8%20%EB%B0%9B%EB%8A%94%EB%8B%A4"
         },
         {
-          "title": "조희대 탄핵·12월 임시국회 놓고 여야 대립… 개혁신당 \"사법부 수호 연대\" 호소 - 에브리뉴스 EveryNews",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%C2%B712%EC%9B%94%20%EC%9E%84%EC%8B%9C%EA%B5%AD%ED%9A%8C%20%EB%86%93%EA%B3%A0%20%EC%97%AC%EC%95%BC%20%EB%8C%80%EB%A6%BD%E2%80%A6%20%EA%B0%9C%ED%98%81%EC%8B%A0%EB%8B%B9%20%22%EC%82%AC%EB%B2%95%EB%B6%80%20%EC%88%98%ED%98%B8%20%EC%97%B0%EB%8C%80%22%20%ED%98%B8%EC%86%8C",
-          "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oSFlJVFVEcHlYZjc5NWNJNTlZWWw4R2ZRQ0UzS25CcnZIbmxCOHpMQnprSW15LVVkSkRxT19oemtfTDdiU1AxbWZUYmtwVVYtU1JDY2NKZ2FzWDg5QjBDNHRoVkl5SFA2RUlsWDdB?oc=5"
+          "title": "윤석열·김용현·여인형·김용대 전원 상고…‘평양 무인기 투입’ 사건 대법원으로 - 코리아이글뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A4%EC%84%9D%EC%97%B4%C2%B7%EA%B9%80%EC%9A%A9%ED%98%84%C2%B7%EC%97%AC%EC%9D%B8%ED%98%95%C2%B7%EA%B9%80%EC%9A%A9%EB%8C%80%20%EC%A0%84%EC%9B%90%20%EC%83%81%EA%B3%A0%E2%80%A6%E2%80%98%ED%8F%89%EC%96%91%20%EB%AC%B4%EC%9D%B8%EA%B8%B0%20%ED%88%AC%EC%9E%85%E2%80%99%20%EC%82%AC%EA%B1%B4%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9C%BC%EB%A1%9C"
         },
         {
-          "title": "9일 끝나는 정기국회, 10일부터 임시국회…민생법안 어디까지 처리하나 - 파이낸셜뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=9%EC%9D%BC%20%EB%81%9D%EB%82%98%EB%8A%94%20%EC%A0%95%EA%B8%B0%EA%B5%AD%ED%9A%8C%2C%2010%EC%9D%BC%EB%B6%80%ED%84%B0%20%EC%9E%84%EC%8B%9C%EA%B5%AD%ED%9A%8C%E2%80%A6%EB%AF%BC%EC%83%9D%EB%B2%95%EC%95%88%20%EC%96%B4%EB%94%94%EA%B9%8C%EC%A7%80%20%EC%B2%98%EB%A6%AC%ED%95%98%EB%82%98",
-          "gnews": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJXzB2WEpoMGRVbW9qaW5ET0lDbmpiVmk0ZjFHZzJDbFBvOE93eXhJTWI3R3J5eFZCeDQyQ2c4TkR2czloRkxKQW5XZGV4N3BSVk9VX1h4cGh2QQ?oc=5"
+          "title": "'평양 무인기' 윤석열·김용현 징역 23년 불복…대법으로 - 연합뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%27%ED%8F%89%EC%96%91%20%EB%AC%B4%EC%9D%B8%EA%B8%B0%27%20%EC%9C%A4%EC%84%9D%EC%97%B4%C2%B7%EA%B9%80%EC%9A%A9%ED%98%84%20%EC%A7%95%EC%97%AD%2023%EB%85%84%20%EB%B6%88%EB%B3%B5%E2%80%A6%EB%8C%80%EB%B2%95%EC%9C%BC%EB%A1%9C"
         }
       ],
-      "why": "검색어 '임시국회 뜻' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 51건",
-      "score": 111.2
+      "why": "검색어 '상고 뜻' 네이버 월 9,560회 · 구글 뉴스 24시간 기사 8건, 구글 검색 급증 '김용대' 100+",
+      "score": 199.7
     },
     {
-      "title": "토허제 뜻, 토지거래허가제 폐지법이 국회로 간 이유와 양쪽 논리",
-      "keyword": "토허제 폐지법",
-      "search_query": "토허제 뜻",
+      "title": "특사경 뜻, 건보공단 특사경법 법사위 통과에 의협 '총궐기' 경고",
+      "keyword": "건보공단 특사경법",
+      "search_query": "건보공단 특사경",
       "search_alts": [
-        "토지거래허가제 폐지",
-        "토지거래허가구역 지정 기준"
+        "건보공단 특사경",
+        "사무장병원 뜻"
       ],
       "trend_keyword": "",
-      "facts": "토허제(토지거래허가제) 폐지법이 국회에 올라왔다고 녹색경제신문이 보도했어요. 토지거래허가제는 허가를 받아야만 땅이나 집을 사고팔 수 있게 하는 제도예요.",
-      "sides": "폐지 측: 규제를 뿌리 뽑아야 한다 / 유지 측: 투기 과열을 막아야 한다",
-      "question": "집값 불안 때 거래를 허가받게 하는 제도, 계속 두는 게 맞을까요?",
+      "facts": "건강보험공단에 특별사법경찰(특사경) 권한을 주는 법안이 국회 법제사법위원회를 통과했고, 본회의 의결만 남았어요. 사무장병원을 직접 수사하는 길이 열린다는 보도가 나왔어요. 의사단체는 본회의를 통과하면 총궐기 투쟁을 하겠다고 했어요.",
+      "sides": "공단·노조 측: 사무장병원 직접 수사로 부정 수급을 막을 수 있다는 입장 / 의협 측: 국민 기본권을 침해할 수 있다며 반대",
+      "question": "건보공단이 직접 수사 권한을 갖는 것, 사무장병원을 막는 수단일까요 아니면 기본권 침해 우려가 더 클까요?",
       "metrics": {
-        "news_24h": 3,
+        "news_24h": 41,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 10,
-        "search_query": "토허제 뜻",
-        "search_naver_month": 1010,
+        "naver_month": 30,
+        "search_query": "건보공단 특사경",
+        "search_naver_month": 1040,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "토허제",
-        "토허제 지역",
-        "토허제 뜻",
-        "토허제 실거주 의무",
-        "토허제 실거주",
-        "토허제 구역",
-        "토허제 해제",
-        "토허제 자금조달계획서"
+        "건보공단",
+        "건보공단 홈페이지",
+        "건보공단 채용",
+        "건보공단 이사장",
+        "건보공단 빅데이터",
+        "건보공단 연봉",
+        "건보공단 특사경",
+        "건보공단 고객센터"
       ],
       "links": [
         {
-          "title": "‘토허제 폐지법’ 국회로…”규제 뿌리뽑자“ VS ”투기 과열 막아야“ - 녹색경제신문",
-          "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%ED%86%A0%ED%97%88%EC%A0%9C%20%ED%8F%90%EC%A7%80%EB%B2%95%E2%80%99%20%EA%B5%AD%ED%9A%8C%EB%A1%9C%E2%80%A6%E2%80%9D%EA%B7%9C%EC%A0%9C%20%EB%BF%8C%EB%A6%AC%EB%BD%91%EC%9E%90%E2%80%9C%20VS%20%E2%80%9D%ED%88%AC%EA%B8%B0%20%EA%B3%BC%EC%97%B4%20%EB%A7%89%EC%95%84%EC%95%BC%E2%80%9C",
-          "gnews": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVQVI0Q1YxcGhOb0VVcU1RV2VjMGM2bkJ2NXlTUElBeE5ucnMyaHRTR0RJamNyS190TE14VGZPTnVxUTNfRWRqc1doM1hESkhsRFEwNzFqZkp5b3NHVDF2V3lCQUJtQy11?oc=5"
+          "title": "건보공단 특사경법 법사위 전체회의 가결 - 치의신보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B1%B4%EB%B3%B4%EA%B3%B5%EB%8B%A8%20%ED%8A%B9%EC%82%AC%EA%B2%BD%EB%B2%95%20%EB%B2%95%EC%82%AC%EC%9C%84%20%EC%A0%84%EC%B2%B4%ED%9A%8C%EC%9D%98%20%EA%B0%80%EA%B2%B0"
         },
         {
-          "title": "\"집 한 채 사는 데 나라 허가 받아라?\"…고동진, 토지거래허가제 폐지 법안 발의 - 월요신문",
-          "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%A7%91%20%ED%95%9C%20%EC%B1%84%20%EC%82%AC%EB%8A%94%20%EB%8D%B0%20%EB%82%98%EB%9D%BC%20%ED%97%88%EA%B0%80%20%EB%B0%9B%EC%95%84%EB%9D%BC%3F%22%E2%80%A6%EA%B3%A0%EB%8F%99%EC%A7%84%2C%20%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80%EC%A0%9C%20%ED%8F%90%EC%A7%80%20%EB%B2%95%EC%95%88%20%EB%B0%9C%EC%9D%98",
-          "gnews": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NZm9FX0RrdTgyU0lnTGVadGZUTjNQZkowSnFmMzlDT0JOaG1DbEdjVFJZUjdrcDMxLThLS29qeWtyM2N3bmNGUlNYUXQwMjV6eUdoSk5lRktIVzZkYXpWTkJIekc5VnZEbUE?oc=5"
+          "title": "건보공단 특사경법 법사위 통과…의협 “인권침해 우려” 반발 - KBS 뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B1%B4%EB%B3%B4%EA%B3%B5%EB%8B%A8%20%ED%8A%B9%EC%82%AC%EA%B2%BD%EB%B2%95%20%EB%B2%95%EC%82%AC%EC%9C%84%20%ED%86%B5%EA%B3%BC%E2%80%A6%EC%9D%98%ED%98%91%20%E2%80%9C%EC%9D%B8%EA%B6%8C%EC%B9%A8%ED%95%B4%20%EC%9A%B0%EB%A0%A4%E2%80%9D%20%EB%B0%98%EB%B0%9C"
         },
         {
-          "title": "\"집 한 채 사는데 왜 국가 허가?\" 고동진, 토지거래허가제 폐지 추진 - 국제뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%A7%91%20%ED%95%9C%20%EC%B1%84%20%EC%82%AC%EB%8A%94%EB%8D%B0%20%EC%99%9C%20%EA%B5%AD%EA%B0%80%20%ED%97%88%EA%B0%80%3F%22%20%EA%B3%A0%EB%8F%99%EC%A7%84%2C%20%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80%EC%A0%9C%20%ED%8F%90%EC%A7%80%20%EC%B6%94%EC%A7%84",
-          "gnews": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84ZU1rOXVPc1QyejNkLTFsUEVnS0RFcFhweFhBV3BkSWhHWEtXc3lVTXhiOHVrU0xQMEJwNGhEb3BfcUFNYWhXOW5tY29YNEs3M1ZLVTJkNUtVX2RndmFGd0pGczFTY3ZBRkU2WDV3?oc=5"
+          "title": "의사단체 \"건보공단 특사경법 국회 본회의 통과시 총궐기 투쟁\" - 연합뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%98%EC%82%AC%EB%8B%A8%EC%B2%B4%20%22%EA%B1%B4%EB%B3%B4%EA%B3%B5%EB%8B%A8%20%ED%8A%B9%EC%82%AC%EA%B2%BD%EB%B2%95%20%EA%B5%AD%ED%9A%8C%20%EB%B3%B8%ED%9A%8C%EC%9D%98%20%ED%86%B5%EA%B3%BC%EC%8B%9C%20%EC%B4%9D%EA%B6%90%EA%B8%B0%20%ED%88%AC%EC%9F%81%22"
         }
       ],
-      "why": "검색어 '토허제 뜻' 네이버 월 1,010회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 3건",
-      "score": 83.2
+      "why": "검색어 '건보공단 특사경' 네이버 월 1,040회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 41건",
+      "score": 121.8
     }
   ],
-  "updated": "2026-12-07T20:56+09:00",
+  "updated": "2026-12-08T22:17+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 25746,
-        "output_tokens": 10464,
+        "input_tokens": 13346,
+        "output_tokens": 4668,
         "web_searches": 0,
-        "calls": 2,
-        "usd": 0.1561
+        "calls": 1,
+        "usd": 0.0734
       }
     },
     "images": {},
-    "usd": 0.1561,
-    "claude_usd": 0.1561,
+    "usd": 0.0734,
+    "claude_usd": 0.0734,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.1561,
-    "total_krw": 220,
+    "total_usd": 0.0734,
+    "total_krw": 100,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
