@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:36+09:00",
+  "updated": "2026-12-08T12:15+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -28,14 +28,6 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/yoon-election-law-appeal-397-refund-timeline/",
-          "title": "윤석열 2심도 당선무효형…국힘 397억 반환, 빠르면 언제?",
-          "position": 5.6,
-          "impressions": 9,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://sisibibinote.kr/posts/ppp-rally-impeachment-after-special-counsel-bill/",
           "title": "국민의힘 ‘이재명 탄핵’ 외쳤지만 필요한 건 200표…왜 거리로?",
           "position": 6.5,
@@ -50,6 +42,14 @@
           "impressions": 7,
           "clicks": 0,
           "top_query": "추경호 1심 무죄"
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/yoon-election-law-appeal-397-refund-timeline/",
+          "title": "윤석열 2심도 당선무효형…국힘 397억 반환, 빠르면 언제?",
+          "position": 6,
+          "impressions": 7,
+          "clicks": 0,
+          "top_query": ""
         },
         {
           "url": "https://sisibibinote.kr/",
@@ -189,11 +189,11 @@
       ],
       "week": {
         "clicks": 1,
-        "impressions": 36,
+        "impressions": 33,
         "prev_clicks": 0,
-        "prev_impressions": 9,
-        "from": "2026-11-29",
-        "to": "2026-12-05"
+        "prev_impressions": 11,
+        "from": "2026-11-30",
+        "to": "2026-12-06"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
@@ -202,7 +202,7 @@
       ],
       "pages": 14,
       "clicks28": 3,
-      "impressions28": 94
+      "impressions28": 92
     },
     "forsmartlife": {
       "top": [
@@ -210,7 +210,7 @@
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
           "position": 7.7,
-          "impressions": 132,
+          "impressions": 130,
           "clicks": 4,
           "top_query": "석류 씨 먹어도 되나요"
         },
@@ -279,22 +279,6 @@
           "top_query": "춘곤증"
         },
         {
-          "url": "https://forsmartlife.com/",
-          "title": "",
-          "position": 1.3,
-          "impressions": 3,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
-          "url": "https://forsmartlife.com/about/",
-          "title": "",
-          "position": 2.7,
-          "impressions": 3,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://forsmartlife.com/category/health-routine/",
           "title": "",
           "position": 5.3,
@@ -311,20 +295,36 @@
           "top_query": ""
         },
         {
-          "url": "https://forsmartlife.com/contact/",
-          "title": "",
-          "position": 6,
-          "impressions": 3,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://forsmartlife.com/diabetes-symptoms-thirst-urination/",
           "title": "",
           "position": 10,
           "impressions": 3,
           "clicks": 0,
           "top_query": "당뇨 소변 횟수 디시"
+        },
+        {
+          "url": "https://forsmartlife.com/dry-cough-gerd-symptoms/",
+          "title": "",
+          "position": 43.7,
+          "impressions": 3,
+          "clicks": 0,
+          "top_query": "식도염 기침"
+        },
+        {
+          "url": "https://forsmartlife.com/spring-fatigue-habits/",
+          "title": "",
+          "position": 3.7,
+          "impressions": 3,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/turtle-neck-correction-routine/",
+          "title": "",
+          "position": 6.3,
+          "impressions": 3,
+          "clicks": 0,
+          "top_query": ""
         }
       ],
       "queries": [
@@ -494,11 +494,11 @@
       "low_ctr": [],
       "week": {
         "clicks": 0,
-        "impressions": 107,
+        "impressions": 93,
         "prev_clicks": 2,
-        "prev_impressions": 66,
-        "from": "2026-11-29",
-        "to": "2026-12-05"
+        "prev_impressions": 72,
+        "from": "2026-11-30",
+        "to": "2026-12-06"
       },
       "fix": [
         "구글 색인 안 된 글 3편 → 관리화면 검색 색인에서 요청",
@@ -506,7 +506,7 @@
       ],
       "pages": 52,
       "clicks28": 6,
-      "impressions28": 280
+      "impressions28": 274
     },
     "infobay": {
       "top": [
@@ -527,8 +527,8 @@
         "impressions": 2,
         "prev_clicks": 0,
         "prev_impressions": 0,
-        "from": "2026-11-29",
-        "to": "2026-12-05"
+        "from": "2026-11-30",
+        "to": "2026-12-06"
       },
       "fix": [
         "구글 색인 안 된 글 15편 → 관리화면 검색 색인에서 요청"
