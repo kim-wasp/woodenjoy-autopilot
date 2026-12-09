@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:02+09:00",
+  "updated": "2026-12-09T12:33+09:00",
   "items": [
     {
       "site": "sisibibi",
@@ -1892,13 +1892,24 @@
       "url": "https://sisibibinote.kr/posts/sanggo-meaning-pyongyang-drone-yoon-kim-supreme-co/"
     },
     {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-08-workplace-christmas-gift-how-much-2026",
+      "title": "직장 크리스마스 선물 얼마? 동료 1~3만원, 상사는 팀 이름이 편해요",
+      "platform": "threads",
+      "at": "2026-12-09T12:32:51+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-07-sash-gap-blocker-pad-vs-wind-strip",
       "title": "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판",
       "platform": "threads",
-      "at": "2026-12-09T12:30+09:00",
-      "state": "planned"
+      "at": "2026-12-09T12:33:31+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "infobay",
@@ -1961,15 +1972,6 @@
       "title": "두통 자주 와서 진통제 먹는다면 '주 2일'부터 세어 보세요",
       "platform": "blog",
       "at": "2026-12-11T07:00+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-08-workplace-christmas-gift-how-much-2026",
-      "title": "직장 크리스마스 선물 얼마? 동료 1~3만원, 상사는 팀 이름이 편해요",
-      "platform": "threads",
-      "at": "2026-12-11T12:30+09:00",
       "state": "planned"
     },
     {
