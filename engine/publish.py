@@ -540,7 +540,7 @@ def publish_instagram(site, d, post, dry):
     return {"instagram": _post(dry, f"{IG}/me/media_publish", {"creation_id": car["id"], "access_token": tok})["id"]}
 
 
-THREADS_CP_NOTE = "이 글엔 쿠팡 파트너스 링크가 있어서 구매하면 수수료를 받을 수 있어요"
+THREADS_CP_NOTE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."  # 12/9 사장님: 쿠팡이 제시한 문구 그대로 (블로그와 같은 문구)
 
 
 def threads_coupang(site, d, post, texts):
