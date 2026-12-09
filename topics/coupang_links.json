@@ -481,6 +481,45 @@
       "picked": "욕실의여왕 실리콘 스크래퍼 헤라 타일 줄눈 제거기/스크래퍼 1개+이지실리콘 2개, 1세트",
       "price": 15900,
       "rocket": false
+    },
+    {
+      "key": "50mm",
+      "name": "욕실 하수구 트랩 실리콘 개폐형 50mm",
+      "search": "욕실 하수구 트랩 50mm 실리콘",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9117843618&itemId=26819448980&vendorItemId=93789647022&traceid=V0-153-56b84f4a6937ae41&requestid=20261209201101827040544854&token=31850C%7CMIXED&pt=0&slot=9",
+      "status": "API 자동 (12/09) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-09-drain-odor-water-first-trap-size",
+      "after": "잰 지름에 맞는 걸로 고르세요",
+      "site": "woodenjoy",
+      "picked": "싱크대 베란다 배수구 배관 냄새 차단 실리콘 하수구트랩 40~50mm",
+      "price": 5700,
+      "rocket": true
+    },
+    {
+      "key": "70-75mm",
+      "name": "실리콘 배수구 트랩 70-75mm",
+      "search": "실리콘 배수구트랩 70-75mm",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8936552666&itemId=26128900533&vendorItemId=93109196577&traceid=V0-153-20ddd7a674ded121&clickBeacon=38753880-f3c1-11f1-8672-79faf6674af3%7E3&requestid=20261209201102581305408800&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (12/09) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-09-drain-odor-water-first-trap-size",
+      "after": "잰 지름에 맞는 걸로 고르세요",
+      "site": "woodenjoy",
+      "picked": "네스터몰 악취차단 밀착 실리콘 배수구 덮개, 그레이, 2개",
+      "price": 11000,
+      "rocket": true
+    },
+    {
+      "key": "post-17",
+      "name": "세탁기 배수구 냄새차단 트랩",
+      "search": "세탁기 배수구 트랩 냄새차단",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8761211361&itemId=28646290612&vendorItemId=95590421387&traceid=V0-153-123c787fe799b78e&requestid=20261209201103145042691289&token=31850C%7CGM&pt=0&slot=1",
+      "status": "API 자동 (12/09) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-09-drain-odor-water-first-trap-size",
+      "after": "세탁기 호스를 바닥 배수구에 그냥 꽂아 둔 집에 맞아요",
+      "site": "woodenjoy",
+      "picked": "설계가 다른 세탁기 배수구 트랩 하수구 냄새차단 역류 누수 방지",
+      "price": 8900,
+      "rocket": true
     }
   ]
 }
