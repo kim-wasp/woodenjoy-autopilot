@@ -544,9 +544,10 @@ THREADS_CP_NOTE = "이 글엔 쿠팡 파트너스 링크가 있어서 구매하�
 
 
 def threads_coupang(site, d, post, texts):
-    """12/7 사장님 결정: 쿠팡 필수 사이트(우드엔조이)의 구매 가이드 글(kind=buy)만, 링크 대댓글(마지막)에
+    """12/7 사장님 결정, 12/9 전체 글로 확대: 쿠팡 필수 사이트(우드엔조이) 글의 링크 대댓글(마지막)에
     대가성 문구(첫 줄) + 쿠팡 상품 1개 + 블로그 링크. 본문·댓글에는 링크를 넣지 않아요(노출 보호). 스레드 글자 수 500자 안."""
-    need = ((site.get("monetization") or {}).get("coupang") or {}).get("require") and post.get("kind") == "buy"
+    # 12/9 사장님: 구매 가이드만이면 2주에 1번꼴이라 너무 적어요 → 쿠팡 상품이 들어간 글이면 종류 상관없이 전부
+    need = ((site.get("monetization") or {}).get("coupang") or {}).get("require")
     if not need or not texts or "{LINK}" not in texts[-1]:
         return texts
     try:
