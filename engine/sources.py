@@ -95,7 +95,7 @@ def factcheck(md, urls):
     body = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", md)
     body = re.sub(r"<[^>]+>", " ", body)
     body = re.sub(r"(?m)^## (참고 자료|참고|출처).*", "", body, flags=re.S)
-    body = re.sub(r"(?m)^.*(이어 읽기|함께 보면|같이 보면).*$", "", body)  # 우리 다른 글 제목
+    body = re.sub(r"(?m)(이어 읽기|함께 보면|같이 보면).*$", "", body)  # 우리 다른 글 제목
     # 우리가 직접 잰 숫자(네이버 검색광고·데이터랩·서치 콘솔)는 웹 출처가 없어도 돼요
     body = re.sub(r"[^.\n]*(검색광고|데이터랩|키워드 도구|서치 ?콘솔|서치어드바이저)[^.\n]*", "", body)
     missing = []
