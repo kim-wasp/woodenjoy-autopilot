@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-10T07:37+09:00",
+  "updated": "2026-12-10T08:44+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-19-issue-0736",
-      "title": "⚡ 주택공급 3법, 19일 본회의 상정 여부와 여야가 갈리는 지점(민간 재개발 용적률 120% vs 130%)",
-      "platform": "threads",
-      "at": "2026-11-19T11:03:01+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
@@ -1892,13 +1882,23 @@
       "url": null
     },
     {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-10-issue-0744",
+      "title": "⚡ 한준호 청문회 '의혹 80여 개' 누가 센 건지, 확인된 것과 아직 안 된 것",
+      "platform": "threads",
+      "at": "2026-12-10T08:44+09:00",
+      "state": "planned"
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-08-sink-silicone-recaulk-wobble-check",
       "title": "세면대 실리콘 다시 쐈는데 또 갈라져요? 세면대부터 흔들어 보세요",
       "platform": "blog",
-      "at": "2026-12-10T08:00+09:00",
-      "state": "planned"
+      "at": "2026-12-10T08:44:57+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "sisibibi",
