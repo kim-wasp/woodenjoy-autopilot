@@ -50,3 +50,54 @@ def verify_article(md, keep_hosts=("link.coupang.com", "blog.naver.com/cafe_pean
                 line = line.replace(f"[{t}]({u})", t)
         out.append(line)
     return "\n".join(out), removed
+
+
+# ── 숫자 출처 대조 (12/9, claude-blog 의 factcheck 아이디어) ──────────────────
+# 글에 쓴 통계 숫자(%·배·명·건·억/조 원·징역 N년 등)가 출처 페이지에 실제로 있는지 봐요.
+# 출처를 하나도 못 열면(봇 차단 등) 판단하지 않아요. 가격(만 원)·크기·시간 같은 생활 숫자는 보지 않아요.
+STAT = re.compile(r"(\d[\d,]*(?:\.\d+)?)\s*(%p|%|퍼센트|배|명|건|억\s*원|억|조\s*원|조|개국|가구)"
+                  r"|(?:징역|구형|형량|금고)\s*(\d+)\s*년")
+_text_cache = {}
+
+
+def page_text(url):
+    if url in _text_cache:
+        return _text_cache[url]
+    t = ""
+    try:
+        r = requests.get(url, headers=UA, timeout=15, allow_redirects=True)
+        if r.status_code < 400 and "html" in r.headers.get("content-type", "html"):
+            r.encoding = r.apparent_encoding if not r.encoding or r.encoding.lower() == "iso-8859-1" else r.encoding
+            h = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", r.text)
+            t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h))
+            if len(t) < 300:  # 자바스크립트로만 그리는 페이지 → 못 본 걸로
+                t = ""
+    except requests.RequestException:
+        t = ""
+    _text_cache[url] = t
+    return t
+
+
+def _num(s):
+    return s.replace(",", "")
+
+
+def factcheck(md, urls):
+    """반환: {"checked": 연 출처 수, "missing": [출처에서 못 찾은 숫자 표현]}"""
+    skip = ("link.coupang.com", "blog.naver.com/cafe_peanut")
+    urls = [u for u in dict.fromkeys(urls) if u and not any(k in u for k in skip)][:8]
+    texts = [x for x in (page_text(u) for u in urls) if x]
+    if not texts:
+        return {"checked": 0, "missing": []}
+    pool = _num(" ".join(texts))
+    body = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", md)
+    body = re.sub(r"<[^>]+>", " ", body)
+    body = re.sub(r"(?m)^## (참고 자료|참고|출처).*", "", body, flags=re.S)
+    missing = []
+    for m in STAT.finditer(body):
+        n = _num(m.group(1) or m.group(3))
+        if not n or n in ("0", "1", "2", "100") and (m.group(2) or "") in ("%", "배"):
+            continue  # '2배', '100%' 같은 흔한 말은 넘어가요 (100% 과장은 따로 걸러요)
+        if not re.search(rf"(?<![\d.]){re.escape(n)}(?![\d])", pool):
+            missing.append(m.group(0).strip())
+    return {"checked": len(texts), "missing": list(dict.fromkeys(missing))[:8]}
