@@ -167,7 +167,8 @@
         "last_crawl": "2026-12-06T08:44:21Z",
         "checked": "2026-12-07T19:32+09:00"
       },
-      "g_requested": "2026-12-06 17:46"
+      "g_requested": "2026-12-06 17:46",
+      "n_requested": "2026-12-09 17:50"
     },
     "https://myinfobay.com/blog/night-shower-washing-machine-noise-rule-2026": {
       "site": "infobay",
@@ -186,7 +187,8 @@
         "last_crawl": "2026-12-06T08:44:20Z",
         "checked": "2026-12-07T19:32+09:00"
       },
-      "g_requested": "2026-12-06 17:46"
+      "g_requested": "2026-12-06 17:46",
+      "n_requested": "2026-12-09 17:50"
     },
     "https://myinfobay.com/blog/bad-service-review-star-rating-law-2026": {
       "site": "infobay",
@@ -205,7 +207,8 @@
         "last_crawl": "",
         "checked": "2026-12-07T19:32+09:00"
       },
-      "g_requested": "2026-12-06 17:29"
+      "g_requested": "2026-12-06 17:29",
+      "n_requested": "2026-12-09 17:50"
     },
     "https://myinfobay.com/blog/funeral-condolence-etiquette-mistakes-2026": {
       "site": "infobay",
@@ -1133,13 +1136,6 @@
       "state": "네이버 검색에 안 나옴"
     },
     {
-      "url": "https://myinfobay.com/blog/bad-service-review-star-rating-law-2026",
-      "engine": "naver",
-      "site": "infobay",
-      "title": "별점 1점 리뷰 고소당할까? 불친절은 의견, 거짓은 최대 7년",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
       "url": "https://sisibibinote.kr/posts/nhis-special-judicial-police-act-subcommittee-doct/",
       "engine": "naver",
       "site": "sisibibi",
@@ -1154,13 +1150,6 @@
       "state": "네이버 검색에 안 나옴"
     },
     {
-      "url": "https://myinfobay.com/blog/night-shower-washing-machine-noise-rule-2026",
-      "engine": "naver",
-      "site": "infobay",
-      "title": "밤 10시 샤워·세탁기 층간소음일까? 법은 제외, 규약은 '자제'",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
       "url": "https://sisibibinote.kr/posts/super-regional-special-zone-act-kefe-vs-civil-soci/",
       "engine": "naver",
       "site": "sisibibi",
@@ -1172,13 +1161,6 @@
       "engine": "naver",
       "site": "sisibibi",
       "title": "우주항공 특별법 11개월째 계류…사천·고흥 500명이 국회 간 이유",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://myinfobay.com/blog/year-end-party-skip-company-dinner-2026",
-      "engine": "naver",
-      "site": "infobay",
-      "title": "송년회 빠져도 될까? 회식 반복 권유는 괴롭힘 아니라는 노동부 사례",
       "state": "네이버 검색에 안 나옴"
     },
     {
