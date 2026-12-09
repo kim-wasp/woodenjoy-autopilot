@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-09T12:33+09:00",
+  "updated": "2026-12-09T12:34+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-16-ai-glasses-suneung-education-committee-report",
-      "title": "AI 안경 수능 대책, 매 교시 안경 점검…초소형 카메라는 ‘100% 못 잡아’",
-      "platform": "threads",
-      "at": "2026-11-18T20:19:07+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1908,6 +1898,16 @@
       "title": "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판",
       "platform": "threads",
       "at": "2026-12-09T12:33:31+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-09-issue-1136",
+      "title": "⚡ 주우재 층간소음 이사 고백, 참을지 말지 기준표와 요청 순서",
+      "platform": "threads",
+      "at": "2026-12-09T12:34:43+09:00",
       "state": "done",
       "url": null
     },
