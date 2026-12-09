@@ -85,16 +85,23 @@ def _num(s):
 def factcheck(md, urls):
     """반환: {"checked": 연 출처 수, "missing": [출처에서 못 찾은 숫자 표현]}"""
     skip = ("link.coupang.com", "blog.naver.com/cafe_peanut")
-    urls = [u for u in dict.fromkeys(urls) if u and not any(k in u for k in skip)][:8]
-    texts = [x for x in (page_text(u) for u in urls) if x]
+    urls = [u for u in dict.fromkeys(urls) if u and not any(k in u for k in skip)][:25]
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(8) as ex:
+        texts = [x for x in ex.map(page_text, urls) if x]
     if not texts:
         return {"checked": 0, "missing": []}
     pool = _num(" ".join(texts))
     body = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", md)
     body = re.sub(r"<[^>]+>", " ", body)
     body = re.sub(r"(?m)^## (참고 자료|참고|출처).*", "", body, flags=re.S)
+    body = re.sub(r"(?m)^.*(이어 읽기|함께 보면|같이 보면).*$", "", body)  # 우리 다른 글 제목
+    # 우리가 직접 잰 숫자(네이버 검색광고·데이터랩·서치 콘솔)는 웹 출처가 없어도 돼요
+    body = re.sub(r"[^.\n]*(검색광고|데이터랩|키워드 도구|서치 ?콘솔|서치어드바이저)[^.\n]*", "", body)
     missing = []
     for m in STAT.finditer(body):
+        if body[max(0, m.start() - 1):m.start()] == "제":
+            continue  # 형사소송법 제374조 같은 조문 번호
         n = _num(m.group(1) or m.group(3))
         if not n or n in ("0", "1", "2", "100") and (m.group(2) or "") in ("%", "배"):
             continue  # '2배', '100%' 같은 흔한 말은 넘어가요 (100% 과장은 따로 걸러요)

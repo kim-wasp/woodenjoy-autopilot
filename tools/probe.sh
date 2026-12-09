@@ -1,5 +1,5 @@
 #!/bin/bash
-# 12/9: 숫자 출처 대조(sources.factcheck) 시험 — 최근 글에서 출처에 없는 통계 숫자가 얼마나 잡히는지 (Claude 안 씀)
+# 12/9: 숫자 출처 대조 시험 2차 (출처 25개까지, 조문 번호·우리 측정치 제외) — Claude 안 씀
 python3 - <<'PY'
 import sys, json, re, glob
 sys.path.insert(0, "engine")
