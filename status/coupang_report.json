@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-08",
- "period": "2026-11-08 ~ 2026-12-07",
+ "updated": "2026-12-09",
+ "period": "2026-11-09 ~ 2026-12-08",
  "total_30d": {
-  "click": 8,
-  "order": 1,
+  "click": 12,
+  "order": 2,
   "cancel": 0,
-  "commission": 413.0,
-  "gmv": 13760.0
+  "commission": 1278.0,
+  "gmv": 42570.0
  },
  "daily": [
   {
@@ -48,6 +48,14 @@
    "cancel": 0,
    "commission": 0.0,
    "gmv": 0.0
+  },
+  {
+   "date": "20261208",
+   "click": 4,
+   "order": 1,
+   "cancel": 0,
+   "commission": 865.0,
+   "gmv": 28810.0
   }
  ],
  "orders": [
@@ -56,6 +64,34 @@
    "product": "제피드 마이크로 SD카드 블랙박스 메모리카드 UHS-I",
    "qty": 1,
    "commission": 413.0,
+   "ours": false
+  },
+  {
+   "date": "20261208",
+   "product": "프리메라 쓰리씨-히알루론산 세럼 메가 샷 겔마스크 36g",
+   "qty": 1,
+   "commission": 170.0,
+   "ours": false
+  },
+  {
+   "date": "20261208",
+   "product": "프리메라 피디알엔 나이아10 세럼 메가 샷 겔 마스크 34g",
+   "qty": 1,
+   "commission": 170.0,
+   "ours": false
+  },
+  {
+   "date": "20261208",
+   "product": "라네즈 립 슬리핑 마스크 베리 20g + 미니 3g x 2p 세트",
+   "qty": 1,
+   "commission": 396.0,
+   "ours": false
+  },
+  {
+   "date": "20261208",
+   "product": "리브온 대나무 효자손 2개 등긁개 등긁기 부모님 선물템",
+   "qty": 1,
+   "commission": 129.0,
    "ours": false
   }
  ],
@@ -77,6 +113,16 @@
   },
   "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터": {
    "clicks": 3,
+   "orders": 0,
+   "commission": 0
+  },
+  "세면대 실리콘 다시 쐈는데 또 갈라져요? 세면대부터 흔들어 보세요": {
+   "clicks": 2,
+   "orders": 0,
+   "commission": 0
+  },
+  "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓": {
+   "clicks": 2,
    "orders": 0,
    "commission": 0
   }

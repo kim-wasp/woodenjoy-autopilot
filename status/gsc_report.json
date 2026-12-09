@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:12+09:00",
+  "updated": "2026-12-09T22:45+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -14,16 +14,16 @@
         {
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
-          "position": 6,
-          "impressions": 19,
+          "position": 5.7,
+          "impressions": 22,
           "clicks": 1,
           "top_query": "당원권 정지 의미"
         },
         {
           "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
           "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
-          "position": 6.4,
-          "impressions": 12,
+          "position": 6,
+          "impressions": 13,
           "clicks": 0,
           "top_query": ""
         },
@@ -42,14 +42,6 @@
           "impressions": 7,
           "clicks": 0,
           "top_query": "추경호 1심 무죄"
-        },
-        {
-          "url": "https://sisibibinote.kr/posts/yoon-election-law-appeal-397-refund-timeline/",
-          "title": "윤석열 2심도 당선무효형…국힘 397억 반환, 빠르면 언제?",
-          "position": 6,
-          "impressions": 7,
-          "clicks": 0,
-          "top_query": ""
         },
         {
           "url": "https://sisibibinote.kr/",
@@ -73,6 +65,22 @@
           "position": 4,
           "impressions": 2,
           "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/yoon-election-law-appeal-397-refund-timeline/",
+          "title": "윤석열 2심도 당선무효형…국힘 397억 반환, 빠르면 언제?",
+          "position": 6,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
+          "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
+          "position": 8,
+          "impressions": 1,
+          "clicks": 1,
           "top_query": ""
         },
         {
@@ -110,14 +118,6 @@
         {
           "url": "https://sisibibinote.kr/posts/suneung-ban-10-years-bills-5-years-retroactive/",
           "title": "수능 응시제한 10년? 낸 법안은 5년, 지금 법은 1년",
-          "position": 10,
-          "impressions": 1,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
-          "url": "https://sisibibinote.kr/posts/us-midterm-korea/",
-          "title": "트럼프가 졌다고 한국이 편해질까? 아니요",
           "position": 10,
           "impressions": 1,
           "clicks": 0,
@@ -188,28 +188,28 @@
           "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
           "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
           "dir": "content/sisibibi/2026-11-24-confirmation-hearing-process-kang-geum-sil-hong-ik",
-          "position": 6.4,
-          "impressions": 12,
+          "position": 6,
+          "impressions": 13,
           "clicks": 0,
           "ctr": 0,
           "top_query": ""
         }
       ],
       "week": {
-        "clicks": 1,
-        "impressions": 34,
+        "clicks": 2,
+        "impressions": 25,
         "prev_clicks": 0,
-        "prev_impressions": 11,
-        "from": "2026-11-30",
-        "to": "2026-12-06"
+        "prev_impressions": 23,
+        "from": "2026-12-01",
+        "to": "2026-12-07"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
         "'조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리' 노출 28회인데 클릭 0회 → 제목을 '이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과' 찾는 사람에 맞게",
         "'추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다' 11.3위 (검색어 '추경호 1심 무죄') → 본문 보강하면 1페이지 가능"
       ],
-      "pages": 15,
-      "clicks28": 3,
+      "pages": 16,
+      "clicks28": 4,
       "impressions28": 93
     },
     "forsmartlife": {
@@ -217,26 +217,26 @@
         {
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
-          "position": 7.7,
-          "impressions": 139,
+          "position": 8.1,
+          "impressions": 142,
           "clicks": 4,
           "top_query": "석류 씨 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "position": 14.2,
-          "impressions": 30,
+          "position": 11.9,
+          "impressions": 39,
           "clicks": 0,
-          "top_query": "대봉감효능"
+          "top_query": "당뇨"
         },
         {
           "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
           "title": "",
-          "position": 44.4,
-          "impressions": 15,
+          "position": 43.6,
+          "impressions": 20,
           "clicks": 0,
-          "top_query": "운동 전 크레아틴"
+          "top_query": "운동안하고 크레아틴"
         },
         {
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
@@ -247,12 +247,12 @@
           "top_query": "역삼역 신경과 오른쪽 눈떨림 원인"
         },
         {
-          "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
+          "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "title": "",
-          "position": 23.6,
-          "impressions": 7,
-          "clicks": 0,
-          "top_query": "익힌 토마토 효능"
+          "position": 38,
+          "impressions": 8,
+          "clicks": 1,
+          "top_query": "독감 출근"
         },
         {
           "url": "https://forsmartlife.com/biumhwan-med-interaction-check/",
@@ -263,12 +263,12 @@
           "top_query": ""
         },
         {
-          "url": "https://forsmartlife.com/flu-isolation-return-work/",
+          "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
           "title": "",
-          "position": 26.5,
+          "position": 15.3,
           "impressions": 6,
-          "clicks": 1,
-          "top_query": "독감 출근"
+          "clicks": 0,
+          "top_query": "익힌 토마토 효능"
         },
         {
           "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
@@ -279,6 +279,22 @@
           "top_query": "ru21 복용법"
         },
         {
+          "url": "https://forsmartlife.com/category/health-routine/",
+          "title": "",
+          "position": 4.5,
+          "impressions": 4,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/category/symptom-management/",
+          "title": "",
+          "position": 3.5,
+          "impressions": 4,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
           "url": "https://forsmartlife.com/spring-fatigue-causes/",
           "title": "",
           "position": 28.2,
@@ -287,17 +303,25 @@
           "top_query": "춘곤증"
         },
         {
-          "url": "https://forsmartlife.com/category/health-routine/",
+          "url": "https://forsmartlife.com/spring-fatigue-habits/",
           "title": "",
-          "position": 5.3,
+          "position": 3,
+          "impressions": 4,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/about/",
+          "title": "",
+          "position": 1.3,
           "impressions": 3,
           "clicks": 0,
           "top_query": ""
         },
         {
-          "url": "https://forsmartlife.com/category/symptom-management/",
+          "url": "https://forsmartlife.com/contact/",
           "title": "",
-          "position": 4.3,
+          "position": 1.7,
           "impressions": 3,
           "clicks": 0,
           "top_query": ""
@@ -306,30 +330,6 @@
           "url": "https://forsmartlife.com/dementia-prevention-bad-habits/",
           "title": "",
           "position": 7,
-          "impressions": 3,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
-          "url": "https://forsmartlife.com/diabetes-symptoms-thirst-urination/",
-          "title": "",
-          "position": 10,
-          "impressions": 3,
-          "clicks": 0,
-          "top_query": "당뇨 소변 횟수 디시"
-        },
-        {
-          "url": "https://forsmartlife.com/dry-cough-gerd-symptoms/",
-          "title": "",
-          "position": 43.7,
-          "impressions": 3,
-          "clicks": 0,
-          "top_query": "식도염 기침"
-        },
-        {
-          "url": "https://forsmartlife.com/spring-fatigue-habits/",
-          "title": "",
-          "position": 3.7,
           "impressions": 3,
           "clicks": 0,
           "top_query": ""
@@ -372,6 +372,13 @@
           "position": 14.7
         },
         {
+          "query": "운동안하고 크레아틴",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 36
+        },
+        {
           "query": "식도염 기침",
           "url": "https://forsmartlife.com/dry-cough-gerd-symptoms/",
           "impressions": 2,
@@ -391,6 +398,13 @@
           "impressions": 1,
           "clicks": 0,
           "position": 39
+        },
+        {
+          "query": "운동 쉬는날 크레아틴",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 50
         },
         {
           "query": "운동 전 크레아틴",
@@ -461,20 +475,6 @@
           "impressions": 1,
           "clicks": 0,
           "position": 52
-        },
-        {
-          "query": "대봉감효능",
-          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 47
-        },
-        {
-          "query": "홍시 1개 칼로리",
-          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 42
         }
       ],
       "page2": [
@@ -482,11 +482,21 @@
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
           "dir": "content/forsmartlife/2026-11-25-daebong-persimmon-sugar-portion-diabetes-stomach",
-          "position": 14.2,
-          "impressions": 30,
+          "position": 11.9,
+          "impressions": 39,
           "clicks": 0,
           "ctr": 0,
-          "top_query": "대봉감효능"
+          "top_query": "당뇨"
+        },
+        {
+          "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
+          "title": "",
+          "dir": "",
+          "position": 15.3,
+          "impressions": 6,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": "익힌 토마토 효능"
         },
         {
           "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
@@ -502,19 +512,19 @@
       "low_ctr": [],
       "week": {
         "clicks": 0,
-        "impressions": 114,
-        "prev_clicks": 2,
-        "prev_impressions": 72,
-        "from": "2026-11-30",
-        "to": "2026-12-06"
+        "impressions": 140,
+        "prev_clicks": 1,
+        "prev_impressions": 70,
+        "from": "2026-12-01",
+        "to": "2026-12-07"
       },
       "fix": [
-        "구글 색인 안 된 글 3편 → 관리화면 검색 색인에서 요청",
-        "'대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배' 14.2위 (검색어 '대봉감효능') → 본문 보강하면 1페이지 가능"
+        "구글 색인 안 된 글 4편 → 관리화면 검색 색인에서 요청",
+        "'대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배' 11.9위 (검색어 '당뇨') → 본문 보강하면 1페이지 가능"
       ],
-      "pages": 52,
+      "pages": 50,
       "clicks28": 6,
-      "impressions28": 295
+      "impressions28": 323
     },
     "infobay": {
       "top": [
@@ -535,11 +545,11 @@
         "impressions": 2,
         "prev_clicks": 0,
         "prev_impressions": 0,
-        "from": "2026-11-30",
-        "to": "2026-12-06"
+        "from": "2026-12-01",
+        "to": "2026-12-07"
       },
       "fix": [
-        "구글 색인 안 된 글 15편 → 관리화면 검색 색인에서 요청"
+        "구글 색인 안 된 글 16편 → 관리화면 검색 색인에서 요청"
       ],
       "pages": 1,
       "clicks28": 0,
