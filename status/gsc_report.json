@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:45+09:00",
+  "updated": "2026-12-10T07:03+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -207,6 +207,74 @@
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
         "'조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리' 노출 28회인데 클릭 0회 → 제목을 '이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과' 찾는 사람에 맞게",
         "'추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다' 11.3위 (검색어 '추경호 1심 무죄') → 본문 보강하면 1페이지 가능"
+      ],
+      "losers": [],
+      "winners": [],
+      "new_queries": [
+        {
+          "query": "이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과",
+          "position": 1,
+          "impressions": 21,
+          "clicks": 0
+        },
+        {
+          "query": "당원권 정지 의미",
+          "position": 5.2,
+          "impressions": 5,
+          "clicks": 0
+        },
+        {
+          "query": "당원권 정지 뜻",
+          "position": 8,
+          "impressions": 3,
+          "clicks": 0
+        },
+        {
+          "query": "추경호 1심 무죄",
+          "position": 22.3,
+          "impressions": 3,
+          "clicks": 0
+        }
+      ],
+      "lost_queries": [],
+      "decay": [],
+      "cannibal": [],
+      "all_queries": [
+        {
+          "query": "이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과",
+          "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
+          "title": "조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리",
+          "impressions": 21,
+          "position": 1
+        },
+        {
+          "query": "당원권 정지 의미",
+          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
+          "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
+          "impressions": 5,
+          "position": 5.2
+        },
+        {
+          "query": "추경호 1심 무죄",
+          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
+          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
+          "impressions": 3,
+          "position": 22.3
+        },
+        {
+          "query": "당원권 정지 뜻",
+          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
+          "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
+          "impressions": 3,
+          "position": 8
+        },
+        {
+          "query": "당원권정지란",
+          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
+          "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
+          "impressions": 1,
+          "position": 2
+        }
       ],
       "pages": 16,
       "clicks28": 4,
@@ -522,6 +590,360 @@
         "구글 색인 안 된 글 4편 → 관리화면 검색 색인에서 요청",
         "'대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배' 11.9위 (검색어 '당뇨') → 본문 보강하면 1페이지 가능"
       ],
+      "losers": [],
+      "winners": [],
+      "new_queries": [
+        {
+          "query": "석류 씨 먹어도 되나요",
+          "position": 16.5,
+          "impressions": 6,
+          "clicks": 0
+        },
+        {
+          "query": "역삼역 신경과 오른쪽 눈떨림 원인",
+          "position": 64.2,
+          "impressions": 5,
+          "clicks": 0
+        },
+        {
+          "query": "독감 출근",
+          "position": 35,
+          "impressions": 3,
+          "clicks": 1
+        },
+        {
+          "query": "석류 씨앗 먹어도 되나요",
+          "position": 12.3,
+          "impressions": 3,
+          "clicks": 0
+        },
+        {
+          "query": "석류씨 먹어도 되나요",
+          "position": 14.7,
+          "impressions": 3,
+          "clicks": 0
+        }
+      ],
+      "lost_queries": [],
+      "decay": [],
+      "cannibal": [],
+      "all_queries": [
+        {
+          "query": "석류 씨 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 6,
+          "position": 16.5
+        },
+        {
+          "query": "역삼역 신경과 오른쪽 눈떨림 원인",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "title": "",
+          "impressions": 5,
+          "position": 64.2
+        },
+        {
+          "query": "독감 출근",
+          "url": "https://forsmartlife.com/flu-isolation-return-work/",
+          "title": "",
+          "impressions": 3,
+          "position": 35
+        },
+        {
+          "query": "석류 씨앗 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 3,
+          "position": 12.3
+        },
+        {
+          "query": "석류씨 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 3,
+          "position": 14.7
+        },
+        {
+          "query": "운동안하고 크레아틴",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "impressions": 2,
+          "position": 36
+        },
+        {
+          "query": "식도염 기침",
+          "url": "https://forsmartlife.com/dry-cough-gerd-symptoms/",
+          "title": "",
+          "impressions": 2,
+          "position": 60
+        },
+        {
+          "query": "눈밑 떨림 마그네슘",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "title": "",
+          "impressions": 2,
+          "position": 76.5
+        },
+        {
+          "query": "ru21 복용법",
+          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
+          "title": "",
+          "impressions": 1,
+          "position": 39
+        },
+        {
+          "query": "운동 쉬는날 크레아틴",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "impressions": 1,
+          "position": 50
+        },
+        {
+          "query": "운동 전 크레아틴",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "impressions": 1,
+          "position": 51
+        },
+        {
+          "query": "크레아틴 뇌",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "impressions": 1,
+          "position": 60
+        },
+        {
+          "query": "크레아틴 매일",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "impressions": 1,
+          "position": 47
+        },
+        {
+          "query": "크레아틴 먹다가 안먹으면",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "impressions": 1,
+          "position": 33
+        },
+        {
+          "query": "크레아틴 스푼 없을 때",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "impressions": 1,
+          "position": 33
+        },
+        {
+          "query": "크레아틴 스푼 없을때",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "impressions": 1,
+          "position": 30
+        },
+        {
+          "query": "크레아틴 언제",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "impressions": 1,
+          "position": 51
+        },
+        {
+          "query": "크레아틴 운동 전",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "impressions": 1,
+          "position": 59
+        },
+        {
+          "query": "크레아틴 운동전",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "impressions": 1,
+          "position": 54
+        },
+        {
+          "query": "크레아틴 유산소",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "impressions": 1,
+          "position": 52
+        },
+        {
+          "query": "당뇨",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "impressions": 1,
+          "position": 3
+        },
+        {
+          "query": "대봉감효능",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "impressions": 1,
+          "position": 47
+        },
+        {
+          "query": "홍시 1개 칼로리",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "impressions": 1,
+          "position": 42
+        },
+        {
+          "query": "홍시 당뇨",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "impressions": 1,
+          "position": 55
+        },
+        {
+          "query": "홍시 혈당",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "impressions": 1,
+          "position": 65
+        },
+        {
+          "query": "홍시 혈당지수",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "impressions": 1,
+          "position": 10
+        },
+        {
+          "query": "홍시당뇨",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "impressions": 1,
+          "position": 53
+        },
+        {
+          "query": "당뇨 소변 횟수 디시",
+          "url": "https://forsmartlife.com/diabetes-symptoms-thirst-urination/",
+          "title": "",
+          "impressions": 1,
+          "position": 10
+        },
+        {
+          "query": "눈 떨림 마그네슘 음식",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "title": "",
+          "impressions": 1,
+          "position": 64
+        },
+        {
+          "query": "눈꺼풀 떨림",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "title": "",
+          "impressions": 1,
+          "position": 66
+        },
+        {
+          "query": "눈떨림 마그네슘 음식",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "title": "",
+          "impressions": 1,
+          "position": 63
+        },
+        {
+          "query": "꽃가루 알레르기 대처법",
+          "url": "https://forsmartlife.com/pollen-allergy-symptoms-care/",
+          "title": "",
+          "impressions": 1,
+          "position": 6
+        },
+        {
+          "query": "석류 씨",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 1,
+          "position": 45
+        },
+        {
+          "query": "석류 씨앗",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 1,
+          "position": 53
+        },
+        {
+          "query": "석류씨",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 1,
+          "position": 44
+        },
+        {
+          "query": "석류씨앗",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 1,
+          "position": 55
+        },
+        {
+          "query": "석류씨앗 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 1,
+          "position": 10
+        },
+        {
+          "query": "씨 없는 석류",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 1,
+          "position": 40
+        },
+        {
+          "query": "씨앗",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 1,
+          "position": 1
+        },
+        {
+          "query": "씨없는 석류",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 1,
+          "position": 42
+        },
+        {
+          "query": "대상포진 면역력",
+          "url": "https://forsmartlife.com/seasonal-shingles-immunity-warning/",
+          "title": "",
+          "impressions": 1,
+          "position": 77
+        },
+        {
+          "query": "춘곤증",
+          "url": "https://forsmartlife.com/spring-fatigue-causes/",
+          "title": "",
+          "impressions": 1,
+          "position": 57
+        },
+        {
+          "query": "춘곤증 뜻",
+          "url": "https://forsmartlife.com/spring-fatigue-causes/",
+          "title": "",
+          "impressions": 1,
+          "position": 48
+        },
+        {
+          "query": "익힌 토마토 효능",
+          "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
+          "title": "",
+          "impressions": 1,
+          "position": 41
+        },
+        {
+          "query": "토마토 먹으면 좋은점",
+          "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
+          "title": "",
+          "impressions": 1,
+          "position": 10
+        }
+      ],
       "pages": 50,
       "clicks28": 6,
       "impressions28": 323
@@ -551,6 +973,13 @@
       "fix": [
         "구글 색인 안 된 글 16편 → 관리화면 검색 색인에서 요청"
       ],
+      "losers": [],
+      "winners": [],
+      "new_queries": [],
+      "lost_queries": [],
+      "decay": [],
+      "cannibal": [],
+      "all_queries": [],
       "pages": 1,
       "clicks28": 0,
       "impressions28": 4
