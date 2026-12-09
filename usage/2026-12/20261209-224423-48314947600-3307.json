@@ -1,0 +1,74 @@
+{
+"workflow": "스튜디오 글 만들기",
+"event": "workflow_dispatch",
+"run_id": "48314947600",
+"argv": [
+"engine/generate.py",
+"sisibibi",
+"--topic",
+"필리버스터 뜻, 국힘이 '모든 법안에 필버' 하면 정기국회 마지막 날 무슨 일이 생기나"
+],
+"entries": [
+{
+"t": "2026-12-09T22:44:01+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "글 쓰기(본문·SNS)",
+"where": "generate.generate",
+"model": "claude-sonnet-5-5",
+"input": 8,
+"cache_write": 99527,
+"cache_read": 94137,
+"output": 22426,
+"web_searches": 6,
+"sec": 159.8,
+"usd": 0.55192
+},
+{
+"t": "2026-12-09T22:44:07+09:00",
+"kind": "image",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 만들기",
+"where": "imagegen.generate",
+"model": "gemini-3.1-flash-image",
+"provider": "gemini",
+"count": 1,
+"usd": 0.067,
+"krw": 94
+},
+{
+"t": "2026-12-09T22:44:09+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 방향 검수",
+"where": "imagegen.orientation",
+"model": "claude-sonnet-5-5",
+"input": 481,
+"cache_write": 0,
+"cache_read": 0,
+"output": 98,
+"web_searches": 0,
+"sec": 1.2,
+"usd": 0.00194
+},
+{
+"t": "2026-12-09T22:44:22+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "AI 티 다듬기",
+"where": "generate.humanize",
+"model": "claude-sonnet-5-5",
+"input": 13625,
+"cache_write": 0,
+"cache_read": 0,
+"output": 1427,
+"web_searches": 0,
+"sec": 9.2,
+"usd": 0.04152
+}
+]
+}
