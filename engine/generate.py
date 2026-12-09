@@ -451,6 +451,24 @@ def search_query_block(site, topic):
               "5) keywords.main 에 이 검색어를 그대로 적어요.")
 
 
+GSC_SITE = {"sisibibi": "sisibibi", "forsmartlife": "forsmartlife", "infobay": "infobay"}
+
+
+def gsc_foothold(site_id, n=25):
+    """12/10 (open-seo-mcp-skills content-brief 방식): 구글에서 이미 우리 글이 노출되는 검색어를 알려 줘서
+    1) 같은 검색어를 노리는 새 글을 또 써서 서로 나눠 먹지 않게 2) 새 글 소제목·내부 링크에 활용하게"""
+    if site_id not in GSC_SITE:
+        return ""
+    g = ((load_json(ROOT / "status/gsc_report.json", {}) or {}).get("sites") or {}).get(GSC_SITE[site_id]) or {}
+    rows = g.get("all_queries") or []
+    if not rows:
+        return ""
+    lines = [f"- {r['query']} → {r['title'] or r['url']} ({r['position']}위, 노출 {r['impressions']})" for r in rows[:n]]
+    return ("[구글에서 이미 노출되는 우리 검색어 (최근 4주, 서치 콘솔)]\n" + "\n".join(lines)
+            + "\n규칙: 이번 글의 검색어가 위 목록과 같은 뜻이면 새 글로 같은 검색어를 또 노리지 말고, 다른 각도(대상·상황·최신 변화)로 검색어를 바꾸세요. "
+              "위 글은 내용이 이어질 때 내부 링크로 연결해요. 이번 주제와 관련된 위 검색어는 소제목이나 첫 문단에 자연스럽게 넣어도 돼요.")
+
+
 def build_prompt(site, topic, notes, view=None):
     blog = blog_kind(site) != "none"
     m = site.get("monetization") or {}
@@ -467,6 +485,9 @@ def build_prompt(site, topic, notes, view=None):
         links = [x for x in posts if x["url"]][-40:]
         if m.get("internal_links", True) and links:
             p.append("[내부 링크 후보 — 관련 있는 글만 본문에 2~3개 자연스럽게 [제목](주소)로]\n" + "\n".join(f"- {x['title']}: {x['url']}" for x in links))
+        gq = gsc_foothold(site["id"])
+        if gq:
+            p.append(gq)
         cp = coupang_items(site)
         funnel = (m.get("coupang") or {}).get("funnel") and "buy" in (site.get("topic_mix") or {})
         if funnel and not topic and site.get("_mix_turn") != "buy":

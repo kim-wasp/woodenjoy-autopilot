@@ -6,6 +6,11 @@ OpenSEO 가이드의 1~4번을 서치 콘솔 데이터로 그대로 해요 (추�
 3. 사이트마다 제일 먼저 고칠 것 3개
 4. 매주 월요일 지난주 성적 + 할 일 (휴대폰 알림)
 결과: status/gsc_report.json (관리화면 '구글 성적'), 월요일엔 ntfy 알림
+12/10 추가 (open-seo-mcp-skills 의 rank-tracking / seo-audit 방식, Ryze 유료 연결 없이 서치 콘솔로)
+5. 검색어 순위 변화: 최근 28일 vs 그 전 28일 → 떨어진 검색어(클릭 잃은 순), 새로 생긴 검색어
+6. 클릭이 30% 넘게 줄어든 글
+7. 같은 검색어에 우리 글 2편 이상이 나와 서로 클릭을 나눠 먹는 경우(카니발리제이션) → 한 편으로 합치거나 각도 나누기
+8. 사이트별 노출 검색어 목록(all_queries) → 글 만들 때 '이미 노출되는 검색어' 로 넘겨서 겹치는 새 글을 막아요
 비밀키: GSC_SA_JSON (index_check 와 같은 서비스 계정)
 사용: python3 tools/gsc_report.py [--notify]
 """
@@ -61,6 +66,10 @@ def analyze(tok, sid, prop, known):
     wk_end, wk_start = end, end - timedelta(days=6)
     wk = query(tok, prop, wk_start, wk_end, ["date"])
     prev = query(tok, prop, wk_start - timedelta(days=7), wk_start - timedelta(days=1), ["date"])
+    p_end, p_start = start - timedelta(days=1), start - timedelta(days=28)
+    prev_q = {r["keys"][0]: r for r in query(tok, prop, p_start, p_end, ["query"])}
+    prev_p = {r["keys"][0]: r for r in query(tok, prop, p_start, p_end, ["page"])}
+    cur_q = {r["keys"][0]: r for r in query(tok, prop, start, end, ["query"])}
     top_q = {}
     for r in pq:
         page, q = r["keys"]
@@ -81,6 +90,43 @@ def analyze(tok, sid, prop, known):
     allrows = sorted(({"url": r["keys"][0], "title": info(r["keys"][0]).get("title", ""), "position": round(r["position"], 1),
                        "impressions": r["impressions"], "clicks": r["clicks"], "top_query": top_q.get(r["keys"][0], {}).get("query", "")}
                       for r in pages), key=lambda x: -x["impressions"])
+    # 5. 검색어 순위 변화 (서치 콘솔이 실제로 보여 준 순위)
+    losers, new_q, winners = [], [], []
+    for q, r in cur_q.items():
+        o = prev_q.get(q)
+        if not o:
+            if r["impressions"] >= 3:
+                new_q.append({"query": q, "position": round(r["position"], 1), "impressions": r["impressions"], "clicks": r["clicks"]})
+            continue
+        d = r["position"] - o["position"]
+        row = {"query": q, "before": round(o["position"], 1), "after": round(r["position"], 1),
+               "clicks_before": o["clicks"], "clicks_after": r["clicks"], "impressions": r["impressions"]}
+        if d >= 2 and o["impressions"] >= 3:
+            losers.append(row)
+        elif d <= -2 and r["impressions"] >= 3:
+            winners.append(row)
+    lost = sorted(({"query": q, "position": round(o["position"], 1), "impressions": o["impressions"], "clicks": o["clicks"]}
+                   for q, o in prev_q.items() if q not in cur_q and o["impressions"] >= 3), key=lambda x: -x["impressions"])
+    losers.sort(key=lambda x: (-(x["clicks_before"] - x["clicks_after"]), -x["impressions"]))
+    winners.sort(key=lambda x: -x["impressions"])
+    new_q.sort(key=lambda x: -x["impressions"])
+    # 6. 클릭이 30% 넘게 줄어든 글
+    decay = []
+    for r in pages:
+        u = r["keys"][0]
+        o = prev_p.get(u)
+        if o and o["clicks"] >= 3 and r["clicks"] < o["clicks"] * 0.7:
+            decay.append({"url": u, "title": info(u).get("title", ""), "dir": info(u).get("dir", ""),
+                          "clicks_before": o["clicks"], "clicks_after": r["clicks"], "position": round(r["position"], 1)})
+    # 7. 같은 검색어에 우리 글 여러 편 (서로 나눠 먹기)
+    byq = {}
+    for r in pq:
+        page, q = r["keys"]
+        if r["impressions"] >= 2:
+            byq.setdefault(q, []).append({"url": page, "title": info(page).get("title", ""), "position": round(r["position"], 1),
+                                          "impressions": r["impressions"], "clicks": r["clicks"]})
+    cannibal = sorted(({"query": q, "impressions": sum(x["impressions"] for x in v), "pages": sorted(v, key=lambda x: x["position"])}
+                       for q, v in byq.items() if len({x["url"].split("#")[0] for x in v}) >= 2), key=lambda x: -x["impressions"])
     page2.sort(key=lambda x: -x["impressions"])
     lowctr.sort(key=lambda x: -x["impressions"])
     tot = lambda rows, k: sum(x[k] for x in rows)  # noqa: E731
@@ -102,10 +148,21 @@ def analyze(tok, sid, prop, known):
     if page2:
         x = page2[0]
         fix.append(f"'{x['title'] or x['url']}' {x['position']}위 (검색어 '{x['top_query']}') → 본문 보강하면 1페이지 가능")
+    if cannibal and cannibal[0]["impressions"] >= 5:
+        x = cannibal[0]
+        fix.append(f"검색어 '{x['query']}'에 우리 글 {len(x['pages'])}편이 같이 나와 클릭을 나눠요 → 한 편으로 합치거나 각도를 나누기")
+    if decay:
+        x = decay[0]
+        fix.append(f"'{x['title'] or x['url']}' 클릭 {x['clicks_before']} → {x['clicks_after']} → 최신 내용으로 보강")
     if not pages:
         fix.append("최근 4주 구글 노출이 거의 없어요 → 색인부터")
     return {"top": allrows[:15], "queries": sorted(({"query": r["keys"][1], "url": r["keys"][0], "impressions": r["impressions"], "clicks": r["clicks"], "position": round(r["position"], 1)} for r in pq), key=lambda x: -x["impressions"])[:20],
             "page2": page2[:10], "low_ctr": lowctr[:10], "week": week, "fix": fix[:3],
+            "losers": losers[:10], "winners": winners[:10], "new_queries": new_q[:10], "lost_queries": lost[:10],
+            "decay": decay[:10], "cannibal": cannibal[:10],
+            "all_queries": sorted(({"query": r["keys"][1], "url": r["keys"][0], "title": info(r["keys"][0]).get("title", ""),
+                                    "impressions": r["impressions"], "position": round(r["position"], 1)} for r in pq),
+                                  key=lambda x: -x["impressions"])[:150],
             "pages": len(pages), "clicks28": tot(pages, "clicks"), "impressions28": tot(pages, "impressions")}
 
 
@@ -119,7 +176,7 @@ def main():
         try:
             data["sites"][sid] = analyze(tok, sid, prop, known)
             s = data["sites"][sid]
-            print(f"{sid}: 4주 노출 {s['impressions28']} 클릭 {s['clicks28']} / 2페이지 {len(s['page2'])} / 클릭 적음 {len(s['low_ctr'])}")
+            print(f"{sid}: 4주 노출 {s['impressions28']} 클릭 {s['clicks28']} / 2페이지 {len(s['page2'])} / 클릭 적음 {len(s['low_ctr'])} / 떨어짐 {len(s['losers'])} 새 검색어 {len(s['new_queries'])} / 나눠 먹기 {len(s['cannibal'])} / 클릭 감소 글 {len(s['decay'])}")
         except Exception as e:  # noqa: BLE001
             data["sites"][sid] = {"error": str(e)[:200]}
             print(sid, "실패", e)

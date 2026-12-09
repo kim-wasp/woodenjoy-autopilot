@@ -251,3 +251,12 @@
 - 12/9 샤시 틈막이 글 스레드 링크 대댓글: 옛 문구 대댓글(17918518227554626) 지우고 새로 달았음(18225295180343011). 사장님 승인
 - 12/9 버그 수정: 네이버 글 주소(blog_url)를 uplika 가 올린 직후엔 안 줘서, 스레드 링크가 블로그 첫 화면(cafe_peanut)으로 간 글이 여럿 있었음(11/29, 11/30, 12/7 등). publish.naver_url(): 발행 직후 최대 2분, 스레드 올리기 전에 한 번 더 uplika GET /v1/posts/{id} 로 주소를 받아 저장
 - 12/9 사장님 지시: 스레드 링크는 검증해서 그 글 주소로만. publish.post_link_ok(): 네이버는 uplika 에 다시 물어 받은 blog.naver.com/<id>/<글번호> 와 맞는지, 그 밖은 첫 화면이 아닌지 + 실제로 열리는지. 안 맞으면 스레드를 올리지 않고 다음 차례(30분 뒤)에 다시 시도
+
+## 12/10 open-seo-mcp-skills (Ryze) 검토 → 필요한 것만 우리 것에
+- 통째 설치 안 함: 8개 스킬 모두 Ryze 유료 MCP(구글 서치 콘솔/GA4/구글 광고/DataForSEO 연결) 전제. 우리는 서치 콘솔을 서비스 계정으로 이미 직접 씀. 네이버는 대상 아님. GA4·광고는 연결 안 돼 있음
+- 가져온 것 (tools/gsc_report.py, 비용 0):
+  - rank-tracking: 최근 28일 vs 전 28일 검색어 순위 변화(losers/winners/new_queries/lost_queries)
+  - seo-audit: 클릭 30%+ 줄어든 글(decay), 같은 검색어에 우리 글 2편+(cannibal) → '먼저 고칠 것'에도 들어감
+  - content-brief: all_queries(노출 검색어 150개) → generate.gsc_foothold() 가 시시비비/forsmartlife/myinfobay 글 만들 때 프롬프트에 '이미 노출되는 우리 검색어' 25개 + 같은 검색어 새 글 금지 규칙
+- 관리화면 네이버 키우기 → 구글 검색 성적 카드에 나눠 먹기/순위 떨어짐/클릭 감소/새 검색어 표시
+- 안 가져온 것: ai-visibility(GA4 필요), backlink-check·competitor-gap(DataForSEO 유료), seo-vs-ads(광고 없음)
