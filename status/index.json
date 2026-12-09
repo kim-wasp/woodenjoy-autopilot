@@ -16,7 +16,8 @@
         "last_crawl": "",
         "checked": "2026-12-07T19:32+09:00"
       },
-      "g_requested": "2026-12-06 17:32"
+      "g_requested": "2026-12-06 17:32",
+      "n_requested": "2026-12-09 22:28"
     },
     "https://forsmartlife.com/norovirus-symptoms-prevention-disinfection/": {
       "site": "forsmartlife",
@@ -1133,15 +1134,7 @@
     "myinfobay.com": "sc-domain:myinfobay.com",
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
-  "late": [
-    {
-      "url": "https://forsmartlife.com/flu-vaccine-november-2026-free-eligibility-timing/",
-      "engine": "naver",
-      "site": "forsmartlife",
-      "title": "독감예방접종 11월에 맞아도 될까? 무료 대상·시기 2026 정리",
-      "state": "네이버 검색에 안 나옴"
-    }
-  ],
+  "late": [],
   "blog_missing": [],
   "updated": "2026-12-09T02:11+09:00",
   "google_on": true,
