@@ -82,6 +82,28 @@ def coupang_guard(site, d, post):
     return md2
 
 
+def naver_url(pid, tries=1):
+    """12/9: uplika 는 글을 올린 직후엔 주소(permalink)를 안 줄 때가 있어요 → 나중에 다시 물어봐요.
+    (주소 없이 스레드가 먼저 올라가서 링크가 블로그 첫 화면으로 간 글이 여럿 있었어요)"""
+    if not pid:
+        return None
+    try:
+        os.environ.setdefault("UPLIKA_API_KEY", secret("UPLIKA_API_KEY"))
+        from publish_naver import Uplika
+        api = Uplika(False)
+        for i in range(tries):
+            st = api.call("GET", f"/v1/posts/{pid}")
+            t = (st.get("targets") or [{}])[0]
+            url = st.get("permalink") or t.get("permalink") or t.get("url")
+            if url and re.search(r"blog\.naver\.com/[^/]+/\d+", url):
+                return url
+            if i < tries - 1:
+                time.sleep(15)
+    except Exception as e:  # noqa: BLE001
+        log(f"  네이버 글 주소 확인 실패: {str(e)[:120]}")
+    return None
+
+
 def publish_naver(site, d, post, dry):
     import re
     if not dry:
@@ -130,7 +152,10 @@ def publish_naver(site, d, post, dry):
     t = (res.get("targets") or [{}])[0]
     if t.get("status") == "failed":
         raise RuntimeError(f"네이버 업로드 실패: {t.get('error')}")
-    return {"blog": res.get("id"), "blog_url": res.get("permalink") or t.get("permalink")}
+    url = res.get("permalink") or t.get("permalink")
+    if not url and not dry:
+        url = naver_url(res.get("id"), tries=8)  # 최대 2분쯤 기다려 봐요
+    return {"blog": res.get("id"), "blog_url": url}
 
 
 # ---------- 앱 블로그 (커먼센스 /blog, Supabase) ----------
@@ -703,6 +728,14 @@ def publish(d, platform, dry=False):
     elif platform == "instagram":
         res = publish_instagram(site, d, post, dry)
     elif platform == "threads":
+        if site["blog"].get("platform") == "naver" and pub.get("blog") and not pub.get("blog_url") and not dry:
+            url = naver_url(pub["blog"], tries=4)
+            if url:
+                pub["blog_url"] = url
+                save_json(d / "post.json", post)
+                log(f"  네이버 글 주소 받음: {url}")
+            else:
+                log("  네이버 글 주소를 아직 못 받아서 스레드 링크가 블로그 첫 화면으로 가요")
         res = publish_threads(site, d, post, dry)
     else:
         raise SystemExit(f"알 수 없는 플랫폼 {platform}")
