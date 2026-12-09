@@ -33,7 +33,7 @@ import mdhtml  # noqa: E402
 SYSTEM = """당신은 한국어 블로그·SNS 콘텐츠로 수익을 내는 편집장입니다. 목표는 검색 유입·클릭·체류시간, 그리고 '거짓말 안 하는 곳'이라는 신뢰입니다.
 
 반드시 지킬 것
-1. 사실만 씁니다. 숫자·규격·제도·가격·통계는 웹 검색으로 확인한 것만 쓰고, 확인한 출처를 sources 에 남깁니다. 확인 못 한 내용은 빼세요.
+1. 사실만 씁니다. 숫자·규격·제도·가격·통계는 웹 검색으로 확인한 것만 쓰고, 확인한 출처를 sources 에 남깁니다. 확인 못 한 내용은 빼세요. 통계 숫자(%·명·건·억/조 원·징역 N년 등)는 sources 에 넣은 출처 페이지에 그대로 적힌 숫자만 쓰세요. 프로그램이 출처 페이지를 열어 숫자를 대조하고, 없으면 점검 실패예요.
 2. 후킹은 강하게, 내용은 사실로. 첫 줄·카드 표지·제목은 손해 회피("모르고 하면 손해"), 흔한 실수 지적, 반전, 본문 근거가 있는 구체적 숫자로 강하게 씁니다. 근거 없는 '100%·무조건·누구나·최고'는 쓰지 않습니다. 제목이 약속한 답은 본문에 반드시 있어야 합니다.
 3. 사람들이 실제로 쓰는 말을 씁니다(쇼핑몰 상품명·포털 검색어에서 쓰는 소비자 용어). 업계 용어는 괄호로 한 번만.
 4. 경험담·후기·사연을 지어내지 않습니다. 운영자의 경험은 [운영자 경험] 에 있는 것만 씁니다.
@@ -399,6 +399,7 @@ SEARCH_GUIDE = """[검색에서 클릭되고 인용되는 글 구조 — 모든 
 # ---------- 점검 실패 기록 → 다음 글에서 처음부터 피하기 ----------
 # 글마다 post.json 의 check_history 에 남겨요 (여러 승인 요청이 같은 파일을 고쳐 충돌하지 않게)
 _CHECK_HIST = []
+_FACTCHECK = {}  # 12/9 숫자 출처 대조 결과 (post.json factcheck)
 
 
 def _issue_kind(issue):
@@ -1331,6 +1332,17 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
         for u in re.findall(r"https?://link\.coupang\.com/\S+?(?=[)\s])", res.get("article_md") or ""):
             if u not in cp_urls:
                 issues.append(f"블로그: 등록되지 않은 쿠팡 링크 {u[:40]}")
+        # 12/9 숫자 출처 대조 (claude-blog factcheck 방식): 통계 숫자가 출처 페이지에 실제로 있는지 열어 봐요
+        if res.get("article_md") and not os.environ.get("MOCK_LLM"):
+            import sources as _src
+            urls = [x.get("url") for x in res.get("sources") or [] if isinstance(x, dict)] + _src.LINK_URL.findall(res["article_md"])
+            try:
+                fc = _src.factcheck(res["article_md"], urls)
+            except Exception as e:  # noqa: BLE001
+                fc = {"checked": 0, "missing": [], "error": str(e)[:80]}
+            _FACTCHECK.update(fc)
+            for w in fc["missing"]:
+                issues.append(f"블로그: 출처에서 못 찾은 숫자 '{w}' → 출처에 적힌 숫자로 고치거나, 그 숫자가 나온 출처를 sources 에 넣거나, 문장에서 빼기")
         if not issues:
             break
         log("  점검에 걸림 → 고치기:\n   - " + "\n   - ".join(issues))
@@ -1342,7 +1354,7 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
                        "threads" if x.startswith("스레드") else "article_md" for x in issues})
         if any("결론" in x for x in issues):
             need.append("conclusion")
-        if any("출처(sources)" in x for x in issues):
+        if any("출처(sources)" in x or "출처에서 못 찾은 숫자" in x for x in issues):
             need.append("sources")
         if any("쿠팡 링크가 없어요" in x for x in issues):
             need.append("coupang_wish")  # 링크는 프로그램이 넣어요: 상품 이름·검색어·넣을 문장(after)만 받기
@@ -1388,6 +1400,9 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
             post["korean_check"] = {"blog": site.pop("_korean_scan", None), "sns": sns}
         except Exception as e:  # noqa: BLE001
             log(f"  SNS AI 티 점검 건너뜀: {e}")
+    if _FACTCHECK:
+        post["factcheck"] = {**_FACTCHECK, "at": now_kst().isoformat(timespec="minutes")}
+        _FACTCHECK.clear()
     post["checks"] = {"ok": not issues, "issues": issues, "at": now_kst().isoformat(timespec="minutes")}
     if _CHECK_HIST:
         post["check_history"] = (post.get("check_history") or []) + _CHECK_HIST[:]

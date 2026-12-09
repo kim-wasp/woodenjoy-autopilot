@@ -30,6 +30,7 @@ def alive(url):
 
 
 LINK = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)")
+LINK_URL = re.compile(r"\]\((https?://[^)\s]+)\)")
 
 
 def verify_article(md, keep_hosts=("link.coupang.com", "blog.naver.com/cafe_peanut", "commonsense-one.vercel.app", "myinfobay.com")):
