@@ -1,0 +1,264 @@
+{
+  "id": "woodenjoy/2026-12-09-drain-odor-water-first-trap-size",
+  "site": "woodenjoy",
+  "title": "하수구 악취 제거, 세정제 부어도 또 냄새? 물 1리터부터 부어 보세요",
+  "status": "draft",
+  "created_at": "2026-12-09T20:12+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "하수구 악취 제거",
+    "sub": [
+      "하수구 냄새",
+      "욕실 하수구 트랩",
+      "배수구 트랩 사이즈",
+      "세탁기 배수구 냄새"
+    ]
+  },
+  "brief": {
+    "reader": "난방을 켠 뒤 욕실·베란다 배수구에서 하수구 냄새가 올라와 세정제를 부어 봤는데 며칠 뒤 다시 냄새가 나는 사람",
+    "question": "세정제로 안 잡히는 하수구 냄새는 뭘 먼저 하고 언제 트랩을 사야 하나?",
+    "answer": "배수구에 물을 1리터쯤 천천히 부어 물마개(봉수)를 채우는 게 먼저이고, 그래도 나면 덮개 밑 안쪽 구멍 지름을 재서 트랩을 고르면 돼요.",
+    "out_of_scope": "공용 배관 고압세척, 변기 플랜지 교체, 통기관 공사 방법",
+    "next_action": "냄새 나는 배수구에 물 1리터를 천천히 붓고 며칠 지켜보기"
+  },
+  "why_this_topic": "메인 키워드 후보 '하수구악취제거' 월 검색 450회(정보형). 위쪽 후보인 욕실실리콘곰팡이(510회, +31%)·온스테이곰팡이제거제(600회)는 최근 글(세면대 실리콘, 곰팡이 제거 스프레이, 창틀 곰팡이)과 겹쳐서 넘겼어요. 자동차습기제거는 사이트 주제와 안 맞아요. 하수구 냄새는 최근 30개 글에 없었고, 난방을 시작하면 실내가 건조해져 봉수가 빨리 마른다는 기사(국제뉴스, 13일 전)가 나와 12월에 쓰기 좋아요.",
+  "reader_research": {
+    "questions": [
+      "아파트 화장실에서 하수구냄새가 올라오는 이유는 무엇인가요? (아하 질문)",
+      "세정제를 부으면 하수구 냄새가 완전히 사라지나요?",
+      "욕실 배수구 트랩 사이즈는 어디를 재야 하나요? 덮개를 재요?"
+    ],
+    "reviews": [
+      "잘 된 점: 실리콘 개폐형 하수구 트랩을 끼운 뒤 3일이 지나도 냄새가 나지 않았다는 후기(오늘의집), 교체하고 한 달이 넘도록 냄새가 없었다는 후기(언제나 떡볶이바라기 블로그)",
+      "실패한 점: 욕조 배수구가 애매해서 35mm 배관용 트랩을 끼웠더니 물 빠지는 양이 줄어 샤워하는 동안 물이 차올랐다는 후기(b.mytears.org)"
+    ],
+    "issue": "난방으로 실내가 건조해지면 배수구 속 물이 빨리 말라서 난방 시작 직후 하수구 냄새가 나는 집이 많다는 기사(국제뉴스, 2026년 11월)"
+  },
+  "title_candidates": [
+    {
+      "title": "하수구 악취 제거, 세정제 부어도 또 냄새? 물 1리터부터 부어 보세요",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "하수구 악취 제거, 트랩 사기 전 덮개 말고 안쪽 구멍부터 재세요",
+      "pattern": "실수·손해",
+      "score": 8
+    },
+    {
+      "title": "하수구 악취 제거, 난방 켜고 냄새 심해진 욕실은 물부터 보세요",
+      "pattern": "대상·상황",
+      "score": 7
+    },
+    {
+      "title": "하수구 악취 제거, 물 부어도 냄새면 트랩·막힘·위층 셋 중 하나",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "하수구 악취 제거, 세정제보다 물 한 바가지가 먼저인 이유",
+      "pattern": "반전",
+      "score": 8
+    }
+  ],
+  "title_research": "상위 제목들은 '원인 5가지·총정리·완벽 해결'처럼 원인을 나열해요 / 우리는 '세정제 부었는데 며칠 뒤 또 냄새'라는 장면과 '물 1리터 → 덮개 밑 구멍 재기' 순서와 숫자를 제목에 바로 넣어요",
+  "meta_description": "세정제를 부어도 며칠 뒤 다시 올라오는 하수구 냄새는 배수구 밑 물마개가 말라서 나는 경우가 많아요. 물 1리터 붓는 순서, 덮개 말고 재야 하는 40~75mm 구멍, 업체를 불러야 하는 신호까지 담았어요.",
+  "hero_prompt": "Casual smartphone photo of a small Korean apartment bathroom floor, gray tile, a round stainless steel floor drain cover slightly lifted off to one side, a few hairs near the drain, a half-used plastic bottle of drain cleaner standing nearby, slightly tilted frame, mixed warm ceiling light and cool daylight, faint water spots and grout stains, a corner of a plastic bath stool at the edge, center of frame fairly plain, no people, no text, no logos, realistic, not staged",
+  "thumb_text": "세정제 부었는데\n또 하수구 냄새?",
+  "category": "",
+  "kind": "main",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "국제뉴스 - 욕실 곰팡이 냄새는 청소가 아니라 물 5cm의 문제였다",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3763777"
+    },
+    {
+      "title": "하수구냄새 원인과 제거 — 트랩·봉수·역류 냄새 잡는 법 (cicare)",
+      "url": "https://cicare.co.kr/guides/drain-odor-solutions/"
+    },
+    {
+      "title": "배수구 냄새 트랩 vs 세정제, 겨울에 올라오는 하수구 냄새를 잡으려면 (TILNOTE)",
+      "url": "https://tilnote.io/en/pages/6aeb4c603d5ca122011b0506"
+    },
+    {
+      "title": "욕실 배수구 트랩 사이즈, 사각 10.2x6.1cm냐 원형 70-75mm냐 재는 법 (TILNOTE)",
+      "url": "https://tilnote.io/en/pages/6add31e5053520860af46831"
+    },
+    {
+      "title": "화장실 하수구 트랩 사이즈 측정법: 배수구 구경별 선택·설치 (샘노트)",
+      "url": "https://saemnote.co.kr/bathroom-drain-trap-odor-block-guide/"
+    },
+    {
+      "title": "하수구트랩 설치방법과 사이즈 재는 법 (더콘)",
+      "url": "https://theconz.com/hasugutrap/install.html"
+    },
+    {
+      "title": "하수구 냄새(악취) 원인과 해결 방법 (마스터플러머)",
+      "url": "https://m-plumber.co.kr/case-22/"
+    },
+    {
+      "title": "오늘의집 - 악취의 주범 욕실 하수구 트랩 교체법",
+      "url": "https://ohou.se/advices/9161"
+    },
+    {
+      "title": "하수구 냄새 역류할 때-하수구트랩 셀프 교체법 (언제나 떡볶이바라기)",
+      "url": "https://dbidh.kr/168"
+    },
+    {
+      "title": "하수구 냄새와의 전쟁…",
+      "url": "https://b.mytears.org/2016/04/2578/"
+    },
+    {
+      "title": "용인 기흥 동백동 하수구 냄새 — 트랩 봉수가 마르면 생기는 일 (용인119)",
+      "url": "https://value119.com/blog/%EC%9A%A9%EC%9D%B8-%EA%B8%B0%ED%9D%A5-%EB%8F%99%EB%B0%B1%EB%8F%99-%EB%B0%B1%ED%98%84%EB%A7%88%EC%9D%84-%ED%95%98%EC%88%98%EA%B5%AC-%EB%83%84%EC%83%88-%ED%8A%B8%EB%9E%A9-%EB%B4%89%EC%88%98%EA%B0%80-%EB%A7%88%EB%A5%B4%EB%A9%B4-%EC%83%9D%EA%B8%B0%EB%8A%94-%EC%9D%BC-629"
+    },
+    {
+      "title": "배수구 냄새 잡는 법 (allzip)",
+      "url": "https://allzip.kr/posts/%EB%B0%B0%EC%88%98%EA%B5%AC-%EB%83%84%EC%83%88-%ED%95%B4%EA%B2%B0/"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "퀴즈형",
+    "ending": "의견",
+    "cover_hooks": [
+      "세정제 부었는데 또 냄새, 왜?",
+      "하수구 냄새 잡는 1순위, A·B·C 중 뭐?",
+      "트랩 사이즈, 덮개 재면 틀려요"
+    ],
+    "caption": "난방 켜고 일주일, 욕실 문만 열면 하수구 냄새가 훅.\n\n세정제는 배수구 속 머리카락·비누때 냄새만 줄여요. 하수관에서 올라오는 냄새는 배수구 밑 고인 물이 마른 탓이라 물 1리터를 천천히 붓는 게 먼저예요.\n물이 안 빠지면 더 붓지 말고 막힘부터 보세요. 트랩을 살 땐 덮개 말고 그 밑 구멍 지름을 재야 하고요.\n\n두 문제 다 맞히셨어요? 여러분 집은 냄새가 욕실 바닥 배수구에서 올라와요, 세면대 쪽에서 올라와요?\n\n집수리 노트 #19\n#셀프집수리 #하수구냄새 #하수구트랩 #욕실냄새"
+  },
+  "threads": {
+    "style": "퀴즈",
+    "hooks": [
+      "하수구 냄새에 세정제 한 통, 돈만 버림",
+      "난방 켜자마자 욕실서 하수구 냄새 훅",
+      "하수구 냄새 1순위, A B C 중 뭐게?"
+    ],
+    "posts": [
+      "하수구 냄새에 세정제 한 통, 돈만 버림\n부을 땐 괜찮다가 며칠 뒤 또 훅 올라오는 거 진짜 짜증 나지.\n난방 켜고 나서 이러는 집 많더라.\nA 방향제 B 세정제 C 물 한 바가지\n너라면 셋 중에 뭐부터 해?",
+      "정답은 C야. 배수구 밑에 고인 물(봉수)이 마르면 하수관 냄새가 그냥 올라오거든.\n1. 물 1리터쯤 천천히 부어\n2. 물이 안 빠지고 꾸르륵거리면 더 붓지 말고 막힘부터 봐\n3. 며칠 뒤 또 나면 트랩을 바꿔. 사이즈는 덮개 말고 그 밑 구멍 지름이야. 덮개는 90~115mm, 구멍은 40~75mm라서 덮개 재면 틀려",
+      "구멍 크기별로 뭘 사야 하는지, 업체 불러야 하는 신호까지 여기 정리했어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "coupang_wish": [
+    {
+      "name": "욕실 하수구 트랩 실리콘 개폐형 50mm",
+      "search": "욕실 하수구 트랩 50mm 실리콘",
+      "why": "덮개 밑 안쪽 구멍이 45~52mm로 잰 아파트·빌라 욕실 바닥 배수구",
+      "after": "잰 지름에 맞는 걸로 고르세요"
+    },
+    {
+      "name": "실리콘 배수구 트랩 70-75mm",
+      "search": "실리콘 배수구트랩 70-75mm",
+      "why": "안쪽 구멍이 70~75mm인 넓은 원형 배수구",
+      "after": "잰 지름에 맞는 걸로 고르세요"
+    },
+    {
+      "name": "세탁기 배수구 냄새차단 트랩",
+      "search": "세탁기 배수구 트랩 냄새차단",
+      "why": "세탁기 호스를 바닥 배수구에 그냥 꽂아 둔 집",
+      "after": "세탁기 호스를 바닥 배수구에 그냥 꽂아 둔 집에 맞아요"
+    }
+  ],
+  "dead_links_removed": [
+    "https://krinfor.co.kr/%EC%94%BD%ED%81%AC%EB%8C%80-%EB%B0%B0%EC%88%98%EA%B5%AC-%EC%95%85%EC%B7%A8-%EC%B0%A8%EB%8B%A8%ED%95%98%EB%8A%94-%ED%95%98%EC%88%98%EA%B5%AC-%ED%8A%B8%EB%9E%A9-%EC%85%80%ED%94%84-%EA%B5%90%EC%B2%B4/"
+  ],
+  "factcheck": {
+    "checked": 10,
+    "missing": [],
+    "at": "2026-12-09T20:13+09:00"
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 글자 수 3066자 (기준 1,200~2,800자)",
+      "블로그: 표가 없어요",
+      "카드: 7장: '며칠 지켜보기' 칸은 앞 장(3장 '안 빠지면 점검')이나 블로그 글·캡션 어디에도 없는 내용이에요. 글에는 물이 안 빠지면 더 붓지 말고 막힘부터 보라고 되어 있어서, 요약 칸이 본문과 맞지 않아요."
+    ],
+    "at": "2026-12-09T20:13+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-09T20:11+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 4066자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-09T20:12+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3133자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-09T20:12+09:00",
+      "kind": "카드: N장: 위쪽 '보기' 박스(A 덮개 겉 / B 안쪽 구멍)와 아래 A·B 줄(겉 철판 덮개 폭 / 덮개 밑 배관 폭)이 같은 선택지를 두 번 보여 줌. 한 장 안에서 내용이 반복되고 불필요하게 복잡함",
+      "text": "카드: 4장: 위쪽 '보기' 박스(A 덮개 겉 / B 안쪽 구멍)와 아래 A·B 줄(겉 철판 덮개 폭 / 덮개 밑 배관 폭)이 같은 선택지를 두 번 보여 줌. 한 장 안에서 내용이 반복되고 불필요하게 복잡함"
+    },
+    {
+      "at": "2026-12-09T20:13+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3066자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-09T20:13+09:00",
+      "kind": "블로그: 표가 없어요",
+      "text": "블로그: 표가 없어요"
+    },
+    {
+      "at": "2026-12-09T20:13+09:00",
+      "kind": "카드: N장: '며칠 지켜보기' 칸은 앞 장(N장 '안 빠지면 점검')이나 블로그 글·캡션 어디에도 없는 내용이에요. 글에는 물이 안 빠지면 더 붓지 말고 막힘부터 보라고 되어 있어서, 요약 칸이 본문과 맞지 않아요",
+      "text": "카드: 7장: '며칠 지켜보기' 칸은 앞 장(3장 '안 빠지면 점검')이나 블로그 글·캡션 어디에도 없는 내용이에요. 글에는 물이 안 빠지면 더 붓지 말고 막힘부터 보라고 되어 있어서, 요약 칸이 본문과 맞지 않아요."
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 10050,
+        "output_tokens": 3560,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0028
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 219725,
+        "output_tokens": 31350,
+        "web_searches": 4,
+        "calls": 3,
+        "usd": 1.5459
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 33275,
+        "output_tokens": 5313,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.1197
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 1.7354,
+    "claude_usd": 1.3577,
+    "google_usd": 0.067,
+    "other_usd": 0.0,
+    "google_krw": 94,
+    "total_usd": 1.7354,
+    "total_krw": 2430,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
