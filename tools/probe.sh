@@ -1,6 +1,6 @@
 #!/bin/bash
 # 12/10: 구글 검색 성적에 순위 변화·나눠 먹기·클릭 감소 추가 → 한 번 돌려서 결과 저장 (Claude 안 씀, 알림 안 보냄)
-python3 tools/gsc_report.py
+pip install -q cryptography && python3 tools/gsc_report.py
 python3 - <<'PY'
 import json
 d = json.load(open("status/gsc_report.json"))
