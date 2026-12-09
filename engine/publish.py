@@ -104,6 +104,34 @@ def naver_url(pid, tries=1):
     return None
 
 
+def post_link_ok(site, d, post):
+    """스레드에 걸 링크가 '그 글'의 주소인지 확인해요. 없거나 틀리면 다시 받아 오고, 그래도 안 되면 False.
+    - 네이버: blog.naver.com/<아이디>/<글번호> 꼴이어야 하고, uplika 에 다시 물어 받은 주소와 같아야 해요
+    - 그 밖: 사이트 첫 화면이 아니고, 실제로 열려야 해요"""
+    pub = post.setdefault("published", {})
+    url = pub.get("blog_url") or ""
+    home = (site.get("url") or "").rstrip("/")
+    if site["blog"].get("platform") == "naver":
+        real = naver_url(pub.get("blog"), tries=4) if pub.get("blog") else None
+        if real and real != url:
+            log(f"  블로그 글 주소 확인: {url or '(없음)'} → {real}")
+            pub["blog_url"] = url = real
+            save_json(d / "post.json", post)
+        if not re.search(r"blog\.naver\.com/[^/]+/\d+", url or ""):
+            return False
+    elif not url or url.rstrip("/") == home:
+        return False
+    try:
+        sys.path.insert(0, str(ROOT / "engine"))
+        import sources
+        if not sources.alive(url):
+            log(f"  블로그 글 주소가 열리지 않아요: {url}")
+            return False
+    except Exception:  # noqa: BLE001
+        pass
+    return True
+
+
 def publish_naver(site, d, post, dry):
     import re
     if not dry:
@@ -728,14 +756,10 @@ def publish(d, platform, dry=False):
     elif platform == "instagram":
         res = publish_instagram(site, d, post, dry)
     elif platform == "threads":
-        if site["blog"].get("platform") == "naver" and pub.get("blog") and not pub.get("blog_url") and not dry:
-            url = naver_url(pub["blog"], tries=4)
-            if url:
-                pub["blog_url"] = url
-                save_json(d / "post.json", post)
-                log(f"  네이버 글 주소 받음: {url}")
-            else:
-                log("  네이버 글 주소를 아직 못 받아서 스레드 링크가 블로그 첫 화면으로 가요")
+        # 12/9 사장님: 스레드에 거는 블로그 링크는 검증해서 그 글의 주소로만 (블로그 첫 화면 링크 금지)
+        if not dry and not post_link_ok(site, d, post):
+            log("  블로그 글 주소를 아직 확인 못 해서 스레드는 다음 차례(30분 뒤)에 올려요")
+            return
         res = publish_threads(site, d, post, dry)
     else:
         raise SystemExit(f"알 수 없는 플랫폼 {platform}")
