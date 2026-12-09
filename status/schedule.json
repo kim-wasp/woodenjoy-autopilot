@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:03+09:00",
+  "updated": "2026-12-09T21:03+09:00",
   "items": [
     {
       "site": "woodenjoy",
@@ -1927,17 +1927,9 @@
       "dir": "content/infobay/2026-12-08-workplace-christmas-gift-how-much-2026",
       "title": "직장 크리스마스 선물 얼마? 동료 1~3만원, 상사는 팀 이름이 편해요",
       "platform": "instagram",
-      "at": "2026-12-09T21:00+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-03-mold-remover-spray-gel-wallpaper-guide",
-      "title": "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준",
-      "platform": "instagram",
-      "at": "2026-12-09T21:00+09:00",
-      "state": "planned"
+      "at": "2026-12-09T21:03:54+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "woodenjoy",
@@ -1960,8 +1952,8 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap",
-      "title": "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓",
+      "dir": "content/woodenjoy/2026-12-03-mold-remover-spray-gel-wallpaper-guide",
+      "title": "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준",
       "platform": "instagram",
       "at": "2026-12-10T21:00+09:00",
       "state": "planned"
@@ -1978,10 +1970,19 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-06-winter-insulated-curtain-length-gap",
+      "title": "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓",
+      "platform": "instagram",
+      "at": "2026-12-11T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-07-sash-gap-blocker-pad-vs-wind-strip",
       "title": "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판",
       "platform": "instagram",
-      "at": "2026-12-11T21:00+09:00",
+      "at": "2026-12-14T21:00+09:00",
       "state": "planned"
     },
     {
@@ -1990,7 +1991,7 @@
       "dir": "content/woodenjoy/2026-12-08-sink-silicone-recaulk-wobble-check",
       "title": "세면대 실리콘 다시 쐈는데 또 갈라져요? 세면대부터 흔들어 보세요",
       "platform": "instagram",
-      "at": "2026-12-14T21:00+09:00",
+      "at": "2026-12-15T21:00+09:00",
       "state": "planned"
     }
   ]
