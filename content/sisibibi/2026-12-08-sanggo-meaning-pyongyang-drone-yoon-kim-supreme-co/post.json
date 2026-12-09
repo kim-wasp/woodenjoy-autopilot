@@ -239,5 +239,10 @@
     "total_krw": 1200,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-08T22:34+09:00"
+  "approved_at": "2026-12-08T22:34+09:00",
+  "published": {
+    "blog": "posts/2026-12-09-sanggo-meaning-pyongyang-drone-yoon-kim-supreme-co",
+    "blog_url": "https://sisibibinote.kr/posts/sanggo-meaning-pyongyang-drone-yoon-kim-supreme-co/",
+    "blog_at": "2026-12-09T12:02:14+09:00"
+  }
 }
