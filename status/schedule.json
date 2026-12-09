@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-09T22:33+09:00",
+  "updated": "2026-12-09T22:48+09:00",
   "items": [
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-11-16-wall-hole-filling-putty-1mm-two-coats",
-      "title": "벽구멍 메우기, 퍼티 한 번에 두껍게 바르면 갈라져요… 1mm씩 2번",
-      "platform": "blog",
-      "at": "2026-11-19T10:28:42+09:00",
-      "state": "done",
-      "url": "https://blog.naver.com/cafe_peanut/224483099714"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-19-issue-0833",
-      "title": "⚡ 수능 날 미역국, 의사는 먹어도 된다는데 고3 딸 도시락엔 안 싸준다는 이유",
-      "platform": "threads",
-      "at": "2026-11-19T11:01:50+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
@@ -1921,12 +1901,30 @@
       "state": "planned"
     },
     {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-09-filibuster-meaning-last-day-regular-session-10-bil",
+      "title": "필리버스터 뜻, '모든 법안' 걸어도 자정에 끝나는데 10건은 왜 밀렸나",
+      "platform": "blog",
+      "at": "2026-12-10T12:00+09:00",
+      "state": "planned"
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-08-sink-silicone-recaulk-wobble-check",
       "title": "세면대 실리콘 다시 쐈는데 또 갈라져요? 세면대부터 흔들어 보세요",
       "platform": "threads",
       "at": "2026-12-10T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-09-filibuster-meaning-last-day-regular-session-10-bil",
+      "title": "필리버스터 뜻, '모든 법안' 걸어도 자정에 끝나는데 10건은 왜 밀렸나",
+      "platform": "threads",
+      "at": "2026-12-10T19:30+09:00",
       "state": "planned"
     },
     {
