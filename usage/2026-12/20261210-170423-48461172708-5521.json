@@ -1,0 +1,59 @@
+{
+"workflow": "속보 감지",
+"event": "workflow_dispatch",
+"run_id": "48461172708",
+"argv": [
+"engine/issue.py",
+"watch"
+],
+"entries": [
+{
+"t": "2026-12-10T17:03:37+09:00",
+"kind": "claude",
+"site": "infobay",
+"task": "속보 감지",
+"purpose": "속보 고르기",
+"where": "issue.pick",
+"model": "claude-haiku-5-5",
+"input": 5799,
+"cache_write": 0,
+"cache_read": 0,
+"output": 1483,
+"web_searches": 0,
+"sec": 8.8,
+"usd": 0.00132
+},
+{
+"t": "2026-12-10T17:04:09+09:00",
+"kind": "claude",
+"site": "infobay",
+"task": "속보 감지",
+"purpose": "속보 글 쓰기",
+"where": "issue.write",
+"model": "claude-sonnet-5-5",
+"input": 6,
+"cache_write": 32610,
+"cache_read": 12565,
+"output": 3844,
+"web_searches": 2,
+"sec": 31.8,
+"usd": 0.14249
+},
+{
+"t": "2026-12-10T17:04:23+09:00",
+"kind": "claude",
+"site": "woodenjoy",
+"task": "속보 감지",
+"purpose": "속보 고르기",
+"where": "issue.pick",
+"model": "claude-haiku-5-5",
+"input": 2840,
+"cache_write": 0,
+"cache_read": 0,
+"output": 378,
+"web_searches": 0,
+"sec": 2.4,
+"usd": 0.00047
+}
+]
+}
