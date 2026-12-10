@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-09-filibuster-meaning-last-day-regular-session-10-bil",
   "site": "sisibibi",
   "title": "필리버스터 뜻, '모든 법안' 걸어도 자정에 끝나는데 10건은 왜 밀렸나",
-  "status": "ready",
+  "status": "published",
   "created_at": "2026-12-09T22:44+09:00",
   "requested_topic": "필리버스터 뜻, 국힘이 '모든 법안에 필버' 하면 정기국회 마지막 날 무슨 일이 생기나",
   "keywords": {
@@ -231,6 +231,12 @@
   "published": {
     "blog": "posts/2026-12-10-filibuster-meaning-last-day-regular-session-10-bil",
     "blog_url": "https://sisibibinote.kr/posts/filibuster-meaning-last-day-regular-session-10-bil/",
-    "blog_at": "2026-12-10T12:02:33+09:00"
+    "blog_at": "2026-12-10T12:02:33+09:00",
+    "threads": [
+      "18135052846697983",
+      "17974586061379236",
+      "18148566964718234"
+    ],
+    "threads_at": "2026-12-10T20:02:51+09:00"
   }
 }

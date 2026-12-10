@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:14+09:00",
+  "updated": "2026-12-10T20:04+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1892,12 +1892,22 @@
       "url": null
     },
     {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-09-filibuster-meaning-last-day-regular-session-10-bil",
+      "title": "필리버스터 뜻, '모든 법안' 걸어도 자정에 끝나는데 10건은 왜 밀렸나",
+      "platform": "threads",
+      "at": "2026-12-10T20:02:51+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-10-issue-1703",
       "title": "⚡ 조합 경비 축의금 20만원에 직명·이름 적은 밀양 조합장 고발 (12/10)",
       "platform": "threads",
-      "at": "2026-12-10T17:14+09:00",
+      "at": "2026-12-10T20:04+09:00",
       "state": "planned"
     },
     {
@@ -1906,7 +1916,7 @@
       "dir": "content/infobay/2026-12-10-issue-1321",
       "title": "⚡ 남은 연차 10일, 월 300만원이면 114만원어치인데 회사 서류 한 장에 0원 될 수도",
       "platform": "threads",
-      "at": "2026-12-10T17:14+09:00",
+      "at": "2026-12-10T20:04+09:00",
       "state": "planned"
     },
     {
@@ -1915,16 +1925,7 @@
       "dir": "content/sisibibi/2026-12-10-issue-0744",
       "title": "⚡ 한준호 청문회 '의혹 80여 개' 누가 센 건지, 확인된 것과 아직 안 된 것",
       "platform": "threads",
-      "at": "2026-12-10T17:14+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-09-filibuster-meaning-last-day-regular-session-10-bil",
-      "title": "필리버스터 뜻, '모든 법안' 걸어도 자정에 끝나는데 10건은 왜 밀렸나",
-      "platform": "threads",
-      "at": "2026-12-10T19:30+09:00",
+      "at": "2026-12-10T20:04+09:00",
       "state": "planned"
     },
     {
