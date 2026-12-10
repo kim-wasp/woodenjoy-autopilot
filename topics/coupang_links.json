@@ -520,6 +520,45 @@
       "picked": "설계가 다른 세탁기 배수구 트랩 하수구 냄새차단 역류 누수 방지",
       "price": 8900,
       "rocket": true
+    },
+    {
+      "key": "2kg",
+      "name": "탄성줄눈 2kg (분말 줄눈 시멘트)",
+      "search": "탄성줄눈 2kg 욕실 줄눈시멘트",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9799775788&itemId=29344076309&vendorItemId=96257428628&traceid=V0-153-be650c128c4a010c&requestid=20261210202101154082086316&token=31850C%7CMIXED&pt=0&slot=7",
+      "status": "API 자동 (12/10) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-10-elastic-grout-buying-guide-scrape-2-3mm",
+      "after": "우리 집 줄눈 상태에 맞는 한 줄만 고르면 돼요",
+      "site": "woodenjoy",
+      "picked": "아덱스 메지 FG4 탄성줄눈 2kg 고탄성 칼라메지 무기질 향균 줄눈제 욕실 주방 바닥",
+      "price": 8000.0,
+      "rocket": false
+    },
+    {
+      "key": "post-18",
+      "name": "튜브형 줄눈 보수제",
+      "search": "줄눈 보수제 튜브형 욕실",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9788966700&itemId=29308516932&vendorItemId=96161761274&traceid=V0-153-ad24ecb0b40fa022&clickBeacon=c804df30-f48b-11f1-b9bc-6be331defaad%7E3&requestid=20261210202101795099784117&token=31850C%7CMIXED&pt=1&slot=2",
+      "status": "API 자동 (12/10) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-10-elastic-grout-buying-guide-scrape-2-3mm",
+      "after": "우리 집 줄눈 상태에 맞는 한 줄만 고르면 돼요",
+      "site": "woodenjoy",
+      "picked": "Gaayou 타일 줄눈 보수제 욕실 줄눈 셀프 시공 실버펄 메꾸미 접합제 수성 줄눈보수제 화장실 바닥 타일 벽면 싱크대용 짜기 좋은 점도 방수 ",
+      "price": 8900,
+      "rocket": true
+    },
+    {
+      "key": "2",
+      "name": "2액형 줄눈 보수제 셀프 키트",
+      "search": "2액형 줄눈 셀프 시공 키트",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9660240799&itemId=28878676200&vendorItemId=95814875490&traceid=V0-153-487dda1c231e2d3c&clickBeacon=c83ae350-f48b-11f1-a128-9d8a8495858c%7E3&requestid=20261210202102148314240331&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (12/10) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-10-elastic-grout-buying-guide-scrape-2-3mm",
+      "after": "우리 집 줄눈 상태에 맞는 한 줄만 고르면 돼요",
+      "site": "woodenjoy",
+      "picked": "짹짹몰 한번에싹 고급 타일 보수 줄눈 보수제 펜 셀프 시공 마커펜, 백색, 4개",
+      "price": 14300,
+      "rocket": true
     }
   ]
 }
