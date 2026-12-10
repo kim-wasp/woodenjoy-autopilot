@@ -1,0 +1,217 @@
+{
+  "created": "2026-12-10T21:29+09:00",
+  "table": "cards",
+  "fields": [
+    "statement",
+    "track",
+    "category",
+    "region_scope",
+    "locale",
+    "source",
+    "correct_answer",
+    "is_event",
+    "status"
+  ],
+  "items": [
+    {
+      "row": {
+        "statement": "점심시간에 하는 회식도 업무의 연장이다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": true,
+        "status": "draft"
+      },
+      "issue": "연말 송년회가 저녁 술자리에서 점심 식사나 공연·전시 관람 같은 '점심·문화 회식'으로 바뀌는 회사가 늘고 있다.",
+      "source": {
+        "title": "연말 송년회 '점심·문화 회식' 대세…워라밸 반갑다 vs 업무 연장·소통 단절",
+        "url": "https://news.nate.com/view/20261204n02778"
+      },
+      "why": "술 부담이 줄었다는 반응이 있는 반면, 점심시간에 상사와 마주 앉는 건 휴식을 뺏기는 일이라는 반응도 있다. 직급·가정 상황·술 여부에 따라 체감이 크게 다르다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "송년회 대신 그 비용을 현금으로 받는 게 낫다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": true,
+        "status": "draft"
+      },
+      "issue": "미국 직장인 4명 중 3명이 회사 송년회 대신 현금 보너스를 택하겠다고 답한 조사가 소개됐다.",
+      "source": {
+        "title": "송년회 대신 돈으로 주세요…美직장인 4명중 3명 연말회식 '극혐'",
+        "url": "https://m.news.nate.com/view/20261129n05066"
+      },
+      "why": "국내 인크루트 조사(지난해 11월 말~12월 초, 직장인 888명)에서는 송년회가 필요하다는 응답이 58.8%였다. 20대 47.5%, 50대 이상 68.9%로 나이가 많을수록 높았다. 세대에 따라 '모임의 가치'를 보는 기준이 갈린다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "송년회에 빠질 땐 솔직한 이유를 말해도 된다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": true,
+        "status": "draft"
+      },
+      "issue": "미국 설문에서 응답자의 46.7%가 송년회에 불참하려고 핑계를 지어낸 적이 있다고 답했다.",
+      "source": {
+        "title": "송년회 대신 돈으로 주세요…美직장인 4명중 3명 연말회식 '극혐'",
+        "url": "https://m.news.nate.com/view/20261129n05066"
+      },
+      "why": "불참 이유로는 가족이나 친구와 시간을 보내고 싶어서(41.5%)가 가장 많았다. 솔직하게 말하는 게 맞다는 쪽과, 분위기상 사정을 대는 게 무난하다는 쪽이 갈린다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "사장이 계산만 하고 먼저 간 2차에는 남지 않아도 된다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": true,
+        "status": "draft"
+      },
+      "issue": "송년회 2차에서 사장이 계산을 마치고 먼저 귀가한 뒤 남은 직원이 다치면 산재인지가 쟁점이 된 사례가 소개됐다.",
+      "source": {
+        "title": "[겨울엔 이거지] 송년회 2차, 사장이 계산하고 먼저 갔다…남은 직원이 다치면 산재일까",
+        "url": "https://www.dailian.co.kr/news/view/1723933/%EA%B2%A8%EC%9A%B8%EC%97%94-%EC%9D%B4%EA%B1%B0%EC%A7%80-%EC%86%A1%EB%85%84%ED%9A%8C-2%EC%B0%A8-%EC%82%AC%EC%9E%A5-%EA%B3%84%EC%82%B0-2026"
+      },
+      "why": "항소심은 사업주가 계산을 마치고 노래방을 나간 때 공식 회식이 끝났다고 봤다. 다만 기사 부제는 대법원이 노래방 밖 사고도 업무상 재해로 보고 파기환송했다고 전한다. '언제까지가 회식인가'에 대한 직장인들의 감각이 서로 다르다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "회식 방식은 팀원 의견을 모아 정해야 한다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": true,
+        "status": "draft"
+      },
+      "issue": "송년회가 점심·문화 회식으로 바뀌는 흐름 속에서, 누가 어떻게 방식을 정할지가 새 쟁점이 됐다.",
+      "source": {
+        "title": "연말 송년회 '점심·문화 회식' 대세…워라밸 반갑다 vs 업무 연장·소통 단절",
+        "url": "https://news.nate.com/view/20261204n02778"
+      },
+      "why": "한 조직문화 전문가는 구성원 의견을 사전에 수렴해 부담 없는 연말 문화를 만들어야 한다고 조언했다. 반면 한 팀장은 문화 회식도 취향을 맞추기 어려워 기획하는 쪽엔 또 다른 스트레스라고 했다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "손실이 난 시기에 투자 관련 유머를 올리는 건 눈치 없는 일이다",
+        "track": "NORM",
+        "category": "돈",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "LS증권이 SNS에 올린 게시물을 두고 개인투자자들 사이에서 갑론을박이 벌어졌다.",
+      "source": {
+        "title": "꿈꾸던 평단이 되었나요?…증권사 SNS에 개미들 ‘발칵’",
+        "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04198406645676552"
+      },
+      "why": "최근 주가 하락으로 손실을 본 투자자가 적지 않은 상황에서 상황을 가볍게 여긴다는 비판이 나왔다. 반면 단순한 유머에 과민 반응이라는 의견도 있었다. 상대가 힘든 시기에 그 일을 소재로 농담해도 되는지 기준이 갈린다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "격식 있는 행사에서는 오래 앉아 있어도 바른 자세를 유지하는 게 예의다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "시상식 같은 긴 행사에서 참석자의 자세와 태도를 두고 누리꾼 시선이 갈렸다.",
+      "source": {
+        "title": "김유정·혜리 무슨 일…연예인 겨냥 '논란' 트집 그만 [이슈in] · 쟁점 정리",
+        "url": "https://supple.kr/news/cmxhcjfo65ohgcpr9qxozxtd8"
+      },
+      "why": "장시간 행사에서 계속 올곧은 자세를 유지하기 어렵고, 잠시 몸을 기댄 것으로 예의를 논하는 건 과하다는 반론이 제기됐다. 반대로 공식 자리의 기본 예의라는 시각도 있어 행사 성격에 따라 기준이 다르다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "눈에 띄는 문신은 직업 이미지에 맞게 가리는 게 좋다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "시상식에서 드러난 문신을 이미지와 맞지 않는다고 본 일부 부정적 의견이 나왔다.",
+      "source": {
+        "title": "김유정·혜리 무슨 일…연예인 겨냥 '논란' 트집 그만 [이슈in] · 쟁점 정리",
+        "url": "https://supple.kr/news/cmxhcjfo65ohgcpr9qxozxtd8"
+      },
+      "why": "직업 때문에 특정 이미지에 맞춰 외모와 스타일을 유지할 의무는 없다는 반박도 있다. 업종·고객 응대 여부·사내 규정에 따라 기준이 달라진다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "직원이 올린 근무 영상이 매출을 키웠다면 회사는 따로 보상해야 한다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "토스트 가게 아르바이트생의 1인칭 근무 영상이 화제가 되자, 본사가 해당 직원에게 현금 500만원을 지급했다.",
+      "source": {
+        "title": "“토스트 구웠을 뿐인데”…이삭토스트 알바생, 본사서 500만원 받은 사연",
+        "url": "https://www.ajunews.com/view/20261207140724634"
+      },
+      "why": "일부 가맹점주는 영상 덕분에 매출이 2배 늘었다는 댓글을 남겼다. 개인 콘텐츠가 회사 이익으로 이어질 때 보상 의무가 있는지, 감사 표시면 충분한지 의견이 갈릴 수 있다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "주문이 몰려 배달이 늦어져도 가게 사정을 이해해야 한다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": true,
+        "status": "draft"
+      },
+      "issue": "알바생 근무 영상이 화제가 되면서 이삭토스트 주문량이 급증했다.",
+      "source": {
+        "title": "알바생 영상 홀린 듯 보더니 주문도 폭주…이삭토스트, 전 매장에 홍삼 쐈다",
+        "url": "https://www.mt.co.kr/society/2026/12/10/2026121016173679709"
+      },
+      "why": "서울 세종대로 일대 매장 10여 곳에서는 주문이 폭주해 배달 서비스가 일시 중단되는 일도 벌어졌다. 바쁜 날엔 기다리는 게 맞다는 쪽과, 시간을 약속하고 받은 주문이면 지켜야 한다는 쪽이 갈린다.",
+      "status": "pending"
+    }
+  ]
+}
