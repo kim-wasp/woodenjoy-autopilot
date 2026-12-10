@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-10-elastic-grout-buying-guide-scrape-2-3mm",
   "site": "woodenjoy",
   "title": "탄성줄눈 덧발랐더니 또 들떠요? 사기 전 2~3mm 파낼 수 있나부터",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-10T20:21+09:00",
   "requested_topic": "",
   "keywords": {
@@ -179,7 +179,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -249,10 +249,11 @@
     "usd": 2.3018,
     "claude_usd": 1.5111,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 2.3018,
     "total_krw": 3220,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
-  }
+  },
+  "approve_note": "이미지를 너무 오래된 집이나 너무 오래된 것들로 하지 않았으면 좋겠음.\n오늘 이미지도 타일 주변이 너무 더러움, 실제로 저렇게 오래되거나 저렇게 더럽지 않아도 교체하거나 시공을 하게되는 경우도 있으니 좀더 현실, 현대에 가까운 이미지로 제작할것."
 }
