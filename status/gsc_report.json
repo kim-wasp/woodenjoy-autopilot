@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:03+09:00",
+  "updated": "2026-12-10T13:42+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -44,14 +44,6 @@
           "top_query": "추경호 1심 무죄"
         },
         {
-          "url": "https://sisibibinote.kr/",
-          "title": "",
-          "position": 26,
-          "impressions": 2,
-          "clicks": 1,
-          "top_query": ""
-        },
-        {
           "url": "https://sisibibinote.kr/posts/livelihood-benefit-35-percent-2030-emergency-300k/",
           "title": "생계급여 35%? 2027년엔 32% 그대로…30만원은 선지급",
           "position": 8,
@@ -68,19 +60,19 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/yoon-election-law-appeal-397-refund-timeline/",
-          "title": "윤석열 2심도 당선무효형…국힘 397억 반환, 빠르면 언제?",
-          "position": 6,
-          "impressions": 2,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
           "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
           "position": 8,
           "impressions": 1,
           "clicks": 1,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/",
+          "title": "",
+          "position": 51,
+          "impressions": 1,
+          "clicks": 0,
           "top_query": ""
         },
         {
@@ -118,6 +110,14 @@
         {
           "url": "https://sisibibinote.kr/posts/suneung-ban-10-years-bills-5-years-retroactive/",
           "title": "수능 응시제한 10년? 낸 법안은 5년, 지금 법은 1년",
+          "position": 10,
+          "impressions": 1,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/us-midterm-korea/",
+          "title": "트럼프가 졌다고 한국이 편해질까? 아니요",
           "position": 10,
           "impressions": 1,
           "clicks": 0,
@@ -197,14 +197,14 @@
       ],
       "week": {
         "clicks": 2,
-        "impressions": 25,
+        "impressions": 15,
         "prev_clicks": 0,
-        "prev_impressions": 23,
-        "from": "2026-12-01",
-        "to": "2026-12-07"
+        "prev_impressions": 32,
+        "from": "2026-12-02",
+        "to": "2026-12-08"
       },
       "fix": [
-        "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
+        "구글 색인 안 된 글 2편 → 관리화면 검색 색인에서 요청",
         "'조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리' 노출 28회인데 클릭 0회 → 제목을 '이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과' 찾는 사람에 맞게",
         "'추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다' 11.3위 (검색어 '추경호 1심 무죄') → 본문 보강하면 1페이지 가능"
       ],
@@ -277,16 +277,16 @@
         }
       ],
       "pages": 16,
-      "clicks28": 4,
-      "impressions28": 93
+      "clicks28": 3,
+      "impressions28": 91
     },
     "forsmartlife": {
       "top": [
         {
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
-          "position": 8.1,
-          "impressions": 142,
+          "position": 8.2,
+          "impressions": 140,
           "clicks": 4,
           "top_query": "석류 씨 먹어도 되나요"
         },
@@ -580,11 +580,11 @@
       "low_ctr": [],
       "week": {
         "clicks": 0,
-        "impressions": 140,
+        "impressions": 126,
         "prev_clicks": 1,
-        "prev_impressions": 70,
-        "from": "2026-12-01",
-        "to": "2026-12-07"
+        "prev_impressions": 72,
+        "from": "2026-12-02",
+        "to": "2026-12-08"
       },
       "fix": [
         "구글 색인 안 된 글 4편 → 관리화면 검색 색인에서 요청",
@@ -944,9 +944,9 @@
           "position": 10
         }
       ],
-      "pages": 50,
+      "pages": 49,
       "clicks28": 6,
-      "impressions28": 323
+      "impressions28": 320
     },
     "infobay": {
       "top": [
@@ -967,8 +967,8 @@
         "impressions": 2,
         "prev_clicks": 0,
         "prev_impressions": 0,
-        "from": "2026-12-01",
-        "to": "2026-12-07"
+        "from": "2026-12-02",
+        "to": "2026-12-08"
       },
       "fix": [
         "구글 색인 안 된 글 16편 → 관리화면 검색 색인에서 요청"

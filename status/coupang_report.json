@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09",
- "period": "2026-11-09 ~ 2026-12-08",
+ "updated": "2026-12-10",
+ "period": "2026-11-10 ~ 2026-12-09",
  "total_30d": {
-  "click": 12,
-  "order": 2,
+  "click": 14,
+  "order": 3,
   "cancel": 0,
-  "commission": 1278.0,
-  "gmv": 42570.0
+  "commission": 3249.0,
+  "gmv": 108250.0
  },
  "daily": [
   {
@@ -56,6 +56,14 @@
    "cancel": 0,
    "commission": 865.0,
    "gmv": 28810.0
+  },
+  {
+   "date": "20261209",
+   "click": 2,
+   "order": 1,
+   "cancel": 0,
+   "commission": 1971.0,
+   "gmv": 65680.0
   }
  ],
  "orders": [
@@ -93,6 +101,13 @@
    "qty": 1,
    "commission": 129.0,
    "ours": false
+  },
+  {
+   "date": "20261209",
+   "product": "설화수 퍼펙팅 쿠션 파운데이션 에어리 본품 15g + 리필 15g 세트",
+   "qty": 1,
+   "commission": 1971.0,
+   "ours": false
   }
  ],
  "by_post": {
@@ -122,6 +137,11 @@
    "commission": 0
   },
   "방한방풍커튼 달았는데 창가 그대로? 창틀에서 끊긴 길이 탓": {
+   "clicks": 2,
+   "orders": 0,
+   "commission": 0
+  },
+  "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판": {
    "clicks": 2,
    "orders": 0,
    "commission": 0
