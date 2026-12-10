@@ -14,7 +14,8 @@
       "match": 2,
       "status": "승인",
       "created": "2026-12-10T13:42+09:00",
-      "approved_at": "2026-12-10 17:11"
+      "approved_at": "2026-12-10 17:11",
+      "note": "2026-12-10 20:55 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지"
     }
   ]
 }
