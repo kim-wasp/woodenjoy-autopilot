@@ -2,7 +2,7 @@
   "id": "forsmartlife/2026-12-09-frequent-headache-lifestyle-check-painkiller-days-",
   "site": "forsmartlife",
   "title": "두통 자주 와서 진통제 먹는다면 '주 2일'부터 세어 보세요",
-  "status": "ready",
+  "status": "published",
   "created_at": "2026-12-09T07:24+09:00",
   "requested_topic": "두통이 자주 반복될 때 생활습관부터 확인할 것과 병원 신호\n카테고리: 증상 관리\n이 글이 답할 질문: 잦은 두통에서 수면·식사·스트레스 같은 생활 요인을 어떻게 점검하고, 언제 진료를 받아야 하는가?\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 9,690회, 12월 시기 주제, 네이버 검색 최근 2주 -2%(데이터랩)",
   "keywords": {
@@ -204,5 +204,10 @@
     "total_krw": 1550,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-09T08:10+09:00"
+  "approved_at": "2026-12-09T08:10+09:00",
+  "published": {
+    "blog": 1935,
+    "blog_url": "https://forsmartlife.com/frequent-headache-lifestyle-check-painkiller-days/",
+    "blog_at": "2026-12-11T07:01:53+09:00"
+  }
 }
