@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-10-impeachment-meaning-cho-hee-dae-169-votes-constitu",
   "site": "sisibibi",
   "title": "탄핵소추 뜻, 169표 가결돼도 파면은 아직: 헌재 6명 찬성 필요",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-10T22:11+09:00",
   "requested_topic": "탄핵심판 절차, 조희대 대법원장 탄핵안 169표 가결 뒤 헌재에서는 무슨 일이 벌어지나",
   "keywords": {
@@ -204,7 +204,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -259,7 +259,7 @@
     "usd": 1.1544,
     "claude_usd": 0.8271,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 1.1544,
     "total_krw": 1620,
