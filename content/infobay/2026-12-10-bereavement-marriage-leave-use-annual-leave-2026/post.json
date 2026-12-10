@@ -1,0 +1,265 @@
+{
+  "id": "infobay/2026-12-10-bereavement-marriage-leave-use-annual-leave-2026",
+  "site": "infobay",
+  "title": "경조사휴가 없다며 연차 쓰라는 회사, 합법일까",
+  "status": "draft",
+  "created_at": "2026-12-10T20:14+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "경조사휴가",
+    "sub": [
+      "경조사휴가 일수",
+      "경조사휴가 증빙서류",
+      "장례예절"
+    ]
+  },
+  "brief": {
+    "reader": "결혼이나 장례로 휴가를 내려는데 회사에서 '그런 규정 없다, 연차 써라'라는 말을 들은 직장인",
+    "question": "경조사휴가가 없다며 연차를 쓰라고 하는 회사, 합법인가요?",
+    "answer": "경조사휴가는 법정휴가가 아니라 취업규칙이 정하는 약정휴가라서, 규정이 없으면 연차로 처리해도 문제가 없고 규정이 있는데 연차로 돌리면 위법이에요.",
+    "out_of_scope": "개별 회사 분쟁의 승패 판단, 5인 미만 사업장의 세부 법리, 경조금(축의금·조의금) 액수",
+    "next_action": "회사 규정집에서 '경조사휴가' 또는 '특별휴가' 조항을 찾아 일수·유급·휴일 산입 문구를 확인하기"
+  },
+  "why_this_topic": "메인 키워드 '경조사휴가'는 월 검색 2,260회로 후보 중 가장 많고 최근 2주 검색은 +0%로 꾸준해요. 오늘(2026-12-10) 이데일리가 '장례식도 2주 전에 연차 신청' 메신저 대화 확산을 보도해 지금 화제예요. 최근 글은 축의금·조의금 같은 돈 주제가 많아서, 휴가 제도 주제는 겹치지 않아요. 급등 연관어 '연말'(월 8,880회, +31%)처럼 연말 회사 분위기와도 맞아요.",
+  "reader_research": {
+    "questions": [
+      "경조사 휴가를 연차로 처리하는데 문제 없는 건가요? (아하 노무사 Q&A 제목)",
+      "회사에서 경조사 휴가 어디까지 주나요? 고모부가 돌아가셨는데 연차 쓰라던데요 (아하 Q&A)",
+      "토요일, 일요일이 경조휴가날인 경우 일수에 포함되나요? (서울시사회복지사협회 상담 제목)"
+    ],
+    "reviews": [
+      "직원 7명 헤어샵에서 외할머니 장례 때 사장이 '우리 매장은 따로 그런 건 없다'며 연차를 권해 서운했다는 사례 (뉴시스 직장인 완생)",
+      "고모부 상에 개인 연차를 쓰라는 말을 들은 질문자에게 노무사가 방계 친족은 경조휴가를 대부분 주지 않는다고 답한 사례 (아하 Q&A)"
+    ],
+    "issue": "2026-12-10 이데일리 보도: 인사팀장이 돌잔치·결혼식·장례식 모두 연차를 2주 전에 신청하라고 공지한 메신저 대화가 온라인에 확산. 실제 직장 대화인지는 확인되지 않았다는 보도도 있음(위키트리)."
+  },
+  "title_candidates": [
+    {
+      "title": "경조사휴가 없다며 연차 쓰라는 회사, 합법일까",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "경조사휴가 규정이 있는데 연차 쓰라면 위법이에요",
+      "pattern": "결론 먼저",
+      "score": 8
+    },
+    {
+      "title": "경조사휴가 법으로 정해진 줄 알았죠? 회사 규정이에요",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "경조사휴가 금요일 부친상이면 목요일까지 쉬나요",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "경조사휴가 공무원 5일 vs 민간 3~5일, 누가 더 쉬나",
+      "pattern": "비교",
+      "score": 7
+    }
+  ],
+  "title_research": "상위 글들은 '경조사휴가 일수 총정리·규정' 일수표 중심 / 우리는 '연차 쓰라는 말이 합법인지'를 규정 유무로 가르는 판단표, 주말 계산, 오늘(12/10) 보도된 장례식 연차 신청 논란을 붙여서 간다",
+  "meta_description": "경조사휴가는 법정휴가가 아니라 회사 규정이 정해요. 규정이 있으면 연차 대체는 위법이고 없으면 가능해요. 공무원 일수표, 주말 계산, 증빙서류를 표로 봤어요.",
+  "hero_prompt": "Candid smartphone snapshot of a Korean office hallway near a meeting room, two coworkers talking quietly beside a printer with a paper notice board in the background, slightly off-center framing, mixed fluorescent lighting, ordinary clutter, faces not in close-up, not a stock photo, no glossy CGI look, no text",
+  "thumb_text": "",
+  "category": "직장",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "사무실 책상에서 휴대폰을 들고 벽걸이 달력을 바라보는 직장인",
+      "prompt": "Candid smartphone snapshot of an everyday situation in Korea: an office worker at a cluttered desk holding a phone and glancing at a paper wall calendar with a Friday circled, monitor and coffee cup nearby, slightly off-center framing, mixed fluorescent and window lighting, face not in close-up, not a stock photo, no glossy CGI look, no text"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "장례식도 2주 전에 신청하라고? (이데일리, 2026-12-10)",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04516566645677208"
+    },
+    {
+      "title": "장례식도 2주 전에 연차 내라 공지 논란 (위키트리)",
+      "url": "https://www.wikitree.co.kr/articles/1181783"
+    },
+    {
+      "title": "할머니 장례인데 연차를 써라? (뉴시스)",
+      "url": "https://mobile.newsis.com/view.html?ar_id=NISX20220622_0001916857"
+    },
+    {
+      "title": "경조휴가 유급으로 했는데 출근했다면 임금은 (중기이코노미)",
+      "url": "https://www.junggi.co.kr/article/articleView.html?no=29859"
+    },
+    {
+      "title": "경조사 유급 휴가는 의무일까? (브런치)",
+      "url": "https://brunch.co.kr/@wonderboy99/242"
+    },
+    {
+      "title": "경조사 휴가 규정과 기준, 공무원과 일반 기업 일수 (아주대 아하)",
+      "url": "https://www.ajd.co.kr/contents/basic-tip/detail/%EA%B2%BD%EC%A1%B0%EC%82%AC_%ED%9C%B4%EA%B0%80_%EA%B7%9C%EC%A0%95%EA%B3%BC_%EA%B8%B0%EC%A4%80_%EA%B3%B5%EB%AC%B4%EC%9B%90%EA%B3%BC_%EC%9D%BC%EB%B0%98_%EA%B8%B0%EC%97%85_%EC%9D%BC%EC%88%98%EB%8A%94_%EC%96%B4%EB%96%BB%EA%B2%8C_%EB%8B%A4%EB%A5%BC%EA%B9%8C-96100"
+    },
+    {
+      "title": "회사에서 경조사 휴가 어디까지 주나요? (아하 노무사 답변)",
+      "url": "https://www.a-ha.io/questions/4c0a6f6ede598c73b20f081a2adf934e"
+    },
+    {
+      "title": "결혼 휴가는 며칠인가요? (샤플웍스)",
+      "url": "https://www.shoplworks.com/blog-insight/marriage-leave-days-guide-jun"
+    },
+    {
+      "title": "경조사 휴가 규정 및 신청 가이드 (굿펠라스)",
+      "url": "https://goodfellas5.com/%EA%B2%BD%EC%A1%B0%EC%82%AC-%ED%9C%B4%EA%B0%80-%EA%B7%9C%EC%A0%95-%EB%B0%8F-%EC%8B%A0%EC%B2%AD-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%A7%81%EC%9E%A5%EC%9D%B8%EC%9D%B4-%EA%BC%AD-%EC%95%8C%EC%95%84%EC%95%BC/"
+    },
+    {
+      "title": "경조사 휴가 유급 여부, 월급에서 차감될까? (새벽공장)",
+      "url": "https://dawnfactory.kr/%EA%B2%BD%EC%A1%B0%EC%82%AC-%ED%9C%B4%EA%B0%80-%EC%9C%A0%EA%B8%89-%EC%97%AC%EB%B6%80-%EC%9B%94%EA%B8%89%EC%97%90%EC%84%9C-%EC%B0%A8%EA%B0%90%EB%90%A0%EA%B9%8C/"
+    },
+    {
+      "title": "경조사도 법정 휴가화 추진 (국회도서관 보도자료)",
+      "url": "https://lnp.nanet.go.kr/policy/assemblyBodo/detail.do?controlNo=165578"
+    },
+    {
+      "title": "경조사 휴가신청서 (비즈폼 서식사전)",
+      "url": "https://m.bizforms.co.kr/magazine/view.asp?number=49574"
+    },
+    {
+      "title": "[별표 4] 경조사 휴가 기준 (국가법령정보센터)",
+      "url": "https://law.go.kr/LSW/flDownload.do?flSeq=137432399&flNm=%5B%EB%B3%84%ED%91%9C+4%5D+%EA%B2%BD%EC%A1%B0%EC%82%AC+%ED%9C%B4%EA%B0%80+%EA%B8%B0%EC%A4%80%28%EC%A0%9C26%EC%A1%B0+%EA%B4%80%EB%A0%A8%29&bylClsCd=200201"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "appblog",
+  "instagram": {
+    "framework": "비교형",
+    "ending": "의견",
+    "cover_hooks": [
+      "경조사휴가 없다며 연차 쓰라는 회사, 합법?",
+      "근로기준법에 경조사휴가는 없다? 규정 있는 회사 vs 없는 회사",
+      "금요일 부친상이면 목요일까지? 공무원은 되고 민간은"
+    ],
+    "caption": "2주 전에 신청하라는 공지, 장례식은 어떡하죠\n\n경조사휴가는 법정휴가가 아니라 회사 규정이 정해요.\n규정이 있는데 연차로 돌리면 위법이에요. 규정이 아예 없으면 연차로 처리해도 문제가 없다는 게 노무 해설이에요.\n금요일에 부친상이면 공무원은 금·월·화·수·목 5일이에요. 민간은 취업규칙의 휴일 문구부터 확인해요.\n\n조부모상에 회사가 며칠을 줬는지, 아니면 연차를 쓰라고 했는지 궁금해요.\n\n갈리는 상식 18편\n\n#직장인 #경조사휴가 #연차 #취업규칙 #회사생활"
+  },
+  "threads": {
+    "style": "자가 진단",
+    "hooks": [
+      "장례식도 2주 전에 연차 내라는 공지, 받으면 어때?",
+      "조부모상인데 '우리는 그런 거 없어' 소리 들으면 억울하지",
+      "경조사휴가, 법으로 정해진 줄 알았지?"
+    ],
+    "posts": [
+      "장례식도 연차 쓰라고?\n\n2주 전에 신청하라는 공지가 온라인에 퍼졌어. 진짜 대화인지는 확인 안 됐대.\n\n우리 회사 경조사휴가, 이 중 2개 이상이면 규정부터 봐야 해.\n· 규정집에서 경조사휴가 조항을 본 적 없음\n· 조부모상에 연차 쓰라는 말을 들었음\n· 주말 낀 일수를 아무도 안 알려줌\n\n너네 회사는 조부모상에 며칠 줘?",
+      "2개 이상이면 이 순서로 봐.\n1. 취업규칙에서 경조사휴가 조항부터 찾아\n2. 조항이 있는데 연차 쓰라고 하면 위법이라는 해설이 있어\n3. 규정이 아예 없으면 연차로 처리해도 문제 없대. 경조사휴가는 법정휴가가 아니라서\n4. 주말 포함 여부는 법 기준이 없어서 회사 문구를 확인해",
+      "공무원 일수표랑 증빙서류까지 표로 정리해 놨어 {LINK}"
+    ],
+    "topic_tag": "직장생활"
+  },
+  "revision": 2,
+  "dead_links_removed": [
+    "https://www.klid.or.kr/open/contentDisc.do?PID=vacat_disc"
+  ],
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 10.0,
+      "left": []
+    },
+    "sns": {
+      "스레드1": "A",
+      "스레드2": "A",
+      "스레드3": "A",
+      "인스타": "A"
+    }
+  },
+  "factcheck": {
+    "checked": 14,
+    "missing": [],
+    "at": "2026-12-10T20:14+09:00"
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-10T20:14+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-10T20:12+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 4334자 (기준 1,500~3,200자)"
+    },
+    {
+      "at": "2026-12-10T20:12+09:00",
+      "kind": "인스타: 해시태그 N개 (N개 이하)",
+      "text": "인스타: 해시태그 6개 (5개 이하)"
+    },
+    {
+      "at": "2026-12-10T20:12+09:00",
+      "kind": "스레드: 본문 첫 줄 N자 → 한 줄 N자 안팎으로",
+      "text": "스레드: 본문 첫 줄 49자 → 한 줄 15자 안팎으로"
+    },
+    {
+      "at": "2026-12-10T20:12+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 1장: 아래 빈 공간 큼 (428px)"
+    },
+    {
+      "at": "2026-12-10T20:12+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 7장: 아래 빈 공간 큼 (517px)"
+    },
+    {
+      "at": "2026-12-10T20:14+09:00",
+      "kind": "카드: N장: 위쪽 박스의 칩 글자가 의도치 않게 줄바꿈되어 'N', 'N', 'N'은 윗줄에 남고 '일'만 아랫줄로 넘어감 (부모·배우자상 N/일, 조부모상 N/일, 형제자매상 N/일)",
+      "text": "카드: 3장: 위쪽 박스의 칩 글자가 의도치 않게 줄바꿈되어 '5', '3', '3'은 윗줄에 남고 '일'만 아랫줄로 넘어감 (부모·배우자상 5/일, 조부모상 3/일, 형제자매상 3/일)"
+    },
+    {
+      "at": "2026-12-10T20:14+09:00",
+      "kind": "카드: N장: 위쪽 박스의 '부모·배우자상 N일 · 조부모상 N일 · 형제자매상 N일'이 바로 아래 세 줄과 같은 내용이라 한 장 안에서 반복됨",
+      "text": "카드: 3장: 위쪽 박스의 '부모·배우자상 5일 · 조부모상 3일 · 형제자매상 3일'이 바로 아래 세 줄과 같은 내용이라 한 장 안에서 반복됨"
+    },
+    {
+      "at": "2026-12-10T20:14+09:00",
+      "kind": "카드: N장: 위쪽 '대표 증빙서류' 박스의 청첩장·사망진단서·부고장 칩이 아래 세 줄과 같은 항목이라 한 장 안에서 반복됨",
+      "text": "카드: 5장: 위쪽 '대표 증빙서류' 박스의 청첩장·사망진단서·부고장 칩이 아래 세 줄과 같은 항목이라 한 장 안에서 반복됨"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 10578,
+        "output_tokens": 3423,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0028
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 250102,
+        "output_tokens": 45779,
+        "web_searches": 6,
+        "calls": 8,
+        "usd": 1.018
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 2,
+        "usd": 0.134
+      }
+    },
+    "usd": 1.1548,
+    "claude_usd": 0.8876,
+    "google_usd": 0.134,
+    "other_usd": 0.0,
+    "google_krw": 188,
+    "total_usd": 1.1548,
+    "total_krw": 1620,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
