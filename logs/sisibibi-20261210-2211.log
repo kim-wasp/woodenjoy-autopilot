@@ -1,0 +1,14 @@
+[정치 (시시비비노트)] 글 만들기 시작 · 주제: 탄핵심판 절차, 조희대 대법원장 탄핵안 169표 가결 뒤 헌재에서는 무슨 일이 벌어지나
+  Claude 인증: WIF (키 없이 단기 토큰)
+  대표 이미지 생성 (gemini)
+  점검에 걸림 → 고치기:
+   - 블로그: 출처에서 못 찾은 숫자 '1034명' → 출처에 적힌 숫자로 고치거나, 그 숫자가 나온 출처를 sources 에 넣거나, 문장에서 빼기
+   - 블로그: 출처에서 못 찾은 숫자 '42.0%' → 출처에 적힌 숫자로 고치거나, 그 숫자가 나온 출처를 sources 에 넣거나, 문장에서 빼기
+   - 블로그: 출처에서 못 찾은 숫자 '49.9%' → 출처에 적힌 숫자로 고치거나, 그 숫자가 나온 출처를 sources 에 넣거나, 문장에서 빼기
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  AI 티 측정 A 9.5 → 걸린 자리 2곳 고치기
+  AI 티 측정 A → A
+  비용 추정(누적): Claude $0.827 · Google AI Studio 94원
+완료: content/sisibibi/2026-12-10-impeachment-meaning-cho-hee-dae-169-votes-constitu · 점검 통과
+::set-output-dir::content/sisibibi/2026-12-10-impeachment-meaning-cho-hee-dae-169-votes-constitu
+이번 작업 비용(추정) [sisibibi / 글 만들기]: Claude $0.827 · Google AI Studio 94원
