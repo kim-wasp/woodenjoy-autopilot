@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-11T07:49+09:00",
+  "updated": "2026-12-11T07:50+09:00",
   "items": [
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-20-issue-1224",
-      "title": "⚡ 카페 키오스크 앞 어르신 응대 논란, 컴포즈커피 본사 사과",
-      "platform": "threads",
-      "at": "2026-11-20T14:52:29+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
@@ -1847,7 +1837,7 @@
       "dir": "content/infobay/2026-12-10-issue-1703",
       "title": "⚡ 조합 경비 축의금 20만원에 직명·이름 적은 밀양 조합장 고발 (12/10)",
       "platform": "threads",
-      "at": "2026-12-11T07:49+09:00",
+      "at": "2026-12-11T07:50+09:00",
       "state": "planned"
     },
     {
@@ -1856,7 +1846,7 @@
       "dir": "content/infobay/2026-12-10-issue-1321",
       "title": "⚡ 남은 연차 10일, 월 300만원이면 114만원어치인데 회사 서류 한 장에 0원 될 수도",
       "platform": "threads",
-      "at": "2026-12-11T07:49+09:00",
+      "at": "2026-12-11T07:50+09:00",
       "state": "planned"
     },
     {
@@ -1865,7 +1855,7 @@
       "dir": "content/sisibibi/2026-12-10-issue-0744",
       "title": "⚡ 한준호 청문회 '의혹 80여 개' 누가 센 건지, 확인된 것과 아직 안 된 것",
       "platform": "threads",
-      "at": "2026-12-11T07:49+09:00",
+      "at": "2026-12-11T07:50+09:00",
       "state": "planned"
     },
     {
@@ -1874,7 +1864,16 @@
       "dir": "content/sisibibi/2026-12-11-issue-0742",
       "title": "⚡ AI 커닝 수능 10년 응시 제한 고등교육법 개정안, 10일 본회의 통과",
       "platform": "threads",
-      "at": "2026-12-11T07:49+09:00",
+      "at": "2026-12-11T07:50+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-11-issue-0742",
+      "title": "⚡ 원룸 결로·곰팡이 분쟁, 환기 탓 vs 단열 부실 보증금 80만원 공방",
+      "platform": "threads",
+      "at": "2026-12-11T07:50+09:00",
       "state": "planned"
     },
     {
