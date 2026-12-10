@@ -1,0 +1,258 @@
+{
+  "id": "woodenjoy/2026-12-10-elastic-grout-buying-guide-scrape-2-3mm",
+  "site": "woodenjoy",
+  "title": "탄성줄눈 덧발랐더니 또 들떠요? 사기 전 2~3mm 파낼 수 있나부터",
+  "status": "draft",
+  "created_at": "2026-12-10T20:21+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "탄성줄눈",
+    "sub": [
+      "줄눈가격",
+      "욕실줄눈곰팡이",
+      "화장실바닥줄눈"
+    ]
+  },
+  "brief": {
+    "reader": "욕실 줄눈이 까매지거나 부서져서 셀프로 탄성줄눈을 사려는 사람, 또는 덧발랐는데 다시 들뜬 사람",
+    "question": "탄성줄눈, 분말·튜브형·2액형 중 뭘 사야 하고 왜 덧바르면 또 들뜰까?",
+    "answer": "쇼핑몰 탄성줄눈 2kg은 물에 섞는 시멘트계예요. 줄눈 상태에 따라 튜브형, 분말, 2액형 중에서 고르면 되고, 셋 다 기존 줄눈을 2~3mm 파내고 말린 뒤 채워야 안 들떠요.",
+    "out_of_scope": "업체 줄눈 시공 견적 비교, 타일 교체, 욕실 방수 공사, 누수 원인 찾기",
+    "next_action": "줄눈 한 줄을 긁어서 색만 변했는지 갈라졌는지 확인한 뒤 비교표에서 재료 하나를 고른다"
+  },
+  "why_this_topic": "메인 키워드 '탄성줄눈'은 월 검색 600회예요. 데이터랩 기준 최근 2주 검색은 +34%, 쇼핑 클릭은 +92%이고, 검색이 가장 많은 3월 최고치의 93%까지 올라와 지금 오르는 중이에요. 구매 가이드 차례인데 블로그에서 아직 줄눈 글을 쓴 적이 없어 최근 글과도 겹치지 않아요. 보조 키워드인 줄눈가격(월 430회)과 화장실바닥줄눈(월 420회)을 같이 잡을 수 있고, 겨울 욕실 곰팡이 글(곰팡이 제거 스프레이·세면대 실리콘)과 내부 링크로 이어져요.",
+  "reader_research": {
+    "questions": [
+      "기존 줄눈 위에 그냥 덧방해도 되나요? (줄눈 커뮤니티 질문)",
+      "줄눈 시공 후 언제부터 물 써도 되나요?",
+      "폴리우레아랑 케라폭시 뭐가 달라요? 뭘 해야 하나요?"
+    ],
+    "reviews": [
+      "실패: 벽용 메지는 끈적하고 흐름이 거의 없었고, 용량이 모자라 목표 면적의 1/3만 하고 다 썼다. 기존 줄눈 제거도 반 정도만 성공했다 (루리웹 셀프 줄눈 도전기)",
+      "잘 된 점과 실수: 2시간 정도 지나니 단단하게 굳었고 펄 줄눈으로 욕실이 화사해졌다. 하지만 테이프를 늦게 떼서 이미 굳고 있었고, 긁어내다 힘 조절을 못 해 타일이 깨졌다 (브런치 화장실 줄눈 셀프 시공 후기)"
+    ],
+    "issue": "뉴스 이슈는 없음. 네이버 데이터랩 기준 탄성줄눈 검색 +34%, 쇼핑 클릭 +92%로 오르는 중(2026-12 기준)"
+  },
+  "title_candidates": [
+    {
+      "title": "탄성줄눈 덧발랐더니 또 들떠요? 사기 전 2~3mm 파낼 수 있나부터",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "탄성줄눈 2kg 1만 원 안쪽, 업체 줄눈과 다른 시멘트예요",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "탄성줄눈 추천, 덧바를 집은 튜브형·다 파낼 집은 2kg 분말",
+      "pattern": "결론 먼저",
+      "score": 7
+    },
+    {
+      "title": "탄성줄눈 vs 2액형 줄눈, 욕실 바닥 1칸 3만~5만 원이면 셀프",
+      "pattern": "비교",
+      "score": 6
+    },
+    {
+      "title": "탄성줄눈 사고 물 더 부으면 갈라져요, 2kg에 0.66리터까지",
+      "pattern": "숫자·기준",
+      "score": 7
+    }
+  ],
+  "title_research": "상위 글은 대부분 '셀프 줄눈 후기', '폴리우레아 vs 케라폭시 총정리'처럼 업체 소재 비교나 체험담이에요. 그런데 쇼핑몰에서 파는 '탄성줄눈 2kg'이 물에 섞는 시멘트계라는 점, 덧바를지 2~3mm 파낼지에 따라 사야 할 재료가 갈린다는 기준은 거의 안 다뤄요. 그래서 우리는 이 두 가지를 제목과 비교표로 앞에 세웠어요.",
+  "meta_description": "쇼핑몰 탄성줄눈 2kg은 물에 섞는 시멘트계예요. 분말·튜브형·2액형의 가격대와 맞는 집을 한 표로 비교했고, 2~3mm 파내기와 24~48시간 양생 기준, 업체로 넘길 경계까지 담았어요.",
+  "hero_prompt": "Casual smartphone photo of a Korean apartment bathroom floor, slightly tilted frame, mixed warm ceiling light and cool daylight. Small gray square tiles with grout lines turned dark gray and black with mildew, and one strip of newer white grout visibly lifting and flaking off along a line near the drain. Water droplets and a bit of hair near the floor drain at the edge, the corner of a plastic bath stool and a slipper at the frame edge. Center of the image is a relatively plain tile area. Realistic, slightly messy, no people, no text, no logos, not staged, no HDR, no heavy blur.",
+  "thumb_text": "덧바른 줄눈\n또 들뜬 이유",
+  "category": "",
+  "kind": "buy",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "ARDEX 아덱스 FG4 고탄성 줄눈 (아덱스웨이)",
+      "url": "https://www.ardexway.com/best/?idx=194"
+    },
+    {
+      "title": "아덱스줄눈 ARDEX FG4 탄성줄눈 (태산스토어)",
+      "url": "https://taesanstore.com/product/%EC%95%84%EB%8D%B1%EC%8A%A4%EC%A4%84%EB%88%88-ardex-fg4-%ED%83%84%EC%84%B1%EC%A4%84%EB%88%88/10/"
+    },
+    {
+      "title": "G마켓 줄눈시멘트 검색결과",
+      "url": "https://www.gmarket.co.kr/n/search?keyword=%EC%A4%84%EB%88%88%EC%8B%9C%EB%A9%98%ED%8A%B8"
+    },
+    {
+      "title": "줄눈 셀프 시공 vs 업체 시공 비용 (얼마드나)",
+      "url": "https://ulmadna.com/blog/grout-diy-vs-pro-cost"
+    },
+    {
+      "title": "셀프 줄눈 시공 가이드: 줄눈 제거 공구 (픽리뷰)",
+      "url": "https://pickreview.co.kr/%EC%A4%84%EB%88%88-%EC%A0%9C%EA%B1%B0-%EA%B3%B5%EA%B5%AC/"
+    },
+    {
+      "title": "셀프 줄눈 시공 깔끔하게 끝내기 (문고리)",
+      "url": "https://www.mungori.com/moon/content/self-grouting-guide.php"
+    },
+    {
+      "title": "헬로입주 - 화장실 줄눈은 왜 필수템인지",
+      "url": "https://www.helloipju.co.kr/chapter/joint"
+    },
+    {
+      "title": "줄눈, 탄소코팅, 나노코팅이 뭔가여 (아하)",
+      "url": "https://www.a-ha.io/questions/48118c222b5b206484f55e60361d893e"
+    },
+    {
+      "title": "셀프 줄눈 시공 도전기 (루리웹)",
+      "url": "https://m.ruliweb.com/hobby/board/300228/read/30561761"
+    },
+    {
+      "title": "화장실 줄눈 셀프 시공으로 돈 아끼기 (브런치)",
+      "url": "https://brunch.co.kr/@kitty3648/140"
+    },
+    {
+      "title": "욕실 줄눈 다시 시공할 때 그냥 위에 덧방하면 (인테리어 커뮤니티)",
+      "url": "https://interior.axcob.com/community/1073"
+    },
+    {
+      "title": "신축 입주 줄눈 시공 비교 폴리우레아 vs 케라폭시 (당근)",
+      "url": "https://cafe.daangn.com/cheomdan3jigu-i/posts/%ED%95%84%EB%8F%85-%EC%8B%A0%EC%B6%95-%EC%9E%85%EC%A3%BC-%EC%A4%84%EB%88%88-%EC%8B%9C%EA%B3%B5-%EC%99%84%EB%B2%BD-%EB%B9%84%EA%B5%90-%ED%8F%B4%EB%A6%AC%EC%9A%B0%EB%A0%88%EC%95%84-vs-%EC%BC%80%EB%9D%BC%ED%8F%AD%EC%8B%9C-%EC%9E%A5%EB%8B%A8%EC%A0%90-%EC%B4%9D%EC%A0%95%EB%A6%AC-ArngVkxA"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "순서형",
+    "ending": "링크",
+    "cover_hooks": [
+      "안 들뜨는 줄눈\n2~3mm부터",
+      "탄성줄눈 2kg은\n시멘트예요",
+      "덧바른 줄눈\n또 들떴죠?"
+    ],
+    "caption": "샤워하다 보니 발밑 줄눈이 또 부서져 있으면 허탈하죠.\n쇼핑몰에서 파는 탄성줄눈 2kg은 물에 섞는 분말 줄눈 시멘트라 업체 폴리우레아와는 재료가 달라요.\n뭘 사든 기존 줄눈을 2~3mm 긁고 바짝 말린 뒤 채워야 하고, 다 채우고 나면 24~48시간은 물을 참아야 해요.\n분말·튜브형·2액형 가격대와 업체 시공비를 한 표로 비교한 글은 프로필 링크 블로그에 올려 뒀어요.\n집수리 노트 #20\n#셀프인테리어 #탄성줄눈 #욕실줄눈 #줄눈보수"
+  },
+  "threads": {
+    "style": "상식 뒤집기",
+    "hooks": [
+      "탄성줄눈 2kg, 그거 시멘트야",
+      "새로 바른 줄눈 또 들뜸, 돈 버림",
+      "줄눈 덧바르기 vs 다 긁기, 뭐 할래?"
+    ],
+    "posts": [
+      "탄성줄눈 2kg, 그거 시멘트야\n업체가 해 주는 폴리우레아 줄눈이랑 같은 건 줄 알고 장바구니에 담기 쉬운데, 실은 물에 개서 쓰는 분말이거든.\n근데 들뜨냐 마냐는 재료보다 기존 줄눈을 얼마나 파냈는지에서 갈려. 위에 덧바르기만 하면 금방 떨어져.\n너는 덧바르고 끝낼 거야, 주말 하루 써서 다 긁을 거야?",
+      "1. 쇼핑몰 탄성줄눈 2kg은 물 섞는 시멘트계고, 업체는 폴리우레아나 케라폭시를 써\n2. 뭘 쓰든 기존 줄눈을 2~3mm 긁고 바짝 말린 뒤 채워. 더 깊게 파면 방수층 다칠 수 있어\n3. 시멘트계는 최소 24시간, 되도록 48시간 물 참기\n4. 줄눈에서 물기가 계속 올라오면 멈추고 누수부터 봐",
+      "분말·튜브형·2액형이랑 업체 가격까지 한 표로 비교해 놨어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 1,
+  "coupang_wish": [
+    {
+      "name": "탄성줄눈 2kg (분말 줄눈 시멘트)",
+      "search": "탄성줄눈 2kg 욕실 줄눈시멘트",
+      "why": "기존 줄눈을 다 파내고 욕실 바닥·벽을 새로 채울 집",
+      "after": "우리 집 줄눈 상태에 맞는 한 줄만 고르면 돼요"
+    },
+    {
+      "name": "튜브형 줄눈 보수제",
+      "search": "줄눈 보수제 튜브형 욕실",
+      "why": "색만 바랜 줄눈을 파내지 않고 덮을 집",
+      "after": "우리 집 줄눈 상태에 맞는 한 줄만 고르면 돼요"
+    },
+    {
+      "name": "2액형 줄눈 보수제 셀프 키트",
+      "search": "2액형 줄눈 셀프 시공 키트",
+      "why": "욕실 바닥 1칸을 파내고 오래 쓰려는 집",
+      "after": "우리 집 줄눈 상태에 맞는 한 줄만 고르면 돼요"
+    }
+  ],
+  "dead_links_removed": [
+    "https://mogmarket.co.kr/product/fg4",
+    "https://xn--oy2b97bf3glpfsqcl9wm9f.kr/guides/grout/install/"
+  ],
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 10.0,
+      "left": []
+    },
+    "sns": {
+      "스레드1": "A",
+      "스레드2": "A",
+      "스레드3": "A",
+      "인스타": "A"
+    }
+  },
+  "factcheck": {
+    "checked": 10,
+    "missing": [],
+    "at": "2026-12-10T20:22+09:00"
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-10T20:22+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-10T20:21+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3855자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-10T20:21+09:00",
+      "kind": "블로그: 근거 없는 과장 표현 'BEST'",
+      "text": "블로그: 근거 없는 과장 표현 'BEST'"
+    },
+    {
+      "at": "2026-12-10T20:21+09:00",
+      "kind": "카드: N장과 N장이 너무 비슷함",
+      "text": "카드: 2장과 6장이 너무 비슷함"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 15546,
+        "output_tokens": 6419,
+        "web_searches": 0,
+        "calls": 3,
+        "usd": 0.0048
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 349876,
+        "output_tokens": 34931,
+        "web_searches": 6,
+        "calls": 2,
+        "usd": 2.1581
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 22134,
+        "output_tokens": 2767,
+        "web_searches": 0,
+        "calls": 3,
+        "usd": 0.0719
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 2.3018,
+    "claude_usd": 1.5111,
+    "google_usd": 0.067,
+    "other_usd": 0.0,
+    "google_krw": 94,
+    "total_usd": 2.3018,
+    "total_krw": 3220,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
