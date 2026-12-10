@@ -149,7 +149,8 @@
         "last_crawl": "2026-12-06T08:46:21Z",
         "checked": "2026-12-09T22:41+09:00"
       },
-      "g_requested": "2026-12-06 17:46"
+      "g_requested": "2026-12-06 17:46",
+      "n_requested": "2026-12-10 22:08"
     },
     "https://myinfobay.com/blog/year-end-party-skip-company-dinner-2026": {
       "site": "infobay",
@@ -970,7 +971,8 @@
         "checked": "2026-12-04T11:33+09:00",
         "repinged": "2026-12-04T11:33+09:00"
       },
-      "g_requested": "2026-12-06 17:46"
+      "g_requested": "2026-12-06 17:46",
+      "n_requested": "2026-12-10 22:08"
     },
     "https://myinfobay.com/blog/interview-marriage-childbirth-question-law": {
       "site": "infobay",
@@ -989,7 +991,8 @@
         "checked": "2026-12-04T11:33+09:00",
         "repinged": "2026-12-04T11:33+09:00"
       },
-      "g_requested": "2026-12-06 17:46"
+      "g_requested": "2026-12-06 17:46",
+      "n_requested": "2026-12-10 22:08"
     },
     "https://myinfobay.com/blog/condolence-money-how-much-2026": {
       "site": "infobay",
@@ -1008,7 +1011,8 @@
         "checked": "2026-12-04T11:33+09:00",
         "repinged": "2026-12-04T11:33+09:00"
       },
-      "g_requested": "2026-12-06 17:46"
+      "g_requested": "2026-12-06 17:46",
+      "n_requested": "2026-12-10 22:08"
     },
     "https://myinfobay.com/blog/wedding-guest-blouse-white-etiquette-2026": {
       "site": "infobay",
@@ -1202,36 +1206,7 @@
     "myinfobay.com": "sc-domain:myinfobay.com",
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
-  "late": [
-    {
-      "url": "https://myinfobay.com/blog/ticket-resale-face-value-law-2026",
-      "engine": "naver",
-      "site": "infobay",
-      "title": "티켓 양도 정가면 괜찮을까? 암표법 기준, 1장 웃돈도 걸리는 경우",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://myinfobay.com/blog/condolence-money-how-much-2026",
-      "engine": "naver",
-      "site": "infobay",
-      "title": "조의금 5만원 vs 10만원? 설문 1위와 성균관 권고가 다른 이유",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://myinfobay.com/blog/interview-marriage-childbirth-question-law",
-      "engine": "naver",
-      "site": "infobay",
-      "title": "면접 결혼 계획 질문, 과태료 500만원? 서류와 면접은 달라요",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://myinfobay.com/blog/wedding-gift-money-how-much-2026",
-      "engine": "naver",
-      "site": "infobay",
-      "title": "축의금 얼마? 평균 11만7천원인데 제일 많이 낸 금액은 5만원",
-      "state": "네이버 검색에 안 나옴"
-    }
-  ],
+  "late": [],
   "blog_missing": [],
   "updated": "2026-12-10T13:39+09:00",
   "google_on": true,
