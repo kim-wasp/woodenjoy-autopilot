@@ -82,7 +82,7 @@
 
 [[photo:2]]
 
-오늘 할 일은 하나예요. 입을 옷을 입고 전신 사진을 찍어서 흰색이 얼마나 넓게 보이는지 확인해 보세요. 이어서 읽을 글은 [축의금 얼마? 평균 11만7천원인데 제일 많이 낸 금액은 5만원](https://commonsense-one.vercel.app/blog/wedding-gift-money-how-much-2026)이에요. 화환을 보낼 계획이라면 [결혼화환 보냈는데 리본만 걸린 이유, 주문 전 확인 5가지](https://myinfobay.com/blog/wedding-flower-wreath-check-before-order-2026)도 보세요.
+오늘 할 일은 하나예요. 입을 옷을 입고 전신 사진을 찍어서 흰색이 얼마나 넓게 보이는지 확인해 보세요. 이어서 읽을 글은 [축의금 얼마? 평균 11만7천원인데 제일 많이 낸 금액은 5만원](https://myinfobay.com/blog/wedding-gift-money-how-much-2026)이에요. 화환을 보낼 계획이라면 [결혼화환 보냈는데 리본만 걸린 이유, 주문 전 확인 5가지](https://myinfobay.com/blog/wedding-flower-wreath-check-before-order-2026)도 보세요.
 
 **이 상황, 당신은?** 흰 블라우스에 어두운 하의, 괜찮다 vs 민폐다. 커먼센스 앱에서 '인정/아닌데'로 투표하고 세대별 결과를 볼 수 있어요.
 

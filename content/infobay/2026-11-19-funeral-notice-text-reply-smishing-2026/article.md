@@ -85,7 +85,7 @@
 KISA는 링크를 누른 뒤 동의·설치까지 했다면 감염 가능성이 크다고 안내해요. 설치를 안 했어도 불안하면 118에 물어보는 게 가장 정확해요.
 
 **Q. 답장을 안 하면 실례인가요?**
-정해진 규칙은 없어요. 다만 조문을 못 간다면 짧게라도 답장하는 편이 관계에는 덜 서운해요. 조의금 액수는 [조의금 5만원 vs 10만원? 설문 1위와 성균관 권고가 다른 이유](https://commonsense-one.vercel.app/blog/condolence-money-how-much-2026)를 참고하세요.
+정해진 규칙은 없어요. 다만 조문을 못 간다면 짧게라도 답장하는 편이 관계에는 덜 서운해요. 조의금 액수는 [조의금 5만원 vs 10만원? 설문 1위와 성균관 권고가 다른 이유](https://myinfobay.com/blog/condolence-money-how-much-2026)를 참고하세요.
 
 **Q. 빈소에 가면 어떻게 하나요?**
 절 횟수와 인사말은 [장례식 조문 예절 실수 6가지, 절은 영정 2번·상주 1번](https://myinfobay.com/blog/funeral-condolence-etiquette-mistakes-2026)에 따로 정리해 뒀어요.

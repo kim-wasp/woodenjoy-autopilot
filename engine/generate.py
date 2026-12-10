@@ -283,6 +283,8 @@ def published_posts(site_id):
     for d in post_dirs(site_id):
         p = load_json(d / "post.json", {})
         url = (p.get("published") or {}).get("blog_url")
+        if url:  # 12/10: 예전 주소로 내부 링크가 걸려 구글이 옛 주소를 대표로 골랐어요
+            url = url.replace("https://commonsense-one.vercel.app", "https://myinfobay.com")
         out.append({"title": p.get("title", ""), "url": url})
     return out
 

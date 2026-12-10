@@ -16,7 +16,7 @@
 | 아주 친한 친구 | 10만~20만원 이상 |
 | 삼촌·이모·고모 등 가까운 친척 | 20만~50만원 |
 
-결혼식은 설문 숫자가 있어서 따로 정리해 뒀어요. [축의금 얼마? 평균 11만7천원인데 제일 많이 낸 금액은 5만원](https://commonsense-one.vercel.app/blog/wedding-gift-money-how-much-2026)
+결혼식은 설문 숫자가 있어서 따로 정리해 뒀어요. [축의금 얼마? 평균 11만7천원인데 제일 많이 낸 금액은 5만원](https://myinfobay.com/blog/wedding-gift-money-how-much-2026)
 
 ## 가족 데리고 가면 왜 5만원이 애매해져요?
 

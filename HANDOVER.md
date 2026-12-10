@@ -260,3 +260,8 @@
   - content-brief: all_queries(노출 검색어 150개) → generate.gsc_foothold() 가 시시비비/forsmartlife/myinfobay 글 만들 때 프롬프트에 '이미 노출되는 우리 검색어' 25개 + 같은 검색어 새 글 금지 규칙
 - 관리화면 네이버 키우기 → 구글 검색 성적 카드에 나눠 먹기/순위 떨어짐/클릭 감소/새 검색어 표시
 - 안 가져온 것: ai-visibility(GA4 필요), backlink-check·competitor-gap(DataForSEO 유료), seo-vs-ads(광고 없음)
+
+## 12/10 myinfobay 중복 페이지(구글이 다른 표준 선택)
+- 면접 결혼 질문 글: 구글 대표 주소 = commonsense-one.vercel.app/..., 우리 지정 = myinfobay.com/... 리디렉션(308)·canonical 은 정상
+- 원인: 글 본문 내부 링크에 옛 주소가 남아 있었음(축의금 19, 조의금 9, 면접 3곳). 사장님 승인으로 Supabase posts 본문 링크만 myinfobay.com 으로 바꿈 + content/infobay 원본도 + generate.published_posts 가 옛 주소를 새 주소로 바꿔서 내부 링크 후보로
+- 사장님: 서치 콘솔에서 그 글 색인 생성 요청

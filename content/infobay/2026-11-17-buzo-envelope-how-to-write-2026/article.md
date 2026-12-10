@@ -82,7 +82,7 @@
 돼요. 앞면을 '부의'나 '축결혼' 한글로 써도 결례가 아니에요.
 
 **Q. 금액은 얼마가 적당해요?**
-금액 기준은 따로 정리했어요. [축의금 얼마? 평균 11만7천원인데 제일 많이 낸 금액은 5만원](https://commonsense-one.vercel.app/blog/wedding-gift-money-how-much-2026), [조의금 5만원 vs 10만원? 설문 1위와 성균관 권고가 다른 이유](https://commonsense-one.vercel.app/blog/condolence-money-how-much-2026)를 보세요.
+금액 기준은 따로 정리했어요. [축의금 얼마? 평균 11만7천원인데 제일 많이 낸 금액은 5만원](https://myinfobay.com/blog/wedding-gift-money-how-much-2026), [조의금 5만원 vs 10만원? 설문 1위와 성균관 권고가 다른 이유](https://myinfobay.com/blog/condolence-money-how-much-2026)를 보세요.
 
 다음 경조사 전에 위 체크리스트를 휴대폰에 저장해 두세요. 빈소에 간다면 [장례식 조문 예절 실수 6가지, 절은 영정 2번·상주 1번](https://myinfobay.com/blog/funeral-condolence-etiquette-mistakes-2026)도 이어서 읽어 보세요.
 
