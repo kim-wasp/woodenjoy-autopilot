@@ -347,7 +347,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-22T23:58:34Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-10 22:08"
     },
     "https://sisibibinote.kr/posts/yoon-election-law-appeal-397-refund-timeline/": {
       "site": "sisibibi",
@@ -365,7 +366,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-20T14:56:45Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-10 22:08"
     },
     "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-filibuster-n/": {
       "site": "sisibibi",
@@ -383,7 +385,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-12-02T18:17:28Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-10 22:08"
     },
     "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-bill-vote-in/": {
       "site": "sisibibi",
@@ -401,7 +404,8 @@
         "raw": "제출되고 색인이 생성되었습니다.",
         "last_crawl": "2026-11-07T12:47:54Z",
         "checked": "2026-12-03T18:24+09:00"
-      }
+      },
+      "n_requested": "2026-12-10 22:08"
     },
     "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/": {
       "site": "sisibibi",
@@ -1200,38 +1204,10 @@
   },
   "late": [
     {
-      "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-bill-vote-in/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "조작기소 특검법 오늘 표결…공소취소 뺐는데 왜 또 싸우나",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
       "url": "https://myinfobay.com/blog/ticket-resale-face-value-law-2026",
       "engine": "naver",
       "site": "infobay",
       "title": "티켓 양도 정가면 괜찮을까? 암표법 기준, 1장 웃돈도 걸리는 경우",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-filibuster-n/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "조작기소 특검법 필리버스터, 표결은 빨라도 언제? ‘24시간 규칙’",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/us-midterm-korea/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "트럼프가 졌다고 한국이 편해질까? 아니요",
-      "state": "네이버 검색에 안 나옴"
-    },
-    {
-      "url": "https://sisibibinote.kr/posts/yoon-election-law-appeal-397-refund-timeline/",
-      "engine": "naver",
-      "site": "sisibibi",
-      "title": "윤석열 2심도 당선무효형…국힘 397억 반환, 빠르면 언제?",
       "state": "네이버 검색에 안 나옴"
     },
     {
