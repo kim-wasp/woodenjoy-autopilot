@@ -1,0 +1,74 @@
+{
+"workflow": "스튜디오 글 만들기",
+"event": "workflow_dispatch",
+"run_id": "48781477253",
+"argv": [
+"engine/generate.py",
+"sisibibi",
+"--topic",
+"탄핵심판 뜻, 대법원장 탄핵소추안 통과 뒤 헌재에선 무슨 일이 벌어지나"
+],
+"entries": [
+{
+"t": "2026-12-11T21:24:04+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "글 쓰기(본문·SNS)",
+"where": "generate.generate",
+"model": "claude-sonnet-5-5",
+"input": 10,
+"cache_write": 89089,
+"cache_read": 165783,
+"output": 19556,
+"web_searches": 5,
+"sec": 154.4,
+"usd": 0.50146
+},
+{
+"t": "2026-12-11T21:24:11+09:00",
+"kind": "image",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 만들기",
+"where": "imagegen.generate",
+"model": "gemini-3.1-flash-image",
+"provider": "gemini",
+"count": 1,
+"usd": 0.067,
+"krw": 94
+},
+{
+"t": "2026-12-11T21:24:13+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 방향 검수",
+"where": "imagegen.orientation",
+"model": "claude-sonnet-5-5",
+"input": 481,
+"cache_write": 0,
+"cache_read": 0,
+"output": 126,
+"web_searches": 0,
+"sec": 1.8,
+"usd": 0.00222
+},
+{
+"t": "2026-12-11T21:24:24+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "AI 티 다듬기",
+"where": "generate.humanize",
+"model": "claude-sonnet-5-5",
+"input": 13172,
+"cache_write": 0,
+"cache_read": 0,
+"output": 868,
+"web_searches": 0,
+"sec": 6.9,
+"usd": 0.03502
+}
+]
+}
