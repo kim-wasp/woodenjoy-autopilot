@@ -2,7 +2,7 @@
   "id": "forsmartlife/2026-12-11-health-checkup-abnormal-findings-what-to-check",
   "site": "forsmartlife",
   "title": "건강검진 이상 소견, 걱정부터 하면 놓치는 3월 31일 기한",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-11T13:22+09:00",
   "requested_topic": "건강검진결과 이상 소견, 놀라기 전에 확인할 것\n카테고리: 건강 루틴\n이 글이 답할 질문: 건강검진 결과지에 '이상 소견'이 적혔을 때 무엇을 확인하고 언제 재검이나 진료를 받아야 하나?\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 4,860회, 12월 시기 주제, 네이버 검색 최근 2주 +31%(데이터랩)",
   "keywords": {
@@ -183,7 +183,7 @@
     "usd": 0.8822,
     "claude_usd": 0.5696,
     "google_usd": 0.201,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 281,
     "total_usd": 0.8822,
     "total_krw": 1240,
