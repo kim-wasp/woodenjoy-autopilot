@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T07:50+09:00",
+  "updated": "2026-12-11T10:59+09:00",
   "items": [
     {
       "site": "sisibibi",
@@ -1837,7 +1837,7 @@
       "dir": "content/infobay/2026-12-10-issue-1703",
       "title": "⚡ 조합 경비 축의금 20만원에 직명·이름 적은 밀양 조합장 고발 (12/10)",
       "platform": "threads",
-      "at": "2026-12-11T07:50+09:00",
+      "at": "2026-12-11T10:59+09:00",
       "state": "planned"
     },
     {
@@ -1846,7 +1846,7 @@
       "dir": "content/infobay/2026-12-10-issue-1321",
       "title": "⚡ 남은 연차 10일, 월 300만원이면 114만원어치인데 회사 서류 한 장에 0원 될 수도",
       "platform": "threads",
-      "at": "2026-12-11T07:50+09:00",
+      "at": "2026-12-11T10:59+09:00",
       "state": "planned"
     },
     {
@@ -1855,7 +1855,7 @@
       "dir": "content/sisibibi/2026-12-10-issue-0744",
       "title": "⚡ 한준호 청문회 '의혹 80여 개' 누가 센 건지, 확인된 것과 아직 안 된 것",
       "platform": "threads",
-      "at": "2026-12-11T07:50+09:00",
+      "at": "2026-12-11T10:59+09:00",
       "state": "planned"
     },
     {
@@ -1864,7 +1864,7 @@
       "dir": "content/sisibibi/2026-12-11-issue-0742",
       "title": "⚡ AI 커닝 수능 10년 응시 제한 고등교육법 개정안, 10일 본회의 통과",
       "platform": "threads",
-      "at": "2026-12-11T07:50+09:00",
+      "at": "2026-12-11T10:59+09:00",
       "state": "planned"
     },
     {
@@ -1873,7 +1873,7 @@
       "dir": "content/woodenjoy/2026-12-11-issue-0742",
       "title": "⚡ 원룸 결로·곰팡이 분쟁, 환기 탓 vs 단열 부실 보증금 80만원 공방",
       "platform": "threads",
-      "at": "2026-12-11T07:50+09:00",
+      "at": "2026-12-11T10:59+09:00",
       "state": "planned"
     },
     {
@@ -1882,8 +1882,9 @@
       "dir": "content/woodenjoy/2026-12-09-drain-odor-water-first-trap-size",
       "title": "하수구 악취 제거, 세정제 부어도 또 냄새? 물 1리터부터 부어 보세요",
       "platform": "blog",
-      "at": "2026-12-11T08:00+09:00",
-      "state": "planned"
+      "at": "2026-12-11T10:59:51+09:00",
+      "state": "done",
+      "url": "https://blog.naver.com/cafe_peanut/224512191278"
     },
     {
       "site": "sisibibi",
