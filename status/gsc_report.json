@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-11T06:23+09:00",
+  "updated": "2026-12-12T02:11+09:00",
   "sites": {
     "sisibibi": {
       "top": [
         {
           "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
           "title": "조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리",
-          "position": 1,
-          "impressions": 28,
-          "clicks": 0,
+          "position": 1.3,
+          "impressions": 30,
+          "clicks": 1,
           "top_query": "이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과"
         },
         {
@@ -30,8 +30,8 @@
         {
           "url": "https://sisibibinote.kr/posts/ppp-rally-impeachment-after-special-counsel-bill/",
           "title": "국민의힘 ‘이재명 탄핵’ 외쳤지만 필요한 건 200표…왜 거리로?",
-          "position": 6.5,
-          "impressions": 8,
+          "position": 6.6,
+          "impressions": 7,
           "clicks": 1,
           "top_query": ""
         },
@@ -46,7 +46,23 @@
         {
           "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
           "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
-          "position": 7.5,
+          "position": 8.2,
+          "impressions": 6,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-enforced-app/",
+          "title": "조작기소 특검법 시행, 국힘이 추천 안 해도 특검은 나온다…마감 11월 30일",
+          "position": 19,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/jaechohwan-meaning-bundang-8-sites-repeal-stalled/",
+          "title": "재초환 뜻, 안 판 집에 2.2억 고지서…폐지법은 왜 2년째 멈췄나",
+          "position": 2.5,
           "impressions": 2,
           "clicks": 0,
           "top_query": ""
@@ -92,14 +108,6 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-enforced-app/",
-          "title": "조작기소 특검법 시행, 국힘이 추천 안 해도 특검은 나온다…마감 11월 30일",
-          "position": 9,
-          "impressions": 1,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://sisibibinote.kr/posts/party-approval-gallup-realmeter-gap-yoo-si-min-maj/",
           "title": "정당 지지율, 갤럽 민주 7%p·리얼미터 국힘 10.8%p…국힘 압승 맞나",
           "position": 2,
@@ -111,14 +119,6 @@
           "url": "https://sisibibinote.kr/posts/real-estate-bomb-passing-meaning-public-purchase/",
           "title": "부동산 폭탄 돌리기 뜻, 집값 급락 땐 정부가 산다? 매입 기준은 미정",
           "position": 4,
-          "impressions": 1,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
-          "url": "https://sisibibinote.kr/posts/suneung-ban-10-years-bills-5-years-retroactive/",
-          "title": "수능 응시제한 10년? 낸 법안은 5년, 지금 법은 1년",
-          "position": 10,
           "impressions": 1,
           "clicks": 0,
           "top_query": ""
@@ -178,10 +178,10 @@
           "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
           "title": "조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리",
           "dir": "content/sisibibi/2026-11-07-fabricated-indictment-special-counsel-passed-next-",
-          "position": 1,
-          "impressions": 28,
-          "clicks": 0,
-          "ctr": 0,
+          "position": 1.3,
+          "impressions": 30,
+          "clicks": 1,
+          "ctr": 3.3,
           "top_query": "이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과"
         },
         {
@@ -196,16 +196,16 @@
         }
       ],
       "week": {
-        "clicks": 2,
-        "impressions": 18,
+        "clicks": 3,
+        "impressions": 22,
         "prev_clicks": 0,
-        "prev_impressions": 32,
-        "from": "2026-12-02",
-        "to": "2026-12-08"
+        "prev_impressions": 34,
+        "from": "2026-12-03",
+        "to": "2026-12-09"
       },
       "fix": [
         "구글 색인 안 된 글 2편 → 관리화면 검색 색인에서 요청",
-        "'조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리' 노출 28회인데 클릭 0회 → 제목을 '이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과' 찾는 사람에 맞게",
+        "'조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리' 노출 30회인데 클릭 1회 → 제목을 '이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과' 찾는 사람에 맞게",
         "'추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다' 11.3위 (검색어 '추경호 1심 무죄') → 본문 보강하면 1페이지 가능"
       ],
       "losers": [],
@@ -277,25 +277,25 @@
         }
       ],
       "pages": 17,
-      "clicks28": 3,
-      "impressions28": 94
+      "clicks28": 4,
+      "impressions28": 101
     },
     "forsmartlife": {
       "top": [
         {
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
-          "position": 8.5,
-          "impressions": 143,
-          "clicks": 4,
+          "position": 8.4,
+          "impressions": 145,
+          "clicks": 5,
           "top_query": "석류 씨 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "position": 10.7,
-          "impressions": 47,
-          "clicks": 1,
+          "position": 10.1,
+          "impressions": 51,
+          "clicks": 2,
           "top_query": "당뇨"
         },
         {
@@ -317,8 +317,8 @@
         {
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "title": "",
-          "position": 38,
-          "impressions": 8,
+          "position": 41,
+          "impressions": 7,
           "clicks": 1,
           "top_query": "독감 출근"
         },
@@ -426,6 +426,13 @@
           "position": 13.8
         },
         {
+          "query": "석류씨앗 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 15.5
+        },
+        {
           "query": "독감 출근",
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "impressions": 3,
@@ -438,13 +445,6 @@
           "impressions": 3,
           "clicks": 0,
           "position": 14.7
-        },
-        {
-          "query": "석류씨앗 먹어도 되나요",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 20.3
         },
         {
           "query": "운동안하고 크레아틴",
@@ -547,16 +547,6 @@
       ],
       "page2": [
         {
-          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
-          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "dir": "content/forsmartlife/2026-11-25-daebong-persimmon-sugar-portion-diabetes-stomach",
-          "position": 10.7,
-          "impressions": 47,
-          "clicks": 1,
-          "ctr": 2.1,
-          "top_query": "당뇨"
-        },
-        {
           "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
           "title": "",
           "dir": "",
@@ -579,16 +569,16 @@
       ],
       "low_ctr": [],
       "week": {
-        "clicks": 1,
-        "impressions": 138,
+        "clicks": 3,
+        "impressions": 135,
         "prev_clicks": 1,
-        "prev_impressions": 72,
-        "from": "2026-12-02",
-        "to": "2026-12-08"
+        "prev_impressions": 71,
+        "from": "2026-12-03",
+        "to": "2026-12-09"
       },
       "fix": [
         "구글 색인 안 된 글 4편 → 관리화면 검색 색인에서 요청",
-        "'대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배' 10.7위 (검색어 '당뇨') → 본문 보강하면 1페이지 가능"
+        "'https://forsmartlife.com/aluyu21-hangover-use-check/' 13위 (검색어 'ru21 복용법') → 본문 보강하면 1페이지 가능"
       ],
       "losers": [],
       "winners": [],
@@ -612,6 +602,12 @@
           "clicks": 0
         },
         {
+          "query": "석류씨앗 먹어도 되나요",
+          "position": 15.5,
+          "impressions": 4,
+          "clicks": 0
+        },
+        {
           "query": "독감 출근",
           "position": 35,
           "impressions": 3,
@@ -620,12 +616,6 @@
         {
           "query": "석류씨 먹어도 되나요",
           "position": 14.7,
-          "impressions": 3,
-          "clicks": 0
-        },
-        {
-          "query": "석류씨앗 먹어도 되나요",
-          "position": 20.3,
           "impressions": 3,
           "clicks": 0
         }
@@ -656,6 +646,13 @@
           "position": 13.8
         },
         {
+          "query": "석류씨앗 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 4,
+          "position": 15.5
+        },
+        {
           "query": "독감 출근",
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "title": "",
@@ -668,13 +665,6 @@
           "title": "",
           "impressions": 3,
           "position": 14.7
-        },
-        {
-          "query": "석류씨앗 먹어도 되나요",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "title": "",
-          "impressions": 3,
-          "position": 20.3
         },
         {
           "query": "운동안하고 크레아틴",
@@ -957,9 +947,9 @@
           "position": 10
         }
       ],
-      "pages": 49,
-      "clicks28": 7,
-      "impressions28": 332
+      "pages": 48,
+      "clicks28": 9,
+      "impressions28": 334
     },
     "infobay": {
       "top": [
@@ -980,11 +970,11 @@
         "impressions": 2,
         "prev_clicks": 0,
         "prev_impressions": 0,
-        "from": "2026-12-02",
-        "to": "2026-12-08"
+        "from": "2026-12-03",
+        "to": "2026-12-09"
       },
       "fix": [
-        "구글 색인 안 된 글 16편 → 관리화면 검색 색인에서 요청"
+        "구글 색인 안 된 글 17편 → 관리화면 검색 색인에서 요청"
       ],
       "losers": [],
       "winners": [],

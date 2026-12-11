@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10",
- "period": "2026-11-10 ~ 2026-12-09",
+ "updated": "2026-12-11",
+ "period": "2026-11-11 ~ 2026-12-10",
  "total_30d": {
-  "click": 14,
+  "click": 15,
   "order": 3,
   "cancel": 0,
   "commission": 3249.0,
@@ -64,6 +64,14 @@
    "cancel": 0,
    "commission": 1971.0,
    "gmv": 65680.0
+  },
+  {
+   "date": "20261210",
+   "click": 1,
+   "order": 0,
+   "cancel": 0,
+   "commission": 0.0,
+   "gmv": 0.0
   }
  ],
  "orders": [
@@ -142,7 +150,7 @@
    "commission": 0
   },
   "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판": {
-   "clicks": 2,
+   "clicks": 3,
    "orders": 0,
    "commission": 0
   }
