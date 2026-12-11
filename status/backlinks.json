@@ -12,10 +12,11 @@
       "buy_url": "https://blog.naver.com/cafe_peanut/224509418402",
       "line": "뭘 사야 할지 고민되면 여기 비교해 뒀어요 👉 [샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판](https://blog.naver.com/cafe_peanut/224509418402)",
       "match": 2,
-      "status": "승인",
+      "status": "완료",
       "created": "2026-12-10T13:42+09:00",
       "approved_at": "2026-12-10 17:11",
-      "note": "2026-12-10 20:55 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지"
+      "note": "2026-12-10 20:55 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지",
+      "done_at": "2026-12-11T23:35:00+09:00"
     }
   ]
 }
