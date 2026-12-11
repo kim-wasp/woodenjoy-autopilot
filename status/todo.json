@@ -1,18 +1,12 @@
 {
-  "updated": "2026-12-11T13:26+09:00",
+  "updated": "2026-12-11T14:26+09:00",
   "items": [
     {
       "id": "followback",
-      "title": "스레드 반하리 우드엔조이 6명",
+      "title": "스레드 반하리 우드엔조이 7명",
       "how": "관리화면 네이버 키우기 → 반하리 명단 → 앱에서 팔로우·하트 → 완료",
       "link": "#/grow",
       "urgent": true
-    },
-    {
-      "id": "review",
-      "title": "승인 대기 글 2편",
-      "how": "관리화면 승인 대기에서 보고 승인",
-      "link": "#/review"
     },
     {
       "id": "m:ig-uplika-connect",
