@@ -1,0 +1,192 @@
+{
+  "id": "forsmartlife/2026-12-11-health-checkup-abnormal-findings-what-to-check",
+  "site": "forsmartlife",
+  "title": "건강검진 이상 소견, 걱정부터 하면 놓치는 3월 31일 기한",
+  "status": "draft",
+  "created_at": "2026-12-11T13:22+09:00",
+  "requested_topic": "건강검진결과 이상 소견, 놀라기 전에 확인할 것\n카테고리: 건강 루틴\n이 글이 답할 질문: 건강검진 결과지에 '이상 소견'이 적혔을 때 무엇을 확인하고 언제 재검이나 진료를 받아야 하나?\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 4,860회, 12월 시기 주제, 네이버 검색 최근 2주 +31%(데이터랩)",
+  "keywords": {
+    "main": "건강검진 이상 소견",
+    "sub": [
+      "건강검진 결과 보는 법",
+      "건강검진 재검",
+      "정상B 뜻",
+      "질환의심 뜻",
+      "확진검사 기한"
+    ]
+  },
+  "brief": {
+    "reader": "건강검진 결과지에 '이상 소견'이나 '질환의심'이 적혀 있어 놀란 30~60대",
+    "question": "결과지에 이상 소견이 적혔을 때 무엇을 확인하고 언제 재검이나 진료를 받아야 하나?",
+    "answer": "첫 장 종합판정 이름과 표시된 항목부터 확인하고, 질환의심이면 결과표를 들고 병·의원에서 확인하되 정해진 질환의 확진검사는 다음 해 3월 31일 기한을 챙긴다.",
+    "out_of_scope": "항목별 수치 해석, 암검진 정밀검사, 실손보험 청구와 보험 가입 고지, 질환별 치료법",
+    "next_action": "결과지 첫 장의 판정 이름과 표시된 항목을 메모하고, 질환의심이면 이번 주에 병·의원 진료를 예약한다"
+  },
+  "why_this_topic": "네이버 월간 검색 4,860회, 12월 시기 주제, 네이버 검색 최근 2주 +31%(데이터랩)",
+  "reader_research": {
+    "questions": [
+      "건강검진했는데 이상소견 나와서 재검사 하면 비용은 어떻게 처리 되나요?",
+      "재검 판정이면 병에 걸렸다는 뜻인가요?",
+      "재검사 때도 반드시 공복을 유지해야 하나요?"
+    ],
+    "reviews": [
+      "[아하(a-ha) 질문] 작년 9월 검진에서 폐와 신장에 이상 소견이 나왔는데 아직 재검을 안 받았고, 그 상태로 실손보험 가입을 고민하는 질문자. 불만·실패: 재검을 미루다 후속 일정이 꼬임",
+      "[마이크 블로그 mcheam.com] 결과표에 2차 검진 대상이라고 떠서 신분증과 결과표만 챙겨 동네 병원에서 받았다는 후기. 잘 된 점: 서류만 챙기니 절차가 단순했음"
+    ],
+    "issue": "2026년 12월 11일 기준으로 올해 일반건강검진이 연말에 몰리는 시기예요. 보건복지부 개정안은 연말 쏠림 때문에 확진검사 본인부담 면제 기한을 다음 연도 1월 31일에서 3월 31일로 늘리는 내용이에요."
+  },
+  "title_candidates": [
+    {
+      "title": "건강검진 이상 소견, 걱정부터 하면 놓치는 3월 31일 기한",
+      "pattern": "실수·손해",
+      "score": 8
+    },
+    {
+      "title": "건강검진 이상 소견, 정상B는 병이 아니고 질환의심은 확진이 아니에요",
+      "pattern": "반전",
+      "score": 7
+    },
+    {
+      "title": "건강검진 재검 통보, 확진검사 지원 질환은 정해져 있어요",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "건강검진 질환의심 vs 정상B, 같은 '이상'인데 할 일이 달라요",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "건강검진 결과지 이상 소견, 인터넷 검색 전에 첫 장 한 칸",
+      "pattern": "짜증 장면",
+      "score": 6
+    }
+  ],
+  "title_research": "상위 글 공통점: '결과 보는 법·정상B 뜻·재검 비용' 나열형이고 판정 표와 일반론이 중심 / 우리가 다르게 갈 점: 결과지 첫 장 판정별 할 일, 확진검사 지원 질환 7가지, 다음 해 3월 31일 기한, 바로 진료할 위험 신호를 한 글에 묶음",
+  "meta_description": "정상B와 질환의심은 뜻이 달라요. 결과지 첫 장 판정별로 먼저 할 일, 확진검사 지원 질환과 다음 해 3월 31일 기한, 바로 진료받을 위험 신호를 정리했어요.",
+  "hero_prompt": "Candid smartphone photo of a Korean middle-aged couple at a living room table at home looking at a health checkup result paper together, early evening light, slightly off-center framing, lived-in room, faces not in close-up, no text visible on the paper",
+  "thumb_text": "",
+  "category": "건강 루틴",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "집 식탁에서 건강검진 결과지를 펼쳐 보는 중년 성인",
+      "prompt": "Candid smartphone snapshot of a middle-aged Korean person at a kitchen table at home, reading a printed health checkup result letter next to an opened envelope, seen from behind and slightly to the side, natural uneven daylight from a window, slightly off-center framing, lived-in kitchen, not a stock photo, no glossy CGI look, face not in close-up, no legible text, no pills or products as the main subject"
+    },
+    {
+      "file": "photo2.jpg",
+      "alt": "동네 병원 대기실에서 결과표를 들고 차례를 기다리는 사람들",
+      "prompt": "Candid smartphone snapshot of Korean adults sitting in a small neighborhood clinic waiting room in the morning, one holding a paper folder, shot from the side, natural uneven light, slightly off-center framing, real lived-in surroundings, not a stock photo, no glossy CGI look, faces not in close-up, no text, no medical gore"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "질병관리청 국가건강정보포털, 건강검진(국가건강검진)",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6671"
+    },
+    {
+      "title": "질병관리청 국가건강정보포털, 알아두면 도움이 되는 '건강검진'",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=7"
+    },
+    {
+      "title": "건강검진 실시기준 [별표 4] 일반건강검진 및 의료급여생애전환기검진 결과 판정기준",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=136957885"
+    },
+    {
+      "title": "건강검진 실시기준 [별지 제6호서식] 일반건강검진 결과통보서",
+      "url": "https://www.law.go.kr/LSW//flDownload.do?flSeq=136958031&flNm=%5B%EB%B3%84%EC%A7%80+6%5D+%EC%9D%BC%EB%B0%98%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84+%EA%B2%B0%EA%B3%BC%ED%86%B5%EB%B3%B4%EC%84%9C"
+    },
+    {
+      "title": "SBS 뉴스, 건강검진 후 확진검사 본인부담금 면제기간 두 달 연장",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008305849"
+    }
+  ],
+  "platforms": [
+    "blog"
+  ],
+  "blog_platform": "wordpress",
+  "instagram": null,
+  "threads": null,
+  "revision": 0,
+  "signature": {
+    "myth_check": [
+      {
+        "myth": "질환의심이면 병이 확정된 거예요",
+        "fact": "일반 질환의심은 추적검사나 전문기관 진단이 필요한 경우를 뜻함",
+        "source": "질병관리청 국가건강정보포털 알아두면 도움이 되는 '건강검진'"
+      },
+      {
+        "myth": "정상B는 병이라서 치료해야 해요",
+        "fact": "정상B는 이상은 없으나 자가관리·예방 조치가 필요한 경우",
+        "source": "질병관리청 국가건강정보포털 알아두면 도움이 되는 '건강검진'"
+      },
+      {
+        "myth": "재검은 전부 무료로 받아요",
+        "fact": "특정 질환에 한해 확진검사 1회 비용을 지원함",
+        "source": "질병관리청 국가건강정보포털 건강검진(국가건강검진)"
+      },
+      {
+        "myth": "연말에 받으면 확진검사 기한도 연말이에요",
+        "fact": "면제 기한을 다음 연도 1월 31일에서 3월 31일로 늘리는 개정안",
+        "source": "SBS 뉴스 건강검진 후 확진검사 본인부담금 면제기간 두 달 연장"
+      }
+    ]
+  },
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 9.5,
+      "left": [
+        "번역투: '「건강검진 실시기준'"
+      ]
+    },
+    "sns": {}
+  },
+  "factcheck": {
+    "checked": 5,
+    "missing": [],
+    "at": "2026-12-11T13:22+09:00"
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-11T13:22+09:00"
+  },
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 10558,
+        "output_tokens": 7737,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0049
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 199429,
+        "output_tokens": 21739,
+        "web_searches": 6,
+        "calls": 6,
+        "usd": 0.6762
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 3,
+        "usd": 0.201
+      }
+    },
+    "usd": 0.8822,
+    "claude_usd": 0.5696,
+    "google_usd": 0.201,
+    "other_usd": 0.0,
+    "google_krw": 281,
+    "total_usd": 0.8822,
+    "total_krw": 1240,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
