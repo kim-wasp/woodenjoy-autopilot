@@ -33,7 +33,16 @@ KINDS = {
     "논쟁": "이 분야에서 사람들이 실제로 갈리는 선택 하나(A vs B). 양쪽 이유 한 줄씩, 마지막에 고르게.",
     "숫자": "확인된 숫자 하나로 놀라게(가격, 시간, 규격). 숫자는 우리 블로그 글이나 공식 자료에 있는 것만.",
     "질문": "팔로워에게 진짜 궁금한 걸 묻는 글. 다음 블로그 글감으로 쓸 수 있게 구체적으로.",
+    "사장님 썰": "아래 [사장님 실제 이야기] 중 최근에 안 쓴 것 하나를 골라 사장님 1인칭으로. 언제, 어디서, 누구랑, 뭐가 보였는지 한 장면만. 목록에 없는 디테일은 붙이지 않아요(지어내기 금지). 교훈 정리 말고 그때 든 생각 한 줄로 끝.",
 }
+
+# 12/12 사장님: 글에 사람 냄새가 안 나요 → 사장님 실제 이야기(topics/experience.md)를 쓰고, 말투를 사람처럼
+HUMAN = """[사람이 쓴 것처럼 — 12/12 사장님]
+- 정보 정리문이 아니라 사장님이 폰으로 툭 쓴 글처럼: 문장 길이 들쭉날쭉, 말끝 반복 금지(~거든, ~더라 연속 금지), 깔끔한 3단 구성 금지
+- 구체적인 것 하나는 꼭: 시간(아침 7시, 퇴근길), 장소(베란다, 현관), 물건 이름, 숫자 중 하나
+- 다 아는 척 금지: 헷갈렸던 것, 틀렸던 것, 귀찮은 마음 같은 솔직한 한 마디가 있으면 좋아요
+- AI 티 나는 말 금지: '꿀팁', '알아보자', '정리해 봤어', '핵심은', '~하는 것이 중요해', 이모지 남발
+- 1인칭 경험은 [사장님 실제 이야기]에 있는 것만. 없으면 '이런 집 많더라', '다들 이러지 않아?' 같은 관찰 시점으로"""
 
 
 def due_slots(site, st):
@@ -54,12 +63,22 @@ def make(site, st):
     rec = st.get(site["id"]) or {}
     hist = rec.get("history", [])[-12:]
     used = [h.get("kind") for h in hist[-3:]]
-    kind = next((k for k in KINDS if k not in used), "투덜")
+    sys.path.insert(0, str(ROOT / "engine"))
+    from generate import experiences
+    exp = experiences(site) or ""
+    kinds = [k for k in KINDS if k != "사장님 썰" or exp.strip()]
+    # 사장님 썰은 하루 한 번꼴(최근 2개 안에 없으면 먼저)
+    if exp.strip() and "사장님 썰" not in [h.get("kind") for h in hist[-2:]]:
+        kind = "사장님 썰"
+    else:
+        kind = next((k for k in kinds if k not in used), "투덜")
     titles = [x["title"] for x in published_posts(site["id"])][-15:]
     prompt = "\n\n".join([
         f"[사이트]\n{site_profile(site)}", f"[지금] {now_kst():%Y-%m-%d %H:%M}",
         THREADS_GUIDE, skills.block("threads-kr"), threads_hook_block(site),
-        f"[이번 글 종류: {kind}]\n{KINDS[kind]}",
+        f"[이번 글 종류: {kind}]\n{KINDS[kind]}", HUMAN,
+        "[사장님 실제 이야기 — 1인칭으로 쓸 수 있는 건 이것뿐]\n" + (exp.strip() or "(없음)"),
+        "[최근 사장님 썰 — 같은 이야기 반복 금지]\n" + "\n".join(h.get("first", "") for h in hist if h.get("kind") == "사장님 썰") if hist else "",
         "[이 글은 블로그 링크가 없는 수다 글이에요]\n- posts 는 2개만: 본문(200자 이내), 정보 댓글(반말 2~3줄). 대댓글·링크·{LINK}·해시태그 없음.\n"
         "- 우리 블로그 최근 글 주제 안에서 고르되, 글을 요약하지 말고 그 주제를 겪는 사람의 한 장면으로.",
         "[최근 블로그 글 제목]\n" + "\n".join(titles or ["(없음)"]),
