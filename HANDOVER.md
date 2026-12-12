@@ -291,4 +291,4 @@
 - threads-reply 워크플로: 답글 확인 20분마다(18라운드), 수다/스하리/알림/성적표는 1시간마다
 - tools/weekly_learn.py 월요일 9시 이후 1번: 스레드 14일(조회, 남이 단 답글) + GSC 제목 → Haiku 가 사이트별 threads_rules/title_rules → status/winning_patterns.json → generate.learned_block 이 다음 글 프롬프트에(표본 4개 미만이면 안 넣음, 표본 없으면 지난 규칙 지움). 휴대폰 알림
 - 12/12 첫 성적표: 우드엔조이 질문형·직접 쓴 첫 줄 조회 114~308 vs 수다형 36, 시시비비 속보(숫자·돈) 42 vs 직접 9.5, 인포베이 숫자·권리 질문 강함
-- 매달 새 스킬·방법 조사: 예약 작업(아래)
+- 매달 새 스킬·방법 조사: 예약 작업 trig_01HJXXAQP7gc7JRjwY73AyQp (매달 3일 14:47, 보고만, 코드는 사장님 승인 후)
