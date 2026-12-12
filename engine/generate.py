@@ -117,8 +117,8 @@ def learned_block(site, key):
     """12/12 매주 성적표(tools/weekly_learn.py)에서 나온 이 사이트의 이긴 패턴 → 다음 글 규칙"""
     w = ((load_json(ROOT / "status/winning_patterns.json", {}) or {}).get("sites") or {}).get(site.get("id")) or {}
     rules = w.get(key) or []
-    if not rules:
-        return ""
+    if not rules or (key == "title_rules" and (w.get("gsc_n") or 0) < 4) or (key == "threads_rules" and (w.get("threads_n") or 0) < 4):
+        return ""  # 표본이 없으면 규칙도 안 넣어요
     ex = ("\n이긴 예: " + " / ".join(w.get("wins", [])[:3]) + "\n진 예: " + " / ".join(w.get("loses", [])[:3])) if key == "threads_rules" else ""
     return f"\n[지난주 우리 성적에서 배운 것 ({w.get('updated', '')[:10]}, {w.get('sample', '')})]\n" + "\n".join("- " + r for r in rules[:5]) + ex
 

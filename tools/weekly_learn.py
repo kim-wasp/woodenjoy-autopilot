@@ -61,10 +61,19 @@ def threads_stats(site):
 
 def gsc_stats(site_id):
     g = ((load_json(ROOT / "status/gsc_report.json", {}) or {}).get("sites") or {}).get(site_id) or {}
+    titles = {}
+    for f in (ROOT / "content" / site_id).glob("*/post.json"):
+        p = load_json(f, {}) or {}
+        u = ((p.get("published") or {}).get("blog_url") or "").rstrip("/")
+        if u:
+            titles[u] = p.get("title", "")
     rows = []
     for r in g.get("top") or []:
         if r.get("impressions", 0) >= 5:
-            rows.append({"title": r.get("title") or r["url"].rstrip("/").split("/")[-1], "impressions": r.get("impressions"),
+            t = r.get("title") or titles.get(r["url"].rstrip("/")) or ""
+            if not t:
+                continue  # 제목을 모르는 글은 빼요 (주소를 제목으로 착각해 틀린 규칙이 나왔어요)
+            rows.append({"title": t, "impressions": r.get("impressions"),
                          "clicks": r.get("clicks"), "position": r.get("position"), "query": r.get("top_query", "")})
     return rows[:30]
 
