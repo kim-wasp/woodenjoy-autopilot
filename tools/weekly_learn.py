@@ -115,6 +115,7 @@ def main(force=False):
         gs = gsc_stats(sid)
         res = learn(site, th, gs)
         if not res:
+            (st.get("sites") or {}).pop(sid, None)  # 표본이 없으면 지난 규칙도 지워요 (낡은 규칙 방지)
             continue
         st.setdefault("sites", {})[sid] = {**res, "threads_n": len(th), "gsc_n": len(gs), "updated": now.isoformat(timespec="minutes"),
                                            "top": sorted(th, key=lambda x: -x["views"])[:3]}
