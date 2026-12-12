@@ -64,10 +64,15 @@
    "period": "11.22~11.28",
    "value": 48.2,
    "source": "https://www.wikitree.co.kr/articles/1180642"
+  },
+  "2026-W49": {
+   "period": "11.29~12.05",
+   "value": 54.1,
+   "source": "https://www.nuriilbo.com/news/article.html?no=959732"
   }
  },
  "threshold": 12.9,
  "season": "2026-2027",
- "threshold_source": "https://kdca.go.kr/kdca/2848/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa2RjYSUyRjQyJTJGMzEyNTkzJTJGYXJ0Y2xWaWV3LmRvJTNG",
- "updated": "2026-12-05T17:58+09:00"
+ "threshold_source": "https://www.knewstv.kr/news/articleView.html?idxno=13957",
+ "updated": "2026-12-13T00:33+09:00"
 }
