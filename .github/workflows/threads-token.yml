@@ -27,9 +27,12 @@ jobs:
           TARGET: ${{ github.event.inputs.target || 'THREADS_TOKEN' }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
-          if [ "$CODE" = "주소" ]; then
+          if [ "$CODE" = "주소" ] || [ "$CODE" = "주소2" ]; then
             # 로그인 주소: 글 올리기, 댓글 읽기·답글, 성과 보기, 키워드 검색(12/12 추가) 권한까지 한 번에
-            url="https://threads.net/oauth/authorize?client_id=$APP_ID&redirect_uri=https://example.com/&scope=threads_basic,threads_content_publish,threads_read_replies,threads_manage_replies,threads_manage_insights,threads_keyword_search&response_type=code"
+            # 12/12: 공식 문서 주소가 threads.com 으로 바뀜(threads.net 에서 error_code 1). 주소2 = 키워드 검색 빼고(권한이 앱에 안 붙었는지 가리기용)
+            scope="threads_basic,threads_content_publish,threads_read_replies,threads_manage_replies,threads_manage_insights,threads_keyword_search"
+            [ "$CODE" = "주소2" ] && scope="threads_basic,threads_content_publish,threads_read_replies,threads_manage_replies,threads_manage_insights"
+            url="https://www.threads.com/oauth/authorize?client_id=$APP_ID&redirect_uri=https://example.com/&scope=$scope&response_type=code"
             python3 -c 'import json,os,sys,urllib.request;u=sys.argv[1];b=json.dumps({"topic":os.environ["NTFY_TOPIC"].strip(),"title":"스레드 로그인 주소","message":"눌러서 해당 계정으로 로그인, 허용 후 주소창 code 값을 복사해 주세요","click":u,"actions":[{"action":"view","label":"열기","url":u}]},ensure_ascii=False).encode();print("알림",urllib.request.urlopen(urllib.request.Request("https://ntfy.sh/",data=b,headers={"Content-Type":"application/json"}),timeout=20).status)' "$url"
             # 12/12: PC 에서 하도록 실행 화면(요약)에도 주소를 보여 줘요 (앱 ID 는 비밀이 아니에요)
             { echo "### 스레드 로그인 주소"; echo; echo "크롬 시크릿 창에서 해당 계정으로 threads.com 로그인 → 아래 주소를 같은 창 주소창에 붙여 넣기"; echo; echo '```'; echo "$url"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
