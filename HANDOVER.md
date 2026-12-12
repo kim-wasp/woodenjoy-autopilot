@@ -292,3 +292,9 @@
 - tools/weekly_learn.py 월요일 9시 이후 1번: 스레드 14일(조회, 남이 단 답글) + GSC 제목 → Haiku 가 사이트별 threads_rules/title_rules → status/winning_patterns.json → generate.learned_block 이 다음 글 프롬프트에(표본 4개 미만이면 안 넣음, 표본 없으면 지난 규칙 지움). 휴대폰 알림
 - 12/12 첫 성적표: 우드엔조이 질문형·직접 쓴 첫 줄 조회 114~308 vs 수다형 36, 시시비비 속보(숫자·돈) 42 vs 직접 9.5, 인포베이 숫자·권리 질문 강함
 - 매달 새 스킬·방법 조사: 예약 작업 trig_01HJXXAQP7gc7JRjwY73AyQp (매달 3일 14:47, 보고만, 코드는 사장님 승인 후)
+
+## 12/12 정리와 실험 (사장님: 필요 없어진 건 지워서 토큰 줄이기 / 사람은 한 가지로만 안 해요)
+- 토큰: 쿠팡 목록을 긴 주소 대신 cp:키 로 프롬프트에 넣고 expand_cp 가 진짜 주소로 바꿈(우드엔조이 프롬프트 51.8천 → 43.4천자, 약 16% 감소). 목록에 없는 키는 점검 실패
+- tools/prompt_audit.py: 사이트별 프롬프트 블록 크기(Claude 호출 없음). 12/12: forsmartlife 17천, sisibibi 31천, infobay 34천, woodenjoy 44천자
+- 실험: generate.EXPERIMENTS(제목 7종, 스레드 7종), 글마다 30%(site.json explore.rate) 확률로 하나 시험 → post.json experiment, 채점관은 실험 글은 안 바꿈, 수다 글도 30%는 순서 무시하고 아무 종류. weekly_learn 이 [실험:…] 표시로 비교
+- 월간 예약 작업 이름·내용 바꿈: 새 방법 조사 + 실험 결과 정리 + prompt_audit 으로 지울 후보 표(사장님 원칙은 제외). 코드는 사장님 번호 승인 후

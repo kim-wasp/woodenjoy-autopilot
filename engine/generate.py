@@ -19,6 +19,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import random
 import time
 from pathlib import Path
 
@@ -316,6 +317,14 @@ def keyword_data(site):
     return "\n".join(rows[:60])
 
 
+def expand_cp(site, md):
+    """12/12 토큰 줄이기: 프롬프트엔 긴 쿠팡 주소 대신 cp:키 를 주고, 글에서 진짜 주소로 바꿔요"""
+    if not md or "cp:" not in md:
+        return md
+    urls = {i.get("key"): i["url"] for i in coupang_items(site) if i.get("key")}
+    return re.sub(r"\(cp:([^)\s]+)\)", lambda m: f"({urls[m.group(1)]})" if m.group(1) in urls else m.group(0), md)
+
+
 def coupang_items(site):
     m = site.get("monetization") or {}
     c = m.get("coupang") or {}
@@ -493,6 +502,22 @@ def gsc_foothold(site_id, n=25):
               "위 글은 내용이 이어질 때 내부 링크로 연결해요. 이번 주제와 관련된 위 검색어는 소제목이나 첫 문단에 자연스럽게 넣어도 돼요.")
 
 
+# 12/12 사장님: 사람은 한 가지로만 하지 않아요 → 글마다 30% 확률로 평소와 다른 방식을 하나 시험하고 post.json experiment 에 기록,
+# 매주 성적표(tools/weekly_learn.py)가 실험한 글과 안 한 글을 비교해요
+EXPERIMENTS = {
+    "title": ["반전(다들 믿는 것과 다른 사실)", "숫자로 손해 보여 주기", "독자에게 묻는 질문형", "짜증 나는 순간 한 장면", "A vs B 비교",
+              "대상 콕 집기(예: 20년 된 아파트, 원룸 세입자)", "결론 먼저 + 이유는 반만"],
+    "threads": ["대화체 한 토막(누가 한 말로 시작)", "숫자 하나로 놀라게", "고백형(이거 몰랐던 사람?)", "둘 중 하나 고르게",
+                "짧은 리스트 3줄", "반대 의견 일부러 던지기", "아주 짧게 한 줄 + 질문"],
+}
+
+
+def pick_experiment(site):
+    if random.random() >= float((site.get("explore") or {}).get("rate", 0.3)):
+        return {}
+    return {k: random.choice(v) for k, v in EXPERIMENTS.items() if random.random() < 0.6} or {"title": random.choice(EXPERIMENTS["title"])}
+
+
 def build_prompt(site, topic, notes, view=None):
     blog = blog_kind(site) != "none"
     m = site.get("monetization") or {}
@@ -515,6 +540,11 @@ def build_prompt(site, topic, notes, view=None):
         lt = learned_block(site, "title_rules")
         if lt:
             p.append(lt.strip())
+        exp_ = site.get("_experiment") or {}
+        if exp_:
+            p.append("[이번 글은 실험 — 평소 하던 방식 말고 이걸로 해 봐요. 사실만, 금지선은 그대로]\n"
+                     + (f"- 제목: '{exp_['title']}' 패턴으로 최종 제목을 정해요\n" if exp_.get("title") else "")
+                     + (f"- 스레드 본문: '{exp_['threads']}' 형식으로\n" if exp_.get("threads") else ""))
         cp = coupang_items(site)
         funnel = (m.get("coupang") or {}).get("funnel") and "buy" in (site.get("topic_mix") or {})
         if funnel and not topic and site.get("_mix_turn") != "buy":
@@ -529,9 +559,9 @@ def build_prompt(site, topic, notes, view=None):
         if cp:
             p.append("[쿠팡 파트너스 링크 — 아래 주소만 그대로 사용, 다른 쇼핑 링크 금지. "
                      "대가성 문구는 프로그램이 글 맨 위에 한 번 넣으니 본문·링크 옆에는 쓰지 마세요. "
-                     "링크는 문장 안에 [상품 이름](주소)로만 넣으면 프로그램이 상품 이미지 카드로 바꿔요]\n"
+                     "링크는 문장 안에 [상품 이름](cp:키) 그대로 넣으면 프로그램이 진짜 주소와 상품 이미지 카드로 바꿔요]\n"
                      + "\n".join(f"- {i['name']} ({i.get('note', '')})" + (" [로켓배송]" if i.get("rocket") else "")
-                                 + (f" [조회 때 가격 {int(i['price']):,}원]" if str(i.get("price") or "").isdigit() else "") + f": {i['url']}" for i in cp)
+                                 + (f" [조회 때 가격 {int(i['price']):,}원]" if str(i.get("price") or "").isdigit() else "") + f": cp:{i['key']}" for i in cp)
                      + "\n(로켓배송 표시가 있는 상품은 비교표 '대략 가격대' 옆에 '로켓배송'이라고 써도 돼요. 가격은 바뀌니 '조회 시점 기준 ○천 원대'처럼 범위로만)")
     exp = experiences(site)
     if exp:
@@ -802,7 +832,7 @@ def write_post(site, res, d, topic):
         "id": f"{site['id']}/{d.name}", "site": site["id"], "title": res["title"], "status": "draft",
         "created_at": now_kst().isoformat(timespec="minutes"), "requested_topic": topic or "",
         "keywords": res.get("keywords", {}), "brief": res.get("brief", {}), "why_this_topic": res.get("why_this_topic", ""), "reader_research": res.get("reader_research") or {},
-        "title_candidates": res.get("title_candidates") or old.get("title_candidates") or [], "title_judge": res.get("title_judge") or old.get("title_judge"), "title_research": res.get("title_research") or old.get("title_research", ""),
+        "title_candidates": res.get("title_candidates") or old.get("title_candidates") or [], "title_judge": res.get("title_judge") or old.get("title_judge"), "experiment": site.get("_experiment") or old.get("experiment") or {}, "title_research": res.get("title_research") or old.get("title_research", ""),
         "meta_description": res.get("meta_description", ""), "hero_prompt": res.get("hero_prompt", ""), "thumb_text": res.get("thumb_text", ""),
         "category": res.get("category", ""), "kind": res.get("kind", ""), "summary": res.get("summary") or old.get("summary") or [],
         "conclusion": res.get("conclusion") or old.get("conclusion", ""),
@@ -822,7 +852,7 @@ def write_post(site, res, d, topic):
         got = add_coupang_wish(site, wish, d, post["title"])
         if got and res.get("article_md"):  # API로 바로 찾은 상품은 이번 글에도 넣어요 (전에는 다음 글부터였어요)
             res["article_md"] = insert_coupang(res["article_md"], got, site)
-    md = res.get("article_md")
+    md = res["article_md"] = expand_cp(site, res.get("article_md"))
     if md:
         cp = coupang_items(site)
         disclosure = (site.get("monetization") or {}).get("coupang", {}).get(
@@ -1349,6 +1379,9 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
                 break
     if not topic and not out and site.get("topic_picker") == "season_trend" and not os.environ.get("MOCK_LLM"):
         topic = pick_topic(site)
+    site["_experiment"] = pick_experiment(site)
+    if site["_experiment"]:
+        log(f"  이번 글 실험: {site['_experiment']}")
     log(f"[{site['name']}] 글 만들기 시작 · 주제: {topic or '자동 선택'}")
     res = llm.ask_json(SYSTEM, build_prompt(site, topic, notes, view), model=llm_cfg.get("model"),
                        web_search=llm_cfg.get("web_search", True), mock_name=f"{site_id}_post", images=user_photos or None)
@@ -1368,6 +1401,7 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
             make_thumb(d, res["thumb_text"])
         res["real_photos"] = [f"photo{i}.jpg" for i in range(1, len(user_photos) + 1)] + ["hero.jpg", "hero_raw.jpg"]
     prev_cost = load_json(d / "post.json", {}).get("cost") if out else None
+    res["article_md"] = expand_cp(site, res.get("article_md"))
     import judge  # 12/12 독립 채점관: 제목·스레드 첫 줄을 다른 모델이 외부 기준으로 다시 채점
     res = judge.judge(site, res)
     issues = []
@@ -1382,6 +1416,8 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
         for u in re.findall(r"https?://link\.coupang\.com/\S+?(?=[)\s])", res.get("article_md") or ""):
             if u not in cp_urls:
                 issues.append(f"블로그: 등록되지 않은 쿠팡 링크 {u[:40]}")
+        for k in re.findall(r"\(cp:([^)\s]+)\)", res.get("article_md") or ""):
+            issues.append(f"블로그: 목록에 없는 쿠팡 키 cp:{k} → 쿠팡 목록에 있는 키만 쓰거나 그 링크를 빼기")
         # 12/9 숫자 출처 대조 (claude-blog factcheck 방식): 통계 숫자가 출처 페이지에 실제로 있는지 열어 봐요
         if res.get("article_md") and not os.environ.get("MOCK_LLM"):
             import sources as _src

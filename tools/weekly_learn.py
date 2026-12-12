@@ -42,7 +42,8 @@ def threads_stats(site):
         p = load_json(f, {}) or {}
         ids = (p.get("published") or {}).get("threads") or []
         if ids:
-            kinds[ids[0]] = "블로그 연결:" + ((p.get("threads") or {}).get("style") or "")
+            ex = (p.get("experiment") or {}).get("threads")
+            kinds[ids[0]] = "블로그 연결:" + ((p.get("threads") or {}).get("style") or "") + (f" [실험:{ex}]" if ex else "")
     out = []
     for p in posts:
         if p.get("is_reply") or not p.get("text"):
@@ -66,7 +67,8 @@ def gsc_stats(site_id):
         p = load_json(f, {}) or {}
         u = ((p.get("published") or {}).get("blog_url") or "").rstrip("/")
         if u:
-            titles[u] = p.get("title", "")
+            ex = (p.get("experiment") or {}).get("title")
+            titles[u] = p.get("title", "") + (f" [실험:{ex}]" if ex else "")
     rows = []
     for r in g.get("top") or []:
         if r.get("impressions", 0) >= 5:
@@ -87,7 +89,8 @@ def learn(site, th, gs):
 [구글 검색 최근 4주 (제목, 노출, 클릭, 순위)]
 {json.dumps(gs, ensure_ascii=False)}
 
-할 일: 숫자로 확인되는 차이만 보고, 잘 된 쪽과 안 된 쪽의 첫 줄·제목 패턴 차이를 뽑아요.
+할 일: [실험:…] 표시가 붙은 글은 평소와 다른 방식을 시험한 글이에요. 실험이 이겼으면 그 방식을 규칙에 넣고, 졌으면 '해 봤는데 약했다'로 적어요.
+숫자로 확인되는 차이만 보고, 잘 된 쪽과 안 된 쪽의 첫 줄·제목 패턴 차이를 뽑아요.
 - 스레드는 조회수와 남이 단 답글을 같이 봐요. 표본이 적으면 '아직 표본 적음'이라고 적고 규칙은 약하게.
 - rules 는 다음 글에 바로 적용할 수 있는 지시 3~5개(한 줄씩, 구체적으로, 예시 포함). 숫자 근거를 괄호로.
 - 이긴 예와 진 예를 2~3개씩 원문 그대로.

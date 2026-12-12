@@ -76,6 +76,9 @@ def make(site, st):
         kind = "사장님 썰"  # 하루 한 번꼴
     else:
         kind = next((k for k in kinds if k not in used), "투덜")
+        import random  # 12/12: 순서대로만 돌지 않게 30%는 아무 종류나
+        if random.random() < 0.3:
+            kind = random.choice([k for k in kinds if k != "썰+한마디"])
     titles = [x["title"] for x in published_posts(site["id"])][-15:]
     prompt = "\n\n".join([
         f"[사이트]\n{site_profile(site)}", f"[지금] {now_kst():%Y-%m-%d %H:%M}",

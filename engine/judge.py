@@ -73,7 +73,9 @@ def judge(site, res):
     best = max(pool, key=lambda x: x[1]) if pool else (res["title"], cur)
     rec["title"] = {"before": res["title"], "before_score": cur, "best": best[0], "best_score": best[1],
                     "scores": [{"title": t, "score": s} for t, s in pool]}
-    if best[1] >= 7 and best[1] > cur + 1 and best[0] != res["title"]:
+    if (site.get("_experiment") or {}).get("title"):
+        log(f"  채점관: 실험 글이라 제목은 그대로 둬요 ({cur}점)")  # 실험을 채점관이 지우면 비교가 안 돼요
+    elif best[1] >= 7 and best[1] > cur + 1 and best[0] != res["title"]:
         log(f"  채점관: 제목 바꿈 ({cur}점 → {best[1]}점) {res['title']} → {best[0]}")
         res["title"] = best[0]
         rec["title"]["changed"] = True
@@ -86,7 +88,7 @@ def judge(site, res):
         hc = next((s for h, s in hp if h == first), 0)
         hb = max(hp, key=lambda x: x[1]) if hp else (first, hc)
         rec["hook"] = {"before": first, "before_score": hc, "best": hb[0], "best_score": hb[1]}
-        if hb[1] >= 7 and hb[1] > hc + 1 and hb[0] != first:
+        if hb[1] >= 7 and hb[1] > hc + 1 and hb[0] != first and not (site.get("_experiment") or {}).get("threads"):
             p0 = th["posts"][0].split("\n")
             th["posts"][0] = "\n".join([hb[0]] + p0[1:])
             rec["hook"]["changed"] = True
