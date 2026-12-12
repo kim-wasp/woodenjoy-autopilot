@@ -35,8 +35,8 @@ jobs:
             url="https://www.threads.com/oauth/authorize?client_id=$APP_ID&redirect_uri=https://example.com/&scope=$scope&response_type=code"
             python3 -c 'import json,os,sys,urllib.request;u=sys.argv[1];b=json.dumps({"topic":os.environ["NTFY_TOPIC"].strip(),"title":"스레드 로그인 주소","message":"눌러서 해당 계정으로 로그인, 허용 후 주소창 code 값을 복사해 주세요","click":u,"actions":[{"action":"view","label":"열기","url":u}]},ensure_ascii=False).encode();print("알림",urllib.request.urlopen(urllib.request.Request("https://ntfy.sh/",data=b,headers={"Content-Type":"application/json"}),timeout=20).status)' "$url"
             # 12/12: 실행 화면은 비밀키(앱 ID)를 ***로 가려서 주소가 깨져요 → 파일(산출물)로 내려받게
-            mkdir -p out && printf '%s\n' "$url" > out/스레드_로그인_주소.txt
-            { echo "### 스레드 로그인 주소"; echo; echo "이 화면 맨 아래 Artifacts 의 '스레드-로그인-주소' 를 내려받아 압축을 풀고 txt 안의 주소를 쓰세요 (이 화면에 바로 보이면 앱 ID 가 *** 로 가려져서 안 돼요)"; } >> "$GITHUB_STEP_SUMMARY"
+            mkdir -p out && printf '%s\n' "$url" > out/threads_login_url.txt
+            { echo "### 스레드 로그인 주소"; echo; echo "이 화면 맨 아래 Artifacts 의 'threads-login-url' 를 내려받아 압축을 풀고 txt 안의 주소를 쓰세요 (이 화면에 바로 보이면 앱 ID 가 *** 로 가려져서 안 돼요)"; } >> "$GITHUB_STEP_SUMMARY"
             echo "LOGIN_URL_FILE=1" >> "$GITHUB_ENV"
             exit 0
           fi
@@ -61,6 +61,6 @@ jobs:
         if: env.LOGIN_URL_FILE == '1'
         uses: actions/upload-artifact@v4
         with:
-          name: 스레드-로그인-주소
+          name: threads-login-url
           path: out/
           retention-days: 1
