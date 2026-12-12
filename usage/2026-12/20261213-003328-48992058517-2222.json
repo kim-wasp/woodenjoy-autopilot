@@ -1,0 +1,28 @@
+{
+"workflow": "건강 주간 수치",
+"event": "schedule",
+"run_id": "48992058517",
+"argv": [
+"tools/fsl_pages.py",
+"weekly",
+"--update"
+],
+"entries": [
+{
+"t": "2026-12-13T00:33:16+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "forsmartlife 페이지",
+"purpose": "update",
+"where": "fsl_pages.update",
+"model": "claude-sonnet-5-5",
+"input": 8,
+"cache_write": 48008,
+"cache_read": 33729,
+"output": 2535,
+"web_searches": 5,
+"sec": 19.6,
+"usd": 0.20213
+}
+]
+}
