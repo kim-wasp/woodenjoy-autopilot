@@ -1,5 +1,5 @@
 #!/bin/bash
-# 12/12: 첫 주간 성적표 (Haiku 사이트당 1번) → status/winning_patterns.json
+# 12/12: 주간 성적표 다시 (제목 모르는 글 빼고) → status/winning_patterns.json
 python3 tools/weekly_learn.py --force
 python3 -c "
 import json;d=json.load(open('status/winning_patterns.json'))
