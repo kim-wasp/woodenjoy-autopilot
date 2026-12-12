@@ -1160,7 +1160,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-12T02:09+09:00"
-      }
+      },
+      "g_requested": "2026-12-12 21:00"
     },
     "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/": {
       "site": "sisibibi",
@@ -1257,13 +1258,6 @@
       "engine": "google",
       "site": "forsmartlife",
       "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    },
-    {
-      "url": "https://myinfobay.com/blog/average-funeral-cost-estimate-check-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "평균 장례비용 1,500만원, 1,000만원 안내받고 1,600만원 청구",
       "state": "Google에는 아직 알려지지 않은 URL입니다."
     }
   ],
