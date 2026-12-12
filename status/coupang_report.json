@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11",
- "period": "2026-11-11 ~ 2026-12-10",
+ "updated": "2026-12-12",
+ "period": "2026-11-12 ~ 2026-12-11",
  "total_30d": {
-  "click": 15,
+  "click": 16,
   "order": 3,
   "cancel": 0,
   "commission": 3249.0,
@@ -67,6 +67,14 @@
   },
   {
    "date": "20261210",
+   "click": 1,
+   "order": 0,
+   "cancel": 0,
+   "commission": 0.0,
+   "gmv": 0.0
+  },
+  {
+   "date": "20261211",
    "click": 1,
    "order": 0,
    "cancel": 0,
@@ -151,6 +159,11 @@
   },
   "샤시 틈막이, 패드 끼운 창은 못 열어요… 여는 창은 풍지판": {
    "clicks": 3,
+   "orders": 0,
+   "commission": 0
+  },
+  "하수구 악취 제거, 세정제 부어도 또 냄새? 물 1리터부터 부어 보세요": {
+   "clicks": 1,
    "orders": 0,
    "commission": 0
   }
