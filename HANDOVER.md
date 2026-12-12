@@ -298,3 +298,10 @@
 - tools/prompt_audit.py: 사이트별 프롬프트 블록 크기(Claude 호출 없음). 12/12: forsmartlife 17천, sisibibi 31천, infobay 34천, woodenjoy 44천자
 - 실험: generate.EXPERIMENTS(제목 7종, 스레드 7종), 글마다 30%(site.json explore.rate) 확률로 하나 시험 → post.json experiment, 채점관은 실험 글은 안 바꿈, 수다 글도 30%는 순서 무시하고 아무 종류. weekly_learn 이 [실험:…] 표시로 비교
 - 월간 예약 작업 이름·내용 바꿈: 새 방법 조사 + 실험 결과 정리 + prompt_audit 으로 지울 후보 표(사장님 원칙은 제외). 코드는 사장님 번호 승인 후
+
+## 12/12 스레드 팔로워 1000 (사장님: 모두 진행)
+- 12/12 팔로워: 인포베이 451, 우드엔조이 75(11/30 17명→ 스하리로 하루 5명꼴), 시시비비 7(스하리 안 먹힘), forsmartlife 스레드 토큰 없음
+- 1단계: 스하리 모집 글 우드엔조이·인포베이 월·수·금·일(site.json threads_shari.weekdays [0,2,4,6])
+- 2단계: 예약 작업 trig_01AYA5qHTULquB3dXQm1sWtm 를 '우드엔조이 스레드 자동 반하리 (매일 밤)' 21:43 으로 바꾸고 켬. 사장님 컴퓨터 Claude 앱 브라우저, threads.com 에 woodenjoy00 로그인 필요(웹은 계정 전환 없음). 대상은 스하리 명단(follow_back)과 나를 팔로우한 사람만, 하루 20명, 30~60초 간격, 제한 신호 즉시 멈춤. 기록 status/woodenjoy_banhari.json, 처리한 사람은 follow_back → followed_back. 모르는 사람 선팔·언팔·댓글·DM 안 함(계정 정지 위험)
+- 3단계: 메타 앱 검수(threads_keyword_search) 서류 docs/meta_app_review_keyword_search.md. 12/12 세 계정 모두 검색 code 10(권한 없음). 사장님이 권한 추가 → 토큰 다시 → Claude 가 호출 1번 성공 → 검수 신청. 승인 뒤 engine/threads_engage.py(인기 글 댓글 초안, 사장님 승인 후 달기)
+- 시시비비: 인포베이에서 가끔 소개하는 안은 사장님 결정 대기
