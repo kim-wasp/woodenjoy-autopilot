@@ -66,6 +66,9 @@ THREADS_GUIDE = """스레드 규칙 (사장님 지시):
 - posts[2] 대댓글: 반말 1~2줄 + {LINK} (더 자세한 건 여기).
 - topic_tag: 주제 태그 1개(# 없이, 20자 이내, 마침표·& 금지). 사람들이 실제로 찾는 넓은 주제(예: 셀프인테리어, 목공, 생활꿀팁). 매번 새로 지어낸 긴 태그 금지.
 - 반응 낚시 금지: "동의하면 댓글", "공감하면 좋아요", "동의?", "다들 어때?" 같은 말(메타가 걸러내요). 끝은 사람들이 진짜 한마디 하고 싶어지는 구체적 질문이나 핵심 한 줄로.
+- 답글 받기 (12/12, 스레드는 답글 가중치가 제일 커요): 본문 끝 줄은 읽은 사람이 자기 이야기로 한 줄 답할 수 있게.
+  좋은 끝: 둘 중 하나 고르기("실리콘 다시 쏴 vs 업체 불러?"), 자기 집 상황 묻기("너네 집 창틀은 몇 년 됐어?"), 내 선택 밝히고 반대 의견 묻기.
+  나쁜 끝: 예/아니오로 끝나는 질문, 막연한 "어떻게 생각해?", 정답이 댓글에 있는 퀴즈.
 - 사람 냄새 (12/12 사장님): 정보 정리문 말고 폰으로 툭 쓴 글처럼. 문장 길이 들쭉날쭉, 시간·장소·물건 중 하나는 구체적으로,
   헷갈렸던 것·귀찮았던 마음 같은 솔직한 한 마디. 운영자 경험 목록에 맞는 이야기가 있으면 그걸로 1인칭 장면을 열어요(목록 밖 디테일은 붙이지 않음).
 - AI 티 금지: "X가 아니라 Y야" 식 대구 뒤집기, "~도 없고 ~도 없고" 부정 나열, "결과는? ~" "핵심은: ~" 같은 혼자 묻고 답하기,
@@ -107,7 +110,17 @@ HOOK_CONFLICT = """[갈등 구도 허용 — 시시비비·커먼센스]
 def threads_hook_block(site):
     """사이트별 스레드 첫 줄 세기: site.json threads.hook_level = conflict(갈등 구도까지) / strong(기본)"""
     lvl = (site.get("threads") or {}).get("hook_level", "strong")
-    return HOOK_COMMON + ("\n" + HOOK_CONFLICT if lvl == "conflict" else "")
+    return HOOK_COMMON + ("\n" + HOOK_CONFLICT if lvl == "conflict" else "") + learned_block(site, "threads_rules")
+
+
+def learned_block(site, key):
+    """12/12 매주 성적표(tools/weekly_learn.py)에서 나온 이 사이트의 이긴 패턴 → 다음 글 규칙"""
+    w = ((load_json(ROOT / "status/winning_patterns.json", {}) or {}).get("sites") or {}).get(site.get("id")) or {}
+    rules = w.get(key) or []
+    if not rules:
+        return ""
+    ex = ("\n이긴 예: " + " / ".join(w.get("wins", [])[:3]) + "\n진 예: " + " / ".join(w.get("loses", [])[:3])) if key == "threads_rules" else ""
+    return f"\n[지난주 우리 성적에서 배운 것 ({w.get('updated', '')[:10]}, {w.get('sample', '')})]\n" + "\n".join("- " + r for r in rules[:5]) + ex
 
 
 CARD_GUIDE = """카드(인스타 캐러셀, 1080x1350) 규칙:
@@ -499,6 +512,9 @@ def build_prompt(site, topic, notes, view=None):
         gq = gsc_foothold(site["id"])
         if gq:
             p.append(gq)
+        lt = learned_block(site, "title_rules")
+        if lt:
+            p.append(lt.strip())
         cp = coupang_items(site)
         funnel = (m.get("coupang") or {}).get("funnel") and "buy" in (site.get("topic_mix") or {})
         if funnel and not topic and site.get("_mix_turn") != "buy":
@@ -786,7 +802,7 @@ def write_post(site, res, d, topic):
         "id": f"{site['id']}/{d.name}", "site": site["id"], "title": res["title"], "status": "draft",
         "created_at": now_kst().isoformat(timespec="minutes"), "requested_topic": topic or "",
         "keywords": res.get("keywords", {}), "brief": res.get("brief", {}), "why_this_topic": res.get("why_this_topic", ""), "reader_research": res.get("reader_research") or {},
-        "title_candidates": res.get("title_candidates") or old.get("title_candidates") or [], "title_research": res.get("title_research") or old.get("title_research", ""),
+        "title_candidates": res.get("title_candidates") or old.get("title_candidates") or [], "title_judge": res.get("title_judge") or old.get("title_judge"), "title_research": res.get("title_research") or old.get("title_research", ""),
         "meta_description": res.get("meta_description", ""), "hero_prompt": res.get("hero_prompt", ""), "thumb_text": res.get("thumb_text", ""),
         "category": res.get("category", ""), "kind": res.get("kind", ""), "summary": res.get("summary") or old.get("summary") or [],
         "conclusion": res.get("conclusion") or old.get("conclusion", ""),
@@ -1352,6 +1368,8 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
             make_thumb(d, res["thumb_text"])
         res["real_photos"] = [f"photo{i}.jpg" for i in range(1, len(user_photos) + 1)] + ["hero.jpg", "hero_raw.jpg"]
     prev_cost = load_json(d / "post.json", {}).get("cost") if out else None
+    import judge  # 12/12 독립 채점관: 제목·스레드 첫 줄을 다른 모델이 외부 기준으로 다시 채점
+    res = judge.judge(site, res)
     issues = []
     for attempt in range(3):
         make_images(site, res, d)

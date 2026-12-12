@@ -37,19 +37,23 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name studio-bot; git config user.email bot@users.noreply.github.com
-          for round in 1 2 3 4 5 6; do
+          # 12/12: 스레드는 답글 가중치가 제일 커서 첫 1시간 답글이 중요 → 답글 확인은 20분마다, 나머지는 1시간마다
+          for round in $(seq 1 18); do
             h=$(TZ=Asia/Seoul date +%H); h=$((10#$h))
             if [ $h -ge 7 ] && [ $h -le 23 ]; then
               git pull -q --rebase || true
               python3 engine/threads_reply.py $DRY || echo "::warning::답글 실패"
-              python3 engine/threads_extra.py due $DRY || echo "::warning::수다 글 실패"
-              python3 engine/threads_shari.py due $DRY || echo "::warning::스하리 글 실패"
-              [ -z "$DRY" ] && { python3 tools/notify_followback.py || echo "::warning::반하리 알림 실패"; }
-              [ -z "$DRY" ] && { python3 tools/todo.py --notify || echo "::warning::할 일 정리 실패"; }
-              for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_sseol.json status/threads_shari.json status/todo.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+              if [ $((round % 3)) -eq 1 ]; then
+                python3 engine/threads_extra.py due $DRY || echo "::warning::수다 글 실패"
+                python3 engine/threads_shari.py due $DRY || echo "::warning::스하리 글 실패"
+                [ -z "$DRY" ] && { python3 tools/notify_followback.py || echo "::warning::반하리 알림 실패"; }
+                [ -z "$DRY" ] && { python3 tools/todo.py --notify || echo "::warning::할 일 정리 실패"; }
+                [ -z "$DRY" ] && { python3 tools/weekly_learn.py || echo "::warning::주간 성적표 실패"; }
+              fi
+              for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_sseol.json status/winning_patterns.json status/threads_shari.json status/todo.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
             fi
             [ -n "$DRY" ] && break
-            if [ $round -lt 6 ]; then sleep 3540; fi  # && 로 쓰면 6번째에 실패로 끝나요
+            if [ $round -lt 18 ]; then sleep 1180; fi  # && 로 쓰면 마지막에 실패로 끝나요
           done
       - name: 사용량 기록 저장
         if: always()

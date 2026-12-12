@@ -100,6 +100,11 @@ def make(site, st):
                            prompt + "\n\n[고칠 점]\n" + "\n".join(probs), model=model, web_search=False, max_tokens=2000, mock_name="threads_extra")
         posts = [p for p in (res.get("posts") or []) if p][:2]
         probs = th_problems(posts, res.get("topic_tag")) + (["링크 들어감"] if any("http" in p or "{LINK}" in p for p in (posts[:1] if sseol else posts)) else [])
+    if posts and not probs:
+        import judge  # 12/12 독립 채점관
+        posts, jrec = judge.judge_hook(site, posts, res.get("hooks"))
+        if jrec and jrec.get("changed"):
+            probs = th_problems(posts, res.get("topic_tag"))
     if sseol and posts:
         posts = posts[:1] + [f"원글은 여기 👉 {sseol['url']}"]  # 링크는 우리가 확인한 주소로만
         probs = [p for p in probs if p != "링크 들어감"]
