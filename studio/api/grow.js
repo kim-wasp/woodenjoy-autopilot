@@ -23,6 +23,21 @@ module.exports = guard(async (req, res) => {
   const body0 = await body(req);
   const { action, blog, message, picks = [], id, site, user } = body0;
   const now = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');
+  if (action === 'sseol_takes') {
+    // 12/12: 여러 소재의 한마디를 한 번에 저장 (하루 하나씩 올라가요)
+    const ss = (await readJson(SS)) || {};
+    let n = 0;
+    for (const { id: iid, take } of body0.takes || []) {
+      const it = ((ss[site] || {}).items || []).find((x) => x.id === iid);
+      const t = String(take || '').trim();
+      if (!it || it.used_at || t === (it.take || '')) continue;
+      if (t) { it.take = t.slice(0, 600); it.take_at = it.take_at || now; } else { delete it.take; delete it.take_at; }
+      n++;
+    }
+    if (n) await writeFile(SS, JSON.stringify(ss, null, 2) + '\n', `썰 소재 한마디 ${n}개`);
+    const q = ((ss[site] || {}).items || []).filter((x) => x.take && !x.used_at && !x.skipped).length;
+    return send(res, 200, { ok: true, message: `${n}개 저장했어요. 올라갈 줄에 ${q}개, 하루 하나씩 올라가요` });
+  }
   if (action === 'sseol_take' || action === 'sseol_skip') {
     // 12/12 스레드 썰 소재: 사장님 한마디 저장 (다음 수다 글 차례에 먼저 올라가요) 또는 빼기
     const ss = (await readJson(SS)) || {};
