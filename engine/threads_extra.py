@@ -33,6 +33,7 @@ KINDS = {
     "논쟁": "이 분야에서 사람들이 실제로 갈리는 선택 하나(A vs B). 양쪽 이유 한 줄씩, 마지막에 고르게.",
     "숫자": "확인된 숫자 하나로 놀라게(가격, 시간, 규격). 숫자는 우리 블로그 글이나 공식 자료에 있는 것만.",
     "질문": "팔로워에게 진짜 궁금한 걸 묻는 글. 다음 블로그 글감으로 쓸 수 있게 구체적으로.",
+    "썰+한마디": "아래 [소재]는 남이 겪은 실제 사연이고 [사장님 한마디]는 사장님이 직접 쓴 말이에요. 본문: 첫 줄은 소재에서 제일 센 장면(남의 일이라는 게 드러나게, 예: '원목 식탁 샀는데 한 달 만에 쩍 갈라졌대'), 다음 1~2줄은 '이런 글 봤어' 식으로 내 말로 요약(원문 베끼기 금지, 남의 이야기를 사장님 경험처럼 바꾸기 금지), 그다음 사장님 한마디를 살려서(뜻은 그대로, 말투만 반말로 다듬고 내용 덧붙이기 금지), 마지막은 사람들이 한마디 하고 싶어지는 질문. 정보 댓글(posts[1])은 '원글은 여기 👉 {URL}' 한 줄만.",
     "사장님 썰": "아래 [사장님 실제 이야기] 중 최근에 안 쓴 것 하나를 골라 사장님 1인칭으로. 언제, 어디서, 누구랑, 뭐가 보였는지 한 장면만. 목록에 없는 디테일은 붙이지 않아요(지어내기 금지). 교훈 정리 말고 그때 든 생각 한 줄로 끝.",
 }
 
@@ -65,11 +66,14 @@ def make(site, st):
     used = [h.get("kind") for h in hist[-3:]]
     sys.path.insert(0, str(ROOT / "engine"))
     from generate import experiences
+    import threads_sseol
     exp = experiences(site) or ""
-    kinds = [k for k in KINDS if k != "사장님 썰" or exp.strip()]
-    # 사장님 썰은 하루 한 번꼴(최근 2개 안에 없으면 먼저)
-    if exp.strip() and "사장님 썰" not in [h.get("kind") for h in hist[-2:]]:
-        kind = "사장님 썰"
+    kinds = [k for k in KINDS if k not in ("사장님 썰", "썰+한마디") or (k == "사장님 썰" and exp.strip())]
+    sseol = threads_sseol.pending_take(site["id"])
+    if sseol:  # 12/12: 사장님이 한마디 단 소재가 있으면 그게 먼저
+        kind = "썰+한마디"
+    elif exp.strip() and "사장님 썰" not in [h.get("kind") for h in hist[-2:]]:
+        kind = "사장님 썰"  # 하루 한 번꼴
     else:
         kind = next((k for k in kinds if k not in used), "투덜")
     titles = [x["title"] for x in published_posts(site["id"])][-15:]
@@ -77,6 +81,7 @@ def make(site, st):
         f"[사이트]\n{site_profile(site)}", f"[지금] {now_kst():%Y-%m-%d %H:%M}",
         THREADS_GUIDE, skills.block("threads-kr"), threads_hook_block(site),
         f"[이번 글 종류: {kind}]\n{KINDS[kind]}", HUMAN,
+        (f"[소재 — 남의 실제 사연, 출처 {sseol.get('source', '')}]\n{sseol['title']}\n{sseol['summary']}\n[사장님 한마디 — 사장님이 직접 쓴 말]\n{sseol['take']}" if sseol else ""),
         "[사장님 실제 이야기 — 1인칭으로 쓸 수 있는 건 이것뿐]\n" + (exp.strip() or "(없음)"),
         "[최근 사장님 썰 — 같은 이야기 반복 금지]\n" + "\n".join(h.get("first", "") for h in hist if h.get("kind") == "사장님 썰") if hist else "",
         "[이 글은 블로그 링크가 없는 수다 글이에요]\n- posts 는 2개만: 본문(200자 이내), 정보 댓글(반말 2~3줄). 대댓글·링크·{LINK}·해시태그 없음.\n"
@@ -88,14 +93,17 @@ def make(site, st):
     res = llm.ask_json("너는 이 스레드 계정을 운영하는 사람이야. JSON만 출력해.", prompt, model=model, web_search=False, max_tokens=2000,
                        mock_name="threads_extra")
     posts = [p for p in (res.get("posts") or []) if p][:2]
-    probs = th_problems(posts, res.get("topic_tag")) + (["링크 들어감"] if any("http" in p or "{LINK}" in p for p in posts) else [])
+    probs = th_problems(posts, res.get("topic_tag")) + (["링크 들어감"] if any("http" in p or "{LINK}" in p for p in (posts[:1] if sseol else posts)) else [])
     if probs:
         log("  점검 걸림 → 한 번 고치기: " + "; ".join(probs))
         res = llm.ask_json("너는 이 스레드 계정을 운영하는 사람이야. JSON만 출력해.",
                            prompt + "\n\n[고칠 점]\n" + "\n".join(probs), model=model, web_search=False, max_tokens=2000, mock_name="threads_extra")
         posts = [p for p in (res.get("posts") or []) if p][:2]
-        probs = th_problems(posts, res.get("topic_tag")) + (["링크 들어감"] if any("http" in p or "{LINK}" in p for p in posts) else [])
-    return kind, posts, res.get("topic_tag", ""), probs
+        probs = th_problems(posts, res.get("topic_tag")) + (["링크 들어감"] if any("http" in p or "{LINK}" in p for p in (posts[:1] if sseol else posts)) else [])
+    if sseol and posts:
+        posts = posts[:1] + [f"원글은 여기 👉 {sseol['url']}"]  # 링크는 우리가 확인한 주소로만
+        probs = [p for p in probs if p != "링크 들어감"]
+    return kind, posts, res.get("topic_tag", ""), probs, (sseol or {}).get("id")
 
 
 def _publish(tok, text, reply_to=None, tag=None):
@@ -123,12 +131,15 @@ def due(dry=False):
         site = load_site(sid)
         if not site.get("enabled") or not (site.get("threads") or {}).get("enabled") or not (site.get("threads_extra") or {}).get("enabled"):
             continue
+        if (site.get("threads_sseol") or {}).get("enabled") and not dry:
+            import threads_sseol
+            threads_sseol.due_collect(sid)
         slots = due_slots(site, st)
         if not slots:
             continue
         slot = slots[0]
         log(f"[{sid}] 수다 글 차례: {slot}")
-        kind, posts, tag, probs = make(site, st)
+        kind, posts, tag, probs, sseol_id = make(site, st)
         rec = st.setdefault(sid, {"slots_done": [], "history": []})
         if probs or len(posts) < 1:
             log(f"  점검을 못 넘어서 이번 차례는 건너뛰어요: {probs}")
@@ -151,6 +162,9 @@ def due(dry=False):
             rec["history"] = (rec["history"] + [{"at": now_kst().isoformat(timespec="minutes"), "kind": kind, "ids": ids,
                                                   "first": posts[0].split("\n")[0][:60], "text": posts[0][:200]}])[-60:]
             log(f"  올림: {posts[0].splitlines()[0]}")
+            if sseol_id:
+                import threads_sseol
+                threads_sseol.mark_used(sid, sseol_id, ids)
     if not dry:
         st["updated"] = now_kst().isoformat(timespec="minutes")
         save_json(STATE, st)

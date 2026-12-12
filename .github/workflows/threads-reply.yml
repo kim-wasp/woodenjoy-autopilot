@@ -46,7 +46,7 @@ jobs:
               python3 engine/threads_shari.py due $DRY || echo "::warning::스하리 글 실패"
               [ -z "$DRY" ] && { python3 tools/notify_followback.py || echo "::warning::반하리 알림 실패"; }
               [ -z "$DRY" ] && { python3 tools/todo.py --notify || echo "::warning::할 일 정리 실패"; }
-              for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_shari.json status/todo.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+              for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_sseol.json status/threads_shari.json status/todo.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
             fi
             [ -n "$DRY" ] && break
             if [ $round -lt 6 ]; then sleep 3540; fi  # && 로 쓰면 6번째에 실패로 끝나요

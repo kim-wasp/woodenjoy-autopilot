@@ -7,6 +7,7 @@ const BL = 'status/backlinks.json';
 const TR = 'status/threads_replied.json';
 const IX = 'status/index.json';
 const GR = 'status/gsc_report.json';
+const SS = 'status/threads_sseol.json';
 
 module.exports = guard(async (req, res) => {
   const nb = (await readJson(NB)) || { candidates: [], history: [] };
@@ -16,11 +17,21 @@ module.exports = guard(async (req, res) => {
     const fb = Object.entries(tr).flatMap(([site, r]) => Object.entries((r && r.follow_back) || {}).map(([user, at]) => ({ site, user, at })));
     const ix = (await readJson(IX)) || {};
     const gr = (await readJson(GR)) || {};
-    return send(res, 200, { gsc: gr, index: { late: ix.late || [], blog_missing: ix.blog_missing || [], updated: ix.updated, google_on: ix.google_on }, neighbors: nb, backlinks: bl, followback: fb.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
+    const ss = (await readJson(SS)) || {};
+    return send(res, 200, { sseol: ss, gsc: gr, index: { late: ix.late || [], blog_missing: ix.blog_missing || [], updated: ix.updated, google_on: ix.google_on }, neighbors: nb, backlinks: bl, followback: fb.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
   }
   const body0 = await body(req);
   const { action, blog, message, picks = [], id, site, user } = body0;
   const now = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');
+  if (action === 'sseol_take' || action === 'sseol_skip') {
+    // 12/12 스레드 썰 소재: 사장님 한마디 저장 (다음 수다 글 차례에 먼저 올라가요) 또는 빼기
+    const ss = (await readJson(SS)) || {};
+    const it = ((ss[site] || {}).items || []).find((x) => x.id === id);
+    if (!it) return send(res, 404, { error: '소재를 못 찾았어요. 새로고침해 주세요' });
+    if (action === 'sseol_skip') it.skipped = now; else { const t = String(body0.take || '').trim(); if (!t) return send(res, 400, { error: '한마디를 적어 주세요' }); it.take = t.slice(0, 600); it.take_at = now; }
+    await writeFile(SS, JSON.stringify(ss, null, 2) + '\n', action === 'sseol_skip' ? '썰 소재 빼기' : '썰 소재 한마디');
+    return send(res, 200, { ok: true, message: action === 'sseol_skip' ? '뺐어요' : '저장했어요. 다음 수다 글 차례(9시나 21시)에 올라가요' });
+  }
   if (action === 'fb_done') {
     // 반하리 끝낸 사람은 명단에서 빼고 기록만 남겨요
     const r = tr[site] || {};

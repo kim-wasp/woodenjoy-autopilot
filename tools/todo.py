@@ -70,6 +70,9 @@ def items():
     runs = (j("status/sisibibi_banhari.json", {}) or {}).get("runs") or []
     if runs and runs[-1].get("stopped"):
         out.append({"id": "banhari-stopped", "title": f"시시비비 자동 반하리가 멈춤: {runs[-1]['stopped']}", "how": "Claude 앱 브라우저에서 threads.com 로그인 확인 후 Claude 에게 알려 주세요", "urgent": True})
+    ss = [x for x in ((j("status/threads_sseol.json", {}) or {}).get("woodenjoy") or {}).get("items", []) if not x.get("take") and not x.get("used_at") and not x.get("skipped")]
+    if ss:
+        out.append({"id": "sseol", "title": f"스레드 썰 소재 {len(ss)}개에 한마디", "how": "관리화면 네이버 키우기 → 스레드 썰 소재에서 마음에 드는 것에 한마디 적기 (안 적어도 돼요)", "link": "#/grow"})
     for m in (j("config/todo_manual.json", {}) or {}).get("items", []):
         if not m.get("done"):
             out.append({"id": "m:" + m["id"], "title": m["title"], "how": m.get("how", ""), "manual": True, "added": m.get("added")})

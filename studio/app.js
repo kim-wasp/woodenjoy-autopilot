@@ -447,7 +447,9 @@ async function viewCoupang() {
 // ---------- 네이버 키우기: 서이추 후보 + 구매 가이드 링크 ----------
 async function viewGrow() {
   shell('grow', loading());
-  const { neighbors: nb, backlinks: bl, followback: fb = [], index: ix = {}, gsc = {} } = await api('grow');
+  const { neighbors: nb, backlinks: bl, followback: fb = [], index: ix = {}, gsc = {}, sseol = {} } = await api('grow');
+  const ssItems = ((sseol.woodenjoy || {}).items || []).filter((x) => !x.used_at && !x.skipped);
+  const ssUsed = ((sseol.woodenjoy || {}).items || []).filter((x) => x.used_at).slice(-3).reverse();
   const cand = (nb.candidates || []).filter((x) => x.status === '후보');
   const wait = (nb.candidates || []).filter((x) => x.status === '신청 대기');
   const hist = (nb.history || []).slice(-15).reverse();
@@ -459,6 +461,7 @@ async function viewGrow() {
     <textarea data-msg="${esc(x.blog)}" rows="2" maxlength="400" style="width:100%;margin-top:6px">${esc(x.message || '')}</textarea><button class="ghost small" data-skip="${esc(x.blog)}">건너뛰기</button></div>`).join('') || '<p class="muted small">오늘 후보가 아직 없어요 (매일 저녁 갱신)</p>'}</div>
     ${cand.length ? '<div class="btns" style="margin-top:12px"><button class="btn primary" id="pick">체크한 곳 신청 대기로</button></div>' : ''}</div>
   <div class="card" style="margin-top:14px"><h2>신청 대기 (${wait.length}) · 최근 결과</h2><div class="list">${wait.map((x) => `<div class="item"><div class="t"><b>${esc(x.name || x.blog)}</b><span class="small muted">다음 예약 때 보내요</span></div></div>`).join('')}${hist.map((x) => `<div class="item"><div class="t"><b>${esc(x.name || x.blog)}</b><span class="small muted">${esc(x.at || '')} · ${esc(x.result || '')}</span></div></div>`).join('') || (wait.length ? '' : '<p class="muted small">아직 보낸 신청이 없어요</p>')}</div></div>
+  <div class="card" style="margin-top:14px" id="sseol"><h2>스레드 썰 소재 (우드엔조이) (${ssItems.length})</h2><p class="muted small">요즘 화제가 된 가구, 집수리 썰을 매일 아침 찾아 둬요. 마음에 드는 소재에 사장님 한마디만 적으면, 다음 수다 글 차례(9시나 21시)에 '이런 글 봤어' + 사장님 한마디로 올라가요. 원글 링크는 댓글에 달고, 남의 이야기를 사장님 경험처럼 바꾸지 않아요.</p><div class="list">${ssItems.map((x) => `<div class="item" style="flex-wrap:wrap;align-items:flex-start"><div class="t" style="flex:1 1 100%"><b>${esc(x.title)}</b><span class="small">${esc(x.summary)}</span><span class="small muted">${esc(x.source || '')} · <a href="${esc(x.url)}" target="_blank" rel="noopener">원글 보기</a>${x.why ? ' · ' + esc(x.why) : ''}</span></div><textarea data-take="${esc(x.id)}" rows="2" maxlength="600" placeholder="예: 15년 해 보니까 이건 나무 탓보다 말리는 기간 탓이야. 싸게 산 원목은 거의 이래" style="width:100%;margin-top:6px">${esc(x.take || '')}</textarea><div class="btns" style="margin-top:6px"><button class="btn primary small" data-takesave="${esc(x.id)}">${x.take ? '한마디 고치기' : '이 한마디로 올리기'}</button><button class="ghost small" data-takeskip="${esc(x.id)}">빼기</button>${x.take ? '<span class="chip ok">다음 차례에 올라가요</span>' : ''}</div></div>`).join('') || '<p class="muted small">아직 소재가 없어요. 매일 아침 8시 넘어 찾아 둬요</p>'}</div>${ssUsed.length ? `<p class="small muted" style="margin-top:8px">최근 올린 것: ${ssUsed.map((x) => esc(x.title)).join(', ')}</p>` : ''}</div>
   <div class="card" style="margin-top:14px"><h2 style="display:flex;justify-content:space-between;align-items:center">스레드 반하리 명단 (${fb.length})${fb.length ? '<button class="btn small" id="fball">전부 완료</button>' : ''}</h2><p class="muted small">월·목 저녁 스하리 모집 글에 댓글 단 사람들이에요. 이름을 눌러 앱에서 팔로우와 하트, 리포스트를 해 주고 완료를 눌러 주세요. 스레드는 프로그램으로 팔로우를 못 해서 이 부분만 직접 하셔야 해요.</p>${(() => {
     if (!fb.length) return '<p class="muted small">지금은 반하리할 사람이 없어요</p>';
     const acct = { infobay: 'infobay_kr', woodenjoy: 'woodenjoy00', sisibibi: 'sisibibi.note' };
@@ -478,6 +481,8 @@ async function viewGrow() {
   const pk = $('#pick');
   if (pk) pk.onclick = () => post({ action: 'pick', picks: [...$('#main').querySelectorAll('[data-pick]:checked')].map((c) => ({ blog: c.dataset.pick, message: $(`textarea[data-msg="${c.dataset.pick}"]`).value })) });
   $('#main').querySelectorAll('[data-skip]').forEach((b) => { b.onclick = () => post({ action: 'skip', blog: b.dataset.skip }); });
+  $('#main').querySelectorAll('[data-takesave]').forEach((b) => { b.onclick = () => post({ action: 'sseol_take', site: 'woodenjoy', id: b.dataset.takesave, take: $(`textarea[data-take="${b.dataset.takesave}"]`).value }); });
+  $('#main').querySelectorAll('[data-takeskip]').forEach((b) => { b.onclick = () => post({ action: 'sseol_skip', site: 'woodenjoy', id: b.dataset.takeskip }); });
   $('#main').querySelectorAll('[data-ok]').forEach((b) => { b.onclick = () => post({ action: 'approve_link', id: b.dataset.ok, message: $(`input[data-line="${b.dataset.ok}"]`).value }); });
   $('#main').querySelectorAll('[data-no]').forEach((b) => { b.onclick = () => post({ action: 'reject_link', id: b.dataset.no }); });
   $('#main').querySelectorAll('[data-fbcopy]').forEach((b) => { b.onclick = async () => {
