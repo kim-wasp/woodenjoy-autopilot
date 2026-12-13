@@ -253,5 +253,15 @@
   "threads_sseol": {
     "enabled": true,
     "topic": "가구, 원목가구, 인테리어, 집수리, 이사, 셀프 시공"
+  },
+  "threads_engage": {
+    "enabled": true,
+    "keywords": [
+      "원목가구",
+      "원목 식탁",
+      "셀프 인테리어",
+      "가구 주문제작",
+      "집수리"
+    ]
   }
 }

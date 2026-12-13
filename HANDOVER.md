@@ -305,3 +305,11 @@
 - 2단계: 예약 작업 trig_01AYA5qHTULquB3dXQm1sWtm 를 '우드엔조이 스레드 자동 반하리 (매일 밤)' 21:43 으로 바꾸고 켬. 사장님 컴퓨터 Claude 앱 브라우저, threads.com 에 woodenjoy00 로그인 필요(웹은 계정 전환 없음). 대상은 스하리 명단(follow_back)과 나를 팔로우한 사람만, 하루 20명, 30~60초 간격, 제한 신호 즉시 멈춤. 기록 status/woodenjoy_banhari.json, 처리한 사람은 follow_back → followed_back. 모르는 사람 선팔·언팔·댓글·DM 안 함(계정 정지 위험)
 - 3단계: 메타 앱 검수(threads_keyword_search) 서류 docs/meta_app_review_keyword_search.md. 12/12 세 계정 모두 검색 code 10(권한 없음). 사장님이 권한 추가 → 토큰 다시 → Claude 가 호출 1번 성공 → 검수 신청. 승인 뒤 engine/threads_engage.py(인기 글 댓글 초안, 사장님 승인 후 달기)
 - 시시비비: 인포베이에서 가끔 소개하는 안은 사장님 결정 대기
+
+## 2026-12-13 메타 비즈니스 인증 제출, 스레드 댓글 후보 카드
+- 사장님: 비즈니스 인증 제출 완료, 메타 승인 대기 (웹사이트 칸은 비우거나 시시비비, 서류는 전화번호 있는 것)
+- engine/threads_engage.py 새로: 하루 한 번 10시 넘어 키워드 검색(threads_keyword_search) → 후보 6개 + 댓글 초안(Haiku), 사장님이 관리화면에서 누른 것만 다음 20분 차례에 댓글. 7일 지난 후보 삭제
+- sites/woodenjoy/site.json threads_engage {enabled, keywords 5개}, threads-reply.yml 매 차례 실행, status/threads_engage.json 커밋
+- studio: 키우기 화면 '스레드 댓글 후보' 카드, grow.js eg_ok / eg_skip
+- 지금은 권한 없음(code 10)이 카드에 표시됨. 승인 뒤 새 토큰(threads-token.yml) 필요
+- docs/meta_app_review_keyword_search.md 에 Trending Topics 영어 설명 추가

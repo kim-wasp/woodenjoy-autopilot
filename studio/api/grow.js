@@ -8,6 +8,7 @@ const TR = 'status/threads_replied.json';
 const IX = 'status/index.json';
 const GR = 'status/gsc_report.json';
 const SS = 'status/threads_sseol.json';
+const EG = 'status/threads_engage.json';
 
 module.exports = guard(async (req, res) => {
   const nb = (await readJson(NB)) || { candidates: [], history: [] };
@@ -18,7 +19,8 @@ module.exports = guard(async (req, res) => {
     const ix = (await readJson(IX)) || {};
     const gr = (await readJson(GR)) || {};
     const ss = (await readJson(SS)) || {};
-    return send(res, 200, { sseol: ss, gsc: gr, index: { late: ix.late || [], blog_missing: ix.blog_missing || [], updated: ix.updated, google_on: ix.google_on }, neighbors: nb, backlinks: bl, followback: fb.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
+    const eg = (await readJson(EG)) || {};
+    return send(res, 200, { engage: eg, sseol: ss, gsc: gr, index: { late: ix.late || [], blog_missing: ix.blog_missing || [], updated: ix.updated, google_on: ix.google_on }, neighbors: nb, backlinks: bl, followback: fb.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
   }
   const body0 = await body(req);
   const { action, blog, message, picks = [], id, site, user } = body0;
@@ -46,6 +48,16 @@ module.exports = guard(async (req, res) => {
     if (action === 'sseol_skip') it.skipped = now; else { const t = String(body0.take || '').trim(); if (!t) return send(res, 400, { error: '한마디를 적어 주세요' }); it.take = t.slice(0, 600); it.take_at = now; }
     await writeFile(SS, JSON.stringify(ss, null, 2) + '\n', action === 'sseol_skip' ? '썰 소재 빼기' : '썰 소재 한마디');
     return send(res, 200, { ok: true, message: action === 'sseol_skip' ? '뺐어요' : '저장했어요. 다음 수다 글 차례(9시나 21시)에 올라가요' });
+  }
+  if (action === 'eg_ok' || action === 'eg_skip') {
+    // 12/13 스레드 댓글 후보: 사장님이 누른 것만 다음 차례(20분 안)에 달아요
+    const eg = (await readJson(EG)) || {};
+    const it = ((eg[site] || {}).items || []).find((x) => x.id === id);
+    if (!it || it.status !== '후보') return send(res, 404, { error: '후보를 못 찾았어요. 새로고침해 주세요' });
+    if (action === 'eg_skip') it.status = '건너뜀';
+    else { const t = String(body0.reply || '').trim(); if (!t) return send(res, 400, { error: '댓글을 적어 주세요' }); it.reply = t.slice(0, 500); it.status = '승인'; it.approved_at = now; }
+    await writeFile(EG, JSON.stringify(eg, null, 2) + '\n', action === 'eg_skip' ? '댓글 후보 건너뜀' : '댓글 후보 승인');
+    return send(res, 200, { ok: true, message: action === 'eg_skip' ? '건너뛰었어요' : '승인했어요. 20분 안에 달려요' });
   }
   if (action === 'fb_done') {
     // 반하리 끝낸 사람은 명단에서 빼고 기록만 남겨요

@@ -43,6 +43,7 @@ jobs:
             if [ $h -ge 7 ] && [ $h -le 23 ]; then
               git pull -q --rebase || true
               python3 engine/threads_reply.py $DRY || echo "::warning::답글 실패"
+              python3 engine/threads_engage.py due $DRY || echo "::warning::댓글 후보 실패"
               if [ $((round % 3)) -eq 1 ]; then
                 python3 engine/threads_extra.py due $DRY || echo "::warning::수다 글 실패"
                 python3 engine/threads_shari.py due $DRY || echo "::warning::스하리 글 실패"
@@ -50,7 +51,7 @@ jobs:
                 [ -z "$DRY" ] && { python3 tools/todo.py --notify || echo "::warning::할 일 정리 실패"; }
                 [ -z "$DRY" ] && { python3 tools/weekly_learn.py || echo "::warning::주간 성적표 실패"; }
               fi
-              for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_sseol.json status/winning_patterns.json status/threads_shari.json status/todo.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+              for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_sseol.json status/threads_engage.json status/winning_patterns.json status/threads_shari.json status/todo.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
             fi
             [ -n "$DRY" ] && break
             if [ $round -lt 18 ]; then sleep 1180; fi  # && 로 쓰면 마지막에 실패로 끝나요

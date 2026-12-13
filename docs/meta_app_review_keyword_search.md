@@ -20,13 +20,25 @@ The app shows the owner a short list of these posts in a private dashboard, toge
 Nothing is posted automatically: the owner reads each post and clicks "post reply" himself for the ones he wants to answer.
 We do not store search results beyond 7 days, do not build profiles of users, and do not use the data for advertising.
 
+## Threads Trending Topics 설명 (12/13 사장님이 추가한 항목, 영어로 제출)
+The owner writes daily posts on his three Threads accounts about home repair, wooden furniture and current everyday issues.
+We use Trending Topics only to show the owner, in his private dashboard, which topics people on Threads are talking about today, so he can decide what to write next.
+The app never posts on its own based on a trend; the owner writes or approves every post himself.
+We keep only the topic names for up to 7 days and do not collect any user data from them.
+(녹화: 관리화면에서 오늘의 인기 주제 목록을 보고, 그중 하나로 사장님이 글을 쓰는 장면. 이 화면은 승인 전엔 비어 있어서, 검수에서 빼고 키워드 검색만 내는 게 더 안전해요)
+
 ## 화면 녹화 순서 (1~2분)
 1. 스레드 로그인과 권한 동의 화면 (threads_basic, threads_keyword_search 가 보이게)
 2. 관리화면 '스레드 댓글 후보' 카드: 검색어(예: 원목 식탁), 찾은 공개 글 목록, 댓글 초안
 3. 사장님이 초안을 고치고 '이 댓글 달기'를 누르는 장면 → 스레드 앱에서 그 글에 댓글이 달린 것
 4. '건너뛰기'를 누르면 아무것도 안 달리는 장면
 
-## 승인 뒤 만들 것 (Claude)
+## 12/13 만들어 둔 것
+- engine/threads_engage.py 와 관리화면 키우기의 '스레드 댓글 후보' 카드 (우드엔조이만 켬, 하루 6개, 7일 지난 후보 삭제)
+- 지금은 권한이 없어 카드에 '검색이 안 됐어요 (code 10)' 가 보여요. 승인 + 새 토큰 뒤 다음 날 10시부터 후보가 채워져요
+- 녹화는 후보가 채워진 뒤에 해야 해서, 실제 순서는 검수 신청 전에 개발 모드(앱 역할의 테스터 계정)로 권한이 열리는지 먼저 확인
+
+## 승인 뒤 만들 것 (Claude, 처음 계획)
 - engine/threads_engage.py: 하루 1번 계정별 검색어 5개로 인기 글(TOP) 검색 → 우리 주제와 맞고 최근 3일 안 글 10개 → 도움 되는 댓글 초안(반말, 광고·링크 없음)
 - 관리화면 카드에서 고치고 '달기' 누른 것만 API 로 댓글 (자동으로 달지 않음, 하루 계정당 10개까지)
 - 화면 녹화용으로 관리화면 카드는 검수 신청 전에 먼저 만들어 둠
