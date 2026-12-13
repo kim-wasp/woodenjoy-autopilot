@@ -559,6 +559,45 @@
       "picked": "짹짹몰 한번에싹 고급 타일 보수 줄눈 보수제 펜 셀프 시공 마커펜, 백색, 4개",
       "price": 14300,
       "rocket": true
+    },
+    {
+      "key": "10-1",
+      "name": "컴프레서식 제습기 10L",
+      "search": "제습기 10리터 컴프레서 1등급",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9039379842&itemId=5700559406&vendorItemId=92187217244&traceid=V0-153-f0de6cc045f18ac6&pt=0&requestid=20261213202252026054578514&slot=1",
+      "status": "API 자동 (12/13) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-13-studio-dehumidifier-winter-10l-guide",
+      "after": "세 가지 중 우리 집 조건에 맞는 한 가지만 고르면 돼요",
+      "site": "woodenjoy",
+      "picked": "일리윤 세라마이드 아토 로션 무향, 508ml, 1개",
+      "price": 12620,
+      "rocket": true
+    },
+    {
+      "key": "post-19",
+      "name": "데시칸트 제습기 (제올라이트)",
+      "search": "데시칸트 제습기 제올라이트",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9039379842&itemId=5700559406&vendorItemId=92187217244&traceid=V0-153-f0de6cc045f18ac6&pt=0&requestid=20261213202252541079679568&slot=1",
+      "status": "API 자동 (12/13) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-13-studio-dehumidifier-winter-10l-guide",
+      "after": "세 가지 중 우리 집 조건에 맞는 한 가지만 고르면 돼요",
+      "site": "woodenjoy",
+      "picked": "일리윤 세라마이드 아토 로션 무향, 508ml, 1개",
+      "price": 12620,
+      "rocket": true
+    },
+    {
+      "key": "post-20",
+      "name": "미니 제습기 (옷장·신발장용)",
+      "search": "미니 제습기 옷장용 펠티어",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8709628803&itemId=25294104517&vendorItemId=91923292139&traceid=V0-153-2418d8dae28a779a&requestid=20261213202252867107648087&token=31850C%7CGM&pt=0&slot=1",
+      "status": "API 자동 (12/13) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-13-studio-dehumidifier-winter-10l-guide",
+      "after": "세 가지 중 우리 집 조건에 맞는 한 가지만 고르면 돼요",
+      "site": "woodenjoy",
+      "picked": "최신펠티어방식 넉넉한 1.8L용량 미니 제습기 DB-DH7",
+      "price": 43900,
+      "rocket": true
     }
   ]
 }
