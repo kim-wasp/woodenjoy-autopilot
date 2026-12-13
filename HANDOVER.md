@@ -313,3 +313,4 @@
 - studio: 키우기 화면 '스레드 댓글 후보' 카드, grow.js eg_ok / eg_skip
 - 지금은 권한 없음(code 10)이 카드에 표시됨. 승인 뒤 새 토큰(threads-token.yml) 필요
 - docs/meta_app_review_keyword_search.md 에 Trending Topics 영어 설명 추가
+- 12/13 토큰: 세 계정 새 토큰, 키워드 검색 권한 OK (개발 모드라 자기 글만 검색됨). threads_engage.include_self=true 녹화용 시험 모드 켬 → 앱 검수 승인 뒤 꼭 끄기. 관리화면 [지금 다시 찾기] 추가

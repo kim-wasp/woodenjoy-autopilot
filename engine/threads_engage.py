@@ -6,7 +6,9 @@
 - 사장님이 안 누르면 아무것도 안 올라가요 (자동 댓글 없음)
 - 검수 전이라 권한이 없으면(code 10) 오류만 적어 두고 넘어가요
 
-설정: sites/<id>/site.json "threads_engage": {"enabled": true, "keywords": ["원목가구", ...]}
+설정: sites/<id>/site.json "threads_engage": {"enabled": true, "keywords": ["원목가구", ...], "include_self": true}
+  include_self: 검수 녹화용 시험 모드. 승인 전 개발 모드에선 검색이 내 글만 나와서, 녹화 때만 내 글도 후보로 보여요 (승인 뒤 끄기)
+  관리화면 [지금 다시 찾기] 를 누르면 다음 차례(20분 안)에 다시 찾아요
 기록: status/threads_engage.json
 
 사용:
@@ -54,7 +56,8 @@ def find(site, st, dry=False):
     for kw in cfg.get("keywords", [])[:5]:
         try:
             for p in search(tok, kw):
-                if p.get("id") in seen or (p.get("username") or "").lower() == me or len(p.get("text") or "") < 15:
+                mine = (p.get("username") or "").lower() == me
+                if p.get("id") in seen or (mine and not cfg.get("include_self")) or len(p.get("text") or "") < 15:
                     continue
                 seen.add(p["id"])
                 cands.append({**p, "keyword": kw})

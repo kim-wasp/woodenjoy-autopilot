@@ -49,6 +49,14 @@ module.exports = guard(async (req, res) => {
     await writeFile(SS, JSON.stringify(ss, null, 2) + '\n', action === 'sseol_skip' ? '썰 소재 빼기' : '썰 소재 한마디');
     return send(res, 200, { ok: true, message: action === 'sseol_skip' ? '뺐어요' : '저장했어요. 다음 수다 글 차례(9시나 21시)에 올라가요' });
   }
+  if (action === 'eg_research') {
+    // 12/13 검수 녹화용: 오늘 찾은 기록을 지워 다음 차례(20분 안)에 다시 찾게
+    const eg = (await readJson(EG)) || {};
+    eg[site] = eg[site] || { items: [] };
+    delete eg[site].searched_at;
+    await writeFile(EG, JSON.stringify(eg, null, 2) + '\n', '댓글 후보 다시 찾기');
+    return send(res, 200, { ok: true, message: '20분 안에 다시 찾아요' });
+  }
   if (action === 'eg_ok' || action === 'eg_skip') {
     // 12/13 스레드 댓글 후보: 사장님이 누른 것만 다음 차례(20분 안)에 달아요
     const eg = (await readJson(EG)) || {};
