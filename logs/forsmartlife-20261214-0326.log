@@ -1,0 +1,29 @@
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 71): {"ideas": [{"title": "한파에 손끝이 하얗고 저리면? 동상·저체온증 신호부터 확인", "keyword": "한파
+  출력 한도를 6000로 늘려 다시 받아요
+  주제 자동 선택: 저체온증 증상, 한파 때 이런 신호면 바로 병원 (네이버 월간 검색 2,930회, 12월 시기 주제, 네이버 검색 최근 2주 +23%(데이터랩)) · 다른 후보: 수면위생 지키기: 자기 전 습관 점검표 7가지 | 실내 습도 관리법: 겨울 건조할 때 먼저 볼 것 | 안구건조증상: 겨울에 눈이 뻑뻑하면 먼저 바꿀 생활 습관
+[건강 (forsmartlife.com)] 글 만들기 시작 · 주제: 저체온증 증상, 한파 때 이런 신호면 바로 병원
+카테고리: 계절 건강
+이 글이 답할 질문: 한파에 저체온증이나 동상이 생길 때 집에서 할 응급 처치와 병원에 가야 하는 신호는 무엇인가?
+고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 2,930회, 12월 시기 주제, 네이버 검색 최근 2주 +23%(데이터랩)
+  JSON 형식 오류 (stop=max_tokens, 글자수 165): ```json
+{"titles": [
+{"i": 0, "score": 9, "why": "검색어 '저체온증 증상'이 앞 7자에 있고 떨림이 멈추면 회복이 아닐 수 있다는 반전이 본문과 일치한다. 구체적 물건이나 숫자는 약하다."},
+{"i": 1, "score": 10, "why": "'손발부터
+  출력 한도를 6000로 늘려 다시 받아요
+  채점관: 제목 9점, 그대로
+  대표 이미지 생성 (gemini)
+  대표 이미지 생성 (gemini)
+  대표 이미지 생성 (gemini)
+  점검에 걸림 → 고치기:
+   - 블로그: 글자 수 5145자 (기준 2,500~3,500자)
+  점검에 걸림 → 고치기:
+   - 블로그: 글자 수 3685자 (기준 2,500~3,500자)
+  열리지 않는 출처·링크 1개 뺌: https://www.e-gen.or.kr/egen/heat_iced_damage.do?contentsno=42
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  AI 티 측정 A 10.0 → 걸린 자리 1곳 고치기
+  AI 티 측정 A → A
+  비용 추정(누적): Claude $0.784 · Google AI Studio 281원
+완료: content/forsmartlife/2026-12-14-hypothermia-symptoms-shivering-stops-frostbite-fir · 점검 통과
+::set-output-dir::content/forsmartlife/2026-12-14-hypothermia-symptoms-shivering-stops-frostbite-fir
+이번 작업 비용(추정) [forsmartlife / 글 만들기]: Claude $0.784 · Google AI Studio 281원
