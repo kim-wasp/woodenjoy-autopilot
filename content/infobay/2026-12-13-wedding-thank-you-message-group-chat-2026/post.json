@@ -1,0 +1,244 @@
+{
+  "id": "infobay/2026-12-13-wedding-thank-you-message-group-chat-2026",
+  "site": "infobay",
+  "title": "결혼답례글 3일 vs 1주일, 안내 글마다 갈리는 기준",
+  "status": "ready",
+  "created_at": "2026-12-13T20:16+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "결혼답례글",
+    "sub": [
+      "결혼식 답례 문자",
+      "하객 감사 인사",
+      "결혼 답례 카톡"
+    ]
+  },
+  "brief": {
+    "reader": "결혼식을 마치고 하객 답례를 어떻게 보낼지 막막한 신혼부부, 그리고 답례를 못 받아 서운한 하객",
+    "question": "결혼 답례글은 언제까지, 어떤 방법으로 보내야 실례가 없을까?",
+    "answer": "받는 분 이름을 넣은 개별 문자로, 식 당일 밤부터 3일 안에 보내면 무난하고 늦어도 1주일이 안내 글들의 마감선이에요.",
+    "out_of_scope": "답례품 추천과 가격 비교, 청첩장 문구, 축의금 금액 기준",
+    "next_action": "축의금 명단을 열어 한 명씩 이름을 붙인 답례 문자 초안을 만들어요."
+  },
+  "why_this_topic": "메인 키워드 '결혼답례글' 월 검색 1,560회(데이터랩 증가율 자료 없음). 최근 글은 축의금 액수·하객 복장·화환 쪽이라 '축의금 이후' 단계인 답례는 겹치지 않아요. 승인 대기 주제(축의금 5 vs 10, 하객 블라우스)와도 달라요. 상위 글이 예문 모음 위주라 단톡방·개별 문자 기준과 시기 비교표로 차별화해요.",
+  "reader_research": {
+    "questions": [
+      "결혼식 답례 문자는 언제 보내는 게 좋나요?",
+      "답례 문자를 단체로 보내도 실례가 아닌가요?",
+      "한 달이 지났는데 지금 보내도 될까요?"
+    ],
+    "reviews": [
+      "인스티즈 '결혼식 답례 문자 논란' 댓글: 단체 문자로 돌려도 된다는 쪽, 한 명씩 전화·카톡을 돌렸다는 쪽, 답례를 못 받아 서운해 조용히 연락을 줄였다는 쪽, 받아도 답장하기 난감해 불필요하다는 쪽으로 갈렸어요.",
+      "인스티즈 같은 글 댓글: 결혼식에 갈 때마다 와 줘서 고맙다는 카톡을 받았다는 사람과 한 번도 받아 본 적 없다는 사람이 함께 있어서, 관행이 사람마다 달랐어요."
+    ],
+    "issue": "없음"
+  },
+  "title_candidates": [
+    {
+      "title": "결혼답례글 단체문자는 괜찮은데 단톡방은 왜 피할까",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "결혼답례글 3일 vs 1주일, 안내 글마다 갈리는 기준",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "결혼답례글 단톡방 한 줄로 끝냈다면 놓친 것",
+      "pattern": "실수·손해",
+      "score": 6
+    },
+    {
+      "title": "결혼답례글 네 가지만 넣으면 두세 문장으로 끝나요",
+      "pattern": "숫자·기준",
+      "score": 6
+    },
+    {
+      "title": "결혼답례글에 축의금 액수를 적으면 생기는 일",
+      "pattern": "짜증 장면",
+      "score": 5
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "결혼답례글 단체문자는 괜찮은데 단톡방은 왜 피할까",
+      "before_score": 6,
+      "best": "결혼답례글 3일 vs 1주일, 안내 글마다 갈리는 기준",
+      "best_score": 8,
+      "scores": [
+        {
+          "title": "결혼답례글 단체문자는 괜찮은데 단톡방은 왜 피할까",
+          "score": 6
+        },
+        {
+          "title": "결혼답례글 3일 vs 1주일, 안내 글마다 갈리는 기준",
+          "score": 8
+        },
+        {
+          "title": "결혼답례글 단톡방 한 줄로 끝냈다면 놓친 것",
+          "score": 8
+        },
+        {
+          "title": "결혼답례글 네 가지만 넣으면 두세 문장으로 끝나요",
+          "score": 7
+        },
+        {
+          "title": "결혼답례글에 축의금 액수를 적으면 생기는 일",
+          "score": 6
+        }
+      ],
+      "changed": true
+    },
+    "hook": {
+      "before": "단체 답례 문자는 실례라고 다들 믿잖아.",
+      "before_score": 7,
+      "best": "답례를 단톡방 한 줄로 끝낸 신혼부부, 어때?",
+      "best_score": 9,
+      "changed": true
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 글은 '답례 문자 문구 18선·30선' 같은 예문 모음이 대부분이고, 시기도 글마다 다른데 그 차이를 비교해 주지 않아요. 우리는 단톡방과 개별 문자 기준, 안내 글별 시기 비교표, 상대별 수단 표로 갈게요.",
+  "meta_description": "결혼답례글은 식 당일 밤부터 3일 안에, 늦어도 1주일이 업체 안내 글들의 기준이에요. 이름 넣은 개별 문자는 되고 단톡방은 피하라는 이유, 상대별 수단과 문자 4요소를 표로 정리했어요.",
+  "hero_prompt": "Candid smartphone snapshot of a newlywed couple's hands holding a phone on a sofa in a Korean apartment, wrapped small return gifts on the table beside them, faces not visible, mixed daylight and lamp light, slightly off-center, ordinary home clutter, no text",
+  "thumb_text": "",
+  "category": "관혼상제",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "결혼식 뒤 거실 탁자에 놓인 작은 답례품 상자와 휴대폰",
+      "prompt": "Candid smartphone snapshot of a small Korean apartment living room table after a wedding, a few small gift boxes and a paper bag next to a phone lying face down and a mug, slightly off-center framing, mixed warm lamp and window light, ordinary clutter, no people faces, not a stock photo, no glossy CGI look, no text"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "결혼식 답례 문자 문구 18선: 하객 감사 인사 예시 (센던)",
+      "url": "https://www.sendon.io/note/wedding-thank-you-text-message-guide"
+    },
+    {
+      "title": "결혼 답례문자 상황별 예문 (홀리넨)",
+      "url": "https://holinen.com/wedding-message/thank-you-message.php"
+    },
+    {
+      "title": "축의금 답례와 답례품 (아나톨 웨딩)",
+      "url": "https://anatole.wedding/ko/gyeolhon/chuguigeum/chuguigeum-dallye/"
+    },
+    {
+      "title": "결혼식답례문자 문구 신랑신부·혼주별 예시와 보내는 시기 (보아스매거진)",
+      "url": "https://magazine.lboas.com/%EA%B2%B0%ED%98%BC%EC%8B%9D%EB%8B%B5%EB%A1%80%EB%AC%B8%EC%9E%90-%EB%AC%B8%EA%B5%AC/"
+    },
+    {
+      "title": "결혼식 감사 인사 문구 모음 30선 (씬쿵 블로그)",
+      "url": "https://scenekoong.com/blog/wedding-thank-you-phrases"
+    },
+    {
+      "title": "결혼식 감사인사 카톡 상황별 인사말 (다이렉트결혼준비)",
+      "url": "https://www.directwedding.co.kr/blog/greeting-message"
+    },
+    {
+      "title": "결혼식 답례 문자 논란 (인스티즈)",
+      "url": "https://www.instiz.net/pt/7765307"
+    },
+    {
+      "title": "축의금 기준 결혼식 못 갈 때 카톡으로 보내는 금액 & 예절 (공여사들의 결혼준비)",
+      "url": "https://gongysd.com/wedding-notion/?bmode=view&idx=158831341"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "appblog",
+  "instagram": {
+    "framework": "퀴즈형",
+    "ending": "한 줄 결론",
+    "cover_hooks": [
+      "결혼 답례글 단톡방에 한 줄 올리면 실례?",
+      "답례 문자, 3일 vs 1주일 어느 쪽이 맞아?",
+      "신혼부부가 제일 많이 헷갈리는 답례 한 가지"
+    ],
+    "caption": "결혼 답례, 늦어도 1주일이라는 안내 글이 여럿이에요\n\n친구에겐 카톡, 상사와 어르신에겐 문자가 무난하다는 안내가 많아요. 문자에는 감사 표현, 고마운 일, 앞으로의 인사, 보낸 사람 네 가지면 돼요. 공식 규정은 아니고 웨딩 안내 글 기준이에요.\n\n외워 둘 한 줄: 이름 넣은 개별 문자로, 당일 밤부터 3일 안에.\n\n갈리는 상식 #19\n#경조사 #결혼답례글 #결혼식답례문자 #하객감사인사"
+  },
+  "threads": {
+    "style": "상식 뒤집기",
+    "hooks": [
+      "단체 답례 문자는 실례라고 다들 믿잖아",
+      "답례를 단톡방 한 줄로 끝낸 신혼부부, 어때?",
+      "결혼 답례, 3일 vs 1주일 뭐가 맞아?"
+    ],
+    "posts": [
+      "답례를 단톡방 한 줄로 끝낸 신혼부부, 어때?\n근데 안내 글들을 보면 이름만 넣어서 한 명씩 보내면 같은 문구여도 괜찮대.\n문제 삼는 건 번호가 서로 보이는 단톡방에 한 방에 올리는 인사더라.\n너는 결혼식 끝나고 답례 어떻게 받았어? 단톡방 한 줄 / 개별 문자 / 못 받음 중에 하나만 적고 가.",
+      "1. 이름 넣은 개별 발송은 같은 문구여도 실례가 아니래. 번호 보이는 단체방만 피하라고 해.\n2. 시기는 안내마다 달라. 당일 밤~3일 이내가 제일 많이 겹치고 늦어도 1주일이야.\n3. 친구는 카톡, 직장 상사나 어르신은 문자가 무난하대.\n공식 규정은 아니고 웨딩 업체 안내 기준이야.",
+      "시기 비교표랑 문자에 넣을 네 가지는 블로그에 정리해 놨어. {LINK}"
+    ],
+    "topic_tag": "결혼식"
+  },
+  "revision": 0,
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 10,
+      "left": [
+        "끊기는 문장 4개 연달아 → 이어지는 생각은 ~고/~는데/~라서로 묶기: '예시는 이래요. ‘○○ 과장님, 바쁜 주말에 와 주셔서 감사합니다. 덕분에 식을 잘 마쳤고, 복귀해서 인사드리겠습니다. 신랑 ○○○ 드림’'",
+        "끊기는 문장 6개 연달아 → 이어지는 생각은 ~고/~는데/~라서로 묶기: 'Q. 이 시기 기준은 공식인가요? A. 아니에요. 웨딩 업체와 메시지 서비스의 안내 글이라 업체마다 달라요. 우리 모임이나 직장 분위기가 더 중요하면 그쪽에 맞춰'",
+        "끊기는 문장 4개 연달아 → 이어지는 생각은 ~고/~는데/~라서로 묶기: '오늘 할 일은 하나예요. 축의금 명단을 열어 한 명씩 이름을 붙인 문자 초안부터 만들어요. 시기를 놓쳤다면 사과 한 줄을 앞에 넣어요. 이어서 [조의금 5만원 v'"
+      ]
+    },
+    "sns": {
+      "스레드1": "A",
+      "스레드2": "A",
+      "스레드3": "A",
+      "인스타": "A"
+    }
+  },
+  "factcheck": {
+    "checked": 11,
+    "missing": [],
+    "at": "2026-12-13T20:17+09:00"
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-13T20:17+09:00"
+  },
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 17616,
+        "output_tokens": 9124,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.0063
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 445532,
+        "output_tokens": 65460,
+        "web_searches": 11,
+        "calls": 7,
+        "usd": 1.6557
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 2,
+        "usd": 0.134
+      }
+    },
+    "usd": 1.796,
+    "claude_usd": 1.2853,
+    "google_usd": 0.134,
+    "other_usd": 0,
+    "google_krw": 188,
+    "total_usd": 1.796,
+    "total_krw": 2510,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
