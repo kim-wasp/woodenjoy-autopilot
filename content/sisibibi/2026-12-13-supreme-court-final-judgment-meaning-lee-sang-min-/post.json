@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-13-supreme-court-final-judgment-meaning-lee-sang-min-",
   "site": "sisibibi",
   "title": "대법원 확정판결 뜻, 한덕수 15년은 깨졌는데 이상민 9년은?",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-13T21:00+09:00",
   "requested_topic": "대법원 확정판결 뜻, 이상민 '단전·단수' 14일 선고에서 무엇을 보나",
   "keywords": {
@@ -238,7 +238,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -290,7 +290,7 @@
     "usd": 0.9844,
     "claude_usd": 0.6299,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 0.9844,
     "total_krw": 1380,
