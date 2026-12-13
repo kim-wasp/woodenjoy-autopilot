@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:05+09:00",
+  "updated": "2026-12-14T00:03+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -30,8 +30,8 @@
         {
           "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
           "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
-          "position": 10.8,
-          "impressions": 11,
+          "position": 15.5,
+          "impressions": 13,
           "clicks": 0,
           "top_query": ""
         },
@@ -108,17 +108,17 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/party-approval-gallup-realmeter-gap-yoo-si-min-maj/",
-          "title": "정당 지지율, 갤럽 민주 7%p·리얼미터 국힘 10.8%p…국힘 압승 맞나",
-          "position": 2,
+          "url": "https://sisibibinote.kr/posts/impeachment-meaning-cho-hee-dae-169-votes-constitu/",
+          "title": "탄핵소추 뜻, 169표 가결돼도 파면은 아직: 헌재 6명 찬성 필요",
+          "position": 51,
           "impressions": 1,
           "clicks": 0,
-          "top_query": ""
+          "top_query": "탄핵소추"
         },
         {
-          "url": "https://sisibibinote.kr/posts/real-estate-bomb-passing-meaning-public-purchase/",
-          "title": "부동산 폭탄 돌리기 뜻, 집값 급락 땐 정부가 산다? 매입 기준은 미정",
-          "position": 4,
+          "url": "https://sisibibinote.kr/posts/national-sovereignty-day-ceremony-ppp-absent-holid/",
+          "title": "국민주권의 날 기념식, 국힘 불참 이유 3가지와 공휴일 여부",
+          "position": 3,
           "impressions": 1,
           "clicks": 0,
           "top_query": ""
@@ -161,6 +161,13 @@
           "position": 99
         },
         {
+          "query": "탄핵소추",
+          "url": "https://sisibibinote.kr/posts/impeachment-meaning-cho-hee-dae-169-votes-constitu/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 51
+        },
+        {
           "query": "당원권 정지란",
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "impressions": 1,
@@ -180,8 +187,8 @@
           "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
           "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
           "dir": "content/sisibibi/2026-12-06-impeachment-meaning-chief-justice-dec-15-vote-susp",
-          "position": 10.8,
-          "impressions": 11,
+          "position": 15.5,
+          "impressions": 13,
           "clicks": 0,
           "ctr": 0,
           "top_query": ""
@@ -221,16 +228,16 @@
       ],
       "week": {
         "clicks": 2,
-        "impressions": 29,
+        "impressions": 32,
         "prev_clicks": 1,
-        "prev_impressions": 36,
-        "from": "2026-12-04",
-        "to": "2026-12-10"
+        "prev_impressions": 37,
+        "from": "2026-12-05",
+        "to": "2026-12-11"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
         "'조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리' 노출 30회인데 클릭 1회 → 제목을 '이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과' 찾는 사람에 맞게",
-        "'탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지' 10.8위 (검색어 '') → 본문 보강하면 1페이지 가능"
+        "'탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지' 15.5위 (검색어 '') → 본문 보강하면 1페이지 가능"
       ],
       "losers": [],
       "winners": [],
@@ -300,6 +307,13 @@
           "position": 99
         },
         {
+          "query": "탄핵소추",
+          "url": "https://sisibibinote.kr/posts/impeachment-meaning-cho-hee-dae-169-votes-constitu/",
+          "title": "탄핵소추 뜻, 169표 가결돼도 파면은 아직: 헌재 6명 찬성 필요",
+          "impressions": 1,
+          "position": 51
+        },
+        {
           "query": "당원권 정지란",
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
@@ -314,25 +328,25 @@
           "position": 2
         }
       ],
-      "pages": 18,
+      "pages": 20,
       "clicks28": 3,
-      "impressions28": 107
+      "impressions28": 111
     },
     "forsmartlife": {
       "top": [
         {
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
-          "position": 8.5,
-          "impressions": 144,
+          "position": 8.4,
+          "impressions": 146,
           "clicks": 4,
           "top_query": "석류 씨 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "position": 9.7,
-          "impressions": 55,
+          "position": 10.2,
+          "impressions": 59,
           "clicks": 2,
           "top_query": "당뇨"
         },
@@ -355,18 +369,10 @@
         {
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "title": "",
-          "position": 47.8,
-          "impressions": 8,
+          "position": 50.7,
+          "impressions": 7,
           "clicks": 1,
           "top_query": "독감 출근"
-        },
-        {
-          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
-          "title": "",
-          "position": 12.6,
-          "impressions": 5,
-          "clicks": 0,
-          "top_query": "ru21 복용법"
         },
         {
           "url": "https://forsmartlife.com/biumhwan-med-interaction-check/",
@@ -383,6 +389,14 @@
           "impressions": 5,
           "clicks": 0,
           "top_query": "익힌 토마토 효능"
+        },
+        {
+          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
+          "title": "",
+          "position": 14.2,
+          "impressions": 4,
+          "clicks": 0,
+          "top_query": "ru21 복용법"
         },
         {
           "url": "https://forsmartlife.com/category/health-routine/",
@@ -585,16 +599,6 @@
       ],
       "page2": [
         {
-          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
-          "title": "",
-          "dir": "",
-          "position": 12.6,
-          "impressions": 5,
-          "clicks": 0,
-          "ctr": 0,
-          "top_query": "ru21 복용법"
-        },
-        {
           "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
           "title": "",
           "dir": "",
@@ -603,20 +607,30 @@
           "clicks": 0,
           "ctr": 0,
           "top_query": "익힌 토마토 효능"
+        },
+        {
+          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
+          "title": "",
+          "dir": "",
+          "position": 14.2,
+          "impressions": 4,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": "ru21 복용법"
         }
       ],
       "low_ctr": [],
       "week": {
         "clicks": 3,
-        "impressions": 133,
-        "prev_clicks": 1,
-        "prev_impressions": 79,
-        "from": "2026-12-04",
-        "to": "2026-12-10"
+        "impressions": 130,
+        "prev_clicks": 0,
+        "prev_impressions": 73,
+        "from": "2026-12-05",
+        "to": "2026-12-11"
       },
       "fix": [
-        "구글 색인 안 된 글 4편 → 관리화면 검색 색인에서 요청",
-        "'https://forsmartlife.com/aluyu21-hangover-use-check/' 12.6위 (검색어 'ru21 복용법') → 본문 보강하면 1페이지 가능"
+        "구글 색인 안 된 글 5편 → 관리화면 검색 색인에서 요청",
+        "'https://forsmartlife.com/tomato-health-benefits-eating-tips/' 16.4위 (검색어 '익힌 토마토 효능') → 본문 보강하면 1페이지 가능"
       ],
       "losers": [],
       "winners": [],
@@ -866,6 +880,13 @@
           "position": 53
         },
         {
+          "query": "홍시칼로리",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "impressions": 1,
+          "position": 47
+        },
+        {
           "query": "당뇨 소변 횟수 디시",
           "url": "https://forsmartlife.com/diabetes-symptoms-thirst-urination/",
           "title": "",
@@ -985,9 +1006,9 @@
           "position": 10
         }
       ],
-      "pages": 49,
+      "pages": 48,
       "clicks28": 7,
-      "impressions28": 336
+      "impressions28": 338
     },
     "infobay": {
       "top": [
@@ -1008,11 +1029,11 @@
         "impressions": 0,
         "prev_clicks": 0,
         "prev_impressions": 2,
-        "from": "2026-12-04",
-        "to": "2026-12-10"
+        "from": "2026-12-05",
+        "to": "2026-12-11"
       },
       "fix": [
-        "구글 색인 안 된 글 17편 → 관리화면 검색 색인에서 요청"
+        "구글 색인 안 된 글 18편 → 관리화면 검색 색인에서 요청"
       ],
       "losers": [],
       "winners": [],
