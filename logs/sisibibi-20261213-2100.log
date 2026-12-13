@@ -1,0 +1,13 @@
+[정치 (시시비비노트)] 글 만들기 시작 · 주제: 대법원 확정판결 뜻, 이상민 '단전·단수' 14일 선고에서 무엇을 보나
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 0): 
+  출력 한도를 6000로 늘려 다시 받아요
+  채점관: 제목 8점, 그대로
+  대표 이미지 생성 (gemini)
+  점검에 걸림 → 고치기:
+   - 스레드: 'X가 아니라 Y야' 대구 대신 Y를 바로 말하기
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  비용 추정(누적): Claude $0.630 · Google AI Studio 94원
+완료: content/sisibibi/2026-12-13-supreme-court-final-judgment-meaning-lee-sang-min- · 점검 통과
+::set-output-dir::content/sisibibi/2026-12-13-supreme-court-final-judgment-meaning-lee-sang-min-
+이번 작업 비용(추정) [sisibibi / 글 만들기]: Claude $0.630 · Google AI Studio 94원
