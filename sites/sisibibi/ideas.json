@@ -1,179 +1,173 @@
 {
   "ideas": [
     {
-      "title": "대법원 확정판결 뜻, 이상민 '단전·단수' 14일 선고에서 무엇을 보나",
-      "keyword": "이상민 대법 선고",
-      "search_query": "파기환송 뜻",
+      "title": "부동산 투기 전담기구 뜻, 투기이익 이상 환수와 종부세 인하 발언 정리",
+      "keyword": "부동산 불법투기 전담기구",
+      "search_query": "종부세 뜻",
       "search_alts": [
-        "파기환송 뜻",
-        "대법원 선고 결과 의미"
+        "종부세 뜻",
+        "투기이익 환수"
       ],
-      "trend_keyword": "",
-      "facts": "이상민 전 장관의 '언론사 단전·단수' 혐의 상고심 선고가 14일로 잡혔고, 2심은 징역 9년이었다고 YTN이 보도했어요. 글은 14일 낮 12시에 공개되니 선고 결과가 이미 나왔을 수 있어서, 결과를 확인해 쓰거나 '~할 예정'으로 단정하지 말아야 해요.",
-      "sides": "유죄가 맞다는 쪽: 2심이 인정한 사실과 형량이 타당하다 / 다투는 쪽: 법리 적용과 형량에 문제가 있다(구체 주장은 판결문과 기사 확인 필요)",
-      "question": "대법원 선고 결과를 보고 '확정'과 '파기환송' 차이를 설명하는 글이면 충분할까요, 사건 쟁점까지 넣을까요?",
+      "trend_keyword": "아파트",
+      "facts": "이재명 대통령이 모든 불법적 부동산 투기에 세무조사와 형사처벌 등으로 엄벌하겠다며 전담기구 설치와 투기이익 이상 환수를 언급했다고 보도됐어요. 같은 자리에서 서울 주요 지역의 내년 종부세가 줄 것이라는 발언도 전해졌어요.",
+      "sides": "찬성: 불법 투기를 막고 집값을 정상화하려면 강한 환수가 필요하다 / 신중론: 기준이 모호하면 실수요자까지 위축될 수 있어 세부 설계가 중요하다",
+      "question": "투기 엄벌과 종부세 인하를 같이 말하는 것이 앞뒤가 맞다고 보시나요?",
       "metrics": {
-        "news_24h": 5,
+        "news_24h": 82,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "파기환송 뜻",
-        "search_naver_month": 37220,
+        "search_query": "종부세 뜻",
+        "search_naver_month": 17970,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "파기환송",
-        "파기환송 뜻",
-        "파기환송심",
-        "파기환송심 뜻",
-        "파기환송 이재명",
-        "파기환송 파기자판",
-        "파기환송이란",
-        "파기환송 파기자판 차이"
+        "종부세",
+        "종부세 기준",
+        "종부세 납부",
+        "종부세 조회",
+        "종부세 뜻",
+        "종부세 세율",
+        "종부세 계산",
+        "종부세 카드 납부 수수료"
       ],
       "links": [
         {
-          "title": "'비상계엄 가담' 이상민 대법 선고…2심 징역 9년[주목, 이주의 재판] - 뉴스1",
-          "url": "https://search.naver.com/search.naver?where=news&query=%27%EB%B9%84%EC%83%81%EA%B3%84%EC%97%84%20%EA%B0%80%EB%8B%B4%27%20%EC%9D%B4%EC%83%81%EB%AF%BC%20%EB%8C%80%EB%B2%95%20%EC%84%A0%EA%B3%A0%E2%80%A62%EC%8B%AC%20%EC%A7%95%EC%97%AD%209%EB%85%84%5B%EC%A3%BC%EB%AA%A9%2C%20%EC%9D%B4%EC%A3%BC%EC%9D%98%20%EC%9E%AC%ED%8C%90%5D"
+          "title": "이 대통령, 부동산 불법 투기 전담 기구 설치…세금 정상화 방침도 - 한겨레",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EB%B6%88%EB%B2%95%20%ED%88%AC%EA%B8%B0%20%EC%A0%84%EB%8B%B4%20%EA%B8%B0%EA%B5%AC%20%EC%84%A4%EC%B9%98%E2%80%A6%EC%84%B8%EA%B8%88%20%EC%A0%95%EC%83%81%ED%99%94%20%EB%B0%A9%EC%B9%A8%EB%8F%84"
         },
         {
-          "title": "이상민 '언론사 단전·단수' 14일 대법 선고...2심 징역 9년 - YTN",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%83%81%EB%AF%BC%20%27%EC%96%B8%EB%A1%A0%EC%82%AC%20%EB%8B%A8%EC%A0%84%C2%B7%EB%8B%A8%EC%88%98%27%2014%EC%9D%BC%20%EB%8C%80%EB%B2%95%20%EC%84%A0%EA%B3%A0...2%EC%8B%AC%20%EC%A7%95%EC%97%AD%209%EB%85%84"
+          "title": "李 “부동산 불법투기 전담기구 설치…투기 이익 이상 환수” - 중앙일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%E6%9D%8E%20%E2%80%9C%EB%B6%80%EB%8F%99%EC%82%B0%20%EB%B6%88%EB%B2%95%ED%88%AC%EA%B8%B0%20%EC%A0%84%EB%8B%B4%EA%B8%B0%EA%B5%AC%20%EC%84%A4%EC%B9%98%E2%80%A6%ED%88%AC%EA%B8%B0%20%EC%9D%B4%EC%9D%B5%20%EC%9D%B4%EC%83%81%20%ED%99%98%EC%88%98%E2%80%9D"
         },
         {
-          "title": "조희대 탄핵심판 내주 본격화…일선 법원 판사들 잇단 회의 - 연합뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%8B%AC%ED%8C%90%20%EB%82%B4%EC%A3%BC%20%EB%B3%B8%EA%B2%A9%ED%99%94%E2%80%A6%EC%9D%BC%EC%84%A0%20%EB%B2%95%EC%9B%90%20%ED%8C%90%EC%82%AC%EB%93%A4%20%EC%9E%87%EB%8B%A8%20%ED%9A%8C%EC%9D%98"
+          "title": "속보 이 대통령 \"부동산 불법 투기 전담기구 설치...투기 이익 이상 환수\" - YTN",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%86%8D%EB%B3%B4%20%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%22%EB%B6%80%EB%8F%99%EC%82%B0%20%EB%B6%88%EB%B2%95%20%ED%88%AC%EA%B8%B0%20%EC%A0%84%EB%8B%B4%EA%B8%B0%EA%B5%AC%20%EC%84%A4%EC%B9%98...%ED%88%AC%EA%B8%B0%20%EC%9D%B4%EC%9D%B5%20%EC%9D%B4%EC%83%81%20%ED%99%98%EC%88%98%22"
         }
       ],
-      "why": "검색어 '파기환송 뜻' 네이버 월 37,220회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 5건",
-      "score": 465.0
+      "why": "검색어 '종부세 뜻' 네이버 월 17,970회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 82건",
+      "score": 501.4
     },
     {
-      "title": "탄핵심판 180일 뜻, 조희대 탄핵에 국회가 멈춘 이유와 여야 말이 갈리는 지점",
-      "keyword": "조희대 탄핵 국회",
-      "search_query": "탄핵심판 기간",
+      "title": "G20 마이애미 정상회의, 핵잠·전작권 협의가 한국에 중요한 이유",
+      "keyword": "G20 이재명 트럼프",
+      "search_query": "전시작전통제권 뜻",
       "search_alts": [
-        "탄핵심판 기간",
-        "탄핵소추 후 국회 일정"
+        "G20 정상회의 뜻",
+        "핵추진잠수함 한국"
       ],
       "trend_keyword": "",
-      "facts": "조희대 대법원장 탄핵소추 뒤 국회가 사실상 멈췄고 여야가 연말까지 대치 중이라고 연합뉴스가 보도했어요. 법사위 범여권 의원들은 중국 출장을 취소하고 탄핵심판에 대비하기로 했어요.",
-      "sides": "민주당: 국회의 정당한 견제이고 삼권분립 침해가 아니다 / 국민의힘: 탄핵은 부당하고 헌재가 빨리 기각해야 한다는 입장(양측 입장은 각 당 발표와 기사로 확인)",
-      "question": "이번 사안에서 국회 공전의 책임은 누구에게 더 있다고 보세요? 아니면 양쪽 근거만 나란히 보여 드릴까요?",
+      "facts": "이재명 대통령이 마이애미 G20에 참석하려고 4박 7일 순방길에 올랐고, 트럼프 대통령과 핵잠·전작권 등을 협의할 것으로 주목받고 있어요. 한미 안보협상, 미중 무역담판, 북미대화 물꼬가 관전 포인트로 꼽혀요.",
+      "sides": "기대: 안보·통상 현안을 정상 간 직접 협의로 풀 기회 / 우려: 큰 사안을 정상 간 협의로 몰아가면 세부 조건 검증이 부족할 수 있다",
+      "question": "이번 순방에서 가장 중요한 성과는 무엇이라고 보세요? 핵잠과 전작권 중 어느 쪽인가요?",
       "metrics": {
-        "news_24h": 100,
-        "news_6h": 38,
-        "news_capped": true,
+        "news_24h": 50,
+        "news_6h": 0,
+        "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 80,
-        "search_query": "탄핵심판 기간",
-        "search_naver_month": 120,
-        "in_google_suggest": false
+        "naver_month": 10,
+        "search_query": "전시작전통제권 뜻",
+        "search_naver_month": 50,
+        "in_google_suggest": true
       },
       "google_suggest": [
-        "탄핵심판",
-        "탄핵심판권",
-        "탄핵심판 대상",
-        "탄핵심판 사례",
-        "탄핵심판 적법요건",
-        "탄핵심판 선고",
-        "탄핵심판 뜻",
-        "탄핵심판 재심"
+        "전시작전통제권",
+        "전시작전통제권 뜻",
+        "전시작전통제권 전환",
+        "전시작전통제권 환수 시기",
+        "전시작전통제권 영어로",
+        "전시작전통제권 환수 디시",
+        "전시작전통제권이란",
+        "전시작전통제권 환수 문제점"
       ],
       "links": [
         {
-          "title": "조희대 탄핵에 국회 공전…여야 연말 대치 격화 - 경북매일",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%97%90%20%EA%B5%AD%ED%9A%8C%20%EA%B3%B5%EC%A0%84%E2%80%A6%EC%97%AC%EC%95%BC%20%EC%97%B0%EB%A7%90%20%EB%8C%80%EC%B9%98%20%EA%B2%A9%ED%99%94"
+          "title": "李대통령, G20 참석 위해 美로 출국…트럼프 정상회담 이뤄질까 - 전자신문",
+          "url": "https://search.naver.com/search.naver?where=news&query=%E6%9D%8E%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20G20%20%EC%B0%B8%EC%84%9D%20%EC%9C%84%ED%95%B4%20%E7%BE%8E%EB%A1%9C%20%EC%B6%9C%EA%B5%AD%E2%80%A6%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EC%9D%B4%EB%A4%84%EC%A7%88%EA%B9%8C"
         },
         {
-          "title": "민주당, '조희대 탄핵 반대' 대학가 시국선언에 \"국회의 정당한 견제” - KBC광주방송",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%BC%EC%A3%BC%EB%8B%B9%2C%20%27%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EB%B0%98%EB%8C%80%27%20%EB%8C%80%ED%95%99%EA%B0%80%20%EC%8B%9C%EA%B5%AD%EC%84%A0%EC%96%B8%EC%97%90%20%22%EA%B5%AD%ED%9A%8C%EC%9D%98%20%EC%A0%95%EB%8B%B9%ED%95%9C%20%EA%B2%AC%EC%A0%9C%E2%80%9D"
+          "title": "이재명 대통령, G20 정상외교 돌입…트럼프와 양자 회담 주목 - 일간투데이",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20G20%20%EC%A0%95%EC%83%81%EC%99%B8%EA%B5%90%20%EB%8F%8C%EC%9E%85%E2%80%A6%ED%8A%B8%EB%9F%BC%ED%94%84%EC%99%80%20%EC%96%91%EC%9E%90%20%ED%9A%8C%EB%8B%B4%20%EC%A3%BC%EB%AA%A9"
         },
         {
-          "title": "‘조희대 탄핵’에 멈춰 선 국회… 여야, 대국민 여론전 총력 - 천지일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%E2%80%99%EC%97%90%20%EB%A9%88%EC%B6%B0%20%EC%84%A0%20%EA%B5%AD%ED%9A%8C%E2%80%A6%20%EC%97%AC%EC%95%BC%2C%20%EB%8C%80%EA%B5%AD%EB%AF%BC%20%EC%97%AC%EB%A1%A0%EC%A0%84%20%EC%B4%9D%EB%A0%A5"
+          "title": "트럼프 \"이재명 대통령 만날 것\"...G20 계기 미중 정상 만찬도 - YTN",
+          "url": "https://search.naver.com/search.naver?where=news&query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%22%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EB%A7%8C%EB%82%A0%20%EA%B2%83%22...G20%20%EA%B3%84%EA%B8%B0%20%EB%AF%B8%EC%A4%91%20%EC%A0%95%EC%83%81%20%EB%A7%8C%EC%B0%AC%EB%8F%84"
         }
       ],
-      "why": "검색어 '탄핵심판 기간' 네이버 월 120회 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 38건)",
-      "score": 121.4
+      "why": "검색어 '전시작전통제권 뜻' 네이버 월 50회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 50건",
+      "score": 111.0
     },
     {
-      "title": "청문보고서 채택 뜻, 한준호 적합 17%인데 임명은 가능한가",
+      "title": "인사청문보고서 채택 뜻, 국힘이 거부해도 한준호 임명은 되나",
       "keyword": "한준호 청문보고서",
-      "search_query": "청문보고서 채택 뜻",
+      "search_query": "인사청문보고서 채택 뜻",
       "search_alts": [
-        "인사청문회 후 임명 절차",
-        "청문보고서 없이 임명 가능"
+        "청문보고서 채택 안 되면",
+        "인사청문회 임명 절차"
       ],
       "trend_keyword": "",
-      "facts": "행안위 전체회의가 14일 열리고 여당은 한준호 후보자 청문보고서를 채택할 방침이라고 연합뉴스TV가 보도했어요. 미디어오늘은 '적합' 응답이 17%라고 전했고 대통령이 임명 여부를 고심 중이라고 YTN이 보도했어요(여론조사 기관·기간은 확인 필요).",
-      "sides": "임명 찬성 측: 청문회에서 의혹을 해명했고 인사권은 대통령에게 있다 / 반대 측: 의혹과 부정 여론이 커서 사퇴나 지명 철회가 맞다(범여권 일부에서도 사퇴 요구가 나왔다는 보도 있음)",
-      "question": "후보자 임명 문제에서 여론이 어느 정도 무게를 가져야 한다고 보세요?",
+      "facts": "국민의힘이 국회 보이콧에 들어갔고 정점식 의원은 한준호 후보자 청문보고서 채택에 협조하지 않겠다고 했어요. 여당은 보고서 채택에 즉각 동참하라고 촉구했고, 경향신문은 대통령실에 임명 기류가 있지만 부정 여론과 범여권 내부 반발이 변수라고 전했어요.",
+      "sides": "여당: 청문 절차는 정상 진행하고 보고서를 채택해야 한다 / 국민의힘: 대법원장 탄핵소추에 항의해 보이콧하고 채택에도 협조 못 한다",
+      "question": "청문보고서 채택을 거부하는 것은 정당한 견제일까요, 국회 절차를 막는 것일까요? 사장님 생각을 알려 주세요.",
       "metrics": {
-        "news_24h": 33,
+        "news_24h": 66,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 350,
-        "search_query": "청문보고서 채택 뜻",
+        "search_query": "인사청문보고서 채택 뜻",
         "search_naver_month": 10,
-        "in_google_suggest": true
+        "in_google_suggest": false
       },
       "google_suggest": [
-        "청문보고서 채택",
-        "청문보고서",
-        "청문보고서 채택 절차",
-        "청문보고서 재송부",
-        "청문보고서 채택 뜻",
-        "청문보고서 채택 불발",
-        "김지용 청문보고서",
-        "국세청장 청문보고서"
+        "인사청문보고서",
+        "인사청문보고서 채택"
       ],
       "links": [
         {
-          "title": "與, 14일 한준호 청문보고서 채택…野 \"철회\" - 연합뉴스TV",
-          "url": "https://search.naver.com/search.naver?where=news&query=%E8%88%87%2C%2014%EC%9D%BC%20%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%B1%84%ED%83%9D%E2%80%A6%E9%87%8E%20%22%EC%B2%A0%ED%9A%8C%22"
+          "title": "국힘 \"한준호 청문보고서 협조 안 해‥국민과 싸우겠다는 것\" - MBC 뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%9E%98%20%22%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%ED%98%91%EC%A1%B0%20%EC%95%88%20%ED%95%B4%E2%80%A5%EA%B5%AD%EB%AF%BC%EA%B3%BC%20%EC%8B%B8%EC%9A%B0%EA%B2%A0%EB%8B%A4%EB%8A%94%20%EA%B2%83%22"
         },
         {
-          "title": "“형님 한준호입니다”···민주 14일 한준호 청문보고서 채택 - 주간경향",
-          "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%ED%98%95%EB%8B%98%20%ED%95%9C%EC%A4%80%ED%98%B8%EC%9E%85%EB%8B%88%EB%8B%A4%E2%80%9D%C2%B7%C2%B7%C2%B7%EB%AF%BC%EC%A3%BC%2014%EC%9D%BC%20%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%B1%84%ED%83%9D"
+          "title": "'한준호 논란' 속 임명 가능성에 무게…與, 청문보고서 채택수순(종합) - 연합뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%27%ED%95%9C%EC%A4%80%ED%98%B8%20%EB%85%BC%EB%9E%80%27%20%EC%86%8D%20%EC%9E%84%EB%AA%85%20%EA%B0%80%EB%8A%A5%EC%84%B1%EC%97%90%20%EB%AC%B4%EA%B2%8C%E2%80%A6%E8%88%87%2C%20%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%B1%84%ED%83%9D%EC%88%98%EC%88%9C%28%EC%A2%85%ED%95%A9%29"
         },
         {
-          "title": "민주당, 14일 한준호 청문보고서 채택 추진 - 노컷뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%BC%EC%A3%BC%EB%8B%B9%2C%2014%EC%9D%BC%20%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%B1%84%ED%83%9D%20%EC%B6%94%EC%A7%84"
+          "title": "한준호 임명 강행 수순…“14일 청문보고서 채택” - 서울신문",
+          "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%9E%84%EB%AA%85%20%EA%B0%95%ED%96%89%20%EC%88%98%EC%88%9C%E2%80%A6%E2%80%9C14%EC%9D%BC%20%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%B1%84%ED%83%9D%E2%80%9D"
         }
       ],
-      "why": "검색어 '청문보고서 채택 뜻' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 33건",
-      "score": 93.2
+      "why": "검색어 '인사청문보고서 채택 뜻' 네이버 월 10회 · 구글 뉴스 24시간 기사 66건",
+      "score": 66.2
     }
   ],
-  "updated": "2026-12-13T09:07+09:00",
+  "updated": "2026-12-13T20:47+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 13795,
-        "output_tokens": 4909,
+        "input_tokens": 13398,
+        "output_tokens": 4114,
         "web_searches": 0,
         "calls": 1,
-        "usd": 0.0767
+        "usd": 0.0679
       }
     },
     "images": {},
-    "usd": 0.0767,
-    "claude_usd": 0.0767,
+    "usd": 0.0679,
+    "claude_usd": 0.0679,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.0767,
-    "total_krw": 110,
+    "total_usd": 0.0679,
+    "total_krw": 100,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
