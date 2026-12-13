@@ -2,16 +2,6 @@
   "updated": "2026-12-14T08:54+09:00",
   "items": [
     {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-19-funeral-notice-text-reply-smishing-2026",
-      "title": "부고 문자 답장 예문 6개, 링크 한 번에 3000만원 빚 된 판결",
-      "platform": "threads",
-      "at": "2026-11-23T12:33:15+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-11-20-front-door-lock-replacement-3-measurements",
@@ -1805,6 +1795,15 @@
       "site_name": "정치 (시시비비노트)",
       "dir": "content/sisibibi/2026-12-13-issue-0739",
       "title": "⚡ 조작기소특검 자금추적 전담 3명 요청, 정점식 '협조하면 법적 책임' 경고",
+      "platform": "threads",
+      "at": "2026-12-14T08:54+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-14-issue-0705",
+      "title": "⚡ 공공기관 109곳 감축, 실제론 절반도 안 줄 수 있다는 분석과 2차 이전 발표 미정",
       "platform": "threads",
       "at": "2026-12-14T08:54+09:00",
       "state": "planned"
