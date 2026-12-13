@@ -2,7 +2,7 @@
   "id": "infobay/2026-12-13-wedding-thank-you-message-group-chat-2026",
   "site": "infobay",
   "title": "결혼답례글 3일 vs 1주일, 안내 글마다 갈리는 기준",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-13T20:16+09:00",
   "requested_topic": "",
   "keywords": {
@@ -185,7 +185,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": [
         "끊기는 문장 4개 연달아 → 이어지는 생각은 ~고/~는데/~라서로 묶기: '예시는 이래요. ‘○○ 과장님, 바쁜 주말에 와 주셔서 감사합니다. 덕분에 식을 잘 마쳤고, 복귀해서 인사드리겠습니다. 신랑 ○○○ 드림’'",
         "끊기는 문장 6개 연달아 → 이어지는 생각은 ~고/~는데/~라서로 묶기: 'Q. 이 시기 기준은 공식인가요? A. 아니에요. 웨딩 업체와 메시지 서비스의 안내 글이라 업체마다 달라요. 우리 모임이나 직장 분위기가 더 중요하면 그쪽에 맞춰'",
@@ -235,7 +235,7 @@
     "usd": 1.796,
     "claude_usd": 1.2853,
     "google_usd": 0.134,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 188,
     "total_usd": 1.796,
     "total_krw": 2510,
