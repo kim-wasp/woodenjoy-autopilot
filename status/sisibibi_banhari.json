@@ -62,5 +62,71 @@
       "like": 0,
       "stopped": null
     }
-  ]
+  ],
+  "shari": {
+    "posts": {
+      "https://www.threads.com/@jjjeonmms/post/Dg423ZXDaQX": {
+        "at": "2026-12-13T22:16:00+09:00",
+        "line": "가"
+      }
+    },
+    "followed": {
+      "jjjeonmms": {
+        "at": "2026-12-13T22:16:00+09:00",
+        "from": "https://www.threads.com/@jjjeonmms/post/Dg423ZXDaQX",
+        "followed_back_at": null
+      },
+      "jinyuchoi_00": {
+        "at": "2026-12-13T22:20:00+09:00",
+        "from": "https://www.threads.com/@jjjeonmms/post/Dg423ZXDaQX",
+        "followed_back_at": null
+      },
+      "penthouse_gogo": {
+        "at": "2026-12-13T22:23:00+09:00",
+        "from": "https://www.threads.com/@jjjeonmms/post/Dg423ZXDaQX",
+        "followed_back_at": null
+      },
+      "mungtier": {
+        "at": "2026-12-13T22:26:00+09:00",
+        "from": "https://www.threads.com/@jjjeonmms/post/Dg423ZXDaQX",
+        "followed_back_at": null
+      },
+      "260609zz": {
+        "at": "2026-12-13T22:29:00+09:00",
+        "from": "https://www.threads.com/@jjjeonmms/post/Dg423ZXDaQX",
+        "followed_back_at": null
+      },
+      "donlifenote": {
+        "at": "2026-12-13T22:31:00+09:00",
+        "from": "https://www.threads.com/@jjjeonmms/post/Dg423ZXDaQX",
+        "followed_back_at": null
+      },
+      "eoreuni.daily": {
+        "at": "2026-12-13T22:35:00+09:00",
+        "from": "https://www.threads.com/@jjjeonmms/post/Dg423ZXDaQX",
+        "followed_back_at": null
+      },
+      "eatji.97": {
+        "at": "2026-12-13T22:38:00+09:00",
+        "from": "https://www.threads.com/@jjjeonmms/post/Dg423ZXDaQX",
+        "followed_back_at": null
+      },
+      "ojirab_md": {
+        "at": "2026-12-13T22:40:00+09:00",
+        "from": "https://www.threads.com/@jjjeonmms/post/Dg423ZXDaQX",
+        "followed_back_at": null
+      }
+    },
+    "runs": [
+      {
+        "date": "2026-12-13",
+        "comment": 1,
+        "follow": 9,
+        "like": 9,
+        "back": 0,
+        "followers": 8,
+        "stopped": null
+      }
+    ]
+  }
 }
