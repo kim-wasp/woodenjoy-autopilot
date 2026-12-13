@@ -1,0 +1,290 @@
+{
+  "id": "woodenjoy/2026-12-13-studio-dehumidifier-winter-10l-guide",
+  "site": "woodenjoy",
+  "title": "원룸 제습기 추천, 10리터 사도 겨울엔 물통이 안 차는 이유",
+  "status": "ready",
+  "created_at": "2026-12-13T20:25+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "원룸 제습기 추천",
+    "sub": [
+      "제습기 10리터",
+      "제습기 전기세",
+      "베란다 제습기",
+      "제습기 20리터"
+    ]
+  },
+  "brief": {
+    "reader": "보일러 켜는 겨울 원룸에서 창 결로·실내 빨래 때문에 제습기를 사려는 사람, 또는 사 놓고 물통이 안 차서 당황한 사람",
+    "question": "겨울 원룸엔 몇 리터, 어떤 방식 제습기를 사야 하고 왜 물통이 안 차나?",
+    "answer": "상자의 일일 제습량은 27℃·습도 60%에서 잰 값이라 겨울엔 덜 빠지고, 난방하는 원룸은 컴프레서식 6~10L급, 난방 안 하는 베란다는 데시칸트식, 옷장만이면 미니 제습기가 맞아요.",
+    "out_of_scope": "브랜드별 순위, 렌탈 조건, 벽 속 누수·단열 공사 방법",
+    "next_action": "제습기 둘 방의 온도와 습도부터 온습도계로 재 보기"
+  },
+  "why_this_topic": "메인 '원룸제습기추천' 월 550회 [구매형]. 연관 검색어 급등: 제습기10리터 월 1,720회(+39%), 제습기전기세 월 1,450회(+33%), 제습기순위 월 1,460회(+30%), 습도낮추는법 +68%, 제습기20리터 +64%, 베란다제습기 +72%(데이터랩 2주). 곰팡이제거스프레이(+98%)는 최근 '곰팡이 제거 스프레이…젤·비염소' 글과 겹치고, 곰팡이페인트·창틀곰팡이도 최근 글과 겹쳐서 제외. 제습기는 아직 구매 가이드를 쓰지 않은 겨울 결로 품목임.",
+  "reader_research": {
+    "questions": [
+      "겨울에도 제습기 켜도 되나요?",
+      "제습기 물이 한 방울도 안 차요, A/S 불러야 하나요?",
+      "원룸이면 제습기 몇 리터짜리 사야 돼요?"
+    ],
+    "reviews": [
+      "당근 동네생활: 위닉스 제습기가 갑자기 물이 안 차 A/S를 고민하던 글에 '습도가 40이었는데 설정을 30으로 낮추니 물이 찼다'는 댓글이 달림 (당근)",
+      "아하 Q&A: 습도계로는 88%인데 자동 모드로 반나절 돌려도 물이 안 찬다는 불만, 답변은 필터 막힘·배수 호스·기기 결함을 점검하라는 내용 (아하)"
+    ],
+    "issue": "겨울 난방철 결로·실내 빨래로 '제습기 10리터·제습기 전기세' 연관 검색이 일주일 새 30% 넘게 늘어남(네이버 검색광고 도구 2026-12-13)"
+  },
+  "title_candidates": [
+    {
+      "title": "원룸 제습기 추천, 10리터 사도 겨울엔 물통이 안 차는 이유",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "원룸 제습기 추천, 상자 속 10L는 27도·습도 60% 기준이에요",
+      "pattern": "숫자·기준",
+      "score": 8
+    },
+    {
+      "title": "원룸 제습기 추천, 보일러 켠 방에서 물 안 차도 고장 아닌 경우",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "원룸 제습기 추천, 겨울 베란다엔 컴프레서식 vs 데시칸트",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "원룸 제습기 추천, 20L 살 집과 6L면 되는 집이 갈려요",
+      "pattern": "대상·상황",
+      "score": 7
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "원룸 제습기 추천, 10리터 사도 겨울엔 물통이 안 차는 이유",
+      "before_score": 8,
+      "best": "원룸 제습기 추천, 보일러 켠 방에서 물 안 차도 고장 아닌 경우",
+      "best_score": 9,
+      "scores": [
+        {
+          "title": "원룸 제습기 추천, 10리터 사도 겨울엔 물통이 안 차는 이유",
+          "score": 8
+        },
+        {
+          "title": "원룸 제습기 추천, 상자 속 10L는 27도·습도 60% 기준이에요",
+          "score": 6
+        },
+        {
+          "title": "원룸 제습기 추천, 보일러 켠 방에서 물 안 차도 고장 아닌 경우",
+          "score": 9
+        },
+        {
+          "title": "원룸 제습기 추천, 겨울 베란다엔 컴프레서식 vs 데시칸트",
+          "score": 7
+        },
+        {
+          "title": "원룸 제습기 추천, 20L 살 집과 6L면 되는 집이 갈려요",
+          "score": 5
+        }
+      ]
+    },
+    "hook": {
+      "before": "겨울에 제습기 물통 채워 본 사람?",
+      "before_score": 6,
+      "best": "10L 제습기, 겨울엔 10L 안 빠져",
+      "best_score": 7
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 제목은 'TOP10·BEST·10리터급 A vs B'처럼 제품을 나열하고 여름 장마철을 기준으로 함 / 우리는 겨울 원룸을 기준으로 '상자의 10L는 27℃·60%에서 잰 값'이라는 점과 방 온도별 방식(컴프레서·데시칸트·미니) 고르는 기준으로 감",
+  "meta_description": "제습기 상자의 10L는 27℃·습도 60%에서 잰 값이라 보일러 켠 겨울 원룸에선 덜 빠져요. 컴프레서식·데시칸트·미니 중 우리 집에 맞는 것 고르는 기준과 물 안 찰 때 5단계 확인 순서.",
+  "hero_prompt": "A slightly tilted smartphone snapshot inside a small Korean studio apartment in winter: a white compact home dehumidifier standing on a laminate floor near a window, its clear water tank pulled out halfway and visibly empty, condensation droplets on the lower edge of the window glass behind it, a drying rack with a few clothes partly visible at the frame edge, mixed warm ceiling light and cool daylight, slightly cluttered realistic home, plain wall area in the center, no text, no people, not a showroom, no HDR",
+  "thumb_text": "10L 제습기\n물통이 텅 비어요",
+  "category": "",
+  "kind": "buy",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "다나와 DPG - 우리 집에 알맞은 제습기 고르는 법",
+      "url": "https://dpg.danawa.com/news/view?boardSeq=63&listSeq=4826976&past=Y"
+    },
+    {
+      "title": "전자신문 - [전구남] 습한 여름철, 내 집에 필요한 제습기는?",
+      "url": "https://www.etnews.com/20240618000325"
+    },
+    {
+      "title": "노써치 - 제습기 구매가이드",
+      "url": "https://nosearch.com/contents/guide/season/dehumidifier"
+    },
+    {
+      "title": "제습기 평수별 용량 선택 기준과 전력 소비 비교",
+      "url": "https://richestwellness.com/dehumidifier-capacity-by-room-size-power-consumption/"
+    },
+    {
+      "title": "제습기 방식 비교와 결로 곰팡이 관리",
+      "url": "https://whitewaterfilters.com/dehumidifier/"
+    },
+    {
+      "title": "가성비 제습기 추천 및 선택 완벽 가이드 2025",
+      "url": "https://knit-maker.co.kr/p/%EA%B0%80%EC%84%B1%EB%B9%84%EC%A0%9C%EC%8A%B5%EA%B8%B0-%EC%B6%94%EC%B2%9C"
+    },
+    {
+      "title": "제습기 10리터 몇 평? 하루 제습량·전기세·10L vs 12L",
+      "url": "https://blog.dimad.kr/blog/dehumidifier-10l/"
+    },
+    {
+      "title": "겨울 빨래용 원룸 제습기 추천 기준 (자동 제상)",
+      "url": "https://www.make2t.kr/2026/11/winter-laundry-studio-dehumidifier-guide.html"
+    },
+    {
+      "title": "원룸제습기 소형평수 인기 제품 (미니 제습기 일일 제습량 0.3L)",
+      "url": "https://partner24.kr/%EC%9B%90%EB%A3%B8%EC%A0%9C%EC%8A%B5%EA%B8%B0-%EC%B6%94%EC%B2%9C/"
+    },
+    {
+      "title": "제습기 물이 안 찰 때 습도 설정과 운전 조건 해결법",
+      "url": "https://www.kimsungtae.co.kr/2026/10/blog-post_11.html"
+    },
+    {
+      "title": "당근 동네생활 - 제습기 물이 안 차요",
+      "url": "https://www.daangn.com/story_articles/179172154"
+    },
+    {
+      "title": "아하 - 습도가 높은데 제습기엔 물이 안차요",
+      "url": "https://www.a-ha.io/questions/4c6bd2e00a356893adc50a3fc46cea62"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "퀴즈형",
+    "ending": "의견",
+    "cover_hooks": [
+      "10L 제습기, 겨울에도 10L?",
+      "제습기 물통 텅, 고장일까?",
+      "상자 속 10L, 몇 도에서 잰 값?"
+    ],
+    "caption": "보일러 켠 원룸, 제습기 물통이 반나절째 비어 있나요?\n상자에 적힌 10L는 27℃·습도 60%에서 잰 값이라 겨울 방에선 덜 빠져요.\n난방하는 원룸은 컴프레서식 6~10L, 난방 안 하는 베란다는 데시칸트식이 맞아요.\n물이 안 차면 A/S 전에 방 습도와 자동 모드부터 확인해 보세요.\n여러분 집 제습기, 겨울엔 방에 두나요 베란다에 두나요?\n집수리 노트 #22\n#셀프집수리 #원룸제습기 #제습기추천 #겨울결로"
+  },
+  "threads": {
+    "style": "썰 한 장면",
+    "hooks": [
+      "겨울에 제습기 물통 채워 본 사람?",
+      "제습기 물 안 차서 A/S 부를 뻔",
+      "10L 제습기, 겨울엔 10L 안 빠져"
+    ],
+    "posts": [
+      "겨울에 제습기 물통 채워 본 사람?\n동네 커뮤니티에 위닉스 제습기가 갑자기 물이 한 방울도 안 찬다고, 내일 A/S 부르겠다는 글이 있었거든.\n댓글 보니까 방 습도가 이미 40이었대 ㅋㅋ\n너네 집 제습기, 겨울에도 켜 둬 아니면 봄까지 창고행이야?",
+      "1. 상자에 적힌 10L는 27도·습도 60%에서 잰 값이야. 겨울 방에선 덜 빠져.\n2. 자동 모드는 방 습도가 설정보다 낮으면 안 돌아. 연속 제습으로 바꿔 봐.\n3. 컴프레서식은 15도 아래면 약해져. 난방 안 하는 베란다면 데시칸트식이 맞아.\n4. 습도 40% 이하면 그냥 꺼도 돼.",
+      "원룸이면 몇 리터 살지, 셋 중 뭐가 맞는지 블로그에 정리해 놨어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "coupang_wish": [
+    {
+      "name": "컴프레서식 제습기 10L",
+      "search": "제습기 10리터 컴프레서 1등급",
+      "why": "보일러 켜는 원룸에서 창 결로·실내 빨래를 잡으려는 집",
+      "after": "세 가지 중 우리 집 조건에 맞는 한 가지만 고르면 돼요"
+    },
+    {
+      "name": "데시칸트 제습기 (제올라이트)",
+      "search": "데시칸트 제습기 제올라이트",
+      "why": "난방 안 하는 베란다·다용도실처럼 15℃ 아래로 내려가는 곳",
+      "after": "세 가지 중 우리 집 조건에 맞는 한 가지만 고르면 돼요"
+    },
+    {
+      "name": "미니 제습기 (옷장·신발장용)",
+      "search": "미니 제습기 옷장용 펠티어",
+      "why": "방 전체가 아니라 옷장·신발장만 말리려는 집",
+      "after": "세 가지 중 우리 집 조건에 맞는 한 가지만 고르면 돼요"
+    }
+  ],
+  "dead_links_removed": [
+    "https://www.enuri.com/knowcom/detail.jsp?kbno=4101986&bbsname=guide&cateno=1"
+  ],
+  "factcheck": {
+    "checked": 11,
+    "missing": [],
+    "at": "2026-12-13T20:25+09:00"
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 글자 수 2830자 (기준 1,200~2,800자)"
+    ],
+    "at": "2026-12-13T20:25+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-13T20:23+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3907자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-13T20:24+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3056자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-13T20:24+09:00",
+      "kind": "카드: N장: '습도 N% 이하면 꺼도 돼요'라는 기준이 블로그 글에 없습니다. 글에는 '설정 습도보다 낮으면 자동 모드에서 압축기가 안 돌아요'까지만 나옵니다. N장의 '습도 N%대'도 글에 없는 숫자입니다.",
+      "text": "카드: 7장: '습도 40% 이하면 꺼도 돼요'라는 기준이 블로그 글에 없습니다. 글에는 '설정 습도보다 낮으면 자동 모드에서 압축기가 안 돌아요'까지만 나옵니다. 5장의 '습도 40%대'도 글에 없는 숫자입니다."
+    },
+    {
+      "at": "2026-12-13T20:25+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 2830자 (기준 1,200~2,800자)"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 18452,
+        "output_tokens": 10690,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.0072
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 230731,
+        "output_tokens": 34140,
+        "web_searches": 4,
+        "calls": 3,
+        "usd": 1.6457
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 42445,
+        "output_tokens": 7612,
+        "web_searches": 0,
+        "calls": 5,
+        "usd": 0.161
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 1.8809,
+    "claude_usd": 1.4381,
+    "google_usd": 0.067,
+    "other_usd": 0,
+    "google_krw": 94,
+    "total_usd": 1.8809,
+    "total_krw": 2630,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
