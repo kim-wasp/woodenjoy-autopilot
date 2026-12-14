@@ -2,16 +2,6 @@
   "updated": "2026-12-14T17:08+09:00",
   "items": [
     {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-23-issue-1115",
-      "title": "⚡ 하이트진로 최대 36개월분 희망퇴직, 받을지 버틸지 체크리스트",
-      "platform": "threads",
-      "at": "2026-11-23T12:55:43+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
       "dir": "content/sisibibi/2026-11-22-cho-hee-dae-impeachment-procedure-reasons-december",
@@ -1788,6 +1778,15 @@
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-14-issue-0954",
       "title": "⚡ 영국 결혼식서 시어머니가 신부 면사포 밟은 영상, 고의냐 실수냐",
+      "platform": "threads",
+      "at": "2026-12-14T17:08+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-14-issue-1623",
+      "title": "⚡ 축의금 봉투 사진에 찍혀도 괜찮을까? 지예은 결혼식 하객 셀카 속 지폐",
       "platform": "threads",
       "at": "2026-12-14T17:08+09:00",
       "state": "planned"
