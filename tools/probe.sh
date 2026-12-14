@@ -1,13 +1,11 @@
 #!/bin/bash
-# 12/14 엉뚱한 쿠팡 상품 4개 다시 찾기 (relevant 검사 통과하는 것만)
+# 12/14 제습기 후보 보기 (상위 6개)
 python3 - <<'PY'
 import sys, json
 sys.path.insert(0, "engine")
 import coupang
 out = {}
-for key, kw in [("6-4mm", "샷시 모헤어 비접착 하이샷시 6.4mm"), ("post-15", "샷시 풍지판 잘라쓰는 날개형"),
-                ("10-1", "제습기 10리터 컴프레서 1등급"), ("post-19", "데시칸트 제습기 제올라이트")]:
-    p = coupang.find(kw)
-    out[key] = {"url": p["productUrl"], "picked": p["productName"][:80], "price": p.get("productPrice"), "rocket": bool(p.get("isRocket"))} if p else None
+for kw in ["컴프레서 제습기 10L", "제습기 10L 1등급", "데시칸트 제습기", "제올라이트 제습기"]:
+    out[kw] = [{"n": p["productName"][:60], "price": p.get("productPrice"), "r": bool(p.get("isRocket")), "rank": p.get("rank"), "url": p["productUrl"]} for p in coupang.search(kw, 6)]
 print("RESULT " + json.dumps(out, ensure_ascii=False))
 PY

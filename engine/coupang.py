@@ -96,14 +96,11 @@ def pick(products, keyword=""):
 
 
 def find(keyword):
-    """검색어 그대로 → 안 맞으면 규격 숫자 뺀 말 → 앞 두 낱말로 다시 찾아요 (API 호출 최대 3번)"""
+    """검색어 그대로 → 안 맞으면 규격 숫자 뺀 말로 다시 찾아요 (API 호출 최대 2번). 앞 두 낱말만으로 찾으면 10L 대신 2L 미니가 걸려서 뺐어요"""
     tries = [keyword]
     short = " ".join(w for w in keyword.split() if not re.search(r"\d", w))
     if short and short != keyword:
         tries.append(short)
-    two = " ".join(keyword.split()[:2])
-    if two and two not in tries:
-        tries.append(two)
     for kw in tries:
         if _calls >= MAX_CALLS:
             break
