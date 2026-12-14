@@ -78,7 +78,8 @@ def relevant(name, keyword):
 
 
 def pick(products, keyword=""):
-    """검색어와 맞는 상품만(relevant) → 낱말이 많이 들어간 것 → 로켓배송 → 쿠팡 검색 순위(인기순) 순. 세트·묶음은 단품 검색이면 뒤로.
+    """검색어와 맞는 상품만(relevant) 남긴 뒤 쿠팡 검색 순위(쿠팡 랭킹순 = 판매량, 후기 반영) 1위부터. 세트·묶음은 단품 검색이면 뒤로.
+    12/14 사장님: 쿠팡에서 인기 있는 상품을 넣어야 함 → 예전엔 상품명 낱말 수를 순위보다 먼저 봐서 10위권 상품이 걸리기도 했어요.
     맞는 게 없으면 None (엉뚱한 상품을 거느니 링크를 안 거는 게 나아요)"""
     good = [p for p in products if p.get("productUrl") and p.get("productName") and relevant(p["productName"], keyword)]
     if not good:
@@ -91,7 +92,7 @@ def pick(products, keyword=""):
         name = p["productName"].replace(" ", "")
         hit = sum(w in name for w in words)
         extra = bundle and any(w in name for w in ("세트", "본품+", "+보강판", "묶음"))
-        return (-hit, extra, not p.get("isRocket"), i)
+        return (extra, i, -hit)
     return sorted(enumerate(good), key=score)[0][1]
 
 
