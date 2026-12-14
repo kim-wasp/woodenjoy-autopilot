@@ -976,10 +976,21 @@ def insert_coupang(md, got, site):
         while at < len(paras) and paras[at].startswith("👉 ["):  # 같은 자리 비교 상품은 순서대로 이어서
             at += 1
         why = f" — {g['why']}" if g.get("why") else ""
-        paras.insert(at, f"👉 [{g['name']}]({g['url']}){why}")
+        paras.insert(at, f"👉 [{g['name']} 가격, 후기 보기]({g['url']}){why}")  # 12/14 무엇을 확인하러 가는지 쓰기
         log(f"  쿠팡 링크 넣음: {g['name']}")
     md = "\n\n".join(paras)
-    return supplies_block(md, left, cap)
+    return pick_box(supplies_block(md, left, cap), got)
+
+
+def pick_box(md, got):
+    """12/14 사장님: 쿠팡 클릭이 적음 → 첫 쿠팡 링크가 글 55% 지점이라 사기 전에 나가요.
+    도입부 바로 아래(첫 소제목 앞)에 '이런 집은 A' 3줄 결론 상자를 넣어요. 같은 주소라 링크 개수 상한(3개)은 안 늘어요."""
+    rows = [g for g in got if g.get("why") and g["url"] in md][:3]
+    if len(rows) < 2 or "## 한눈에 고르기" in md:
+        return md
+    box = "## 한눈에 고르기\n\n" + "\n".join(f"- {g['why']} → [{g['name']}]({g['url']})" for g in rows) + "\n\n"
+    i = md.find("\n## ")
+    return md[:i + 1] + box + md[i + 1:] if i >= 0 else md
 
 
 def supplies_block(md, items, cap=3):
@@ -990,7 +1001,7 @@ def supplies_block(md, items, cap=3):
         if len(have) >= cap or g["url"] in md:
             continue
         why = f" — {g['why']}" if g.get("why") else ""
-        rows.append(f"👉 [{g['name']}]({g['url']}){why}")
+        rows.append(f"👉 [{g['name']} 가격, 후기 보기]({g['url']}){why}")
         have.add(g["url"])
         log(f"  쿠팡 링크 넣음 (준비물 칸): {g['name']}")
     if not rows:
@@ -1449,6 +1460,19 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
         for u in re.findall(r"https?://link\.coupang\.com/\S+?(?=[)\s])", res.get("article_md") or ""):
             if u not in cp_urls:
                 issues.append(f"블로그: 등록되지 않은 쿠팡 링크 {u[:40]}")
+        import coupang as _cpg  # 12/14: 엉뚱한 상품(로션, 화장지, 건전지)이 걸린 글 3편 발견 → 발행 전에 막아요
+        by_url = {i["url"]: i for i in coupang_items(site)}
+        names = {}
+        for nm, u in re.findall(r"\[([^\]]+)\]\((https?://link\.coupang\.com/[^)\s]+)\)", res.get("article_md") or ""):
+            it = by_url.get(u) or {}
+            if it.get("picked") and not _cpg.relevant(it["picked"], it.get("search") or it.get("name") or ""):
+                issues.append(f"블로그: 쿠팡 링크 상품이 안 맞아요 ({it.get('name')} → 실제 {it['picked'][:30]}) → 그 링크를 빼기")
+            m = re.search(r"itemId=(\d+)", u)
+            key = m.group(1) if m else u
+            base = re.sub(r"\s*가격, 후기 보기$", "", nm)
+            if key in names and names[key] != base:
+                issues.append(f"블로그: 다른 상품({names[key]}, {base})에 같은 쿠팡 링크 → 하나를 빼기")
+            names.setdefault(key, base)
         for k in re.findall(r"\(cp:([^)\s]+)\)", res.get("article_md") or ""):
             issues.append(f"블로그: 목록에 없는 쿠팡 키 cp:{k} → 쿠팡 목록에 있는 키만 쓰거나 그 링크를 빼기")
         # 12/9 숫자 출처 대조 (claude-blog factcheck 방식): 통계 숫자가 출처 페이지에 실제로 있는지 열어 봐요
