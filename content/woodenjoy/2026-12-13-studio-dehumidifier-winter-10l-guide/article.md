@@ -4,6 +4,11 @@
 
 [[hero]]
 
+## 한눈에 고르기
+
+- 보일러 켜는 원룸에서 창 결로·실내 빨래를 잡으려는 집 → [컴프레서식 제습기 10L](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=7360336252&itemId=18961614667&vendorItemId=91766719047&traceid=V0-153-33e61fc33606e5b5&clickBeacon=9c3a12d0-f797-11f1-aa4a-2a47cb1e6456%7E3&requestid=20261214172315731121371278&token=31850C%7CMIXED&pt=1&slot=1)
+- 난방 안 하는 베란다·다용도실처럼 15℃ 아래로 내려가는 곳 → [데시칸트 제습기 (제올라이트)](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9867803136&itemId=29559252317&vendorItemId=96464429791&traceid=V0-153-1d3a95dc3d9fa226&requestid=20261214172316540123780127&token=31850C%7CMIXED&pt=0&slot=4)
+
 ## 제습기 10리터, 겨울에도 하루 10L 빠질까?
 
 **아니에요. 상자의 일일 제습량은 실내 27도, 습도 60%에서 잰 값이에요.** 국내 시험 기준(KS C 9317) 조건이라 여름 장마철에 가까워요.
@@ -38,9 +43,9 @@
 
 [표 서식: 머리줄 배경 초록·흰 글씨]
 
-👉 [컴프레서식 제습기 10L](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9039379842&itemId=5700559406&vendorItemId=92187217244&traceid=V0-153-f0de6cc045f18ac6&pt=0&requestid=20261213202252026054578514&slot=1) — 보일러 켜는 원룸용
+👉 [컴프레서식 제습기 10L 가격, 후기 보기](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=7360336252&itemId=18961614667&vendorItemId=91766719047&traceid=V0-153-33e61fc33606e5b5&clickBeacon=9c3a12d0-f797-11f1-aa4a-2a47cb1e6456%7E3&requestid=20261214172315731121371278&token=31850C%7CMIXED&pt=1&slot=1) — 보일러 켜는 원룸용
 
-👉 [데시칸트 제습기 (제올라이트)](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9039379842&itemId=5700559406&vendorItemId=92187217244&traceid=V0-153-f0de6cc045f18ac6&pt=0&requestid=20261213202252541079679568&slot=1) — 15℃ 아래로 내려가는 베란다용
+👉 [데시칸트 제습기 (제올라이트) 가격, 후기 보기](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9867803136&itemId=29559252317&vendorItemId=96464429791&traceid=V0-153-1d3a95dc3d9fa226&requestid=20261214172316540123780127&token=31850C%7CMIXED&pt=0&slot=4) — 15℃ 아래로 내려가는 베란다용
 
 방 습도를 알아야 설정도 맞출 수 있어요. [디지털 온습도계](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9779368881&itemId=29276854782&vendorItemId=96159582498&traceid=V0-153-7a127ff2a8fba092&clickBeacon=09981310-e666-11f1-997c-9436340d93bf%7E3&requestid=20261122201534642183803739&token=31850C%7CMIXED&pt=1&slot=4)는 2026년 12월 조회 기준 5천 원대예요.
 
