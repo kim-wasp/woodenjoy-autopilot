@@ -598,6 +598,32 @@
       "picked": "최신펠티어방식 넉넉한 1.8L용량 미니 제습기 DB-DH7",
       "price": 43900,
       "rocket": true
+    },
+    {
+      "key": "6mm",
+      "name": "콘크리트 드릴비트 세트 (육각 6.35mm)",
+      "search": "콘크리트 드릴비트 세트 육각 6mm",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9044144784&itemId=26538860119&vendorItemId=93513121834&traceid=V0-153-fa859d3ee0e6ed83&clickBeacon=3d353270-f7af-11f1-b7f0-01b2606ff5a3%7E3&requestid=20261214201224284111973347&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (12/14) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-14-drill-bit-types-impact-vs-hammer-concrete",
+      "after": "비트 세트는 내 드릴 꼬리 모양에 맞춰 하나만 고르면 돼요.",
+      "site": "woodenjoy",
+      "picked": "그레이나 4날 톱니형 드릴 비트 육각 생크 6-8-10-12mm 4개입세트 유리 타일 세라믹 펀칭 암석 슬래브 드릴링 드릴비트, 4개",
+      "price": 18700,
+      "rocket": true
+    },
+    {
+      "key": "sds-plus-6mm",
+      "name": "SDS-PLUS 콘크리트 비트 6mm",
+      "search": "SDS PLUS 콘크리트 비트 6mm",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8781421845&itemId=25550267103&vendorItemId=96133112959&traceid=V0-153-08ff78d17a785b3b&requestid=20261214201224724103953880&token=31850C%7CGM&pt=0&slot=1",
+      "status": "API 자동 (12/14) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-14-drill-bit-types-impact-vs-hammer-concrete",
+      "after": "비트 세트는 내 드릴 꼬리 모양에 맞춰 하나만 고르면 돼요.",
+      "site": "woodenjoy",
+      "picked": "함마드릴비트 기리 해머 콘크리트 드릴 비트 SDS PLUS 6mmx310",
+      "price": 3300.0,
+      "rocket": false
     }
   ]
 }
