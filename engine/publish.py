@@ -618,7 +618,8 @@ def threads_coupang(site, d, post, texts):
         url = short or url
     except Exception:  # noqa: BLE001
         pass
-    last = f"{THREADS_CP_NOTE}\n\n{name} 바로 보기 👉 {url}\n\n" + texts[-1]
+    post["_threads_card"] = url  # 12/14: 링크 미리보기 카드는 쿠팡 상품으로 (상품 사진이 보여요)
+    last = f"{THREADS_CP_NOTE}\n\n{name} 가격, 후기 보기 👉 {url}\n\n" + texts[-1]
     if len(last.replace("{LINK}", "https://blog.naver.com/cafe_peanut/000000000000")) > 495:
         log("  스레드 쿠팡 링크: 글자 수가 넘쳐서 넣지 않아요")
         return texts
@@ -638,6 +639,11 @@ def publish_threads(site, d, post, dry):
         if i < len(ids):
             continue
         data = {"text": text.replace("{LINK}", link), "access_token": tok, "media_type": "TEXT"}  # 글만 (사장님 지시)
+        is_link = i == len(texts) - 1 and i > 0 and "{LINK}" in text
+        if is_link and ids:
+            # 12/14 사장님: 링크 대댓글(댓글의 댓글, 3번째 칸)은 조회 0~9, 클릭 0 → 본문에 바로 단 댓글로 올리고 미리보기 카드를 붙여요
+            reply_to = ids[0]
+            data["link_attachment"] = post.get("_threads_card") or link
         if reply_to:
             data["reply_to_id"] = reply_to
         tag = re.sub(r"[.&#]", "", str((post["threads"].get("topic_tag") or ""))).strip()[:50]
@@ -646,11 +652,15 @@ def publish_threads(site, d, post, dry):
         try:
             try:
                 c = _post(dry, f"{TH}/me/threads", data)
-            except Exception as e:  # 태그 때문에 거절되면 태그 없이 한 번 더
-                if "topic_tag" not in data:
+            except Exception as e:  # 태그나 미리보기 카드 때문에 거절되면 빼고 한 번 더
+                if "topic_tag" not in data and "link_attachment" not in data:
                     raise
-                log(f"  주제 태그 '{tag}' 거절됨 → 태그 없이 올려요: {str(e)[:120]}")
-                data.pop("topic_tag")
+                if "link_attachment" in data:
+                    log(f"  링크 카드 거절됨 → 카드 없이 올려요: {str(e)[:120]}")
+                    data.pop("link_attachment")
+                else:
+                    log(f"  주제 태그 '{tag}' 거절됨 → 태그 없이 올려요: {str(e)[:120]}")
+                    data.pop("topic_tag")
                 c = _post(dry, f"{TH}/me/threads", data)
             _wait(dry, TH, c["id"], tok, "status")
             p = _post(dry, f"{TH}/me/threads_publish", {"creation_id": c["id"], "access_token": tok})

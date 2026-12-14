@@ -44,7 +44,7 @@
 
 가격은 창호 부자재 쇼핑몰 한 곳 판매가예요(2026년 11월 확인).
 
-👉 [샷시 모헤어 비접착 (끼우는 타입)](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9818344054&itemId=19107529535&vendorItemId=74115362879&traceid=V0-153-951c909a2beb168f&pt=0&requestid=20261123201404776067584720&slot=1) — 홈의 헌 털 교체용
+👉 [샷시 모헤어 비접착 (끼우는 타입)](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8825580337&itemId=25716933487&vendorItemId=89835945359&traceid=V0-153-cd86fe59ff4845e5&clickBeacon=65978ff0-f797-11f1-a7d7-3da460247934%7E3&requestid=20261214172144148081477102&token=31850C%7CMIXED&pt=1&slot=3) — 홈의 헌 털 교체용
 
 👉 [모헤어 문풍지 접착식](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9828458757&itemId=29437972596&vendorItemId=96347584096&traceid=V0-153-bfbfd1de11359bc4&requestid=20261123201405202122738048&token=31850C%7CGM&pt=0&slot=1) — 홈 없는 면에 덧댈 때
 

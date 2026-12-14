@@ -28,9 +28,9 @@
 
 👉 [샤시 틈막이 패드 1M](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8284365928&itemId=23886387897&vendorItemId=90909185451&traceid=V0-153-21b60906907a8448&clickBeacon=ff9888c0-f22e-11f1-8c48-0508c2a94614%7E3&requestid=20261207201149477114057420&token=31850C%7CMIXED&pt=1&slot=1) — 겨울 내내 안 여는 창에
 
-👉 [잘라쓰는 풍지판](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=130164876&itemId=21326386046&vendorItemId=4949572331&traceid=V0-153-f0e7e0b4d5b695e9&pt=0&requestid=20261207201149877259151000&slot=1) — 매일 여닫는 창에
+👉 [잘라쓰는 풍지판](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=1721922729&itemId=2930826611&vendorItemId=70919581367&traceid=V0-153-b453ddb3344cf5fd&requestid=20261214172144687308447042&token=31850C%7CMIXED&pt=0&slot=2) — 매일 여닫는 창에
 
-털이 닳아 가운데 세로로 바람이 새면 [샷시 모헤어 비접착 (끼우는 타입)](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9818344054&itemId=19107529535&vendorItemId=74115362879&traceid=V0-153-951c909a2beb168f&pt=0&requestid=20261123201404776067584720&slot=1)처럼 레일 홈에 밀어 넣는 교체용을 쓰면 돼요.
+털이 닳아 가운데 세로로 바람이 새면 [샷시 모헤어 비접착 (끼우는 타입)](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8825580337&itemId=25716933487&vendorItemId=89835945359&traceid=V0-153-cd86fe59ff4845e5&clickBeacon=65978ff0-f797-11f1-a7d7-3da460247934%7E3&requestid=20261214172144148081477102&token=31850C%7CMIXED&pt=1&slot=3)처럼 레일 홈에 밀어 넣는 교체용을 쓰면 돼요.
 
 > 가운데 세로 틈에 스펀지 문풍지를 붙이면 창짝에 쓸려 금방 뜯겨요. 그 자리는 솔(브러시)형이나 모헤어 교체가 맞아요.
 
