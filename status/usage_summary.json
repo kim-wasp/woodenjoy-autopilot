@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:03+09:00",
+ "updated": "2026-12-14T21:08+09:00",
  "ledger_start": "2026-11-23T20:09:58+09:00",
  "usd_krw": 1400,
  "note": "Claude 는 달러(크레딧에서 빠지는 단위), Google AI Studio 는 원화로 따로 보여 줘요. 비용은 engine/prices.json 단가로 계산한 추정치예요. 실제 청구액은 Claude Console(사용량·비용)과 Google AI Studio(결제) 기준. 2026-11-23 20:09 이전은 글마다 남긴 합계만 있어서 용도별 세부가 없어요.",
@@ -1182,16 +1182,16 @@
   },
   "2026-12": {
    "total": {
-    "usd": 58.6274,
-    "claude_usd": 54.2724,
+    "usd": 58.6276,
+    "claude_usd": 54.2726,
     "google_usd": 4.355,
     "other_usd": 0,
-    "input": 3170423,
+    "input": 3171120,
     "cache_write": 6618508,
     "cache_read": 7464416,
-    "output": 2300662,
+    "output": 2300924,
     "web_searches": 425,
-    "calls": 789,
+    "calls": 790,
     "images": 56,
     "google_krw": 6097
    },
@@ -1253,16 +1253,16 @@
      "google_krw": 1970
     },
     "공통": {
-     "usd": 3.9643,
-     "claude_usd": 3.9643,
+     "usd": 3.9645,
+     "claude_usd": 3.9645,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 472992,
+     "input": 473689,
      "cache_write": 183196,
      "cache_read": 204257,
-     "output": 184143,
+     "output": 184405,
      "web_searches": 18,
-     "calls": 100,
+     "calls": 101,
      "images": 0,
      "google_krw": 0
     }
@@ -1409,16 +1409,16 @@
      "google_krw": 0
     },
     "threads_engage": {
-     "usd": 0.0008,
-     "claude_usd": 0.0008,
+     "usd": 0.001,
+     "claude_usd": 0.001,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 1703,
+     "input": 2400,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 1261,
+     "output": 1523,
      "web_searches": 0,
-     "calls": 2,
+     "calls": 3,
      "images": 0,
      "google_krw": 0
     }
@@ -1691,16 +1691,16 @@
      "google_krw": 0
     },
     "find": {
-     "usd": 0.0008,
-     "claude_usd": 0.0008,
+     "usd": 0.001,
+     "claude_usd": 0.001,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 1703,
+     "input": 2400,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 1261,
+     "output": 1523,
      "web_searches": 0,
-     "calls": 2,
+     "calls": 3,
      "images": 0,
      "google_krw": 0
     }
@@ -1763,16 +1763,16 @@
      "google_krw": 1688
     },
     "claude-haiku-5-5": {
-     "usd": 0.3887,
-     "claude_usd": 0.3887,
+     "usd": 0.3889,
+     "claude_usd": 0.3889,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 1473820,
+     "input": 1474517,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 482576,
+     "output": 482838,
      "web_searches": 0,
-     "calls": 428,
+     "calls": 429,
      "images": 0,
      "google_krw": 0
     }
@@ -1989,16 +1989,16 @@
      "google_krw": 0
     },
     "공통 / threads_engage": {
-     "usd": 0.0008,
-     "claude_usd": 0.0008,
+     "usd": 0.001,
+     "claude_usd": 0.001,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 1703,
+     "input": 2400,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 1261,
+     "output": 1523,
      "web_searches": 0,
-     "calls": 2,
+     "calls": 3,
      "images": 0,
      "google_krw": 0
     }
@@ -2187,16 +2187,16 @@
      "google_krw": 375
     },
     "2026-12-14": {
-     "usd": 5.3928,
-     "claude_usd": 5.0578,
+     "usd": 5.393,
+     "claude_usd": 5.058,
      "google_usd": 0.335,
      "other_usd": 0,
-     "input": 335331,
+     "input": 336028,
      "cache_write": 626656,
      "cache_read": 654269,
-     "output": 254182,
+     "output": 254444,
      "web_searches": 38,
-     "calls": 77,
+     "calls": 78,
      "images": 5,
      "google_krw": 469
     }
@@ -2285,6 +2285,20 @@
    "images": 0,
    "usd": 0.0006,
    "claude_usd": 0.0006,
+   "google_krw": 0,
+   "other_usd": 0
+  },
+  {
+   "file": "20261214-172749-49212650328-3966.json",
+   "workflow": "스레드 댓글 답글",
+   "event": "workflow_dispatch",
+   "t": "2026-12-14T17:27:49+09:00",
+   "task": "threads_engage",
+   "site": "공통",
+   "calls": 1,
+   "images": 0,
+   "usd": 0.0002,
+   "claude_usd": 0.0002,
    "google_krw": 0,
    "other_usd": 0
   },
@@ -4988,20 +5002,6 @@
    "usd": 0.0059,
    "claude_usd": 0.0059,
    "google_krw": 0,
-   "other_usd": 0
-  },
-  {
-   "file": "20261206-223204-47655115993-3359.json",
-   "workflow": "스튜디오 글 만들기",
-   "event": "workflow_dispatch",
-   "t": "2026-12-06T22:31:40+09:00",
-   "task": "글 만들기",
-   "site": "sisibibi",
-   "calls": 3,
-   "images": 1,
-   "usd": 0.6952,
-   "claude_usd": 0.6282,
-   "google_krw": 94,
    "other_usd": 0
   }
  ]
