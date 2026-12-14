@@ -319,3 +319,8 @@
 - 사장님 PC 크롬에 확장 연결 3개: Browser 1 infobay_kr, Browser 2 woodenjoy00, Browser 3 sisibibi.note (계정 전환 문제 해결, deviceId는 바뀔 수 있어 매번 로그인 계정으로 고름)
 - 예약 작업 trig_01EZP85FmsNzES5HfEmd8u3f '시시비비 스레드 스하리 참여 (매일 밤)' 22:13: 남의 스하리 모집 글 하루 1~2개에 정해진 문구 4개 중 하나로 댓글, 그 글 참여자 하루 10명 팔로우+하트, 맞팔 비율 기록(status/sisibibi_banhari.json shari 칸). 12/20 실행 때 1주일 결과 보고
 - 처음으로 모르는 계정을 먼저 팔로우함(사장님 승인, 정책 위험 한 단계 높음). 제한 신호면 즉시 멈추고 5명으로 줄임
+
+## 2026-12-14 인포베이 주제 쏠림 고침 (사장님: 관혼상제로만 써짐)
+- 최근 12편 중 6편이 경조사(축의금, 장례, 결혼식). 원인: seeds 10개 중 4개가 경조사, issue_track 검색어에 축의금
+- generate.topic_balance_block: site.json topic_categories(12갈래, 제목 낱말로 분류)로 최근 12편 갈래를 세서, 최근 4편 중 경조사 1편(topic_caps)이면 막고, 최근 6편 중 3편 넘는 갈래도 막고, 안 쓴 갈래를 먼저 권함. 일반 글 주제 고르기와 issue.pick(속보) 둘 다에 들어감. LLM 추가 호출 없음
+- seeds, trend_seeds, issue_track.queries, topic 을 생활 전반으로 넓힘 (축의금은 하나만 남김)

@@ -86,18 +86,19 @@ def pick(site, rows, seen):
     rows = [r for r in rows if _key(r["key"]) not in seen]
     if not rows:
         return None
-    from generate import site_profile
-    prompt = "\n\n".join([
+    from generate import site_profile, topic_balance_block
+    prompt = "\n\n".join([x for x in [
         f"[사이트]\n{site_profile(site)}",
         f"[지금] {now_kst():%Y-%m-%d %H:%M}",
         "[최근에 쓴 글 제목 (같은 이슈는 다시 고르지 않아요)]\n" + "\n".join(recent_titles(site["id"])),
+        topic_balance_block(site["id"]),
         "[지금 뜨는 것들]\n" + "\n".join(f"{r['id']} [{r['kind']}] {r['text']}" for r in rows[:80]),
         "이 사이트의 스레드 계정이 지금 바로 올리면 사람들이 멈춰서 한마디 하고 싶어질 이슈 하나를 골라요.\n"
         "고르는 기준: 1) 이 사이트 독자가 관심 가질 주제 2) 오늘 실제로 터진 일(기사 여러 개, 검색 급증) 3) 사람들 의견이 갈리거나 '나도 겪었어' 할 거리 "
         "4) 사실 확인이 되는 일. 연예인 사생활, 사고 피해자, 범죄 수법, 혐오를 부르는 주제, 선거 여론조사 수치 단독 보도는 고르지 않아요.\n"
         "점수(0~10): 7 이상이면 지금 올릴 가치가 있음. 마땅한 게 없으면 pick 을 null 로.\n"
         'JSON: {"pick": {"id": "t3", "keyword": "사람들이 실제로 치는 말 2~4단어", "score": 8, "why": "왜 지금 반응이 올지 한 줄", "angle": "어떤 장면·질문으로 갈지 한 줄"} 또는 null, '
-        '"seen": ["이번에 보고 버린 것 중 다시 볼 필요 없는 id들"]}'])
+        '"seen": ["이번에 보고 버린 것 중 다시 볼 필요 없는 id들"]}'] if x])
     x = llm.ask_json("당신은 한국 SNS 이슈를 고르는 편집자예요. JSON만 답해요.", prompt, model=PICK_MODEL, max_tokens=1500, mock_name="issue_pick")
     return x, rows
 

@@ -445,6 +445,36 @@ def record_check_failures(site_id, issues):
     _CHECK_HIST.extend({"at": now, "kind": _issue_kind(i), "text": i[:200]} for i in issues)
 
 
+def topic_balance_block(site_id, n=12):
+    """12/14 사장님: 인포베이 글이 관혼상제(축의금, 장례, 결혼식)로만 쏠림 → 최근 글 갈래를 세서 많이 쓴 갈래는 막고 안 쓴 갈래를 권해요.
+    설정: site.json topic_categories {갈래: [제목에 나오는 말들]}, topic_caps {갈래: 최근 4편 중 최대 편수}. LLM 안 써요."""
+    site = load_site(site_id)
+    cats = site.get("topic_categories") or {}
+    if not cats:
+        return ""
+    import issue
+    titles = issue.recent_titles(site_id, n)
+    def cat_of(t):
+        for c, words in cats.items():
+            if any(w in t for w in words):
+                return c
+        return "기타"
+    seq = [cat_of(t) for t in titles]
+    cnt = {c: seq.count(c) for c in cats}
+    last4, last6 = seq[-4:], seq[-6:]
+    caps = site.get("topic_caps") or {}
+    blocked = [c for c in cats if last4.count(c) >= caps.get(c, 2) or last6.count(c) >= 3]
+    fresh = [c for c in cats if cnt[c] == 0]
+    lines = ["최근 " + str(len(titles)) + "편 갈래: " + ", ".join(f"{c} {cnt[c]}" for c in cats if cnt[c]) + (f", 기타 {seq.count('기타')}" if "기타" in seq else "")]
+    if blocked:
+        lines.append("이번엔 쓰지 말 갈래(최근에 너무 많이 씀): " + ", ".join(blocked))
+    if fresh:
+        lines.append("최근에 한 번도 안 쓴 갈래, 이 중에서 먼저 찾아봐요: " + ", ".join(fresh))
+    lines.append("한 갈래만 계속 쓰면 같은 독자만 와요. 막힌 갈래는 아무리 뜨거운 소재라도 이번엔 고르지 말고, 다른 갈래에서 고르세요. "
+                 "마땅한 게 정말 없을 때만 막히지 않은 갈래 중 가장 덜 쓴 것으로.")
+    return "[주제 갈래 고르게 — 사장님 지시 12/14]\n" + "\n".join(lines)
+
+
 def check_lessons(site_id, days=45, top=8):
     """최근 이 사이트 글들에서 자주 걸린 점검 항목 (2번 이상) → 글쓰기 지시에 넣어요"""
     from collections import Counter
@@ -583,6 +613,9 @@ def build_prompt(site, topic, notes, view=None):
             p.append("[이번 글 종류]\n" + site["topic_mix"][site["_mix_turn"]]["guide"])
         if site.get("keyword_gate"):
             p.append(keyword_pool_block(keyword_pool(site)))
+        tb = topic_balance_block(site["id"])
+        if tb:
+            p.append(tb)
         p.append("[주제 고르기]\n사이트 주제 안에서, 지금 시기에 검색이 많고 최근 글과 겹치지 않는 주제를 웹 검색으로 확인해 하나 고르세요. "
                  "검색량 자료가 있으면 우선 참고하고 근거를 why_this_topic 에 적으세요.\n후보 키워드: " + ", ".join(site.get("seeds", [])))
     extra = []
