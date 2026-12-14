@@ -1147,7 +1147,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-12T02:09+09:00"
-      }
+      },
+      "g_requested": "2026-12-14 20:27"
     },
     "https://myinfobay.com/blog/average-funeral-cost-estimate-check-2026": {
       "site": "infobay",
@@ -1317,15 +1318,7 @@
     "myinfobay.com": "sc-domain:myinfobay.com",
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
-  "late": [
-    {
-      "url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
-      "engine": "google",
-      "site": "forsmartlife",
-      "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    }
-  ],
+  "late": [],
   "blog_missing": [],
   "updated": "2026-12-14T00:02+09:00",
   "google_on": true,
