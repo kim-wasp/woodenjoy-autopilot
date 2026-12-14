@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-14-confirmation-hearing-meaning-minister-appointed-4-",
   "site": "sisibibi",
   "title": "인사청문회 뜻, 장관은 '통과'가 없어요: 4시간 만에 임명된 이유",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-14T21:03+09:00",
   "requested_topic": "인사청문회 뜻, 청문보고서 채택 4시간 만에 장관 임명…대통령은 왜 가능했나",
   "keywords": {
@@ -252,7 +252,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -304,7 +304,7 @@
     "usd": 0.8501,
     "claude_usd": 0.6546,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 0.8501,
     "total_krw": 1190,
