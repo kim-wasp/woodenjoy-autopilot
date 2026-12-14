@@ -305,6 +305,54 @@ def published_posts(site_id):
     return out
 
 
+def related_block(site, md, title, n=3):
+    """12/14 사장님: 블로그 방문이 적어 애드포스트가 거의 0 → 한 명이 글을 2~3편 보게 글 끝에 '같이 보면 좋은 글' 3개.
+    제목 두 글자 조각이 많이 겹치는 우리 발행 글부터. 이미 본문에 링크된 글은 빼요. LLM 안 써요. site.json monetization.related_block 로 켜요."""
+    if not ((site.get("monetization") or {}).get("related_block")) or not md or "## 같이 보면 좋은 글" in md:
+        return md
+    grams = lambda s: {s[i:i + 2] for i in range(len(s) - 1)} if s else set()
+    me = grams(re.sub(r"\W", "", title))
+    cands = []
+    for x in published_posts(site["id"]):
+        if not x.get("url") or x["url"] in md or x["title"] == title:
+            continue
+        cands.append((len(me & grams(re.sub(r"\W", "", x["title"]))), x))
+    cands = [c for c in sorted(cands, key=lambda c: -c[0]) if c[0] >= 2][:n]
+    if not cands:
+        return md
+    block = "## 같이 보면 좋은 글\n\n" + "\n".join(f"- [{x['title']}]({x['url']})" for _, x in cands) + "\n\n"
+    for h in ("## 참고 자료", "## 출처"):
+        if h in md:
+            return md.replace(h, block + h, 1)
+    return md.rstrip() + "\n\n" + block
+
+
+def rank_feedback(site_id, days=7, last=12):
+    """12/14: 발행 7일 넘은 글의 핵심 검색어 순위(status/ranks.json)를 보고 다음 검색어 크기를 조절해요.
+    10위 안이 30% 미만이면 목표 검색 수를 낮춰요(최소 0.4배). (블록 글, 배수)"""
+    d = (load_json(ROOT / "status/ranks.json", {}) or {}).get("posts") or {}
+    rows = []
+    for v in d.values():
+        if v.get("site") != site_id:
+            continue
+        cs = [c for c in v.get("checks") or [] if (c.get("day") or 0) >= days]
+        if not cs:
+            continue
+        r = [c.get("rank") for c in cs if c.get("rank")]
+        rows.append((v.get("keyword", ""), min(r) if r else None))
+    rows = rows[-last:]
+    if len(rows) < 4:
+        return "", 1.0
+    top = sum(1 for _, r in rows if r and r <= 10)
+    share = top / len(rows)
+    factor = 1.0 if share >= 0.3 else max(0.4, 0.5 + share)
+    lines = [f"- {k}: {(str(r) + '위') if r else '100위 밖'}" for k, r in rows]
+    msg = (f"[지난 글 핵심 검색어 순위 (발행 {days}일 넘은 글, 블로그 검색)]\n" + "\n".join(lines) +
+           f"\n10위 안 {top}/{len(rows)}편. " + ("이 블로그는 아직 이 크기 검색어에서 밀려요. 더 작고 구체적인 상황 검색어(3단어 이상, 규격·증상·장소가 들어간 말)를 고르세요."
+                                                if factor < 1 else "이 크기 검색어에서 통하고 있어요. 비슷한 크기로 가요."))
+    return msg, factor
+
+
 def keyword_data(site):
     if site.get("keywords") is False or blog_kind(site) == "static":
         return ""  # 정치처럼 그날 뉴스로 고르는 사이트는 네이버 검색량 표를 쓰지 않아요
@@ -901,6 +949,7 @@ def write_post(site, res, d, topic):
             import sources as _src
             if not _src.alive(b["url"]):
                 b["url"] = ""
+        md = related_block(site, md, post.get("title", ""))
         blk = signature.block(site, res, f"{now_kst():%Y년 %-m월}")
         if blk:  # 사이트 고정 형식(대조표·판정표·법안 단계)
             md = signature.insert(md, blk)
@@ -1132,6 +1181,7 @@ def season_candidates(site, n=8):
         "[이 시기 건강 주제 힌트 — 사실이 아니라 후보]\n" + "\n".join(f"- {h}" for h in hints),
         "[구글 트렌드 한국 실시간 인기 검색어 — 건강과 관련 있는 것만 참고]\n" + (tr_txt or "(못 읽음)"),
         trends.naver_trends_block(site["id"]),
+        rank_feedback(site["id"])[0],
         "[최근에 쓴 제목 — 겹치지 않게]\n" + "\n".join([x["title"] for x in published_posts(site["id"])][-60:] or ["(없음)"]),
         "[승인 대기 중인 글 주제]\n" + "\n".join(pending_topics(site["id"]) or ["(없음)"]),
         f"이 블로그에 쓸 주제 후보 {n}개를 골라 주세요. 지금 시기에 사람들이 실제로 검색할 만한 것, 최근 제목과 겹치지 않는 것. "
@@ -1312,12 +1362,15 @@ def keyword_pool(site, n_seeds=15, keep=12):
                 x["season"] = dl.season_peak(x["kw"])
         except Exception:  # noqa: BLE001
             pass
+    _rank_factor = rank_feedback(site["id"])[1]
     for x in band:
         d = x.get("docs")
         x["ratio"] = round(x["vol"] / d, 2) if d else None
         # 글 수를 알면 '검색 ÷ 글 수'가 핵심, 모르면 검색 수가 적당한(300~5천) 것을 앞으로
         # 글 수를 모르면 300~3천 회(새 블로그가 노려 볼 만한 크기)를 앞으로, 후보 검색어 자체에 가산
         tgt = site.get("keyword_target")
+        if tgt:
+            tgt = tgt * _rank_factor
         mid = 1 - abs(math.log10(x["vol"]) - math.log10(tgt or 1000))
         if tgt:  # 목표 크기가 정해진 사이트: 목표에 가까울수록 + 경쟁(검색÷글 수)이 낮을수록 + 문제 상황형(3단어 이상) 가산
             x["score"] = mid + (min(x["ratio"], 3) / 3 if x["ratio"] is not None else 0) + (0.3 if x["seed"] else 0) \
