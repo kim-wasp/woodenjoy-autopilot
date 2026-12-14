@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-14T21:10+09:00",
+  "updated": "2026-12-14T22:10+09:00",
   "items": [
     {
       "id": "followback",
-      "title": "스레드 반하리 인포베이 23명, 우드엔조이 14명",
+      "title": "스레드 반하리 인포베이 1명",
       "how": "관리화면 네이버 키우기 → 반하리 명단 → 앱에서 팔로우·하트 → 완료",
       "link": "#/grow",
+      "urgent": true
+    },
+    {
+      "id": "banhari-stopped",
+      "title": "우드엔조이 자동 반하리가 멈춤: 브라우저가 woodenjoy00 이 아닌 sisibibi.note 계정으로 로그인됨",
+      "how": "Claude 앱 브라우저에서 threads.com 에 woodenjoy00 로그인 확인 후 Claude 에게 알려 주세요",
       "urgent": true
     },
     {
