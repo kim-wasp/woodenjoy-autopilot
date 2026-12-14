@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:42+09:00",
+ "updated": "2026-12-14T20:57+09:00",
  "ledger_start": "2026-11-23T20:09:58+09:00",
  "usd_krw": 1400,
  "note": "Claude 는 달러(크레딧에서 빠지는 단위), Google AI Studio 는 원화로 따로 보여 줘요. 비용은 engine/prices.json 단가로 계산한 추정치예요. 실제 청구액은 Claude Console(사용량·비용)과 Google AI Studio(결제) 기준. 2026-11-23 20:09 이전은 글마다 남긴 합계만 있어서 용도별 세부가 없어요.",
@@ -35,7 +35,7 @@
      "google_krw": 4502
     },
     "가구·인테리어 (우드엔조이)": {
-     "usd": 18.0689,
+     "usd": 18.069,
      "claude_usd": 15.9249,
      "google_usd": 2.144,
      "other_usd": 0,
@@ -1182,16 +1182,16 @@
   },
   "2026-12": {
    "total": {
-    "usd": 57.4418,
-    "claude_usd": 53.1538,
+    "usd": 57.9059,
+    "claude_usd": 53.6179,
     "google_usd": 4.288,
     "other_usd": 0,
-    "input": 3147112,
-    "cache_write": 6427381,
-    "cache_read": 7282835,
-    "output": 2248553,
-    "web_searches": 413,
-    "calls": 782,
+    "input": 3147120,
+    "cache_write": 6520926,
+    "cache_read": 7365896,
+    "output": 2263906,
+    "web_searches": 419,
+    "calls": 783,
     "images": 55,
     "google_krw": 6003
    },
@@ -1211,16 +1211,16 @@
      "google_krw": 1126
     },
     "상식 (커먼센스 · 블로그 + infobay_kr)": {
-     "usd": 14.4962,
-     "claude_usd": 13.2902,
+     "usd": 14.9602,
+     "claude_usd": 13.7542,
      "google_usd": 1.206,
      "other_usd": 0,
-     "input": 569733,
-     "cache_write": 2358852,
-     "cache_read": 2243532,
-     "output": 603546,
-     "web_searches": 155,
-     "calls": 185,
+     "input": 569741,
+     "cache_write": 2452397,
+     "cache_read": 2326593,
+     "output": 618899,
+     "web_searches": 161,
+     "calls": 186,
      "images": 15,
      "google_krw": 1688
     },
@@ -1310,6 +1310,20 @@
      "images": 0,
      "google_krw": 0
     },
+    "커먼센스 카드": {
+     "usd": 1.9296,
+     "claude_usd": 1.9296,
+     "google_usd": 0,
+     "other_usd": 0,
+     "input": 4226,
+     "cache_write": 398924,
+     "cache_read": 416855,
+     "output": 54051,
+     "web_searches": 30,
+     "calls": 5,
+     "images": 0,
+     "google_krw": 0
+    },
     "글감 추천": {
      "usd": 1.6951,
      "claude_usd": 1.6951,
@@ -1321,20 +1335,6 @@
      "output": 93394,
      "web_searches": 4,
      "calls": 20,
-     "images": 0,
-     "google_krw": 0
-    },
-    "커먼센스 카드": {
-     "usd": 1.4656,
-     "claude_usd": 1.4656,
-     "google_usd": 0,
-     "other_usd": 0,
-     "input": 4218,
-     "cache_write": 305379,
-     "cache_read": 333794,
-     "output": 38698,
-     "web_searches": 24,
-     "calls": 4,
      "images": 0,
      "google_krw": 0
     },
@@ -1467,16 +1467,16 @@
      "google_krw": 6003
     },
     "collect": {
-     "usd": 2.658,
-     "claude_usd": 2.658,
+     "usd": 3.122,
+     "claude_usd": 3.122,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 4240,
-     "cache_write": 472928,
-     "cache_read": 570215,
-     "output": 44195,
-     "web_searches": 39,
-     "calls": 6,
+     "input": 4248,
+     "cache_write": 566473,
+     "cache_read": 653276,
+     "output": 59548,
+     "web_searches": 45,
+     "calls": 7,
      "images": 0,
      "google_krw": 0
     },
@@ -1707,16 +1707,16 @@
    },
    "by_model": {
     "claude-sonnet-5-5": {
-     "usd": 31.8985,
-     "claude_usd": 31.8985,
+     "usd": 32.3625,
+     "claude_usd": 32.3625,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 1228179,
-     "cache_write": 4995580,
-     "cache_read": 4932714,
-     "output": 1266667,
-     "web_searches": 330,
-     "calls": 284,
+     "input": 1228187,
+     "cache_write": 5089125,
+     "cache_read": 5015775,
+     "output": 1282020,
+     "web_searches": 336,
+     "calls": 285,
      "images": 0,
      "google_krw": 0
     },
@@ -1876,6 +1876,20 @@
      "images": 0,
      "google_krw": 0
     },
+    "상식 (커먼센스 · 블로그 + infobay_kr) / 커먼센스 카드": {
+     "usd": 1.9296,
+     "claude_usd": 1.9296,
+     "google_usd": 0,
+     "other_usd": 0,
+     "input": 4226,
+     "cache_write": 398924,
+     "cache_read": 416855,
+     "output": 54051,
+     "web_searches": 30,
+     "calls": 5,
+     "images": 0,
+     "google_krw": 0
+    },
     "정치 (시시비비노트) / 글감 추천": {
      "usd": 1.6951,
      "claude_usd": 1.6951,
@@ -1887,20 +1901,6 @@
      "output": 93394,
      "web_searches": 4,
      "calls": 20,
-     "images": 0,
-     "google_krw": 0
-    },
-    "상식 (커먼센스 · 블로그 + infobay_kr) / 커먼센스 카드": {
-     "usd": 1.4656,
-     "claude_usd": 1.4656,
-     "google_usd": 0,
-     "other_usd": 0,
-     "input": 4218,
-     "cache_write": 305379,
-     "cache_read": 333794,
-     "output": 38698,
-     "web_searches": 24,
-     "calls": 4,
      "images": 0,
      "google_krw": 0
     },
@@ -2187,16 +2187,16 @@
      "google_krw": 375
     },
     "2026-12-14": {
-     "usd": 4.2072,
-     "claude_usd": 3.9392,
+     "usd": 4.6712,
+     "claude_usd": 4.4032,
      "google_usd": 0.268,
      "other_usd": 0,
-     "input": 312020,
-     "cache_write": 435529,
-     "cache_read": 472688,
-     "output": 202073,
-     "web_searches": 26,
-     "calls": 70,
+     "input": 312028,
+     "cache_write": 529074,
+     "cache_read": 555749,
+     "output": 217426,
+     "web_searches": 32,
+     "calls": 71,
      "images": 4,
      "google_krw": 375
     }
@@ -2204,6 +2204,20 @@
   }
  },
  "recent_runs": [
+  {
+   "file": "20261214-205720-49280327160-2396.json",
+   "workflow": "스튜디오 앱 카드",
+   "event": "schedule",
+   "t": "2026-12-14T20:57:20+09:00",
+   "task": "커먼센스 카드",
+   "site": "infobay",
+   "calls": 1,
+   "images": 0,
+   "usd": 0.464,
+   "claude_usd": 0.464,
+   "google_krw": 0,
+   "other_usd": 0
+  },
   {
    "file": "20261214-204208-49277333586-3530.json",
    "workflow": "스튜디오 글 만들기",
@@ -4987,20 +5001,6 @@
    "images": 0,
    "usd": 0.0004,
    "claude_usd": 0.0004,
-   "google_krw": 0,
-   "other_usd": 0
-  },
-  {
-   "file": "20261206-222340-47608461299-5364.json",
-   "workflow": "속보 감지",
-   "event": "workflow_dispatch",
-   "t": "2026-12-06T22:23:40+09:00",
-   "task": "속보 감지",
-   "site": "woodenjoy",
-   "calls": 1,
-   "images": 0,
-   "usd": 0.0006,
-   "claude_usd": 0.0006,
    "google_krw": 0,
    "other_usd": 0
   }
