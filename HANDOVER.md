@@ -350,5 +350,5 @@
 
 ## 12/14 세 계정 스하리, 반하리 자동화 (사장님 결정)
 - 우드엔조이, 시시비비, 인포베이 모두 밤 예약 작업으로 스하리 참여 + 반하리. 공통 순서는 docs/THREADS_SHARI.md (계정별 크롬, 인원, 기록 파일 표 포함)
-- 예약: 인포베이 19:37 새로, 우드엔조이 21:43(trig_01AYA5qHTULquB3dXQm1sWtm), 시시비비 22:13(trig_01EZP85FmsNzES5HfEmd8u3f). 크롬 확장 세 개를 deviceId 로 고정(앱 안 브라우저는 안 씀)
+- 예약: 인포베이 19:37 새로(trig_01Ri89HfKpk1JoMPYt9btuAC), 우드엔조이 21:43(trig_01AYA5qHTULquB3dXQm1sWtm), 시시비비 22:13(trig_01EZP85FmsNzES5HfEmd8u3f). 크롬 확장 세 개를 deviceId 로 고정(앱 안 브라우저는 안 씀)
 - 우리 모집 글 문구와 그 답글을 engine/shari_text.py 조합으로 바꿈(같은 문구 금지, 주제 태그, 올리는 시각 19:00~21:40 날마다 다르게)
