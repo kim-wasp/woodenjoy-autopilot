@@ -1,0 +1,15 @@
+  이번 글 실험: {'title': '반전(다들 믿는 것과 다른 사실)'}
+[정치 (시시비비노트)] 글 만들기 시작 · 주제: 부동산 투기 전담기구 뜻, 투기이익 이상 환수와 종부세 인하 발언 정리
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 521): {"titles": [{"i": 0, "score": 7, "why": "검색어 '부동산 투기 전담기구'가 앞에 있고 법안 4건·심사 불발이라는 본문 사실이 맞지만, 결론을 다 말해 더 누를 이유가 적다."}, {"i": 1, "score": 6, "why": "'종부세 인하'라는 검색어가 있고 본문과 일치하지만, '~예요'로 오해를 바로 풀어 호기심 간극이 거의 없다."}, {"i": 2, "score": 6, "why": "3000만원이라는 본문 숫자는 정확하나 제목이 길고 손해 장면이 약하며, 독자가 궁금해할 '환수 방식'은 
+  출력 한도를 6000로 늘려 다시 받아요
+  채점관: 실험 글이라 제목은 그대로 둬요 (8점)
+  채점관: 스레드 첫 줄 바꿈 (6점 → 8점) 집값 빠져 종부세 줄면 이득이야? → 투기 단속 기구, 법안 4건이 심사도 못 했어
+  대표 이미지 생성 (gemini)
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  AI 티 측정 A 9.5 → 걸린 자리 2곳 고치기
+  AI 티 측정 A → A
+  비용 추정(누적): Claude $0.680 · Google AI Studio 94원
+완료: content/sisibibi/2026-12-14-real-estate-speculation-agency-bills-stalled-jongb · 점검 통과
+::set-output-dir::content/sisibibi/2026-12-14-real-estate-speculation-agency-bills-stalled-jongb
+이번 작업 비용(추정) [sisibibi / 글 만들기]: Claude $0.680 · Google AI Studio 94원
