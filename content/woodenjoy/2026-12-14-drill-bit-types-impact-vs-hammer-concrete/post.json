@@ -1,0 +1,294 @@
+{
+  "id": "woodenjoy/2026-12-14-drill-bit-types-impact-vs-hammer-concrete",
+  "site": "woodenjoy",
+  "title": "드릴비트 종류, 임팩드릴에 콘크리트 비트 끼워도 벽이 안 뚫리는 이유",
+  "status": "ready",
+  "created_at": "2026-12-14T20:14+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "드릴비트 종류",
+    "sub": [
+      "무선임팩드릴",
+      "콘크리트 비트",
+      "칼블럭 비트 사이즈",
+      "육각 비트"
+    ]
+  },
+  "brief": {
+    "reader": "선반·커튼봉·TV를 달려고 무선 임팩드릴과 비트 세트를 산 셀프 집수리 초보",
+    "question": "내 드릴에 어떤 드릴비트를 끼워야 콘크리트·나무·철판이 제대로 뚫릴까?",
+    "answer": "비트는 끝 모양으로 콘크리트·철재·목재를 고르고 꼬리 모양은 공구에 맞춰요. 콘크리트 벽은 해머(진동) 기능이 있는 드릴이 필요하고, 칼블럭이 6mm면 비트도 6mm예요.",
+    "out_of_scope": "드릴 본체 구매 추천 순위, 홀쏘·포스너 같은 큰 구멍 비트 세부, 전기 배선 작업",
+    "next_action": "공구함 비트를 끝 모양별로 나누고 내 드릴에 해머·진동 모드가 있는지 확인하기"
+  },
+  "why_this_topic": "이번 글 종류가 '공구 사용법'이에요. 메인 키워드 '드릴비트종류'는 월 검색 220회로 이번 후보 중 공구 키워드 1위고, 데이터랩 최근 2주 검색은 -11%지만 쇼핑 클릭은 +19%예요. 연관 검색어 '무선임팩드릴'이 7일 만에 월 340회에서 570회로 +68% 올라서, 임팩드릴을 산 사람이 어떤 비트를 끼울지 헷갈리는 시기라고 봤어요. '타카사용법'(110회)보다 검색이 많고, 최근 글과 주제가 겹치지 않아요.",
+  "reader_research": {
+    "questions": [
+      "임팩드라이버로 콘크리트벽에 구멍 가능한가요 (와싸다닷컴 질문)",
+      "6미리짜리 앵커를 박으려면 드릴도 6미리를 사용하면 되는지 궁금합니다 (2cpu 질문)",
+      "드릴로 벽뚫을때 드릴비트 규격 구별법좀요? (클리앙 질문)"
+    ],
+    "reviews": [
+      "6mm 드릴비트로 뚫고 6.5mm 칼블럭을 끼우는데 잘 안 들어간다는 불만 (투데이스PPC 게시판)",
+      "구멍이 헐렁하면 나중에 칼블럭이 쑥 빠지니 비트를 칼블럭과 같은 크기로 쓰라는 답변 (클리앙)"
+    ],
+    "issue": "네이버 연관 검색어 '무선임팩드릴'이 7일 전 월 340회에서 570회로 +68% 올랐어요(2026-12-14 검색광고 키워드 도구)"
+  },
+  "title_candidates": [
+    {
+      "title": "드릴비트 종류, 임팩드릴에 콘크리트 비트 끼워도 벽이 안 뚫리는 이유",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "드릴비트 종류, 콘크리트 비트 새로 사도 벽에 하얀 자국만 남는 집",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "드릴비트 종류, 6mm 칼블럭에 6.5mm 비트 쓰면 쑥 빠지는 벽",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "드릴비트 종류, 철재 비트로 콘크리트 뚫다 비트만 닳는 실수",
+      "pattern": "실수·손해",
+      "score": 8
+    },
+    {
+      "title": "드릴비트 종류, 임팩 vs 해머드릴 콘크리트 벽에 맞는 쪽은 하나",
+      "pattern": "비교",
+      "score": 7
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "드릴비트 종류, 임팩드릴에 콘크리트 비트 끼워도 벽이 안 뚫리는 이유",
+      "before_score": 8,
+      "best": "드릴비트 종류, 콘크리트 비트 새로 사도 벽에 하얀 자국만 남는 집",
+      "best_score": 9,
+      "scores": [
+        {
+          "title": "드릴비트 종류, 임팩드릴에 콘크리트 비트 끼워도 벽이 안 뚫리는 이유",
+          "score": 8
+        },
+        {
+          "title": "드릴비트 종류, 콘크리트 비트 새로 사도 벽에 하얀 자국만 남는 집",
+          "score": 9
+        },
+        {
+          "title": "드릴비트 종류, 6mm 칼블럭에 6.5mm 비트 쓰면 쑥 빠지는 벽",
+          "score": 7
+        },
+        {
+          "title": "드릴비트 종류, 철재 비트로 콘크리트 뚫다 비트만 닳는 실수",
+          "score": 8
+        },
+        {
+          "title": "드릴비트 종류, 임팩 vs 해머드릴 콘크리트 벽에 맞는 쪽은 하나",
+          "score": 7
+        }
+      ]
+    },
+    "hook": {
+      "before": "임팩에 콘크리트 비트 끼우고 벽만 긁는 중?",
+      "before_score": 7,
+      "best": "6mm 칼블럭에 6.5mm 비트, 선반 통째로 빠져 (숫자, 7점)",
+      "best_score": 8
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 제목들(드릴 비트 종류 완벽 가이드·구분 방법과 재질별 선택 가이드·종류와 추천 제품)은 종류를 늘어놓고 '가이드·추천'으로 끝남 / 우리는 '임팩드릴에 콘크리트 비트' 짜증 장면으로 열고, 상위 글이 빠뜨린 공구 짝(해머·진동 모드), 비트 꼬리(육각 6.35mm·SDS-PLUS), 칼블럭 6mm 구멍 크기까지 한 글에 다룸",
+  "meta_description": "임팩드릴에 콘크리트 비트를 끼워도 벽이 잘 안 뚫리는 건 해머·진동 기능이 없어서예요. 끝 모양으로 비트 3종류 구분하기, 육각 6.35mm·SDS-PLUS 꼬리 고르기, 6mm 칼블럭에 맞는 구멍 크기까지 정리했어요.",
+  "hero_prompt": "Casual smartphone photo inside a Korean apartment living room, slightly tilted frame, mixed warm and cool indoor lighting. A cordless impact driver with a concrete drill bit is held against a plain white-painted concrete wall at chest height; on the wall there is only a small shallow white scratch mark and a little gray dust below it, no proper hole. A curtain rod box and a pencil lie on the floor at the edge of the frame, a bit of clutter at the corners. Center of the frame relatively plain wall for text overlay. Realistic, not staged, no HDR, no glossy render, no human face, no text in the image.",
+  "thumb_text": "임팩에 콘크리트 비트\n벽이 안 먹혀요",
+  "category": "",
+  "kind": "tool",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "드릴 비트 종류 완벽 가이드: 재질별 선택부터 구매까지 - ToolGear",
+      "url": "https://toolgear.co.kr/drill-bit-types-guide/"
+    },
+    {
+      "title": "임팩 드라이버 전동드릴 차이 - ToolGear",
+      "url": "https://toolgear.co.kr/impact-driver-drill-difference/"
+    },
+    {
+      "title": "드릴 비트 종류! 구분 방법과 용도·재질별 선택 가이드 - 공구사이트",
+      "url": "https://toolsite.co.kr/%EB%93%9C%EB%A6%B4-%EB%B9%84%ED%8A%B8-%EC%A2%85%EB%A5%98/"
+    },
+    {
+      "title": "전동드릴 비트의 종류와 용도 - 청강메이커스랩",
+      "url": "https://ckmakers.com/80/?bmode=view&idx=4108808"
+    },
+    {
+      "title": "드릴비트 종류와 추천 제품 소개",
+      "url": "https://5inform.com/entry/%EB%93%9C%EB%A6%B4%EB%B9%84%ED%8A%B8-%EC%A2%85%EB%A5%98%EC%99%80%EC%B6%94%EC%B2%9C%EC%A0%9C%ED%92%88"
+    },
+    {
+      "title": "콘크리트 드릴 나무 드릴 철판 드릴 드릴 비트 종류 - 다온솔",
+      "url": "http://daonsol.com/bbs/board.php?bo_table=Free&wr_id=866"
+    },
+    {
+      "title": "SDS-PLUS 비트, 보쉬 (BOSCH) - 한국미스미",
+      "url": "https://kr.misumi-ec.com/vona2/detail/223005789916/"
+    },
+    {
+      "title": "칼블럭 6*30mm 제품 사용법 - 더디아이와이",
+      "url": "https://www.thediy.co.kr/goods/view_contents?no=181&zoom=1&view_preload=1"
+    },
+    {
+      "title": "드릴로 벽뚫을때 드릴비트 규격 구별법좀요? - 클리앙",
+      "url": "https://www.clien.net/service/board/kin/11651509"
+    },
+    {
+      "title": "칼블럭 말에요 - 투데이스PPC",
+      "url": "http://m.todaysppc.com/renewal/view.php?id=free&page=1&divpage=84&sn=off&ss=on&sc=on&select_arrange=headnum&desc=asc&no=439551"
+    },
+    {
+      "title": "플라스틱앵커(앙카,칼브럭)과 드릴비트 관계 문의 - 2cpu",
+      "url": "https://www.2cpu.co.kr/bbs/board.php?bo_table=QnA&wr_id=603583"
+    },
+    {
+      "title": "임팩드라이버로 콘크리트벽에 구멍 가능한가요 - 와싸다닷컴",
+      "url": "https://www.wassada.com/bbs_detail.php?bbs_num=577461&tb=board_freetalk&id=&num=&pg="
+    },
+    {
+      "title": "콘크리트 벽 구멍 뚫기 도구 선택과 주의사항 - 허니팁",
+      "url": "https://honeytipp.com/%EC%BD%98%ED%81%AC%EB%A6%AC%ED%8A%B8-%EB%B2%BD-%EA%B5%AC%EB%A9%8D-%EB%9A%AB%EA%B8%B0/"
+    },
+    {
+      "title": "インパクトドライバーでコンクリートに穴あけは可能? - Blue talk",
+      "url": "https://www.rent.co.jp/media/tightening-tool/impact-driver-drilling/"
+    },
+    {
+      "title": "Hammer drill - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hammer_drill"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "비교형",
+    "ending": "보내기",
+    "cover_hooks": [
+      "임팩드릴로 콘크리트 벽? (질문·비교)",
+      "콘크리트 비트 끼워도 벽은 그대로 (반전)",
+      "칼블럭 6mm엔 비트 몇 mm? (숫자)"
+    ],
+    "caption": "무선 임팩드릴 새로 샀는데 벽에서 헛돌기만 하나요?\n콘크리트 벽은 비트보다 공구부터 봐야 해요. 해머·진동 모드가 있어야 앞뒤로 때리면서 들어가요.\n비트 끝이 넓적하면 콘크리트용, 뾰족한 원뿔이면 철재용이에요. 칼블럭이 6mm면 비트도 6mm로 맞추고요.\n이번 주말에 선반이나 커튼봉 단다는 친구가 있으면 드릴 들기 전에 이거부터 보내 주세요.\n집수리 노트 22번\n#셀프인테리어 #드릴비트 #콘크리트비트 #임팩드릴 #칼블럭"
+  },
+  "threads": {
+    "style": "손해 경고",
+    "hooks": [
+      "임팩에 콘크리트 비트 끼우고 벽만 긁는 중? (장면, 9점)",
+      "콘크리트 비트 새로 사도 벽엔 하얀 자국뿐 (반전, 8점)",
+      "6mm 칼블럭에 6.5mm 비트, 선반 통째로 빠져 (숫자, 7점)"
+    ],
+    "posts": [
+      "임팩에 콘크리트 비트 끼우고 벽만 긁는 중?\n6mm 비트까지 새로 사 왔는데 하얀 자국만 남고 구멍은 그대로인 거.\n임팩은 돌리는 쪽으로 두드려서 콘크리트를 앞뒤로 못 때리거든. 선반 하나 달려다 비트값만 날리는 거지.\n너는 해머드릴 빌려 올 거야, 아님 이참에 살 거야?",
+      "1. 벽 두드려 보고 콘크리트면 해머·진동 모드 있는 드릴을 써\n2. 비트 끝이 넓적하면 콘크리트용, 뾰족한 원뿔이면 철재용이야\n3. 칼블럭 6mm면 비트도 6mm, 30mm쯤 뚫으면 돼\n4. 타일은 콘크리트 비트로 뚫으면 깨질 수 있어서 타일 비트 따로 써",
+      "비트 꼬리 모양별로 맞는 공구 표는 블로그에 정리해 놨어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "coupang_wish": [
+    {
+      "name": "콘크리트 드릴비트 세트 (육각 6.35mm)",
+      "search": "콘크리트 드릴비트 세트 육각 6mm",
+      "why": "해머·진동 모드가 있는 충전드릴로 칼블럭 구멍을 뚫을 집",
+      "after": "비트 세트는 내 드릴 꼬리 모양에 맞춰 하나만 고르면 돼요."
+    },
+    {
+      "name": "SDS-PLUS 콘크리트 비트 6mm",
+      "search": "SDS PLUS 콘크리트 비트 6mm",
+      "why": "SDS-PLUS 함마드릴이 이미 있는 집",
+      "after": "비트 세트는 내 드릴 꼬리 모양에 맞춰 하나만 고르면 돼요."
+    }
+  ],
+  "factcheck": {
+    "checked": 9,
+    "missing": [],
+    "at": "2026-12-14T20:14+09:00"
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 글자 수 3156자 (기준 1,200~2,800자)",
+      "이미지: 대표사진 를 못 만들었어요 (이미지 크레딧·오류 확인. 올릴 때 한 번 더 만들어요)"
+    ],
+    "at": "2026-12-14T20:14+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-14T20:12+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 4803자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-14T20:12+09:00",
+      "kind": "인스타: 해시태그 N개 (N개 이하)",
+      "text": "인스타: 해시태그 6개 (5개 이하)"
+    },
+    {
+      "at": "2026-12-14T20:12+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 1장: 아래 빈 공간 큼 (488px)"
+    },
+    {
+      "at": "2026-12-14T20:13+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3808자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-14T20:14+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3156자 (기준 1,200~2,800자)"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 19532,
+        "output_tokens": 10812,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.0074
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 221743,
+        "output_tokens": 34611,
+        "web_searches": 5,
+        "calls": 3,
+        "usd": 1.6292
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 21573,
+        "output_tokens": 3392,
+        "web_searches": 0,
+        "calls": 2,
+        "usd": 0.0771
+      }
+    },
+    "images": {},
+    "usd": 1.7136,
+    "claude_usd": 1.3737,
+    "google_usd": 0,
+    "other_usd": 0,
+    "google_krw": 0,
+    "total_usd": 1.7136,
+    "total_krw": 2400,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
