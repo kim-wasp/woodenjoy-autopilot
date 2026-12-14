@@ -1,173 +1,175 @@
 {
   "ideas": [
     {
-      "title": "부동산 투기 전담기구 뜻, 투기이익 이상 환수와 종부세 인하 발언 정리",
-      "keyword": "부동산 불법투기 전담기구",
-      "search_query": "종부세 뜻",
+      "title": "인사청문회 뜻, 청문보고서 채택 4시간 만에 장관 임명…대통령은 왜 가능했나",
+      "keyword": "한준호 장관 임명",
+      "search_query": "인사청문회 뜻",
       "search_alts": [
-        "종부세 뜻",
-        "투기이익 환수"
+        "청문보고서 채택 안 되면 임명",
+        "장관 임명 절차"
       ],
-      "trend_keyword": "아파트",
-      "facts": "이재명 대통령이 모든 불법적 부동산 투기에 세무조사와 형사처벌 등으로 엄벌하겠다며 전담기구 설치와 투기이익 이상 환수를 언급했다고 보도됐어요. 같은 자리에서 서울 주요 지역의 내년 종부세가 줄 것이라는 발언도 전해졌어요.",
-      "sides": "찬성: 불법 투기를 막고 집값을 정상화하려면 강한 환수가 필요하다 / 신중론: 기준이 모호하면 실수요자까지 위축될 수 있어 세부 설계가 중요하다",
-      "question": "투기 엄벌과 종부세 인하를 같이 말하는 것이 앞뒤가 맞다고 보시나요?",
+      "trend_keyword": "",
+      "facts": "이재명 대통령이 미국 순방 중 한준호 행정안전부 장관과 강유정 문화체육관광부 장관 임명안을 재가했다고 보도됐어요. 국회 행안위가 여당 주도로 한준호 후보자 청문보고서를 채택한 지 약 4시간 만이라고 해요.",
+      "sides": "여권: 절차를 마쳤고 새 활력을 기대한다는 입장 / 야권: 오만한 강행이고 청문 제도를 무력화했다는 입장",
+      "question": "청문보고서를 여당 단독으로 채택하고 바로 임명하는 방식, 제도 취지에 맞다고 보세요?",
       "metrics": {
-        "news_24h": 82,
+        "news_24h": 99,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 10,
-        "search_query": "종부세 뜻",
-        "search_naver_month": 17970,
+        "naver_month": 310,
+        "search_query": "인사청문회 뜻",
+        "search_naver_month": 120,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "종부세",
-        "종부세 기준",
-        "종부세 납부",
-        "종부세 조회",
-        "종부세 뜻",
-        "종부세 세율",
-        "종부세 계산",
-        "종부세 카드 납부 수수료"
+        "인사청문회",
+        "인사청문회법",
+        "인사청문회 일정",
+        "인사청문회 뜻",
+        "인사청문회 대상",
+        "인사청문회 절차",
+        "인사청문회 채택",
+        "인사청문회 증인"
       ],
       "links": [
         {
-          "title": "이 대통령, 부동산 불법 투기 전담 기구 설치…세금 정상화 방침도 - 한겨레",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EB%B6%88%EB%B2%95%20%ED%88%AC%EA%B8%B0%20%EC%A0%84%EB%8B%B4%20%EA%B8%B0%EA%B5%AC%20%EC%84%A4%EC%B9%98%E2%80%A6%EC%84%B8%EA%B8%88%20%EC%A0%95%EC%83%81%ED%99%94%20%EB%B0%A9%EC%B9%A8%EB%8F%84"
+          "title": "이 대통령, 한준호 행안부 장관 임명안 재가 - 한겨레",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%96%89%EC%95%88%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%EC%9E%84%EB%AA%85%EC%95%88%20%EC%9E%AC%EA%B0%80"
         },
         {
-          "title": "李 “부동산 불법투기 전담기구 설치…투기 이익 이상 환수” - 중앙일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%E6%9D%8E%20%E2%80%9C%EB%B6%80%EB%8F%99%EC%82%B0%20%EB%B6%88%EB%B2%95%ED%88%AC%EA%B8%B0%20%EC%A0%84%EB%8B%B4%EA%B8%B0%EA%B5%AC%20%EC%84%A4%EC%B9%98%E2%80%A6%ED%88%AC%EA%B8%B0%20%EC%9D%B4%EC%9D%B5%20%EC%9D%B4%EC%83%81%20%ED%99%98%EC%88%98%E2%80%9D"
+          "title": "이 대통령, 한준호 행안부 장관·강유정 문체부 장관 임명안 재가 - KBS 뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%96%89%EC%95%88%EB%B6%80%20%EC%9E%A5%EA%B4%80%C2%B7%EA%B0%95%EC%9C%A0%EC%A0%95%20%EB%AC%B8%EC%B2%B4%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%EC%9E%84%EB%AA%85%EC%95%88%20%EC%9E%AC%EA%B0%80"
         },
         {
-          "title": "속보 이 대통령 \"부동산 불법 투기 전담기구 설치...투기 이익 이상 환수\" - YTN",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%86%8D%EB%B3%B4%20%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%22%EB%B6%80%EB%8F%99%EC%82%B0%20%EB%B6%88%EB%B2%95%20%ED%88%AC%EA%B8%B0%20%EC%A0%84%EB%8B%B4%EA%B8%B0%EA%B5%AC%20%EC%84%A4%EC%B9%98...%ED%88%AC%EA%B8%B0%20%EC%9D%B4%EC%9D%B5%20%EC%9D%B4%EC%83%81%20%ED%99%98%EC%88%98%22"
+          "title": "이 대통령, 미국서 한준호 행안장관·강유정 문체장관 임명…청문보고서 채택 당일 - JTBC",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%EB%AF%B8%EA%B5%AD%EC%84%9C%20%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%96%89%EC%95%88%EC%9E%A5%EA%B4%80%C2%B7%EA%B0%95%EC%9C%A0%EC%A0%95%20%EB%AC%B8%EC%B2%B4%EC%9E%A5%EA%B4%80%20%EC%9E%84%EB%AA%85%E2%80%A6%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%B1%84%ED%83%9D%20%EB%8B%B9%EC%9D%BC"
         }
       ],
-      "why": "검색어 '종부세 뜻' 네이버 월 17,970회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 82건",
-      "score": 501.4
+      "why": "검색어 '인사청문회 뜻' 네이버 월 120회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 99건",
+      "score": 161.4
     },
     {
-      "title": "G20 마이애미 정상회의, 핵잠·전작권 협의가 한국에 중요한 이유",
-      "keyword": "G20 이재명 트럼프",
-      "search_query": "전시작전통제권 뜻",
+      "title": "부동산감독원 뜻, 청와대가 '조속 설치'를 말한 이유와 입법이 더딘 사정",
+      "keyword": "부동산감독원 설치",
+      "search_query": "부동산감독원 뜻",
       "search_alts": [
-        "G20 정상회의 뜻",
-        "핵추진잠수함 한국"
+        "부동산감독원 하는 일",
+        "부동산감독원 설치 법안"
       ],
-      "trend_keyword": "",
-      "facts": "이재명 대통령이 마이애미 G20에 참석하려고 4박 7일 순방길에 올랐고, 트럼프 대통령과 핵잠·전작권 등을 협의할 것으로 주목받고 있어요. 한미 안보협상, 미중 무역담판, 북미대화 물꼬가 관전 포인트로 꼽혀요.",
-      "sides": "기대: 안보·통상 현안을 정상 간 직접 협의로 풀 기회 / 우려: 큰 사안을 정상 간 협의로 몰아가면 세부 조건 검증이 부족할 수 있다",
-      "question": "이번 순방에서 가장 중요한 성과는 무엇이라고 보세요? 핵잠과 전작권 중 어느 쪽인가요?",
+      "trend_keyword": "래미안원베일리",
+      "facts": "청와대가 불법·부당 행위에 총력 대응하겠다며 부동산감독원을 조속히 설치하겠다고 밝혔어요. 다만 국회 입법은 제자리걸음이라는 보도가 나왔어요.",
+      "sides": "설치 찬성: 부동산 불법 거래를 전담 기관이 감시해야 한다는 입장 / 신중 측: 기존 기관과 역할이 겹치고 권한이 커질 수 있다는 우려(확인 필요)",
+      "question": "부동산 불법 거래를 잡는 전담 기관, 새로 만드는 게 맞을까요, 기존 기관을 키우는 게 맞을까요?",
       "metrics": {
-        "news_24h": 50,
+        "news_24h": 78,
         "news_6h": 0,
         "news_capped": false,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
+        "trend": "래미안원베일리",
+        "trend_traffic": 500,
+        "trend_label": "500+",
         "naver_month": 10,
-        "search_query": "전시작전통제권 뜻",
-        "search_naver_month": 50,
-        "in_google_suggest": true
-      },
-      "google_suggest": [
-        "전시작전통제권",
-        "전시작전통제권 뜻",
-        "전시작전통제권 전환",
-        "전시작전통제권 환수 시기",
-        "전시작전통제권 영어로",
-        "전시작전통제권 환수 디시",
-        "전시작전통제권이란",
-        "전시작전통제권 환수 문제점"
-      ],
-      "links": [
-        {
-          "title": "李대통령, G20 참석 위해 美로 출국…트럼프 정상회담 이뤄질까 - 전자신문",
-          "url": "https://search.naver.com/search.naver?where=news&query=%E6%9D%8E%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20G20%20%EC%B0%B8%EC%84%9D%20%EC%9C%84%ED%95%B4%20%E7%BE%8E%EB%A1%9C%20%EC%B6%9C%EA%B5%AD%E2%80%A6%ED%8A%B8%EB%9F%BC%ED%94%84%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4%20%EC%9D%B4%EB%A4%84%EC%A7%88%EA%B9%8C"
-        },
-        {
-          "title": "이재명 대통령, G20 정상외교 돌입…트럼프와 양자 회담 주목 - 일간투데이",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20G20%20%EC%A0%95%EC%83%81%EC%99%B8%EA%B5%90%20%EB%8F%8C%EC%9E%85%E2%80%A6%ED%8A%B8%EB%9F%BC%ED%94%84%EC%99%80%20%EC%96%91%EC%9E%90%20%ED%9A%8C%EB%8B%B4%20%EC%A3%BC%EB%AA%A9"
-        },
-        {
-          "title": "트럼프 \"이재명 대통령 만날 것\"...G20 계기 미중 정상 만찬도 - YTN",
-          "url": "https://search.naver.com/search.naver?where=news&query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%22%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%20%EB%A7%8C%EB%82%A0%20%EA%B2%83%22...G20%20%EA%B3%84%EA%B8%B0%20%EB%AF%B8%EC%A4%91%20%EC%A0%95%EC%83%81%20%EB%A7%8C%EC%B0%AC%EB%8F%84"
-        }
-      ],
-      "why": "검색어 '전시작전통제권 뜻' 네이버 월 50회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 50건",
-      "score": 111.0
-    },
-    {
-      "title": "인사청문보고서 채택 뜻, 국힘이 거부해도 한준호 임명은 되나",
-      "keyword": "한준호 청문보고서",
-      "search_query": "인사청문보고서 채택 뜻",
-      "search_alts": [
-        "청문보고서 채택 안 되면",
-        "인사청문회 임명 절차"
-      ],
-      "trend_keyword": "",
-      "facts": "국민의힘이 국회 보이콧에 들어갔고 정점식 의원은 한준호 후보자 청문보고서 채택에 협조하지 않겠다고 했어요. 여당은 보고서 채택에 즉각 동참하라고 촉구했고, 경향신문은 대통령실에 임명 기류가 있지만 부정 여론과 범여권 내부 반발이 변수라고 전했어요.",
-      "sides": "여당: 청문 절차는 정상 진행하고 보고서를 채택해야 한다 / 국민의힘: 대법원장 탄핵소추에 항의해 보이콧하고 채택에도 협조 못 한다",
-      "question": "청문보고서 채택을 거부하는 것은 정당한 견제일까요, 국회 절차를 막는 것일까요? 사장님 생각을 알려 주세요.",
-      "metrics": {
-        "news_24h": 66,
-        "news_6h": 0,
-        "news_capped": false,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
-        "naver_month": 350,
-        "search_query": "인사청문보고서 채택 뜻",
+        "search_query": "부동산감독원 뜻",
         "search_naver_month": 10,
         "in_google_suggest": false
       },
       "google_suggest": [
-        "인사청문보고서",
-        "인사청문보고서 채택"
+        "부동산감독원",
+        "부동산감독원 채용",
+        "부동산감독원 출범",
+        "부동산감독원 설치법",
+        "부동산감독원법",
+        "부동산감독원 디시",
+        "부동산감독원 신설",
+        "부동산감독원 설립"
       ],
       "links": [
         {
-          "title": "국힘 \"한준호 청문보고서 협조 안 해‥국민과 싸우겠다는 것\" - MBC 뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%9E%98%20%22%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%ED%98%91%EC%A1%B0%20%EC%95%88%20%ED%95%B4%E2%80%A5%EA%B5%AD%EB%AF%BC%EA%B3%BC%20%EC%8B%B8%EC%9A%B0%EA%B2%A0%EB%8B%A4%EB%8A%94%20%EA%B2%83%22"
+          "title": "靑 \"부동산감독원 조속 설치… 불법행위 엄단\" - 파이낸셜뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%E9%9D%91%20%22%EB%B6%80%EB%8F%99%EC%82%B0%EA%B0%90%EB%8F%85%EC%9B%90%20%EC%A1%B0%EC%86%8D%20%EC%84%A4%EC%B9%98%E2%80%A6%20%EB%B6%88%EB%B2%95%ED%96%89%EC%9C%84%20%EC%97%84%EB%8B%A8%22"
         },
         {
-          "title": "'한준호 논란' 속 임명 가능성에 무게…與, 청문보고서 채택수순(종합) - 연합뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%27%ED%95%9C%EC%A4%80%ED%98%B8%20%EB%85%BC%EB%9E%80%27%20%EC%86%8D%20%EC%9E%84%EB%AA%85%20%EA%B0%80%EB%8A%A5%EC%84%B1%EC%97%90%20%EB%AC%B4%EA%B2%8C%E2%80%A6%E8%88%87%2C%20%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%B1%84%ED%83%9D%EC%88%98%EC%88%9C%28%EC%A2%85%ED%95%A9%29"
+          "title": "[정책리뷰] 청와대, 부동산감독원 설치 속도...부동산 시장 상시 감독 시대 열리나 - 파이낸셜리뷰",
+          "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%95%EC%B1%85%EB%A6%AC%EB%B7%B0%5D%20%EC%B2%AD%EC%99%80%EB%8C%80%2C%20%EB%B6%80%EB%8F%99%EC%82%B0%EA%B0%90%EB%8F%85%EC%9B%90%20%EC%84%A4%EC%B9%98%20%EC%86%8D%EB%8F%84...%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%8B%9C%EC%9E%A5%20%EC%83%81%EC%8B%9C%20%EA%B0%90%EB%8F%85%20%EC%8B%9C%EB%8C%80%20%EC%97%B4%EB%A6%AC%EB%82%98"
         },
         {
-          "title": "한준호 임명 강행 수순…“14일 청문보고서 채택” - 서울신문",
-          "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%9E%84%EB%AA%85%20%EA%B0%95%ED%96%89%20%EC%88%98%EC%88%9C%E2%80%A6%E2%80%9C14%EC%9D%BC%20%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%B1%84%ED%83%9D%E2%80%9D"
+          "title": "靑, 부동산감독원 조속 설치…투기 엄단 예고 - SBS Biz",
+          "url": "https://search.naver.com/search.naver?where=news&query=%E9%9D%91%2C%20%EB%B6%80%EB%8F%99%EC%82%B0%EA%B0%90%EB%8F%85%EC%9B%90%20%EC%A1%B0%EC%86%8D%20%EC%84%A4%EC%B9%98%E2%80%A6%ED%88%AC%EA%B8%B0%20%EC%97%84%EB%8B%A8%20%EC%98%88%EA%B3%A0"
         }
       ],
-      "why": "검색어 '인사청문보고서 채택 뜻' 네이버 월 10회 · 구글 뉴스 24시간 기사 66건",
-      "score": 66.2
+      "why": "검색어 '부동산감독원 뜻' 네이버 월 10회 · 구글 뉴스 24시간 기사 78건, 구글 검색 급증 '래미안원베일리' 500+",
+      "score": 80.7
+    },
+    {
+      "title": "행정수도특별법 내용, 국토위 파행에 연내 처리 빨간불인 이유",
+      "keyword": "행정수도특별법 국토위",
+      "search_query": "행정수도특별법 내용",
+      "search_alts": [
+        "세종 행정수도 뜻",
+        "행정수도특별법 통과 언제"
+      ],
+      "trend_keyword": "",
+      "facts": "국회 국토교통위원회가 파행 위기에 놓이면서 세종 행정수도특별법의 연내 처리에 빨간불이 켜졌다고 보도됐어요. 조상호 세종시장이 통과를 위해 국회 설득에 나선 상태예요.",
+      "sides": "세종시·추진 측: 행정수도 완성을 위해 연내 처리가 필요하다는 입장 / 신중한 측: 법안 내용과 절차를 더 따져야 한다는 입장(확인 필요)",
+      "question": "행정수도 법안이 정치 대치에 밀려 멈춰도 괜찮을까요, 아니면 따로 떼어 처리해야 할까요?",
+      "metrics": {
+        "news_24h": 14,
+        "news_6h": 0,
+        "news_capped": false,
+        "trend": "",
+        "trend_traffic": 0,
+        "trend_label": "",
+        "naver_month": 15,
+        "search_query": "행정수도특별법 내용",
+        "search_naver_month": 15,
+        "in_google_suggest": true
+      },
+      "google_suggest": [
+        "행정수도특별법",
+        "행정수도특별법 공청회",
+        "행정수도특별법 내용",
+        "세종 행정수도특별법"
+      ],
+      "links": [
+        {
+          "title": "국회 국토위 파행 위기에 세종 ‘행정수도특별법’ 연내 처리 빨간불 - 중부매일",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%9A%8C%20%EA%B5%AD%ED%86%A0%EC%9C%84%20%ED%8C%8C%ED%96%89%20%EC%9C%84%EA%B8%B0%EC%97%90%20%EC%84%B8%EC%A2%85%20%E2%80%98%ED%96%89%EC%A0%95%EC%88%98%EB%8F%84%ED%8A%B9%EB%B3%84%EB%B2%95%E2%80%99%20%EC%97%B0%EB%82%B4%20%EC%B2%98%EB%A6%AC%20%EB%B9%A8%EA%B0%84%EB%B6%88"
+        },
+        {
+          "title": "15일 국토위 법안소위 개최 '안갯속'… 행정수도 특별법 연내 처리 빨간불 - OhmyNews",
+          "url": "https://search.naver.com/search.naver?where=news&query=15%EC%9D%BC%20%EA%B5%AD%ED%86%A0%EC%9C%84%20%EB%B2%95%EC%95%88%EC%86%8C%EC%9C%84%20%EA%B0%9C%EC%B5%9C%20%27%EC%95%88%EA%B0%AF%EC%86%8D%27%E2%80%A6%20%ED%96%89%EC%A0%95%EC%88%98%EB%8F%84%20%ED%8A%B9%EB%B3%84%EB%B2%95%20%EC%97%B0%EB%82%B4%20%EC%B2%98%EB%A6%AC%20%EB%B9%A8%EA%B0%84%EB%B6%88"
+        },
+        {
+          "title": "정쟁에 밀린 '행정수도 특별법'…연내 처리 비상 - SK브로드밴드 회사소개",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EC%9F%81%EC%97%90%20%EB%B0%80%EB%A6%B0%20%27%ED%96%89%EC%A0%95%EC%88%98%EB%8F%84%20%ED%8A%B9%EB%B3%84%EB%B2%95%27%E2%80%A6%EC%97%B0%EB%82%B4%20%EC%B2%98%EB%A6%AC%20%EB%B9%84%EC%83%81"
+        }
+      ],
+      "why": "검색어 '행정수도특별법 내용' 네이버 월 15회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 14건",
+      "score": 74.3
     }
   ],
-  "updated": "2026-12-13T20:47+09:00",
+  "updated": "2026-12-14T20:33+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 13398,
-        "output_tokens": 4114,
+        "input_tokens": 13478,
+        "output_tokens": 4008,
         "web_searches": 0,
         "calls": 1,
-        "usd": 0.0679
+        "usd": 0.067
       }
     },
     "images": {},
-    "usd": 0.0679,
-    "claude_usd": 0.0679,
+    "usd": 0.067,
+    "claude_usd": 0.067,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.0679,
-    "total_krw": 100,
+    "total_usd": 0.067,
+    "total_krw": 90,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
