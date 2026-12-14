@@ -13,6 +13,7 @@
   python3 engine/threads_reply.py --dry-run  달 답글만 출력
 """
 import json
+import random
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -23,6 +24,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).parent))
 from common import ROOT, load_json, load_site, log, now_kst, save_json, secret, site_ids  # noqa: E402
 import llm  # noqa: E402
+import shari_text  # noqa: E402
 
 TH = "https://graph.threads.net/v1.0"
 STATE = ROOT / "status" / "threads_replied.json"
@@ -125,6 +127,7 @@ def post_reply(tok, reply_to, text):
     return p.json()["id"]
 
 
+# 12/14 전까지 쓰던 고정 답글(지금은 engine/shari_text.reply_text 가 조합해요)
 SHARI_REPLIES = ["반하리 갈게! 고마워", "오 와줘서 고마워, 반하리 바로 갈게", "스하리 고마워! 나도 갈게", "반하리 간다 ㅎㅎ 자주 보자",
                  "고마워! 반하리 꼭 갈게", "와줘서 반가워, 반하리 갈게!"]
 
@@ -160,7 +163,9 @@ def main(dry=False):
         sh = [x for x in items if str(x["post_id"]) in shari_ids]
         items = [x for x in items if str(x["post_id"]) not in shari_ids]
         for k, x in enumerate(sh):
-            text = SHARI_REPLIES[(len(rec["replied"]) + k) % len(SHARI_REPLIES)]
+            # 12/14: 고정 6문구 돌려쓰기 → 조합, 최근 40개 답글과 똑같지 않게
+            recent = [v.get("text") for v in list(rec["replied"].values())[-40:] if v.get("shari")]
+            text = shari_text.reply_text(sid, x["id"], recent)
             rec.setdefault("follow_back", {})[x["user"]] = now_kst().isoformat(timespec="minutes")
             if dry:
                 log(f"  [시험] 스하리 댓글 @{x['user']} → {text}")
@@ -169,7 +174,7 @@ def main(dry=False):
                 rid = post_reply(tok, x["id"], text)
                 rec["replied"][x["id"]] = {"at": now_kst().isoformat(timespec="minutes"), "reply": rid, "text": text, "shari": True}
                 total += 1
-                time.sleep(8)
+                time.sleep(random.uniform(8, 30))  # 일정한 간격으로 답하지 않게
             except Exception as e:  # noqa: BLE001
                 log(f"  스하리 답글 실패 @{x['user']}: {e}")
         if not items:
