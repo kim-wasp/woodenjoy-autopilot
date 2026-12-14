@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:03+09:00",
+  "updated": "2026-12-15T01:24+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -30,10 +30,10 @@
         {
           "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
           "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
-          "position": 15.5,
-          "impressions": 13,
+          "position": 21.5,
+          "impressions": 14,
           "clicks": 0,
-          "top_query": ""
+          "top_query": "탄핵소추 뜻"
         },
         {
           "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
@@ -44,20 +44,20 @@
           "top_query": "추경호 1심 무죄"
         },
         {
-          "url": "https://sisibibinote.kr/posts/ppp-rally-impeachment-after-special-counsel-bill/",
-          "title": "국민의힘 ‘이재명 탄핵’ 외쳤지만 필요한 건 200표…왜 거리로?",
-          "position": 7.5,
-          "impressions": 4,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
           "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
-          "position": 38.7,
-          "impressions": 3,
+          "position": 48.5,
+          "impressions": 4,
           "clicks": 1,
           "top_query": "청문회"
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/ppp-rally-impeachment-after-special-counsel-bill/",
+          "title": "국민의힘 ‘이재명 탄핵’ 외쳤지만 필요한 건 200표…왜 거리로?",
+          "position": 7.7,
+          "impressions": 3,
+          "clicks": 0,
+          "top_query": ""
         },
         {
           "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-enforced-app/",
@@ -66,6 +66,14 @@
           "impressions": 2,
           "clicks": 0,
           "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/impeachment-meaning-cho-hee-dae-169-votes-constitu/",
+          "title": "탄핵소추 뜻, 169표 가결돼도 파면은 아직: 헌재 6명 찬성 필요",
+          "position": 29.5,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": "탄핵소추"
         },
         {
           "url": "https://sisibibinote.kr/posts/jaechohwan-meaning-bundang-8-sites-repeal-stalled/",
@@ -106,14 +114,6 @@
           "impressions": 1,
           "clicks": 0,
           "top_query": ""
-        },
-        {
-          "url": "https://sisibibinote.kr/posts/impeachment-meaning-cho-hee-dae-169-votes-constitu/",
-          "title": "탄핵소추 뜻, 169표 가결돼도 파면은 아직: 헌재 6명 찬성 필요",
-          "position": 51,
-          "impressions": 1,
-          "clicks": 0,
-          "top_query": "탄핵소추"
         },
         {
           "url": "https://sisibibinote.kr/posts/national-sovereignty-day-ceremony-ppp-absent-holid/",
@@ -161,6 +161,20 @@
           "position": 99
         },
         {
+          "query": "청문회 뜻",
+          "url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 78
+        },
+        {
+          "query": "탄핵소추 뜻",
+          "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 99
+        },
+        {
           "query": "탄핵소추",
           "url": "https://sisibibinote.kr/posts/impeachment-meaning-cho-hee-dae-169-votes-constitu/",
           "impressions": 1,
@@ -180,19 +194,16 @@
           "impressions": 1,
           "clicks": 0,
           "position": 2
+        },
+        {
+          "query": "68년생 정년연장",
+          "url": "https://sisibibinote.kr/posts/retirement-age-65-bill-labor-talks-fail-national-a/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 47
         }
       ],
       "page2": [
-        {
-          "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
-          "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
-          "dir": "content/sisibibi/2026-12-06-impeachment-meaning-chief-justice-dec-15-vote-susp",
-          "position": 15.5,
-          "impressions": 13,
-          "clicks": 0,
-          "ctr": 0,
-          "top_query": ""
-        },
         {
           "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
           "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
@@ -228,16 +239,16 @@
       ],
       "week": {
         "clicks": 2,
-        "impressions": 32,
+        "impressions": 35,
         "prev_clicks": 1,
-        "prev_impressions": 37,
-        "from": "2026-12-05",
-        "to": "2026-12-11"
+        "prev_impressions": 36,
+        "from": "2026-12-06",
+        "to": "2026-12-12"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
         "'조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리' 노출 30회인데 클릭 1회 → 제목을 '이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과' 찾는 사람에 맞게",
-        "'탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지' 15.5위 (검색어 '') → 본문 보강하면 1페이지 가능"
+        "'추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다' 11.3위 (검색어 '추경호 1심 무죄') → 본문 보강하면 1페이지 가능"
       ],
       "losers": [],
       "winners": [],
@@ -307,6 +318,20 @@
           "position": 99
         },
         {
+          "query": "청문회 뜻",
+          "url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
+          "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
+          "impressions": 1,
+          "position": 78
+        },
+        {
+          "query": "탄핵소추 뜻",
+          "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
+          "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
+          "impressions": 1,
+          "position": 99
+        },
+        {
           "query": "탄핵소추",
           "url": "https://sisibibinote.kr/posts/impeachment-meaning-cho-hee-dae-169-votes-constitu/",
           "title": "탄핵소추 뜻, 169표 가결돼도 파면은 아직: 헌재 6명 찬성 필요",
@@ -326,19 +351,26 @@
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
           "impressions": 1,
           "position": 2
+        },
+        {
+          "query": "68년생 정년연장",
+          "url": "https://sisibibinote.kr/posts/retirement-age-65-bill-labor-talks-fail-national-a/",
+          "title": "정년 연장 법안, 68년생은 재고용 1년·73년생부터 65세",
+          "impressions": 1,
+          "position": 47
         }
       ],
-      "pages": 20,
+      "pages": 21,
       "clicks28": 3,
-      "impressions28": 111
+      "impressions28": 114
     },
     "forsmartlife": {
       "top": [
         {
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
-          "position": 8.4,
-          "impressions": 146,
+          "position": 8.1,
+          "impressions": 148,
           "clicks": 4,
           "top_query": "석류 씨 먹어도 되나요"
         },
@@ -346,8 +378,8 @@
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
           "position": 10.2,
-          "impressions": 59,
-          "clicks": 2,
+          "impressions": 67,
+          "clicks": 3,
           "top_query": "당뇨"
         },
         {
@@ -375,14 +407,6 @@
           "top_query": "독감 출근"
         },
         {
-          "url": "https://forsmartlife.com/biumhwan-med-interaction-check/",
-          "title": "",
-          "position": 8,
-          "impressions": 5,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
           "title": "",
           "position": 16.4,
@@ -399,6 +423,14 @@
           "top_query": "ru21 복용법"
         },
         {
+          "url": "https://forsmartlife.com/biumhwan-med-interaction-check/",
+          "title": "",
+          "position": 6.2,
+          "impressions": 4,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
           "url": "https://forsmartlife.com/category/health-routine/",
           "title": "",
           "position": 4.5,
@@ -413,6 +445,14 @@
           "impressions": 4,
           "clicks": 0,
           "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/dementia-prevention-bad-habits/",
+          "title": "",
+          "position": 7.2,
+          "impressions": 4,
+          "clicks": 0,
+          "top_query": "치매 안 걸리는 방법"
         },
         {
           "url": "https://forsmartlife.com/spring-fatigue-causes/",
@@ -442,14 +482,6 @@
           "url": "https://forsmartlife.com/contact/",
           "title": "",
           "position": 1.7,
-          "impressions": 3,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
-          "url": "https://forsmartlife.com/dementia-prevention-bad-habits/",
-          "title": "",
-          "position": 7,
           "impressions": 3,
           "clicks": 0,
           "top_query": ""
@@ -496,7 +528,7 @@
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "impressions": 3,
           "clicks": 0,
-          "position": 14.7
+          "position": 12.3
         },
         {
           "query": "운동안하고 크레아틴",
@@ -621,19 +653,28 @@
       ],
       "low_ctr": [],
       "week": {
-        "clicks": 3,
-        "impressions": 130,
+        "clicks": 4,
+        "impressions": 105,
         "prev_clicks": 0,
-        "prev_impressions": 73,
-        "from": "2026-12-05",
-        "to": "2026-12-11"
+        "prev_impressions": 107,
+        "from": "2026-12-06",
+        "to": "2026-12-12"
       },
       "fix": [
-        "구글 색인 안 된 글 5편 → 관리화면 검색 색인에서 요청",
+        "구글 색인 안 된 글 4편 → 관리화면 검색 색인에서 요청",
         "'https://forsmartlife.com/tomato-health-benefits-eating-tips/' 16.4위 (검색어 '익힌 토마토 효능') → 본문 보강하면 1페이지 가능"
       ],
       "losers": [],
-      "winners": [],
+      "winners": [
+        {
+          "query": "석류씨 먹어도 되나요",
+          "before": 32,
+          "after": 12.3,
+          "clicks_before": 0,
+          "clicks_after": 0,
+          "impressions": 3
+        }
+      ],
       "new_queries": [
         {
           "query": "석류 씨 먹어도 되나요",
@@ -663,12 +704,6 @@
           "query": "석류씨앗 먹어도 되나요",
           "position": 15.5,
           "impressions": 4,
-          "clicks": 0
-        },
-        {
-          "query": "석류씨 먹어도 되나요",
-          "position": 14.7,
-          "impressions": 3,
           "clicks": 0
         }
       ],
@@ -716,7 +751,7 @@
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
           "impressions": 3,
-          "position": 14.7
+          "position": 12.3
         },
         {
           "query": "운동안하고 크레아틴",
@@ -838,6 +873,13 @@
           "position": 2
         },
         {
+          "query": "대봉감 효능",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "impressions": 1,
+          "position": 37
+        },
+        {
           "query": "대봉감효능",
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
@@ -887,6 +929,13 @@
           "position": 47
         },
         {
+          "query": "치매 안 걸리는 방법",
+          "url": "https://forsmartlife.com/dementia-prevention-bad-habits/",
+          "title": "",
+          "impressions": 1,
+          "position": 8
+        },
+        {
           "query": "당뇨 소변 횟수 디시",
           "url": "https://forsmartlife.com/diabetes-symptoms-thirst-urination/",
           "title": "",
@@ -920,13 +969,6 @@
           "title": "",
           "impressions": 1,
           "position": 6
-        },
-        {
-          "query": "석류 씨",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "title": "",
-          "impressions": 1,
-          "position": 45
         },
         {
           "query": "석류 씨앗",
@@ -1006,9 +1048,9 @@
           "position": 10
         }
       ],
-      "pages": 48,
-      "clicks28": 7,
-      "impressions28": 338
+      "pages": 47,
+      "clicks28": 8,
+      "impressions28": 345
     },
     "infobay": {
       "top": [
@@ -1029,8 +1071,8 @@
         "impressions": 0,
         "prev_clicks": 0,
         "prev_impressions": 2,
-        "from": "2026-12-05",
-        "to": "2026-12-11"
+        "from": "2026-12-06",
+        "to": "2026-12-12"
       },
       "fix": [
         "구글 색인 안 된 글 18편 → 관리화면 검색 색인에서 요청"
