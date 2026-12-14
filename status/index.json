@@ -1225,7 +1225,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-12T02:09+09:00"
-      }
+      },
+      "g_requested": "2026-12-14 20:27"
     },
     "https://sisibibinote.kr/posts/sanggo-meaning-pyongyang-drone-yoon-kim-supreme-co/": {
       "site": "sisibibi",
@@ -1317,13 +1318,6 @@
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
   "late": [
-    {
-      "url": "https://myinfobay.com/blog/workplace-christmas-gift-how-much-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "직장 크리스마스 선물 얼마? 동료 1~3만원, 상사는 팀 이름이 편해요",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    },
     {
       "url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
       "engine": "google",
