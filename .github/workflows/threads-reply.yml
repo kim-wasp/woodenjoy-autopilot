@@ -51,7 +51,7 @@ jobs:
                 [ -z "$DRY" ] && { python3 tools/todo.py --notify || echo "::warning::할 일 정리 실패"; }
                 [ -z "$DRY" ] && { python3 tools/weekly_learn.py || echo "::warning::주간 성적표 실패"; }
               fi
-              for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_sseol.json status/threads_engage.json status/winning_patterns.json status/threads_shari.json status/todo.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+              for i in 1 2 3; do for f in status/threads_replied.json status/threads_extra.json status/threads_sseol.json status/threads_engage.json status/winning_patterns.json status/followers_history.json status/threads_shari.json status/todo.json; do [ -f "$f" ] && git add "$f"; done; git commit -qm "스레드 답글 기록" || break; git pull -q --rebase && git push -q && break; sleep 5; done
             fi
             [ -n "$DRY" ] && break
             if [ $round -lt 18 ]; then sleep 1180; fi  # && 로 쓰면 마지막에 실패로 끝나요

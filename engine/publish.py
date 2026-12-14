@@ -789,7 +789,8 @@ def publish(d, platform, dry=False):
         indexnow(site, [res["blog_url"]])
     if revise:
         post["revise_request"]["done"] = now_kst().isoformat(timespec="minutes")
-    if all(pub.get(p) for p in post["platforms"]):
+    from common import active_platforms
+    if all(pub.get(p) for p in active_platforms(site, post)):
         post["status"] = "published"
     save_json(d / "post.json", post)
     log(f"완료: {res}")

@@ -80,10 +80,27 @@ def gsc_stats(site_id):
     return rows[:30]
 
 
-def learn(site, th, gs):
+def followers(site):
+    """12/14 사장님: 스레드 성적은 조회보다 팔로워 증가, 답글로 봐요. 주마다 팔로워 수를 쌓아요"""
+    try:
+        tok = secret(site["threads"]["token_secret"])
+        r = requests.get(f"{TH}/me/threads_insights", params={"metric": "followers_count", "access_token": tok}, timeout=30).json()
+        n = r["data"][0]["total_value"]["value"]
+    except Exception:  # noqa: BLE001
+        return None
+    hist = load_json(ROOT / "status/followers_history.json", {}) or {}
+    h = hist.setdefault(site["id"], {})
+    prev = h[sorted(h)[-1]] if h else None
+    h[datetime.now(timezone.utc).strftime("%Y-%m-%d")] = n
+    save_json(ROOT / "status/followers_history.json", hist)
+    return {"now": n, "week_gain": (n - prev) if prev is not None else None}
+
+
+def learn(site, th, gs, fol=None):
     if len(th) < 4 and len(gs) < 4:
         return None
     prompt = f"""[사이트] {site.get('name')}
+[스레드 팔로워] {json.dumps(fol, ensure_ascii=False)}
 [스레드 최근 14일 (조회수, 남이 단 답글, 첫 줄, 종류)]
 {json.dumps(th, ensure_ascii=False)}
 [구글 검색 최근 4주 (제목, 노출, 클릭, 순위)]
@@ -91,6 +108,7 @@ def learn(site, th, gs):
 
 할 일: [실험:…] 표시가 붙은 글은 평소와 다른 방식을 시험한 글이에요. 실험이 이겼으면 그 방식을 규칙에 넣고, 졌으면 '해 봤는데 약했다'로 적어요.
 숫자로 확인되는 차이만 보고, 잘 된 쪽과 안 된 쪽의 첫 줄·제목 패턴 차이를 뽑아요.
+- (12/14 사장님) 스레드 목표는 클릭이 아니라 팔로워와 신뢰예요. 남이 단 답글이 많은 글(대화가 생긴 글)을 가장 높게, 그다음 조회수로 봐요. 블로그 연결 글의 조회는 참고만.
 - 스레드는 조회수와 남이 단 답글을 같이 봐요. 표본이 적으면 '아직 표본 적음'이라고 적고 규칙은 약하게.
 - rules 는 다음 글에 바로 적용할 수 있는 지시 3~5개(한 줄씩, 구체적으로, 예시 포함). 숫자 근거를 괄호로.
 - 이긴 예와 진 예를 2~3개씩 원문 그대로.
@@ -116,13 +134,15 @@ def main(force=False):
             log(f"[{sid}] 스레드 성적 못 읽음: {str(e)[:100]}")
             th = []
         gs = gsc_stats(sid)
-        res = learn(site, th, gs)
+        fol = followers(site) if (site.get("threads") or {}).get("enabled") else None
+        res = learn(site, th, gs, fol)
         if not res:
             (st.get("sites") or {}).pop(sid, None)  # 표본이 없으면 지난 규칙도 지워요 (낡은 규칙 방지)
             continue
-        st.setdefault("sites", {})[sid] = {**res, "threads_n": len(th), "gsc_n": len(gs), "updated": now.isoformat(timespec="minutes"),
+        st.setdefault("sites", {})[sid] = {**res, "followers": fol, "threads_n": len(th), "gsc_n": len(gs), "updated": now.isoformat(timespec="minutes"),
                                            "top": sorted(th, key=lambda x: -x["views"])[:3]}
-        lines.append(f"{site.get('name')}: {res.get('summary', '')}")
+        g = (fol or {}).get("week_gain")
+        lines.append(f"{site.get('name')}: " + (f"팔로워 {fol['now']}명({'+' if (g or 0) >= 0 else ''}{g}) / " if fol and g is not None else (f"팔로워 {fol['now']}명 / " if fol else "")) + res.get("summary", ""))
         log(f"[{sid}] {res.get('summary')}")
     st["week"] = week
     st["updated"] = now.isoformat(timespec="minutes")

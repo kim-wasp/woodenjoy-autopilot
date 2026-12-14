@@ -85,3 +85,14 @@ def supabase_base(raw):
     raw = (raw or "").strip()
     m = re.match(r"(https?://[^/\s]+)", raw)
     return m.group(1) if m else raw.rstrip("/")
+
+
+def threads_blog_ok(site, post):
+    """12/14 사장님: 스레드 블로그 연결 글은 클릭 0, 조회 39 → 우드엔조이는 구매 가이드(kind buy)만 스레드에 올려요.
+    site.json threads_blog_kinds 가 없으면 전부 올려요."""
+    kinds = site.get("threads_blog_kinds")
+    return not kinds or post.get("kind") in kinds
+
+
+def active_platforms(site, post):
+    return [p for p in post.get("platforms", []) if p != "threads" or threads_blog_ok(site, post)]

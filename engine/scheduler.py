@@ -70,7 +70,21 @@ def plan(site, post, now):
     sch = site.get("schedule", {})
     slots, grace = sch.get("slots", {}), timedelta(hours=sch.get("grace_hours", 3))
     approved = datetime.fromisoformat(post["approved_at"]).astimezone(KST)
-    return {p: due_time(slots[p], approved, now, grace) for p in ORDER if p in post.get("platforms", []) and p in slots}
+    from common import active_platforms
+    return {p: due_time(slots[p], approved, now, grace) for p in ORDER if p in active_platforms(site, post) and p in slots}
+
+
+def threads_week_full(site, now):
+    """threads_blog_per_week: 최근 7일 블로그 연결 스레드가 이만큼이면 다음 주로 미뤄요"""
+    cap = site.get("threads_blog_per_week")
+    if not cap:
+        return False
+    n = 0
+    for d in post_dirs(site["id"]):
+        at = ((load_json(d / "post.json", {}) or {}).get("published") or {}).get("threads_at")
+        if at and datetime.fromisoformat(at).astimezone(KST) > now - timedelta(days=7):
+            n += 1
+    return n >= cap
 
 
 def cmd_due():
@@ -99,6 +113,8 @@ def cmd_due():
                 if p in (post.get("hold") or []):
                     continue
                 if pub.get(p) or now < t or p in taken or recently(sid, p, now):
+                    continue
+                if p == "threads" and threads_week_full(site, now):
                     continue
                 if p != "blog" and "blog" in post["platforms"] and not pub.get("blog"):
                     continue

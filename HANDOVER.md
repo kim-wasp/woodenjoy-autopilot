@@ -352,3 +352,9 @@
 - 우드엔조이, 시시비비, 인포베이 모두 밤 예약 작업으로 스하리 참여 + 반하리. 공통 순서는 docs/THREADS_SHARI.md (계정별 크롬, 인원, 기록 파일 표 포함)
 - 예약: 인포베이 19:37 새로(trig_01Ri89HfKpk1JoMPYt9btuAC), 우드엔조이 21:43(trig_01AYA5qHTULquB3dXQm1sWtm), 시시비비 22:13(trig_01EZP85FmsNzES5HfEmd8u3f). 크롬 확장 세 개를 deviceId 로 고정(앱 안 브라우저는 안 씀)
 - 우리 모집 글 문구와 그 답글을 engine/shari_text.py 조합으로 바꿈(같은 문구 금지, 주제 태그, 올리는 시각 19:00~21:40 날마다 다르게)
+
+## 2026-12-14 스레드 역할 바꿈 (사장님: 유입, 클릭 효과가 적음)
+- 진단: 링크 댓글 클릭 0, 우드엔조이 블로그 연결 글 평균 조회 39 vs 직접 쓴 글 172. 스레드 = 팔로워, 신뢰. 유입은 검색으로
+- 우드엔조이: 블로그 연결 스레드는 구매 가이드(kind buy)만, 최근 7일 2편까지 (site.json threads_blog_kinds, threads_blog_per_week; common.active_platforms, scheduler.threads_week_full). 수다 글 하루 2개 → 3개(09:00, 13:30, 21:00)
+- 인포베이는 그대로(사건형 블로그 연결 600~750 조회). 시시비비는 스하리 참여 예약 작업으로 팔로워 먼저
+- weekly_learn: 계정별 팔로워 수를 status/followers_history.json 에 주마다 쌓고, 성적표에 팔로워 증감 표시. 채점 기준을 남이 단 답글 > 조회로

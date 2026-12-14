@@ -202,9 +202,10 @@
     "enabled": true,
     "times": [
       "09:00",
+      "13:30",
       "21:00"
     ],
-    "note": "2026-11-29 팔로워 늘리기: 링크 없는 수다 글 하루 2개 (engine/threads_extra.py)"
+    "note": "2026-11-29 팔로워 늘리기: 링크 없는 수다 글 하루 2개 (engine/threads_extra.py) / 2026-12-14 사장님: 스레드는 팔로워, 신뢰용. 블로그 연결은 구매 가이드만 주 2편, 나머지는 직접 쓴 글, 참여형"
   },
   "backlinks": {
     "enabled": true,
@@ -265,5 +266,9 @@
       "집수리"
     ],
     "include_self": true
-  }
+  },
+  "threads_blog_kinds": [
+    "buy"
+  ],
+  "threads_blog_per_week": 2
 }
