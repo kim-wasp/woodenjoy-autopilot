@@ -68,6 +68,10 @@
       "https://www.threads.com/@jjjeonmms/post/Dg423ZXDaQX": {
         "at": "2026-12-13T22:16:00+09:00",
         "line": "가"
+      },
+      "https://www.threads.com/@garlic76094/post/Dg99OWwEpBK": {
+        "at": "2026-12-15T22:29:00+09:00",
+        "text": "뒷삭 없다는 말이 제일 반갑다 ㅎㅎ 스하리하고 가"
       }
     },
     "followed": {
@@ -115,6 +119,36 @@
         "at": "2026-12-13T22:28:00+09:00",
         "from": "https://www.threads.com/@jjjeonmms/post/Dg423ZXDaQX",
         "followed_back_at": "2026-12-14T18:13:00+09:00"
+      },
+      "garlic76094": {
+        "at": "2026-12-15T22:30:00+09:00",
+        "from": "https://www.threads.com/@garlic76094/post/Dg99OWwEpBK",
+        "followed_back_at": null
+      },
+      "jarang_lee": {
+        "at": "2026-12-15T22:34:00+09:00",
+        "from": "https://www.threads.com/@garlic76094/post/Dg99OWwEpBK",
+        "followed_back_at": null
+      },
+      "growing_with878": {
+        "at": "2026-12-15T22:36:00+09:00",
+        "from": "https://www.threads.com/@garlic76094/post/Dg99OWwEpBK",
+        "followed_back_at": null
+      },
+      "bubba_film": {
+        "at": "2026-12-15T22:37:00+09:00",
+        "from": "https://www.threads.com/@garlic76094/post/Dg99OWwEpBK",
+        "followed_back_at": null
+      },
+      "neurida.atelier": {
+        "at": "2026-12-15T22:39:00+09:00",
+        "from": "https://www.threads.com/@garlic76094/post/Dg99OWwEpBK",
+        "followed_back_at": null
+      },
+      "smari1004": {
+        "at": "2026-12-15T22:44:00+09:00",
+        "from": "https://www.threads.com/@garlic76094/post/Dg99OWwEpBK",
+        "followed_back_at": null
       }
     },
     "runs": [
@@ -134,6 +168,15 @@
         "like": 0,
         "back": 7,
         "followers": 15,
+        "stopped": null
+      },
+      {
+        "date": "2026-12-15",
+        "comment": 1,
+        "follow": 6,
+        "like": 5,
+        "back": 0,
+        "followers": 14,
         "stopped": null
       }
     ]
