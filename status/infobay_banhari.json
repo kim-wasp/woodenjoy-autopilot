@@ -3,16 +3,88 @@
   "runs": [
     {
       "date": "2026-12-15",
-      "comment": 0,
-      "follow": 0,
-      "like": 0,
+      "comment": 1,
+      "follow": 13,
+      "like": 12,
       "back": 0,
-      "followers": null,
-      "stopped": "크롬 화면 캡처 시간 초과 오류 2번 연속(스레드 제한 안내는 확인된 것 없음, 아무것도 누르지 않음)"
+      "followers": 499,
+      "stopped": null,
+      "note": "처음 두 번은 크롬 확장 오류로 중단, 사장님 지시로 원래 범위로 재시도해 완료"
     }
   ],
   "shari": {
-    "posts": {},
-    "followed": {}
+    "posts": {
+      "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "text": "두 그릇에 몰티져스 후식까지면 인정이지ㅋㅋ 스하리 하고 가~"
+      }
+    },
+    "followed": {
+      "mol_meok_eon": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
+        "followed_back_at": null
+      },
+      "uta_koto": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
+        "followed_back_at": null
+      },
+      "hdeinshome": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
+        "followed_back_at": null
+      },
+      "lovelyyy_tofu": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
+        "followed_back_at": null
+      },
+      "manse0n": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
+        "followed_back_at": null
+      },
+      "oksoondaek": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
+        "followed_back_at": null
+      },
+      "pasuggun_kr": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
+        "followed_back_at": null
+      },
+      "j.woo.0416": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
+        "followed_back_at": null
+      },
+      "switchlab_dev": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
+        "followed_back_at": null
+      },
+      "kkachi.clubhouse_paju": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
+        "followed_back_at": null
+      },
+      "tr_longlong": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
+        "followed_back_at": null
+      },
+      "jeonggyu.a": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
+        "followed_back_at": null
+      },
+      "kbyeolmusic": {
+        "at": "2026-12-15T22:34:26+09:00",
+        "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
+        "followed_back_at": null
+      }
+    }
   }
 }
