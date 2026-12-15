@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-15-door-noise-gap-seal-buying-guide",
   "site": "woodenjoy",
   "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-15T20:20+09:00",
   "requested_topic": "",
   "keywords": {
@@ -271,7 +271,7 @@
     "usd": 1.9293,
     "claude_usd": 1.4948,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 1.9293,
     "total_krw": 2700,
