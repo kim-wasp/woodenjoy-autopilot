@@ -2,7 +2,7 @@
   "id": "forsmartlife/2026-12-14-hypothermia-symptoms-shivering-stops-frostbite-fir",
   "site": "forsmartlife",
   "title": "저체온증 증상, 떨림이 멈추면 나은 게 아닐 수 있어요",
-  "status": "ready",
+  "status": "published",
   "created_at": "2026-12-14T03:26+09:00",
   "requested_topic": "저체온증 증상, 한파 때 이런 신호면 바로 병원\n카테고리: 계절 건강\n이 글이 답할 질문: 한파에 저체온증이나 동상이 생길 때 집에서 할 응급 처치와 병원에 가야 하는 신호는 무엇인가?\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 2,930회, 12월 시기 주제, 네이버 검색 최근 2주 +23%(데이터랩)",
   "keywords": {
@@ -266,5 +266,10 @@
     "total_krw": 1360,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-14T08:53+09:00"
+  "approved_at": "2026-12-14T08:53+09:00",
+  "published": {
+    "blog": 1944,
+    "blog_url": "https://forsmartlife.com/hypothermia-symptoms-shivering-stops-frostbite-fir/",
+    "blog_at": "2026-12-16T07:01:59+09:00"
+  }
 }
