@@ -1,0 +1,280 @@
+{
+  "id": "woodenjoy/2026-12-15-door-noise-gap-seal-buying-guide",
+  "site": "woodenjoy",
+  "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
+  "status": "draft",
+  "created_at": "2026-12-15T20:20+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "방문소음차단",
+    "sub": [
+      "방문 틈새막이",
+      "문틈막이",
+      "흡음재 차음재",
+      "현관방음"
+    ]
+  },
+  "brief": {
+    "reader": "방문을 닫아도 거실 TV·통화 소리가 들려 문틈막이나 방음보드를 사려는 사람",
+    "question": "방문 소음을 줄이려면 어떤 문틈막이를 어디에 붙여야 하나?",
+    "answer": "문 아래는 하단 틈새막이, 옆·위는 고무 문풍지로 네 면을 다 막는 게 먼저이고, 방음보드(흡음재)는 그다음 울림용이에요.",
+    "out_of_scope": "방음문 시공 견적, 벽 방음 공사, 층간소음 법적 대응",
+    "next_action": "문틈에 A4 종이를 끼워 보고, 문 아래 불빛이 보이는지 확인한 뒤 종류를 고른다"
+  },
+  "why_this_topic": "메인 키워드 후보 중 '방문소음차단' 월 검색 530회, 최근 2주 검색 +28%(데이터랩)로 오르는 중. 곰팡이·결로·실리콘 계열 후보는 최근 글과 겹치고, 방문 소음은 아직 쓰지 않은 품목이에요. G마켓·11번가·오늘의집에 '방문 틈새막이', '문틈막이' 상품이 많아 구매 가이드로 이어지기 좋아요.",
+  "reader_research": {
+    "questions": [
+      "문을 닫아도 방문 안의 소음이나 거실의 소음이 여과없이 다 들려요 (a-ha 질문)",
+      "원룸 문풍지 붙이고도 소음 그대로인데 왜 그래요?",
+      "흡음재랑 차음재 뭐가 달라요, 방문엔 뭘 붙여요?"
+    ],
+    "reviews": [
+      "11번가 모문풍지 후기: 길이가 짧아 세로 양쪽만 붙이고 위·아래를 못 붙였더니 소음은 여전하다는 평",
+      "오늘의집 문밑 틈새막이 후기: 빛·찬바람은 막히지만 소음 효과는 잘 모르겠다, 문 닫으면 끼운 게 빠진다는 불만 / 11번가 틈새막이 후기: 붙인 뒤 문이 빡빡해져 여닫기 힘들어졌다는 평"
+    ],
+    "issue": "없음 (겨울철 외풍과 함께 문틈을 막는 시기이고, 방문소음차단 검색이 최근 2주 +28%)"
+  },
+  "title_candidates": [
+    {
+      "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "방문 소음차단, 방음보드부터 붙이면 돈만 쓰는 이유",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "방문 소음차단 문틈막이, 두꺼운 걸 샀더니 문이 안 닫히는 이유",
+      "pattern": "실수·손해",
+      "score": 8
+    },
+    {
+      "title": "방문 소음차단, 하단 틈새막이 vs 고무 문풍지 맞는 문이 달라요",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "방문 소음차단, 문 아래 5~10mm 틈 하나에 거실 소리 다 들려요",
+      "pattern": "숫자·기준",
+      "score": 7
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
+      "before_score": 9,
+      "best": "방문 소음차단 문틈막이, 두꺼운 걸 샀더니 문이 안 닫히는 이유",
+      "best_score": 10,
+      "scores": [
+        {
+          "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
+          "score": 9
+        },
+        {
+          "title": "방문 소음차단, 방음보드부터 붙이면 돈만 쓰는 이유",
+          "score": 8
+        },
+        {
+          "title": "방문 소음차단 문틈막이, 두꺼운 걸 샀더니 문이 안 닫히는 이유",
+          "score": 10
+        },
+        {
+          "title": "방문 소음차단, 하단 틈새막이 vs 고무 문풍지 맞는 문이 달라요",
+          "score": 8
+        },
+        {
+          "title": "방문 소음차단, 문 아래 5~10mm 틈 하나에 거실 소리 다 들려요",
+          "score": 7
+        }
+      ]
+    },
+    "hook": {
+      "before": "방문 닫았는데 거실 TV 소리 그대로?",
+      "before_score": 8,
+      "best": "방음보드 산 돈, 문틈에 먼저 썼어야 했어",
+      "best_score": 9
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 제목들은 '방문방음 꿀팁 5가지', '문틈부터 막으세요'처럼 틈을 막으라고만 하거나 제품을 나열해요. 우리는 어느 틈에 어떤 종류를 붙이는지, A4 종이로 두께를 고르는 법, 욕실 문 예외처럼 상위 글이 빠뜨린 기준을 제목과 본문에 넣어요.",
+  "meta_description": "문 아래만 막으면 옆·위 틈으로 소리가 계속 새요. 하단 틈새막이·고무 문풍지·방음보드가 맞는 집, A4 종이로 두께 고르는 법, 욕실 문을 꽉 막으면 안 되는 이유까지 정리했어요.",
+  "hero_prompt": "A closed white interior bedroom door in an ordinary Korean apartment, shot from inside a dim bedroom at night with a smartphone, slightly tilted frame. A visible strip of warm living-room light leaks through the gap under the door onto a laminate floor. A slipper and a phone charger cable lie at the edge of the frame, slight scuffs on the door edge, mixed warm and cool indoor lighting, realistic and unpolished, center of the image fairly plain, no text, no people.",
+  "thumb_text": "문 밑만 막으면\n소리 또 새요",
+  "category": "",
+  "kind": "buy",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "TILNOTE, 원룸 소음 민원 받은 자취생, 방음공사 견적보다 문 세 군데 틈 막기가 먼저인 이유",
+      "url": "https://tilnote.io/en/pages/6ab46d98f1c8b22ee4907bb2"
+    },
+    {
+      "title": "TILNOTE, 원룸 문풍지 붙이고도 소음 그대로라면, 문 아래 1cm 틈과 붙인 위치부터",
+      "url": "https://tilnote.io/en/pages/6ab54c050d78002f3fc4d5eb"
+    },
+    {
+      "title": "오늘의집, 방문 문밑 틈새막이 외풍차단 방음 빛차단 문풍지 후기",
+      "url": "https://m.ohou.se/productions/525385/used_card?selected_id=8374782"
+    },
+    {
+      "title": "a-ha, 문을 닫아도 방문 안의 소음이나 거실의 소음이 여과없이 다 들려요",
+      "url": "https://www.a-ha.io/questions/4478ecd06a3eefe0bd1e35df6bcc60da"
+    },
+    {
+      "title": "산군, 방음재·흡음재·차음재 뜻, 차이 및 종류",
+      "url": "https://www.sankun.com/blog/detail/316_%EB%B0%A9%EC%9D%8C%EC%9E%AC__%ED%9D%A1%EC%9D%8C%EC%9E%AC__%EC%B0%A8%EC%9D%8C%EC%9E%AC_%EB%9C%BB__%EC%B0%A8%EC%9D%B4_%EB%B0%8F_%EC%A2%85%EB%A5%98%EB%8A%94__%EC%B7%A8%EA%B8%89_%EC%9E%90%EC%9E%AC%EC%82%AC_%EC%B0%BE%EC%95%84%EB%B3%B4%EA%B8%B0"
+    },
+    {
+      "title": "디시인사이드 층간소음 갤러리, 소음 관련으로 시도한 각종 방음 방법들 후기",
+      "url": "https://m.dcinside.com/board/fuckinguphouse2/77502"
+    },
+    {
+      "title": "G마켓, 방문소음차단 검색결과 (상품명·가격대)",
+      "url": "https://www.gmarket.co.kr/n/search?keyword=%EB%B0%A9%EB%AC%B8%EC%86%8C%EC%9D%8C%EC%B0%A8%EB%8B%A8"
+    },
+    {
+      "title": "오늘의집, 문틈방음 검색결과 (상품명·가격대)",
+      "url": "https://m.ohou.se/productions/feed?query=%EB%AC%B8%ED%8B%88%EB%B0%A9%EC%9D%8C&search_affect_type=Related"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "실수 바로잡기형",
+    "ending": "링크",
+    "cover_hooks": [
+      "문 밑 막았는데 말소리 그대로",
+      "방음보드부터 사면 돈만 써요",
+      "문틈막이 두꺼운 거 샀다가 문이 안 닫혀요"
+    ],
+    "caption": "문틈막이 붙였는데 왜 아직 통화 소리가 다 들릴까.\n\n문 아래만 막고 옆·위 틈을 남기면 소리는 그쪽으로 새요.\n두께는 문틈에 A4 종이를 끼워 보고 골라요. 너무 두꺼우면 문이 빡빡해져요.\n욕실 문 아래는 환풍기 공기 길일 수 있어서 꽉 막기 전에 한 번 더 확인해요.\n\n하단 틈새막이·고무 문풍지·방음보드가 각각 맞는 집을 표로 비교하고, 사기 전 체크리스트 4가지랑 붙이는 4단계까지 블로그 글에 정리했어요. 프로필 링크에서 볼 수 있어요.\n\n집수리 노트 #23\n#셀프인테리어 #방문소음차단 #문틈막이 #방문틈새막이"
+  },
+  "threads": {
+    "style": "자가 진단",
+    "hooks": [
+      "방문 닫았는데 거실 TV 소리 그대로?",
+      "문 밑 막았는데 통화 소리 다 샘",
+      "방음보드 산 돈, 문틈에 먼저 썼어야 했어"
+    ],
+    "posts": [
+      "방문 닫았는데 거실 TV 소리 그대로?\n벽 탓하기 전에 이거 체크해 봐. 2개 이상이면 문틈부터 의심해도 돼.\n① 문 밑으로 거실 불빛이 보여\n② 문틀에 붙은 고무가 없거나 납작해\n③ 문 밑만 막았는데 별 차이 없었어\n너는 몇 개 걸렸어?",
+      "2개 이상이면 이렇게 해.\n1. 문 아래는 끼우는 하단 틈새막이, 옆·위는 고무 문풍지로 네 면을 다 둘러. 한 군데만 남아도 그리로 새.\n2. 사기 전에 문틈에 A4 종이 끼워 봐. 너무 두꺼운 거 붙이면 문이 빡빡해져.\n3. 욕실 문 밑은 환풍기 공기 길일 수 있어서 꽉 막지 마.\n4. 다 막았는데도 들리면 문 자체나 벽 문제일 수 있어.",
+      "종류별 비교표랑 사기 전 체크리스트는 블로그에 정리해 놨어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "coupang_wish": [
+    {
+      "name": "방문 하단 틈새막이 (문밑 끼우는 형)",
+      "search": "방문 문밑 틈새막이 끼우는",
+      "why": "문 아래로 불빛이 보이고 바닥에 접착 자국을 남기기 싫은 집",
+      "after": "옆·위는 고무 문풍지로 짝을 맞추면 돼요"
+    },
+    {
+      "name": "고무 문풍지 D형 (방문 틈막이 고무패킹)",
+      "search": "D형 고무 문풍지 방문 틈막이",
+      "why": "문 옆·위 틈이 있어 A4 종이가 헐겁게 빠지는 집",
+      "after": "옆·위는 고무 문풍지로 짝을 맞추면 돼요"
+    }
+  ],
+  "dead_links_removed": [
+    "http://www.11st.co.kr/products/1205370188",
+    "http://www.11st.co.kr/products/5200466266"
+  ],
+  "factcheck": {
+    "checked": 4,
+    "missing": [],
+    "at": "2026-12-15T20:21+09:00"
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 글자 수 3543자 (기준 1,200~2,800자)",
+      "카드: 7장: '체크리스트 · 사기 전 확인 4가지'라고 했는데 블로그 글의 체크리스트 항목은 3개뿐이라 개수가 맞지 않음 (캡션의 '체크리스트 4가지'도 같은 문제)"
+    ],
+    "at": "2026-12-15T20:21+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-15T20:19+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 4287자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-15T20:19+09:00",
+      "kind": "블로그: 근거 없는 과장 표현 '가장 쉬운'",
+      "text": "블로그: 근거 없는 과장 표현 '가장 쉬운'"
+    },
+    {
+      "at": "2026-12-15T20:19+09:00",
+      "kind": "카드: N장: 부제 '밑만 막으면 효과 잘 모른대요'는 '효과를 잘 못 본대요'라는 뜻인데 '못'이 빠져서 '효과를 잘 모른다'는 말로 읽혀요. 뜻이 어색하고 달라 보여요.",
+      "text": "카드: 3장: 부제 '밑만 막으면 효과 잘 모른대요'는 '효과를 잘 못 본대요'라는 뜻인데 '못'이 빠져서 '효과를 잘 모른다'는 말로 읽혀요. 뜻이 어색하고 달라 보여요."
+    },
+    {
+      "at": "2026-12-15T20:20+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3569자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-15T20:21+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3543자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-15T20:21+09:00",
+      "kind": "카드: N장: '체크리스트 · 사기 전 확인 N가지'라고 했는데 블로그 글의 체크리스트 항목은 N개뿐이라 개수가 맞지 않음 (캡션의 '체크리스트 N가지'도 같은 문제)",
+      "text": "카드: 7장: '체크리스트 · 사기 전 확인 4가지'라고 했는데 블로그 글의 체크리스트 항목은 3개뿐이라 개수가 맞지 않음 (캡션의 '체크리스트 4가지'도 같은 문제)"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 18756,
+        "output_tokens": 10162,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.007
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 247040,
+        "output_tokens": 35040,
+        "web_searches": 5,
+        "calls": 3,
+        "usd": 1.739
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 34032,
+        "output_tokens": 4836,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.1164
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 1.9293,
+    "claude_usd": 1.4948,
+    "google_usd": 0.067,
+    "other_usd": 0.0,
+    "google_krw": 94,
+    "total_usd": 1.9293,
+    "total_krw": 2700,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
