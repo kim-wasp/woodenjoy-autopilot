@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:21+09:00",
+ "updated": "2026-12-15T22:03+09:00",
  "ledger_start": "2026-11-23T20:09:58+09:00",
  "usd_krw": 1400,
  "note": "Claude 는 달러(크레딧에서 빠지는 단위), Google AI Studio 는 원화로 따로 보여 줘요. 비용은 engine/prices.json 단가로 계산한 추정치예요. 실제 청구액은 Claude Console(사용량·비용)과 Google AI Studio(결제) 기준. 2026-11-23 20:09 이전은 글마다 남긴 합계만 있어서 용도별 세부가 없어요.",
@@ -1182,16 +1182,16 @@
   },
   "2026-12": {
    "total": {
-    "usd": 62.6807,
-    "claude_usd": 58.1247,
+    "usd": 64.2156,
+    "claude_usd": 59.6596,
     "google_usd": 4.556,
     "other_usd": 0,
-    "input": 3499738,
-    "cache_write": 7002822,
-    "cache_read": 7822210,
-    "output": 2457133,
-    "web_searches": 447,
-    "calls": 858,
+    "input": 3554984,
+    "cache_write": 7151782,
+    "cache_read": 8077345,
+    "output": 2554545,
+    "web_searches": 457,
+    "calls": 867,
     "images": 59,
     "google_krw": 6378
    },
@@ -1211,16 +1211,16 @@
      "google_krw": 1219
     },
     "상식 (커먼센스 · 블로그 + infobay_kr)": {
-     "usd": 16.3248,
-     "claude_usd": 14.9848,
+     "usd": 17.8597,
+     "claude_usd": 16.5197,
      "google_usd": 1.34,
      "other_usd": 0,
-     "input": 623456,
-     "cache_write": 2683905,
-     "cache_read": 2538404,
-     "output": 678678,
-     "web_searches": 175,
-     "calls": 203,
+     "input": 678702,
+     "cache_write": 2832865,
+     "cache_read": 2793539,
+     "output": 776090,
+     "web_searches": 185,
+     "calls": 212,
      "images": 17,
      "google_krw": 1876
     },
@@ -1269,16 +1269,16 @@
    },
    "by_task": {
     "글 만들기": {
-     "usd": 43.4203,
-     "claude_usd": 38.8643,
+     "usd": 44.9551,
+     "claude_usd": 40.3991,
      "google_usd": 4.556,
      "other_usd": 0,
-     "input": 1398611,
-     "cache_write": 3909143,
-     "cache_read": 5401894,
-     "output": 1618802,
-     "web_searches": 231,
-     "calls": 284,
+     "input": 1453857,
+     "cache_write": 4058103,
+     "cache_read": 5657029,
+     "output": 1716214,
+     "web_searches": 241,
+     "calls": 293,
      "images": 59,
      "google_krw": 6378
     },
@@ -1425,16 +1425,16 @@
    },
    "by_purpose": {
     "글 쓰기(본문·SNS)": {
-     "usd": 36.0036,
-     "claude_usd": 36.0036,
+     "usd": 37.4214,
+     "claude_usd": 37.4214,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 252596,
-     "cache_write": 3909143,
-     "cache_read": 5401894,
-     "output": 1344978,
-     "web_searches": 231,
-     "calls": 89,
+     "input": 266271,
+     "cache_write": 4058103,
+     "cache_read": 5657029,
+     "output": 1431677,
+     "web_searches": 241,
+     "calls": 93,
      "images": 0,
      "google_krw": 0
     },
@@ -1494,6 +1494,20 @@
      "images": 0,
      "google_krw": 0
     },
+    "카드 검수": {
+     "usd": 1.5614,
+     "claude_usd": 1.5614,
+     "google_usd": 0,
+     "other_usd": 0,
+     "input": 447474,
+     "cache_write": 0,
+     "cache_read": 0,
+     "output": 66649,
+     "web_searches": 0,
+     "calls": 42,
+     "images": 0,
+     "google_krw": 0
+    },
     "글감 추천": {
      "usd": 1.4902,
      "claude_usd": 1.4902,
@@ -1505,20 +1519,6 @@
      "output": 90922,
      "web_searches": 0,
      "calls": 19,
-     "images": 0,
-     "google_krw": 0
-    },
-    "카드 검수": {
-     "usd": 1.4482,
-     "claude_usd": 1.4482,
-     "google_usd": 0,
-     "other_usd": 0,
-     "input": 413695,
-     "cache_write": 0,
-     "cache_read": 0,
-     "output": 62085,
-     "web_searches": 0,
-     "calls": 39,
      "images": 0,
      "google_krw": 0
     },
@@ -1663,16 +1663,16 @@
      "google_krw": 0
     },
     "_ask": {
-     "usd": 0.0394,
-     "claude_usd": 0.0394,
+     "usd": 0.0433,
+     "claude_usd": 0.0433,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 71750,
+     "input": 79542,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 64445,
+     "output": 70594,
      "web_searches": 0,
-     "calls": 22,
+     "calls": 24,
      "images": 0,
      "google_krw": 0
     },
@@ -1707,16 +1707,16 @@
    },
    "by_model": {
     "claude-sonnet-5-5": {
-     "usd": 34.551,
-     "claude_usd": 34.551,
+     "usd": 36.082,
+     "claude_usd": 36.082,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 1296246,
-     "cache_write": 5466630,
-     "cache_read": 5340997,
-     "output": 1363374,
-     "web_searches": 359,
-     "calls": 305,
+     "input": 1343700,
+     "cache_write": 5615590,
+     "cache_read": 5596132,
+     "output": 1454637,
+     "web_searches": 369,
+     "calls": 312,
      "images": 0,
      "google_krw": 0
     },
@@ -1763,16 +1763,16 @@
      "google_krw": 1688
     },
     "claude-haiku-5-5": {
-     "usd": 0.4275,
-     "claude_usd": 0.4275,
+     "usd": 0.4313,
+     "claude_usd": 0.4313,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 1615066,
+     "input": 1622858,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 531802,
+     "output": 537951,
      "web_searches": 0,
-     "calls": 468,
+     "calls": 470,
      "images": 0,
      "google_krw": 0
     }
@@ -1792,6 +1792,20 @@
      "images": 11,
      "google_krw": 1219
     },
+    "상식 (커먼센스 · 블로그 + infobay_kr) / 글 만들기": {
+     "usd": 9.9086,
+     "claude_usd": 8.5686,
+     "google_usd": 1.34,
+     "other_usd": 0,
+     "input": 319218,
+     "cache_write": 991506,
+     "cache_read": 1417464,
+     "output": 504858,
+     "web_searches": 62,
+     "calls": 74,
+     "images": 17,
+     "google_krw": 1876
+    },
     "정치 (시시비비노트) / 글 만들기": {
      "usd": 9.5285,
      "claude_usd": 8.5905,
@@ -1805,20 +1819,6 @@
      "calls": 52,
      "images": 13,
      "google_krw": 1313
-    },
-    "상식 (커먼센스 · 블로그 + infobay_kr) / 글 만들기": {
-     "usd": 8.3738,
-     "claude_usd": 7.0338,
-     "google_usd": 1.34,
-     "other_usd": 0,
-     "input": 263972,
-     "cache_write": 842546,
-     "cache_read": 1162329,
-     "output": 407446,
-     "web_searches": 52,
-     "calls": 65,
-     "images": 17,
-     "google_krw": 1876
     },
     "건강 (forsmartlife.com) / 글 만들기": {
      "usd": 6.9709,
@@ -2201,16 +2201,16 @@
      "google_krw": 469
     },
     "2026-12-15": {
-     "usd": 3.7813,
-     "claude_usd": 3.5803,
+     "usd": 5.3162,
+     "claude_usd": 5.1152,
      "google_usd": 0.201,
      "other_usd": 0,
-     "input": 278701,
-     "cache_write": 384314,
-     "cache_read": 357794,
-     "output": 146710,
-     "web_searches": 22,
-     "calls": 60,
+     "input": 333947,
+     "cache_write": 533274,
+     "cache_read": 612929,
+     "output": 244122,
+     "web_searches": 32,
+     "calls": 69,
      "images": 3,
      "google_krw": 281
     }
@@ -2218,6 +2218,20 @@
   }
  },
  "recent_runs": [
+  {
+   "file": "20261215-220349-49543906514-3502.json",
+   "workflow": "스튜디오 글 만들기",
+   "event": "workflow_dispatch",
+   "t": "2026-12-15T21:55:44+09:00",
+   "task": "글 만들기",
+   "site": "infobay",
+   "calls": 9,
+   "images": 0,
+   "usd": 1.5348,
+   "claude_usd": 1.5348,
+   "google_krw": 0,
+   "other_usd": 0
+  },
   {
    "file": "20261215-201420-49463429439-5934.json",
    "workflow": "속보 감지",
@@ -5002,20 +5016,6 @@
    "usd": 0.0006,
    "claude_usd": 0.0006,
    "google_krw": 0,
-   "other_usd": 0
-  },
-  {
-   "file": "20261207-211551-47817508543-3303.json",
-   "workflow": "스튜디오 글 만들기",
-   "event": "workflow_dispatch",
-   "t": "2026-12-07T21:15:33+09:00",
-   "task": "글 만들기",
-   "site": "sisibibi",
-   "calls": 3,
-   "images": 1,
-   "usd": 0.6772,
-   "claude_usd": 0.6102,
-   "google_krw": 94,
    "other_usd": 0
   }
  ]
