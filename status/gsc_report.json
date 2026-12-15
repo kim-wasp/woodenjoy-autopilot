@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:24+09:00",
+  "updated": "2026-12-16T05:55+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -14,8 +14,8 @@
         {
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
-          "position": 6,
-          "impressions": 23,
+          "position": 5.8,
+          "impressions": 24,
           "clicks": 1,
           "top_query": "당원권 정지 의미"
         },
@@ -108,17 +108,17 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/cho-hee-dae-impeachment-party-line-why-now/",
-          "title": "조희대 탄핵 왜 지금? 한덕수 판결, 뺐다가 같은 날 ‘검토’",
-          "position": 10,
+          "url": "https://sisibibinote.kr/posts/chief-justice-impeachment-procedure-constitutional/",
+          "title": "대법원장 탄핵 절차, 169표 가결돼도 재판관 4명이 막으면 기각",
+          "position": 5,
           "impressions": 1,
           "clicks": 0,
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/national-sovereignty-day-ceremony-ppp-absent-holid/",
-          "title": "국민주권의 날 기념식, 국힘 불참 이유 3가지와 공휴일 여부",
-          "position": 3,
+          "url": "https://sisibibinote.kr/posts/cho-hee-dae-impeachment-party-line-why-now/",
+          "title": "조희대 탄핵 왜 지금? 한덕수 판결, 뺐다가 같은 날 ‘검토’",
+          "position": 10,
           "impressions": 1,
           "clicks": 0,
           "top_query": ""
@@ -239,11 +239,11 @@
       ],
       "week": {
         "clicks": 2,
-        "impressions": 35,
+        "impressions": 36,
         "prev_clicks": 1,
-        "prev_impressions": 36,
-        "from": "2026-12-06",
-        "to": "2026-12-12"
+        "prev_impressions": 34,
+        "from": "2026-12-07",
+        "to": "2026-12-13"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
@@ -362,7 +362,7 @@
       ],
       "pages": 21,
       "clicks28": 3,
-      "impressions28": 114
+      "impressions28": 115
     },
     "forsmartlife": {
       "top": [
@@ -370,15 +370,15 @@
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
           "position": 8.1,
-          "impressions": 148,
+          "impressions": 151,
           "clicks": 4,
           "top_query": "석류 씨 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "position": 10.2,
-          "impressions": 67,
+          "position": 10.4,
+          "impressions": 74,
           "clicks": 3,
           "top_query": "당뇨"
         },
@@ -401,8 +401,8 @@
         {
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "title": "",
-          "position": 50.7,
-          "impressions": 7,
+          "position": 57.6,
+          "impressions": 8,
           "clicks": 1,
           "top_query": "독감 출근"
         },
@@ -496,18 +496,18 @@
           "position": 16.5
         },
         {
+          "query": "독감 출근",
+          "url": "https://forsmartlife.com/flu-isolation-return-work/",
+          "impressions": 5,
+          "clicks": 1,
+          "position": 61.2
+        },
+        {
           "query": "역삼역 신경과 오른쪽 눈떨림 원인",
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
           "impressions": 5,
           "clicks": 0,
           "position": 64.2
-        },
-        {
-          "query": "독감 출근",
-          "url": "https://forsmartlife.com/flu-isolation-return-work/",
-          "impressions": 4,
-          "clicks": 1,
-          "position": 50
         },
         {
           "query": "석류 씨앗 먹어도 되나요",
@@ -654,11 +654,11 @@
       "low_ctr": [],
       "week": {
         "clicks": 4,
-        "impressions": 105,
+        "impressions": 99,
         "prev_clicks": 0,
-        "prev_impressions": 107,
-        "from": "2026-12-06",
-        "to": "2026-12-12"
+        "prev_impressions": 114,
+        "from": "2026-12-07",
+        "to": "2026-12-13"
       },
       "fix": [
         "구글 색인 안 된 글 4편 → 관리화면 검색 색인에서 요청",
@@ -683,16 +683,16 @@
           "clicks": 0
         },
         {
+          "query": "독감 출근",
+          "position": 61.2,
+          "impressions": 5,
+          "clicks": 1
+        },
+        {
           "query": "역삼역 신경과 오른쪽 눈떨림 원인",
           "position": 64.2,
           "impressions": 5,
           "clicks": 0
-        },
-        {
-          "query": "독감 출근",
-          "position": 50,
-          "impressions": 4,
-          "clicks": 1
         },
         {
           "query": "석류 씨앗 먹어도 되나요",
@@ -719,18 +719,18 @@
           "position": 16.5
         },
         {
+          "query": "독감 출근",
+          "url": "https://forsmartlife.com/flu-isolation-return-work/",
+          "title": "",
+          "impressions": 5,
+          "position": 61.2
+        },
+        {
           "query": "역삼역 신경과 오른쪽 눈떨림 원인",
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
           "title": "",
           "impressions": 5,
           "position": 64.2
-        },
-        {
-          "query": "독감 출근",
-          "url": "https://forsmartlife.com/flu-isolation-return-work/",
-          "title": "",
-          "impressions": 4,
-          "position": 50
         },
         {
           "query": "석류 씨앗 먹어도 되나요",
@@ -887,6 +887,13 @@
           "position": 47
         },
         {
+          "query": "대봉홍시효능",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "impressions": 1,
+          "position": 27
+        },
+        {
           "query": "홍시 1개 칼로리",
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
@@ -941,6 +948,13 @@
           "title": "",
           "impressions": 1,
           "position": 10
+        },
+        {
+          "query": "소변을 자주 보는 것이 당뇨병 증상인가요?",
+          "url": "https://forsmartlife.com/diabetes-symptoms-thirst-urination/",
+          "title": "",
+          "impressions": 1,
+          "position": 8
         },
         {
           "query": "눈 떨림 마그네슘 음식",
@@ -1048,9 +1062,9 @@
           "position": 10
         }
       ],
-      "pages": 47,
+      "pages": 46,
       "clicks28": 8,
-      "impressions28": 345
+      "impressions28": 356
     },
     "infobay": {
       "top": [
@@ -1058,7 +1072,7 @@
           "url": "https://myinfobay.com/",
           "title": "",
           "position": 2.8,
-          "impressions": 4,
+          "impressions": 5,
           "clicks": 0,
           "top_query": ""
         }
@@ -1068,11 +1082,11 @@
       "low_ctr": [],
       "week": {
         "clicks": 0,
-        "impressions": 0,
+        "impressions": 1,
         "prev_clicks": 0,
         "prev_impressions": 2,
-        "from": "2026-12-06",
-        "to": "2026-12-12"
+        "from": "2026-12-07",
+        "to": "2026-12-13"
       },
       "fix": [
         "구글 색인 안 된 글 18편 → 관리화면 검색 색인에서 요청"
@@ -1086,7 +1100,7 @@
       "all_queries": [],
       "pages": 1,
       "clicks28": 0,
-      "impressions28": 4
+      "impressions28": 5
     }
   },
   "sent": "2026-12-07"

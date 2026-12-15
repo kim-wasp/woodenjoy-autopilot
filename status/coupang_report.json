@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14",
- "period": "2026-11-14 ~ 2026-12-13",
+ "updated": "2026-12-15",
+ "period": "2026-11-15 ~ 2026-12-14",
  "total_30d": {
-  "click": 16,
-  "order": 3,
+  "click": 17,
+  "order": 4,
   "cancel": 0,
-  "commission": 3249.0,
-  "gmv": 108250.0
+  "commission": 3816.0,
+  "gmv": 127150.0
  },
  "daily": [
   {
@@ -80,6 +80,14 @@
    "cancel": 0,
    "commission": 0.0,
    "gmv": 0.0
+  },
+  {
+   "date": "20261214",
+   "click": 1,
+   "order": 1,
+   "cancel": 0,
+   "commission": 567.0,
+   "gmv": 18900.0
   }
  ],
  "orders": [
@@ -124,6 +132,13 @@
    "qty": 1,
    "commission": 1971.0,
    "ours": false
+  },
+  {
+   "date": "20261214",
+   "product": "깨끗한아이 렌즈 식염수",
+   "qty": 10,
+   "commission": 567.0,
+   "ours": false
   }
  ],
  "by_post": {
@@ -163,6 +178,11 @@
    "commission": 0
   },
   "하수구 악취 제거, 세정제 부어도 또 냄새? 물 1리터부터 부어 보세요": {
+   "clicks": 1,
+   "orders": 0,
+   "commission": 0
+  },
+  "탄성줄눈 덧발랐더니 또 들떠요? 사기 전 2~3mm 파낼 수 있나부터": {
    "clicks": 1,
    "orders": 0,
    "commission": 0
