@@ -6,6 +6,19 @@
       "follow": 0,
       "like": 0,
       "stopped": "브라우저가 woodenjoy00 이 아닌 sisibibi.note 계정으로 로그인됨"
+    },
+    {
+      "date": "2026-12-15",
+      "comment": 0,
+      "follow": 0,
+      "like": 0,
+      "back": 0,
+      "followers": 96,
+      "stopped": "sh_02.27 프로필에서 화면 캡처 시간 초과 오류 2번 연속(스레드 제한 안내는 확인된 것 없음, 팔로우와 하트와 댓글은 하지 않음)"
     }
-  ]
+  ],
+  "shari": {
+    "posts": {},
+    "followed": {}
+  }
 }
