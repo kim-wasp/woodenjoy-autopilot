@@ -14,3 +14,9 @@
 
 ## 2026-12-01
 - threads-kr (Claude 수정 2026-11-28): 줄 +3 / -0
+
+## 2026-12-15
+- naver-woodenjoy-post (Claude 수정 2026-12-02): 줄 +6 / -0
+- instagram-kr (Claude 수정 2026-12-02): 줄 +4 / -0
+- threads-kr (Claude 수정 2026-12-02): 줄 +3 / -0
+- humanize-korean (Claude 수정 2026-12-01): 줄 +1 / -1
