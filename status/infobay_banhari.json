@@ -1,0 +1,18 @@
+{
+  "done": {},
+  "runs": [
+    {
+      "date": "2026-12-15",
+      "comment": 0,
+      "follow": 0,
+      "like": 0,
+      "back": 0,
+      "followers": null,
+      "stopped": "크롬 화면 캡처 시간 초과 오류 2번 연속(스레드 제한 안내는 확인된 것 없음, 아무것도 누르지 않음)"
+    }
+  ],
+  "shari": {
+    "posts": {},
+    "followed": {}
+  }
+}
