@@ -624,6 +624,32 @@
       "picked": "함마드릴비트 기리 해머 콘크리트 드릴 비트 SDS PLUS 6mmx310",
       "price": 3300.0,
       "rocket": false
+    },
+    {
+      "key": "post-21",
+      "name": "방문 하단 틈새막이 (문밑 끼우는 형)",
+      "search": "방문 문밑 틈새막이 끼우는",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9483462810&itemId=28238096079&vendorItemId=95191714518&traceid=V0-153-5ffea1b00da07013&requestid=20261215201851376293041952&token=31850C%7CGM&pt=0&slot=2",
+      "status": "API 자동 (12/15) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-15-door-noise-gap-seal-buying-guide",
+      "after": "옆·위는 고무 문풍지로 짝을 맞추면 돼요",
+      "site": "woodenjoy",
+      "picked": "Perfectforyou 무소음 방음 차단 융 방문 문틈 틈새막이",
+      "price": 5000,
+      "rocket": true
+    },
+    {
+      "key": "d",
+      "name": "고무 문풍지 D형 (방문 틈막이 고무패킹)",
+      "search": "D형 고무 문풍지 방문 틈막이",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9833639037&itemId=29454490204&vendorItemId=96363614009&traceid=V0-153-434532babc4db5ae&requestid=20261215201851724135314972&token=31850C%7CGM&pt=0&slot=4",
+      "status": "API 자동 (12/15) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-15-door-noise-gap-seal-buying-guide",
+      "after": "옆·위는 고무 문풍지로 짝을 맞추면 돼요",
+      "site": "woodenjoy",
+      "picked": "epdm 고무 문풍지 문틈 가리개 외풍차단 창문 방문 틈새막이 테이프 총 5m 창문외풍 현관문틈",
+      "price": 5660.0,
+      "rocket": false
     }
   ]
 }
