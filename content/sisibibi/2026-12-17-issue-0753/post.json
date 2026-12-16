@@ -1,0 +1,63 @@
+{
+  "site": "sisibibi",
+  "title": "⚡ 프랑스 15세 미만 SNS 금지, 4월 1일 시행 목표",
+  "status": "draft",
+  "rush": true,
+  "platforms": [
+    "threads"
+  ],
+  "created_at": "2026-12-17T07:53+09:00",
+  "keyword": "15세 미만 SNS 금지",
+  "link": "",
+  "issue": {
+    "keyword": "15세 미만 SNS 금지",
+    "score": 8,
+    "why": "프랑스 대통령실이 내년 4월 시행을 목표로 밝혔다는 내용이 여러 매체에 동시에 실렸고, 부모와 청소년 모두 자기 얘기처럼 느낄 주제라 댓글이 많이 붙을 거예요.",
+    "traffic": 0
+  },
+  "threads": {
+    "posts": [
+      "우리 애 인스타를 나라가 막아주면 고마워, 간섭이야?\n프랑스가 15세 미만 SNS 금지를 4월 1일 시행 목표로 다시 꺼냈어. 7월에 의회를 통과했는데 8월 위헌 결정으로 막혔다가 고쳐서 돌아온 거야.\n찬성 쪽은 청소년 정신건강을, 반대 쪽은 표현의 자유를 말해.\n너는 막아주는 쪽이야, 집에서 알아서 하는 쪽이야?",
+      "16일(현지시간) 프랑스 대통령실이 AFP에 밝힌 내용이야(17일 국내 보도).\n1. 13세 미만은 금지, 13~15세는 부모가 동의하면 쓸 수 있어\n2. 무한 스크롤, 자동 재생 같은 기능이 하나라도 있으면 규제 대상이야\n3. 17일 국무회의에 초안을 올릴 예정이고, 1월에 하원, 그다음 상원으로 간대\n찬성 근거로는 2024년 해리스 인터랙티브 조사에서 73%가 금지에 찬성한 게 있어. 막아도 우회한다는 쪽 근거는 호주야. 16세 미만 금지 뒤에도 '나 아직 쓴다'는 글이 넘쳤고 정부도 삐걱댈 거라고 인정했어(로이터 보도).",
+      "프랑스가 왜 한 번 막혔는지, 이번엔 뭐가 달라졌는지는 블로그에 따로 정리해둘게. 홈에서 볼 수 있어 {LINK}"
+    ],
+    "hooks": [
+      "우리 애 인스타를 나라가 막아주면 고마워, 간섭이야? (비교형, 8점)",
+      "7월에 통과한 SNS 금지법이 8월에 위헌으로 막혔어 (장면형, 7점)",
+      "13살 폰에서 틱톡 지우는 걸 나라가 정하는 게 맞아? (질문형, 7점)"
+    ],
+    "topic_tag": "시사",
+    "style": "속보"
+  },
+  "sources": [
+    {
+      "title": "노컷뉴스 프랑스, 청소년 SNS 제한 추진…무한 스크롤·자동 재생 규제",
+      "url": "https://www.nocutnews.co.kr/news/6623083"
+    },
+    {
+      "title": "세계일보 프랑스, ‘15세 미만 SNS 금지’ 내년 4월 시행 추진",
+      "url": "https://www.segye.com/newsView/20261217501519"
+    },
+    {
+      "title": "France 24(AFP) France wants to enforce social media ban for under-15s from April 1",
+      "url": "https://www.france24.com/en/live-news/20261216-france-wants-to-enforce-social-media-ban-for-under-15s-from-april-1"
+    },
+    {
+      "title": "Reuters(Yahoo) France's National Assembly approves banning under-15s from social media",
+      "url": "https://www.yahoo.com/news/articles/frances-national-assembly-debates-banning-174319001.html"
+    }
+  ],
+  "checks": {
+    "ok": false,
+    "issues": [
+      "스레드: 반응 낚시 문구 '동의하면' 빼기"
+    ]
+  },
+  "korean_check": {
+    "sns": {
+      "스레드1": "A",
+      "스레드2": "A",
+      "스레드3": "A"
+    }
+  }
+}
