@@ -72,6 +72,10 @@
       "https://www.threads.com/@garlic76094/post/Dg99OWwEpBK": {
         "at": "2026-12-15T22:23:00+09:00",
         "text": "뒷삭 없다는 말이 제일 반갑다 ㅎㅎ 스하리하고 가"
+      },
+      "https://www.threads.com/@one_plumbing/post/DhAp43ik_6R": {
+        "at": "2026-12-16T22:19:28+09:00",
+        "text": "간단하게 스하리 완 😄"
       }
     },
     "followed": {
@@ -143,11 +147,41 @@
       "neurida.atelier": {
         "at": "2026-12-15T22:31:00+09:00",
         "from": "https://www.threads.com/@garlic76094/post/Dg99OWwEpBK",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-16T22:19:28+09:00"
       },
       "smari1004": {
         "at": "2026-12-15T22:35:00+09:00",
         "from": "https://www.threads.com/@garlic76094/post/Dg99OWwEpBK",
+        "followed_back_at": "2026-12-16T22:19:28+09:00"
+      },
+      "one_plumbing": {
+        "at": "2026-12-16T22:19:28+09:00",
+        "from": "https://www.threads.com/@one_plumbing/post/DhAp43ik_6R",
+        "followed_back_at": null
+      },
+      "suwon_sink": {
+        "at": "2026-12-16T22:19:28+09:00",
+        "from": "https://www.threads.com/@one_plumbing/post/DhAp43ik_6R",
+        "followed_back_at": null
+      },
+      "eun.jin7486": {
+        "at": "2026-12-16T22:19:28+09:00",
+        "from": "https://www.threads.com/@one_plumbing/post/DhAp43ik_6R",
+        "followed_back_at": "2026-12-16T22:19:28+09:00"
+      },
+      "soh22.j": {
+        "at": "2026-12-16T22:19:28+09:00",
+        "from": "https://www.threads.com/@one_plumbing/post/DhAp43ik_6R",
+        "followed_back_at": null
+      },
+      "azae_den": {
+        "at": "2026-12-16T22:19:28+09:00",
+        "from": "https://www.threads.com/@one_plumbing/post/DhAp43ik_6R",
+        "followed_back_at": null
+      },
+      "sjansk963": {
+        "at": "2026-12-16T22:19:28+09:00",
+        "from": "https://www.threads.com/@one_plumbing/post/DhAp43ik_6R",
         "followed_back_at": null
       }
     },
@@ -177,6 +211,15 @@
         "like": 5,
         "back": 0,
         "followers": 14,
+        "stopped": null
+      },
+      {
+        "date": "2026-12-16",
+        "comment": 1,
+        "follow": 6,
+        "like": 5,
+        "back": 3,
+        "followers": 17,
         "stopped": null
       }
     ]
