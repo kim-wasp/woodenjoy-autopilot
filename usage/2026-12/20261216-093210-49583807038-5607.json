@@ -1,0 +1,43 @@
+{
+"workflow": "스레드 댓글 답글",
+"event": "schedule",
+"run_id": "49583807038",
+"argv": [
+"engine/threads_extra.py",
+"due"
+],
+"entries": [
+{
+"t": "2026-12-16T09:31:36+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "threads_extra",
+"purpose": "make",
+"where": "threads_extra.make",
+"model": "claude-opus-5-5",
+"input": 11920,
+"cache_write": 0,
+"cache_read": 0,
+"output": 1801,
+"web_searches": 0,
+"sec": 20.5,
+"usd": 0.0837
+},
+{
+"t": "2026-12-16T09:31:44+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "threads_extra",
+"purpose": "_ask",
+"where": "judge._ask",
+"model": "claude-haiku-5-5",
+"input": 1002,
+"cache_write": 0,
+"cache_read": 0,
+"output": 1390,
+"web_searches": 0,
+"sec": 7.9,
+"usd": 0.0008
+}
+]
+}
