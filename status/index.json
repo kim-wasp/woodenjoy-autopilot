@@ -1278,7 +1278,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-16T05:54+09:00"
-      }
+      },
+      "g_requested": "2026-12-16 23:44"
     },
     "https://myinfobay.com/blog/bereavement-marriage-leave-use-annual-leave-2026": {
       "site": "infobay",
@@ -1377,13 +1378,6 @@
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
   "late": [
-    {
-      "url": "https://forsmartlife.com/frequent-headache-lifestyle-check-painkiller-days/",
-      "engine": "google",
-      "site": "forsmartlife",
-      "title": "두통 자주 와서 진통제 먹는다면 '주 2일'부터 세어 보세요",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    },
     {
       "url": "https://myinfobay.com/blog/bereavement-marriage-leave-use-annual-leave-2026",
       "engine": "google",
