@@ -1,0 +1,30 @@
+::used-topic::woodenjoy::임팩드릴 해머드릴 일반드릴 차이점, 용도, 사용법
+  사장님 글감으로 만들기: 임팩드릴 해머드릴 차이, 콘크리트에 임팩 쓰면 생기는 일
+[가구·인테리어 (우드엔조이)] 글 만들기 시작 · 주제: 임팩드릴 해머드릴 차이, 콘크리트에 임팩 쓰면 생기는 일
+이 글이 답할 질문: 임팩드릴·해머드릴·일반드릴은 뭐가 달라서, 벽에 구멍 뚫을 때는 어떤 걸 어떻게 써야 할까?
+사장님 원래 요청: 임팩드릴 해머드릴 일반드릴 차이점, 용도, 사용법
+조사해 둔 자료: 농민신문 [수리수리 집고치기] 해머드릴 사용법 https://www.nongmin.com/article/20260706500608; ToolGear - 해머드릴과 일반 드릴의 차이, 쉽게 이해하기 https://toolgear.co.kr/hammer-drill-vs-drill/; ToolGear - 드릴 비트 종류 완벽 가이드(SDS 비트, 타일 해머 기능 주의) https://toolgear.co.kr/drill-bit-types-guide/; 디월트 고객지원 - 드릴드라이버와 임팩 드라이버의 차이점 https://support.dewalt.com/hc/ko/articles/360013599593-%EB%93%9C%EB%A6%B4%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84%EC%99%80-%EC%9E%84%ED%8C%A9-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90%EC%9D%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94; ToolGear - 임팩 드라이버 전동드릴 차이 작업별 정리 https://toolgear.co.kr/impact-driver-drill-difference/
+  Claude 인증: WIF (키 없이 단기 토큰)
+  채점관: 제목 8점, 그대로
+  채점관: 스레드 첫 줄 바꿈 (6점 → 9점) 임팩으로 콘크리트 뚫린다 vs 절대 안 된다 → 커튼봉 하나에 해머드릴 사? 빌려?
+  대표 이미지 생성 (gemini)
+  홈피드 썸네일 완성 (스타일 3, 색 3) 임팩으로 벽 뚫다 / 비트만 닳았다면
+  카드 7장 점검 통과 → content/woodenjoy/2026-12-16-impact-drill-vs-hammer-drill/cards
+  카드 눈 검사:
+   - 1장: 사진 안에 뜻을 알 수 없는 깨진 영어 문장("Failed, cank aneneryyday… butnning the wall")이 들어 있음. 오타 투성이에 한국어 카드의 제목과도 맞지 않으므로, 글자가 없는 사진으로 바꾸거나 글자를 지워야 함
+  점검에 걸림 → 고치기:
+   - 블로그: 글자 수 4012자 (기준 1,200~2,800자)
+   - 카드: 1장: 사진 안에 뜻을 알 수 없는 깨진 영어 문장("Failed, cank aneneryyday… butnning the wall")이 들어 있음. 오타 투성이에 한국어 카드의 제목과도 맞지 않으므로, 글자가 없는 사진으로 바꾸거나 글자를 지워야 함
+  카드 7장 점검 통과 → content/woodenjoy/2026-12-16-impact-drill-vs-hammer-drill/cards
+  점검에 걸림 → 고치기:
+   - 블로그: 글자 수 2898자 (기준 1,200~2,800자)
+   - 블로그: 표가 없어요
+  카드 7장 점검 통과 → content/woodenjoy/2026-12-16-impact-drill-vs-hammer-drill/cards
+  카드 눈 검사:
+   - 6장: 1장(임팩=나사 조이는 공구, 해머=콘크리트 뚫는 공구)과 같은 내용을 되풀이함. 임팩·일반 드릴·해머 구분은 1장과 2장에서 이미 나왔고 6장에는 새 정보가 없음. 7장 요약 칸(임팩은 나사, 해머는 벽)과도 겹침
+  점검에 걸림 → 고치기:
+   - 카드: 6장: 1장(임팩=나사 조이는 공구, 해머=콘크리트 뚫는 공구)과 같은 내용을 되풀이함. 임팩·일반 드릴·해머 구분은 1장과 2장에서 이미 나왔고 6장에는 새 정보가 없음. 7장 요약 칸(임팩은 나사, 해머는 벽)과도 겹침
+  비용 추정(누적): Claude $1.517 · Google AI Studio 94원
+완료: content/woodenjoy/2026-12-16-impact-drill-vs-hammer-drill · 점검 실패 1건
+::set-output-dir::content/woodenjoy/2026-12-16-impact-drill-vs-hammer-drill
+이번 작업 비용(추정) [woodenjoy / 글 만들기]: Claude $1.517 · Google AI Studio 94원
