@@ -1,17 +1,70 @@
 {
   "ideas": [
     {
-      "title": "인사청문회 뜻, 청문보고서 채택 4시간 만에 장관 임명…대통령은 왜 가능했나",
-      "keyword": "한준호 장관 임명",
-      "search_query": "인사청문회 뜻",
+      "title": "한국은행 지방 이전설, 총재 '행정기관 아니다'…한은 노조는 대응 예고",
+      "keyword": "한국은행 지방 이전",
+      "search_query": "한국은행 지방 이전",
       "search_alts": [
-        "청문보고서 채택 안 되면 임명",
-        "장관 임명 절차"
+        "한국은행 이전 반대 이유",
+        "중앙은행 독립성 뜻"
       ],
-      "trend_keyword": "",
-      "facts": "이재명 대통령이 미국 순방 중 한준호 행정안전부 장관과 강유정 문화체육관광부 장관 임명안을 재가했다고 보도됐어요. 국회 행안위가 여당 주도로 한준호 후보자 청문보고서를 채택한 지 약 4시간 만이라고 해요.",
-      "sides": "여권: 절차를 마쳤고 새 활력을 기대한다는 입장 / 야권: 오만한 강행이고 청문 제도를 무력화했다는 입장",
-      "question": "청문보고서를 여당 단독으로 채택하고 바로 임명하는 방식, 제도 취지에 맞다고 보세요?",
+      "trend_keyword": "한국은행",
+      "facts": "신현송 한국은행 총재가 지방 이전설에 대해 한은은 행정기관이 아니라고 말했어요. 지방 이전 시 대외 신인도에 부정적이라는 발언도 보도됐고, 한은 노조는 강하게 반발하며 대응을 예고했어요.",
+      "sides": "이전 추진 측: 수도권 집중을 풀 국가 균형발전 과제다(정부 공식 입장 확인 필요) / 한은 측: 대외 신인도와 중앙은행 특수성을 해친다",
+      "question": "공공기관 지방 이전, 한국은행도 예외가 아니라고 보세요?",
+      "metrics": {
+        "news_24h": 100,
+        "news_6h": 100,
+        "news_capped": true,
+        "trend": "",
+        "trend_traffic": 0,
+        "trend_label": "",
+        "naver_month": 170,
+        "naver_spike": 2.1,
+        "naver_spike_last": "2026-12-15",
+        "search_query": "한국은행 지방 이전",
+        "search_naver_month": 170,
+        "in_google_suggest": false
+      },
+      "google_suggest": [
+        "한국은행",
+        "한국은행 기준금리",
+        "한국은행 이전",
+        "한국은행 세종",
+        "한국은행 세종 이전",
+        "한국은행 통계조사보조원",
+        "한국은행 경제통계시스템",
+        "한국은행 총재"
+      ],
+      "links": [
+        {
+          "title": "한은 세종 이전설에…신현송 총재 \"경제 엄중한 상황, 타당치 않아\" - 조선일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%9D%80%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84%EC%84%A4%EC%97%90%E2%80%A6%EC%8B%A0%ED%98%84%EC%86%A1%20%EC%B4%9D%EC%9E%AC%20%22%EA%B2%BD%EC%A0%9C%20%EC%97%84%EC%A4%91%ED%95%9C%20%EC%83%81%ED%99%A9%2C%20%ED%83%80%EB%8B%B9%EC%B9%98%20%EC%95%8A%EC%95%84%22"
+        },
+        {
+          "title": "한은도 서울 떠나 지방 가나…일방적 추진에 직원들 '당혹' - 한국경제",
+          "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%9D%80%EB%8F%84%20%EC%84%9C%EC%9A%B8%20%EB%96%A0%EB%82%98%20%EC%A7%80%EB%B0%A9%20%EA%B0%80%EB%82%98%E2%80%A6%EC%9D%BC%EB%B0%A9%EC%A0%81%20%EC%B6%94%EC%A7%84%EC%97%90%20%EC%A7%81%EC%9B%90%EB%93%A4%20%27%EB%8B%B9%ED%98%B9%27"
+        },
+        {
+          "title": "긴박하게 돌아가는 한은 분위기…블라인드에 지방이전 성토 글만 수십개 - 연합인포맥스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B4%EB%B0%95%ED%95%98%EA%B2%8C%20%EB%8F%8C%EC%95%84%EA%B0%80%EB%8A%94%20%ED%95%9C%EC%9D%80%20%EB%B6%84%EC%9C%84%EA%B8%B0%E2%80%A6%EB%B8%94%EB%9D%BC%EC%9D%B8%EB%93%9C%EC%97%90%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EC%84%B1%ED%86%A0%20%EA%B8%80%EB%A7%8C%20%EC%88%98%EC%8B%AD%EA%B0%9C"
+        }
+      ],
+      "why": "검색어 '한국은행 지방 이전' 네이버 월 170회 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 100건) · 네이버 검색 최근 2일 2.1배 (데이터랩, 12-15까지)",
+      "score": 174.4
+    },
+    {
+      "title": "청문보고서 재송부 뜻, 강금실·임웅순·홍익표 임명 '강행' 수순이라는 이유",
+      "keyword": "청문보고서 재송부",
+      "search_query": "청문보고서 재송부 뜻",
+      "search_alts": [
+        "인사청문회 임명 강행",
+        "청문보고서 채택 안 되면"
+      ],
+      "trend_keyword": "임웅순",
+      "facts": "이재명 대통령이 강금실·임웅순·홍익표 후보자의 인사청문보고서를 국회에 다시 보내 달라고 요청했어요. 언론은 사실상 임명 강행 수순으로 봐요. 대통령은 한미회담에 신임 외교 인사가 참석해야 한다는 취지로 말했다고 보도됐어요.",
+      "sides": "여권 측: 인사청문 결과와 별개로 임명권은 대통령에게 있고 국정 공백을 막아야 한다 / 야권 측: 청문 절차를 무시한 강행이다",
+      "question": "청문회를 거쳤는데 보고서가 안 채택되면 대통령은 임명해도 될까요?",
       "metrics": {
         "news_24h": 99,
         "news_6h": 0,
@@ -19,156 +72,109 @@
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 310,
-        "search_query": "인사청문회 뜻",
-        "search_naver_month": 120,
-        "in_google_suggest": true
-      },
-      "google_suggest": [
-        "인사청문회",
-        "인사청문회법",
-        "인사청문회 일정",
-        "인사청문회 뜻",
-        "인사청문회 대상",
-        "인사청문회 절차",
-        "인사청문회 채택",
-        "인사청문회 증인"
-      ],
-      "links": [
-        {
-          "title": "이 대통령, 한준호 행안부 장관 임명안 재가 - 한겨레",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%96%89%EC%95%88%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%EC%9E%84%EB%AA%85%EC%95%88%20%EC%9E%AC%EA%B0%80"
-        },
-        {
-          "title": "이 대통령, 한준호 행안부 장관·강유정 문체부 장관 임명안 재가 - KBS 뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%96%89%EC%95%88%EB%B6%80%20%EC%9E%A5%EA%B4%80%C2%B7%EA%B0%95%EC%9C%A0%EC%A0%95%20%EB%AC%B8%EC%B2%B4%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%EC%9E%84%EB%AA%85%EC%95%88%20%EC%9E%AC%EA%B0%80"
-        },
-        {
-          "title": "이 대통령, 미국서 한준호 행안장관·강유정 문체장관 임명…청문보고서 채택 당일 - JTBC",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%EB%AF%B8%EA%B5%AD%EC%84%9C%20%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%96%89%EC%95%88%EC%9E%A5%EA%B4%80%C2%B7%EA%B0%95%EC%9C%A0%EC%A0%95%20%EB%AC%B8%EC%B2%B4%EC%9E%A5%EA%B4%80%20%EC%9E%84%EB%AA%85%E2%80%A6%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%B1%84%ED%83%9D%20%EB%8B%B9%EC%9D%BC"
-        }
-      ],
-      "why": "검색어 '인사청문회 뜻' 네이버 월 120회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 99건",
-      "score": 161.4
-    },
-    {
-      "title": "부동산감독원 뜻, 청와대가 '조속 설치'를 말한 이유와 입법이 더딘 사정",
-      "keyword": "부동산감독원 설치",
-      "search_query": "부동산감독원 뜻",
-      "search_alts": [
-        "부동산감독원 하는 일",
-        "부동산감독원 설치 법안"
-      ],
-      "trend_keyword": "래미안원베일리",
-      "facts": "청와대가 불법·부당 행위에 총력 대응하겠다며 부동산감독원을 조속히 설치하겠다고 밝혔어요. 다만 국회 입법은 제자리걸음이라는 보도가 나왔어요.",
-      "sides": "설치 찬성: 부동산 불법 거래를 전담 기관이 감시해야 한다는 입장 / 신중 측: 기존 기관과 역할이 겹치고 권한이 커질 수 있다는 우려(확인 필요)",
-      "question": "부동산 불법 거래를 잡는 전담 기관, 새로 만드는 게 맞을까요, 기존 기관을 키우는 게 맞을까요?",
-      "metrics": {
-        "news_24h": 78,
-        "news_6h": 0,
-        "news_capped": false,
-        "trend": "래미안원베일리",
-        "trend_traffic": 500,
-        "trend_label": "500+",
         "naver_month": 10,
-        "search_query": "부동산감독원 뜻",
+        "search_query": "청문보고서 재송부 뜻",
         "search_naver_month": 10,
         "in_google_suggest": false
       },
       "google_suggest": [
-        "부동산감독원",
-        "부동산감독원 채용",
-        "부동산감독원 출범",
-        "부동산감독원 설치법",
-        "부동산감독원법",
-        "부동산감독원 디시",
-        "부동산감독원 신설",
-        "부동산감독원 설립"
+        "청문보고서 채택",
+        "청문보고서",
+        "청문보고서 채택 절차",
+        "청문보고서 재송부",
+        "청문보고서 채택 뜻",
+        "청문보고서 채택 불발",
+        "김지용 청문보고서",
+        "국세청장 청문보고서"
       ],
       "links": [
         {
-          "title": "靑 \"부동산감독원 조속 설치… 불법행위 엄단\" - 파이낸셜뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%E9%9D%91%20%22%EB%B6%80%EB%8F%99%EC%82%B0%EA%B0%90%EB%8F%85%EC%9B%90%20%EC%A1%B0%EC%86%8D%20%EC%84%A4%EC%B9%98%E2%80%A6%20%EB%B6%88%EB%B2%95%ED%96%89%EC%9C%84%20%EC%97%84%EB%8B%A8%22"
+          "title": "李대통령, 康·任·洪 인사청문보고서 재송부 요청…임명 수순(종합) - 연합뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EF%A7%A1%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%E5%BA%B7%C2%B7%E4%BB%BB%C2%B7%E6%B4%AA%20%EC%9D%B8%EC%82%AC%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%9E%AC%EC%86%A1%EB%B6%80%20%EC%9A%94%EC%B2%AD%E2%80%A6%EC%9E%84%EB%AA%85%20%EC%88%98%EC%88%9C%28%EC%A2%85%ED%95%A9%29"
         },
         {
-          "title": "[정책리뷰] 청와대, 부동산감독원 설치 속도...부동산 시장 상시 감독 시대 열리나 - 파이낸셜리뷰",
-          "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%A0%95%EC%B1%85%EB%A6%AC%EB%B7%B0%5D%20%EC%B2%AD%EC%99%80%EB%8C%80%2C%20%EB%B6%80%EB%8F%99%EC%82%B0%EA%B0%90%EB%8F%85%EC%9B%90%20%EC%84%A4%EC%B9%98%20%EC%86%8D%EB%8F%84...%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%8B%9C%EC%9E%A5%20%EC%83%81%EC%8B%9C%20%EA%B0%90%EB%8F%85%20%EC%8B%9C%EB%8C%80%20%EC%97%B4%EB%A6%AC%EB%82%98"
+          "title": "尹 때도 '당일 시한' 청문보고서 재송부 요청…당시 민주 \"염치없는 임명\" - 뉴스1",
+          "url": "https://search.naver.com/search.naver?where=news&query=%E5%B0%B9%20%EB%95%8C%EB%8F%84%20%27%EB%8B%B9%EC%9D%BC%20%EC%8B%9C%ED%95%9C%27%20%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%9E%AC%EC%86%A1%EB%B6%80%20%EC%9A%94%EC%B2%AD%E2%80%A6%EB%8B%B9%EC%8B%9C%20%EB%AF%BC%EC%A3%BC%20%22%EC%97%BC%EC%B9%98%EC%97%86%EB%8A%94%20%EC%9E%84%EB%AA%85%22"
         },
         {
-          "title": "靑, 부동산감독원 조속 설치…투기 엄단 예고 - SBS Biz",
-          "url": "https://search.naver.com/search.naver?where=news&query=%E9%9D%91%2C%20%EB%B6%80%EB%8F%99%EC%82%B0%EA%B0%90%EB%8F%85%EC%9B%90%20%EC%A1%B0%EC%86%8D%20%EC%84%A4%EC%B9%98%E2%80%A6%ED%88%AC%EA%B8%B0%20%EC%97%84%EB%8B%A8%20%EC%98%88%EA%B3%A0"
+          "title": "이재명 대통령, 외교·안보 3인 인선 속도…청문보고서 재송부로 국회 압박 - 인천일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%EC%99%B8%EA%B5%90%C2%B7%EC%95%88%EB%B3%B4%203%EC%9D%B8%20%EC%9D%B8%EC%84%A0%20%EC%86%8D%EB%8F%84%E2%80%A6%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%9E%AC%EC%86%A1%EB%B6%80%EB%A1%9C%20%EA%B5%AD%ED%9A%8C%20%EC%95%95%EB%B0%95"
         }
       ],
-      "why": "검색어 '부동산감독원 뜻' 네이버 월 10회 · 구글 뉴스 24시간 기사 78건, 구글 검색 급증 '래미안원베일리' 500+",
-      "score": 80.7
+      "why": "검색어 '청문보고서 재송부 뜻' 네이버 월 10회 · 구글 뉴스 24시간 기사 99건",
+      "score": 99.2
     },
     {
-      "title": "행정수도특별법 내용, 국토위 파행에 연내 처리 빨간불인 이유",
-      "keyword": "행정수도특별법 국토위",
-      "search_query": "행정수도특별법 내용",
+      "title": "국회의원 연봉 1억6540만 원, 수당 3.9% 올린다는데 확정은 아직",
+      "keyword": "국회의원 수당 3.9%",
+      "search_query": "국회의원 연봉",
       "search_alts": [
-        "세종 행정수도 뜻",
-        "행정수도특별법 통과 언제"
+        "국회의원 수당 인상",
+        "국회의원 월급 얼마"
       ],
       "trend_keyword": "",
-      "facts": "국회 국토교통위원회가 파행 위기에 놓이면서 세종 행정수도특별법의 연내 처리에 빨간불이 켜졌다고 보도됐어요. 조상호 세종시장이 통과를 위해 국회 설득에 나선 상태예요.",
-      "sides": "세종시·추진 측: 행정수도 완성을 위해 연내 처리가 필요하다는 입장 / 신중한 측: 법안 내용과 절차를 더 따져야 한다는 입장(확인 필요)",
-      "question": "행정수도 법안이 정치 대치에 밀려 멈춰도 괜찮을까요, 아니면 따로 떼어 처리해야 할까요?",
+      "facts": "내년 국회의원 수당을 3.9% 올리는 안이 편성됐고, 2년 연속 인상이에요. 한국일보 보도 기준 연봉은 450만 원 오른 1억6540만 원이고, 이투데이는 확정 절차가 남았다고 전했어요.",
+      "sides": "인상 비판 측: 민생은 뒷전인데 셀프 인상이다 / 편성 측 논리: 공무원 보수 인상률과 연동한 편성 방식이라는 설명(출처 확인 필요)",
+      "question": "국회의원 보수는 누가, 어떤 기준으로 정해야 한다고 보세요?",
       "metrics": {
-        "news_24h": 14,
+        "news_24h": 17,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 15,
-        "search_query": "행정수도특별법 내용",
-        "search_naver_month": 15,
+        "naver_month": 10,
+        "search_query": "국회의원 연봉",
+        "search_naver_month": 10,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "행정수도특별법",
-        "행정수도특별법 공청회",
-        "행정수도특별법 내용",
-        "세종 행정수도특별법"
+        "국회의원 선거",
+        "국회의원",
+        "국회의원 월급",
+        "국회의원 연봉",
+        "국회의원 탄핵",
+        "국회의원 연금",
+        "국회의원 임기",
+        "국회의원 영어로"
       ],
       "links": [
         {
-          "title": "국회 국토위 파행 위기에 세종 ‘행정수도특별법’ 연내 처리 빨간불 - 중부매일",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%9A%8C%20%EA%B5%AD%ED%86%A0%EC%9C%84%20%ED%8C%8C%ED%96%89%20%EC%9C%84%EA%B8%B0%EC%97%90%20%EC%84%B8%EC%A2%85%20%E2%80%98%ED%96%89%EC%A0%95%EC%88%98%EB%8F%84%ED%8A%B9%EB%B3%84%EB%B2%95%E2%80%99%20%EC%97%B0%EB%82%B4%20%EC%B2%98%EB%A6%AC%20%EB%B9%A8%EA%B0%84%EB%B6%88"
+          "title": "내년 국회의원 수당 3.9% 인상 편성…2년 연속 인상 - 연합뉴스TV",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%20%EC%88%98%EB%8B%B9%203.9%25%20%EC%9D%B8%EC%83%81%20%ED%8E%B8%EC%84%B1%E2%80%A62%EB%85%84%20%EC%97%B0%EC%86%8D%20%EC%9D%B8%EC%83%81"
         },
         {
-          "title": "15일 국토위 법안소위 개최 '안갯속'… 행정수도 특별법 연내 처리 빨간불 - OhmyNews",
-          "url": "https://search.naver.com/search.naver?where=news&query=15%EC%9D%BC%20%EA%B5%AD%ED%86%A0%EC%9C%84%20%EB%B2%95%EC%95%88%EC%86%8C%EC%9C%84%20%EA%B0%9C%EC%B5%9C%20%27%EC%95%88%EA%B0%AF%EC%86%8D%27%E2%80%A6%20%ED%96%89%EC%A0%95%EC%88%98%EB%8F%84%20%ED%8A%B9%EB%B3%84%EB%B2%95%20%EC%97%B0%EB%82%B4%20%EC%B2%98%EB%A6%AC%20%EB%B9%A8%EA%B0%84%EB%B6%88"
+          "title": "국회의원 ‘수당 인상’엔 與野 한마음…내년 3.9% 셀프로 올린다 - 동아일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%20%E2%80%98%EC%88%98%EB%8B%B9%20%EC%9D%B8%EC%83%81%E2%80%99%EC%97%94%20%E8%88%87%E9%87%8E%20%ED%95%9C%EB%A7%88%EC%9D%8C%E2%80%A6%EB%82%B4%EB%85%84%203.9%25%20%EC%85%80%ED%94%84%EB%A1%9C%20%EC%98%AC%EB%A6%B0%EB%8B%A4"
         },
         {
-          "title": "정쟁에 밀린 '행정수도 특별법'…연내 처리 비상 - SK브로드밴드 회사소개",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%95%EC%9F%81%EC%97%90%20%EB%B0%80%EB%A6%B0%20%27%ED%96%89%EC%A0%95%EC%88%98%EB%8F%84%20%ED%8A%B9%EB%B3%84%EB%B2%95%27%E2%80%A6%EC%97%B0%EB%82%B4%20%EC%B2%98%EB%A6%AC%20%EB%B9%84%EC%83%81"
+          "title": "내년 국회의원 수당 3.9% 인상 편성…확정 절차 남아 - 이투데이",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%20%EC%88%98%EB%8B%B9%203.9%25%20%EC%9D%B8%EC%83%81%20%ED%8E%B8%EC%84%B1%E2%80%A6%ED%99%95%EC%A0%95%20%EC%A0%88%EC%B0%A8%20%EB%82%A8%EC%95%84"
         }
       ],
-      "why": "검색어 '행정수도특별법 내용' 네이버 월 15회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 14건",
-      "score": 74.3
+      "why": "검색어 '국회의원 연봉' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 17건",
+      "score": 77.2
     }
   ],
-  "updated": "2026-12-14T20:33+09:00",
+  "updated": "2026-12-16T21:24+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 13478,
-        "output_tokens": 4008,
+        "input_tokens": 13674,
+        "output_tokens": 3485,
         "web_searches": 0,
         "calls": 1,
-        "usd": 0.067
+        "usd": 0.0622
       }
     },
     "images": {},
-    "usd": 0.067,
-    "claude_usd": 0.067,
+    "usd": 0.0622,
+    "claude_usd": 0.0622,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.067,
+    "total_usd": 0.0622,
     "total_krw": 90,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
