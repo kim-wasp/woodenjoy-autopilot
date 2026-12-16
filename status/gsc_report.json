@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:55+09:00",
+  "updated": "2026-12-16T21:57+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -46,8 +46,8 @@
         {
           "url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
           "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
-          "position": 48.5,
-          "impressions": 4,
+          "position": 48.8,
+          "impressions": 5,
           "clicks": 1,
           "top_query": "청문회"
         },
@@ -168,6 +168,13 @@
           "position": 78
         },
         {
+          "query": "청문회 영어로",
+          "url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 50
+        },
+        {
           "query": "탄핵소추 뜻",
           "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
           "impressions": 1,
@@ -238,12 +245,12 @@
         }
       ],
       "week": {
-        "clicks": 2,
-        "impressions": 36,
-        "prev_clicks": 1,
-        "prev_impressions": 34,
-        "from": "2026-12-07",
-        "to": "2026-12-13"
+        "clicks": 1,
+        "impressions": 33,
+        "prev_clicks": 2,
+        "prev_impressions": 25,
+        "from": "2026-12-08",
+        "to": "2026-12-14"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
@@ -325,6 +332,13 @@
           "position": 78
         },
         {
+          "query": "청문회 영어로",
+          "url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
+          "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
+          "impressions": 1,
+          "position": 50
+        },
+        {
           "query": "탄핵소추 뜻",
           "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
           "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
@@ -360,25 +374,25 @@
           "position": 47
         }
       ],
-      "pages": 21,
+      "pages": 22,
       "clicks28": 3,
-      "impressions28": 115
+      "impressions28": 117
     },
     "forsmartlife": {
       "top": [
         {
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
-          "position": 8.1,
-          "impressions": 151,
+          "position": 8.0,
+          "impressions": 152,
           "clicks": 4,
           "top_query": "석류 씨 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "position": 10.4,
-          "impressions": 74,
+          "position": 11.1,
+          "impressions": 79,
           "clicks": 3,
           "top_query": "당뇨"
         },
@@ -455,6 +469,14 @@
           "top_query": "치매 안 걸리는 방법"
         },
         {
+          "url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
+          "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
+          "position": 19.5,
+          "impressions": 4,
+          "clicks": 0,
+          "top_query": "수면안대 부작용"
+        },
+        {
           "url": "https://forsmartlife.com/spring-fatigue-causes/",
           "title": "",
           "position": 28.2,
@@ -474,14 +496,6 @@
           "url": "https://forsmartlife.com/about/",
           "title": "",
           "position": 1.3,
-          "impressions": 3,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
-          "url": "https://forsmartlife.com/contact/",
-          "title": "",
-          "position": 1.7,
           "impressions": 3,
           "clicks": 0,
           "top_query": ""
@@ -631,6 +645,16 @@
       ],
       "page2": [
         {
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "dir": "content/forsmartlife/2026-11-25-daebong-persimmon-sugar-portion-diabetes-stomach",
+          "position": 11.1,
+          "impressions": 79,
+          "clicks": 3,
+          "ctr": 3.8,
+          "top_query": "당뇨"
+        },
+        {
           "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
           "title": "",
           "dir": "",
@@ -649,20 +673,30 @@
           "clicks": 0,
           "ctr": 0,
           "top_query": "ru21 복용법"
+        },
+        {
+          "url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
+          "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
+          "dir": "content/forsmartlife/2026-12-04-sleep-mask-bedroom-light-checklist-caution",
+          "position": 19.5,
+          "impressions": 4,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": "수면안대 부작용"
         }
       ],
       "low_ctr": [],
       "week": {
         "clicks": 4,
-        "impressions": 99,
+        "impressions": 81,
         "prev_clicks": 0,
-        "prev_impressions": 114,
-        "from": "2026-12-07",
-        "to": "2026-12-13"
+        "prev_impressions": 140,
+        "from": "2026-12-08",
+        "to": "2026-12-14"
       },
       "fix": [
-        "구글 색인 안 된 글 4편 → 관리화면 검색 색인에서 요청",
-        "'https://forsmartlife.com/tomato-health-benefits-eating-tips/' 16.4위 (검색어 '익힌 토마토 효능') → 본문 보강하면 1페이지 가능"
+        "구글 색인 안 된 글 5편 → 관리화면 검색 색인에서 요청",
+        "'대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배' 11.1위 (검색어 '당뇨') → 본문 보강하면 1페이지 가능"
       ],
       "losers": [],
       "winners": [
@@ -866,6 +900,13 @@
           "position": 3
         },
         {
+          "query": "당류",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "impressions": 1,
+          "position": 3
+        },
+        {
           "query": "대봉감",
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
@@ -1034,6 +1075,13 @@
           "position": 77
         },
         {
+          "query": "수면안대 부작용",
+          "url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
+          "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
+          "impressions": 1,
+          "position": 30
+        },
+        {
           "query": "춘곤증",
           "url": "https://forsmartlife.com/spring-fatigue-causes/",
           "title": "",
@@ -1064,7 +1112,7 @@
       ],
       "pages": 46,
       "clicks28": 8,
-      "impressions28": 356
+      "impressions28": 365
     },
     "infobay": {
       "top": [
@@ -1075,6 +1123,14 @@
           "impressions": 5,
           "clicks": 0,
           "top_query": ""
+        },
+        {
+          "url": "http://myinfobay.com/",
+          "title": "",
+          "position": 1,
+          "impressions": 1,
+          "clicks": 0,
+          "top_query": ""
         }
       ],
       "queries": [],
@@ -1082,14 +1138,14 @@
       "low_ctr": [],
       "week": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "prev_clicks": 0,
         "prev_impressions": 2,
-        "from": "2026-12-07",
-        "to": "2026-12-13"
+        "from": "2026-12-08",
+        "to": "2026-12-14"
       },
       "fix": [
-        "구글 색인 안 된 글 18편 → 관리화면 검색 색인에서 요청"
+        "구글 색인 안 된 글 19편 → 관리화면 검색 색인에서 요청"
       ],
       "losers": [],
       "winners": [],
@@ -1098,9 +1154,9 @@
       "decay": [],
       "cannibal": [],
       "all_queries": [],
-      "pages": 1,
+      "pages": 2,
       "clicks28": 0,
-      "impressions28": 5
+      "impressions28": 6
     }
   },
   "sent": "2026-12-07"
