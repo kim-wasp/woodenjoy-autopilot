@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-16-impact-drill-vs-hammer-drill-concrete",
   "site": "woodenjoy",
   "title": "해머드릴 임팩드릴 차이, 임팩드릴 샀는데 알고 보니 드라이버?",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-16T23:36+09:00",
   "requested_topic": "임팩드릴 해머드릴 차이, 콘크리트에 임팩 쓰면 생기는 일",
   "keywords": {
@@ -261,7 +261,7 @@
     "usd": 2.0263,
     "claude_usd": 2.8244,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "previous_usd": 2.1425,
     "total_usd": 4.1688,
