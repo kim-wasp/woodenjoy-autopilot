@@ -52,7 +52,7 @@ def due_slots(site, st):
     today = now.strftime("%Y-%m-%d")
     done = set((st.get(site["id"]) or {}).get("slots_done", []))
     out = []
-    for t in cfg.get("times", ["21:30"]):
+    for t in cfg.get("times", ["21:30"]) + cfg.get("cp_times", []):
         hh, mm = map(int, t.split(":"))
         if (now.hour, now.minute) >= (hh, mm) and f"{today} {t}" not in done and now.hour - hh < 3:
             out.append(f"{today} {t}")
@@ -114,15 +114,76 @@ def make(site, st):
     return kind, posts, res.get("topic_tag", ""), probs, (sseol or {}).get("id")
 
 
-def _publish(tok, text, reply_to=None, tag=None):
+CP_NOTE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+
+
+def cp_candidates(site, st, n=40):
+    """12/16 사장님: 우드엔조이 주제에 맞는 쿠팡 상품을 먼저 고르고 그 상품에 맞는 수다 글을 하루 1~2개.
+    후보 = topics/coupang_links.json 에서 링크가 있고 상품이 검색어와 맞는 것(coupang.relevant), 최근 14일에 안 쓴 것"""
+    import coupang
+    from generate import coupang_items
+    used = {h.get("cp_key") for h in (st.get(site["id"]) or {}).get("history", [])[-28:] if h.get("cp_key")}
+    out = []
+    for it in coupang_items(site):
+        if not it.get("url") or it.get("key") in used or not it.get("picked"):
+            continue
+        if not coupang.relevant(it["picked"], it.get("search") or it.get("name") or ""):
+            continue
+        out.append(it)
+    return out[-n:]
+
+
+def make_cp(site, st):
+    from generate import THREADS_GUIDE, site_profile, th_problems, threads_hook_block
+    cands = cp_candidates(site, st)
+    if not cands:
+        return "쿠팡 수다", [], "", ["고를 쿠팡 상품 없음"], None
+    hist = (st.get(site["id"]) or {}).get("history", [])[-12:]
+    lst = "\n".join(f"- {c['key']}: {c.get('name')} (실제 상품: {c['picked'][:40]}){' / ' + c['note'] if c.get('note') else ''}" for c in cands)
+    prompt = "\n\n".join([
+        f"[사이트]\n{site_profile(site)}", f"[지금] {now_kst():%Y-%m-%d %H:%M} (계절, 요즘 날씨에 맞는 상품을 고르세요)",
+        THREADS_GUIDE, skills.block("threads-kr"), threads_hook_block(site), HUMAN,
+        "[이번 글 종류: 쿠팡 수다 — 12/16 사장님]\n"
+        "1) 아래 상품 목록에서 지금 계절, 우드엔조이 주제(셀프 집수리, 원목, 생활 수리)에 제일 맞는 상품 하나를 고르세요(cp_key).\n"
+        "2) 그 상품이 필요해지는 집 안 장면 하나로 수다 글 본문을 써요. 광고 문구, 상품 칭찬, 효과 약속 금지. 상품 종류 이름(예: 틈막이 패드, 탄성줄눈)은 본문에 자연스럽게 한 번.\n"
+        "3) 1인칭 사용 경험 지어내기 금지(써 봤어, 샀더니 금지). '이런 집 많더라', '다들 이거 모르고 사더라' 같은 관찰 시점으로.\n"
+        "4) 본문 마지막 줄은 스하리를 부르는 한 줄 + 질문. 예: '스하리 해 주면 반하리 꼭 갈게, 너네 집은 어느 쪽이야?' 같은 식으로 매번 다르게.\n"
+        "5) posts 는 본문 1개만(200자 이내). 링크, 쿠팡, 해시태그는 본문에 쓰지 않아요(링크 댓글은 프로그램이 붙여요).",
+        "[쿠팡 상품 목록 — 여기서만 고르기]\n" + lst,
+        "[최근 수다 글 첫 줄 — 겹치지 않게]\n" + "\n".join(h.get("first", "") for h in hist) if hist else "",
+        '출력 JSON: {"cp_key": "목록의 키", "why_line": "이 상품을 고를 때 볼 것 한 줄(반말, 30자 이내)", "hooks": ["첫 줄 후보 3개"], "hook_scores": [8, 7, 9], "posts": ["본문"], "topic_tag": "주제 태그 1개"}'])
+    model = (site.get("llm") or {}).get("model")
+    res = llm.ask_json("너는 이 스레드 계정을 운영하는 사람이야. JSON만 출력해.", prompt, model=model, web_search=False, max_tokens=1500,
+                       mock_name="threads_extra_cp")
+    item = next((c for c in cands if c["key"] == res.get("cp_key")), None)
+    posts = [p for p in (res.get("posts") or []) if p][:1]
+    probs = th_problems(posts, res.get("topic_tag")) if posts else ["본문 없음"]
+    if not item:
+        probs.append("목록에 없는 상품")
+    if any("http" in p or "쿠팡" in p for p in posts):
+        probs.append("본문에 링크나 쿠팡")
+    if posts and not probs:
+        import judge
+        posts, _ = judge.judge_hook(site, posts, res.get("hooks"))
+        probs = th_problems(posts, res.get("topic_tag"))
+    if item and posts:
+        why = (res.get("why_line") or "").strip()
+        posts = posts[:1] + [f"{CP_NOTE}\n\n{item.get('name')} 가격, 후기 보기 👉 {item['url']}" + (f"\n\n{why}" if why else "")]
+    return "쿠팡 수다", posts, res.get("topic_tag", ""), probs, (item or {}).get("key")
+
+
+def _publish(tok, text, reply_to=None, tag=None, card=None):
     data = {"media_type": "TEXT", "text": text, "access_token": tok}
+    if card:
+        data["link_attachment"] = card
     if reply_to:
         data["reply_to_id"] = reply_to
     if tag:
         data["topic_tag"] = tag
     c = requests.post(f"{TH}/me/threads", data=data, timeout=30)
-    if c.status_code >= 400 and tag:
-        data.pop("topic_tag")
+    if c.status_code >= 400 and (tag or card):
+        data.pop("topic_tag", None)
+        data.pop("link_attachment", None)
         c = requests.post(f"{TH}/me/threads", data=data, timeout=30)
     if c.status_code >= 400:
         raise RuntimeError(f"{c.status_code} {c.text[:200]}")
@@ -147,7 +208,13 @@ def due(dry=False):
             continue
         slot = slots[0]
         log(f"[{sid}] 수다 글 차례: {slot}")
-        kind, posts, tag, probs, sseol_id = make(site, st)
+        is_cp = slot.split(" ")[1] in ((site.get("threads_extra") or {}).get("cp_times") or [])
+        cp_key = None
+        if is_cp:
+            kind, posts, tag, probs, cp_key = make_cp(site, st)
+            sseol_id = None
+        else:
+            kind, posts, tag, probs, sseol_id = make(site, st)
         rec = st.setdefault(sid, {"slots_done": [], "history": []})
         if probs or len(posts) < 1:
             log(f"  점검을 못 넘어서 이번 차례는 건너뛰어요: {probs}")
@@ -162,13 +229,19 @@ def due(dry=False):
             ids.append(_publish(tok, posts[0], tag=tag.replace("#", "").strip()[:50] or None))
             if len(posts) > 1:
                 time.sleep(3)
-                ids.append(_publish(tok, posts[1], reply_to=ids[0]))
+                card = None
+                if cp_key:
+                    import re as _re
+                    m = _re.search(r"https://link\.coupang\.com\S+", posts[1])
+                    card = m.group(0) if m else None
+                ids.append(_publish(tok, posts[1], reply_to=ids[0], card=card))
         except Exception as e:  # noqa: BLE001
             log(f"  올리기 실패: {e}")
         rec["slots_done"] = (rec["slots_done"] + [slot])[-60:]
         if ids:
             rec["history"] = (rec["history"] + [{"at": now_kst().isoformat(timespec="minutes"), "kind": kind, "ids": ids,
-                                                  "first": posts[0].split("\n")[0][:60], "text": posts[0][:200]}])[-60:]
+                                                  "first": posts[0].split("\n")[0][:60], "text": posts[0][:200],
+                                                  **({"cp_key": cp_key} if cp_key else {})}])[-60:]
             log(f"  올림: {posts[0].splitlines()[0]}")
             if sseol_id:
                 import threads_sseol
