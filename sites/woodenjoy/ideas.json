@@ -1,20 +1,60 @@
 {
-  "ideas": [],
-  "updated": "2026-11-13T09:28+09:00",
+  "ideas": [
+    {
+      "title": "임팩드릴 해머드릴 차이, 콘크리트에 임팩 쓰면 생기는 일",
+      "keyword": "임팩드릴 해머드릴 차이",
+      "angle": "임팩드릴·해머드릴·일반드릴은 뭐가 달라서, 벽에 구멍 뚫을 때는 어떤 걸 어떻게 써야 할까?",
+      "facts": "일반드릴은 회전만 합니다. 임팩은 회전 방향으로 타격해서 나사 체결에 강합니다. 해머드릴은 앞뒤(축 방향)로 타격해서 콘크리트·벽돌용입니다. 임팩으로 콘크리트를 뚫으면 시간이 오래 걸리고 비트와 공구에 무리가 갑니다. 콘크리트용 비트를 끼우고, 비트가 자리 잡은 뒤에 해머 기능을 켜서 수직으로 뚫습니다. 타일은 해머 기능을 켜면 깨질 수 있습니다. 제조사마다 이름 기준이 달라서, 해머 모드가 있는지 제품 설명서로 확인해야 합니다. 벽 속에 전선이나 배관이 있을 수 있어 스위치·콘센트·수도꼭지 주변은 피합니다.",
+      "links": [
+        {
+          "title": "농민신문 [수리수리 집고치기] 해머드릴 사용법",
+          "url": "https://www.nongmin.com/article/20260706500608"
+        },
+        {
+          "title": "ToolGear - 해머드릴과 일반 드릴의 차이, 쉽게 이해하기",
+          "url": "https://toolgear.co.kr/hammer-drill-vs-drill/"
+        },
+        {
+          "title": "ToolGear - 드릴 비트 종류 완벽 가이드(SDS 비트, 타일 해머 기능 주의)",
+          "url": "https://toolgear.co.kr/drill-bit-types-guide/"
+        },
+        {
+          "title": "디월트 고객지원 - 드릴드라이버와 임팩 드라이버의 차이점",
+          "url": "https://support.dewalt.com/hc/ko/articles/360013599593-%EB%93%9C%EB%A6%B4%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84%EC%99%80-%EC%9E%84%ED%8C%A9-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90%EC%9D%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80%EC%9A%94"
+        },
+        {
+          "title": "ToolGear - 임팩 드라이버 전동드릴 차이 작업별 정리",
+          "url": "https://toolgear.co.kr/impact-driver-drill-difference/"
+        }
+      ],
+      "metrics": {
+        "news_24h": 0,
+        "naver_month": 40
+      },
+      "why": "사장님 글감 · 조사 완료, 네이버 월간 검색 40회",
+      "mine": true,
+      "request": "임팩드릴 해머드릴 일반드릴 차이점, 용도, 사용법"
+    }
+  ],
+  "updated": "2026-12-16T11:04+09:00",
   "cost": {
     "claude": {
-      "claude-opus-5-5": {
-        "input_tokens": 5988,
-        "output_tokens": 1473,
-        "web_searches": 4,
+      "claude-sonnet-5-5": {
+        "input_tokens": 48806,
+        "output_tokens": 2135,
+        "web_searches": 3,
         "calls": 1,
-        "usd": 0.0934
+        "usd": 0.149
       }
     },
     "images": {},
-    "usd": 0.0934,
-    "total_usd": 0.0934,
-    "total_krw": 130,
+    "usd": 0.149,
+    "claude_usd": 0.1578,
+    "google_usd": 0.0,
+    "other_usd": 0.0,
+    "google_krw": 0,
+    "total_usd": 0.149,
+    "total_krw": 210,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
