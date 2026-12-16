@@ -1,0 +1,271 @@
+{
+  "id": "forsmartlife/2026-12-16-cough-lasting-3-weeks-cold-vs-warning-signs",
+  "site": "forsmartlife",
+  "title": "기침 오래 가요, 감기약 끝났는데 기침만 남을 때 신호 3가지",
+  "status": "draft",
+  "created_at": "2026-12-16T10:37+09:00",
+  "requested_topic": "기침이 오래 간다면 감기 기침과 구분할 신호 3가지와 병원 기준\n카테고리: 증상 관리\n이 글이 답할 질문: 기침이 길어질 때 일반적인 생활 관리로 볼 수 있는 경우와 진료가 필요한 위험 신호는 무엇인지\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 200회, 12월 시기 주제, 네이버 검색 최근 2주 +2%(데이터랩)",
+  "keywords": {
+    "main": "기침 오래 가요",
+    "sub": [
+      "기침 3주 이상",
+      "감기 후 기침",
+      "오래가는 기침 병원 기준",
+      "마른기침 계속",
+      "아급성 기침",
+      "식도염 기침"
+    ]
+  },
+  "brief": {
+    "reader": "감기약을 다 먹었는데 기침만 2~3주째 남아 있는 30~60대 성인",
+    "question": "기침이 길어질 때 집에서 지켜봐도 되는 경우와 진료가 필요한 위험 신호는 무엇인가",
+    "answer": "기침이 3주를 넘었거나, 감기 증상 없이 기침만 이어지거나, 피 섞인 가래·숨참·체중 감소 같은 경고 증상이 있으면 진료로 원인을 확인하고, 경고 증상은 기간과 상관없이 먼저 병원에 가요",
+    "out_of_scope": "영유아·소아 기침, 약 이름·용량, 코로나·독감 치료, 원인 질환별 치료법",
+    "next_action": "기침 시작 날짜를 메모하고 3주가 되는 날을 달력에 표시해 두기"
+  },
+  "why_this_topic": "네이버 월간 검색 200회, 12월 시기 주제, 네이버 검색 최근 2주 +2%(데이터랩)",
+  "reader_research": {
+    "questions": [
+      "열은 없고 기침만 계속되는데 그래도 병원 가야 하나요?",
+      "기침이 8주가 될 때까지 기다려도 되나요?",
+      "감기 뒤 3주 넘게 기침하면 폐렴인가요?"
+    ],
+    "reviews": [
+      "약을 먹어도 소용없어서 바꿔가며 먹어도 똑같다는 질문, 병원에서 폐렴은 아니라고 약만 받아왔는데 나아지지 않는다는 질문 (닥터나우 Q&A, 실패 사례)",
+      "기침약을 먹어도 괜찮아지지 않고 기침하면 눈물이 날 정도라며 감기 후유증인지 묻는 질문 (닥터나우 Q&A, 실패 사례). 잘 된 후기는 이번 검색에서 확인하지 못함"
+    ],
+    "issue": "없음 (이번 검색에서 기침 관련 새 제도·뉴스는 확인하지 못했고, 12월 시기 주제로만 골랐어요)"
+  },
+  "title_candidates": [
+    {
+      "title": "기침 오래 가요, 감기약 끝났는데 기침만 남을 때 신호 3가지",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "기침 3주 넘으면 감기 후유증일까요? 병원 가는 기준",
+      "pattern": "결론 먼저",
+      "score": 7
+    },
+    {
+      "title": "오래가는 기침, 열 없다고 감기 후유증으로 넘기면 놓치는 것",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "기침 오래갈 때 병원 3주 vs 8주, 어느 기준이 맞을까",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "기침 오래 가요, 8주 기다리다 경고 증상을 놓치는 경우",
+      "pattern": "실수·손해",
+      "score": 8
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "기침 오래 가요, 감기약 끝났는데 기침만 남을 때 신호 3가지",
+      "before_score": 9,
+      "best": "기침 오래 가요, 감기약 끝났는데 기침만 남을 때 신호 3가지",
+      "best_score": 9,
+      "scores": [
+        {
+          "title": "기침 오래 가요, 감기약 끝났는데 기침만 남을 때 신호 3가지",
+          "score": 9
+        },
+        {
+          "title": "기침 3주 넘으면 감기 후유증일까요? 병원 가는 기준",
+          "score": 6
+        },
+        {
+          "title": "오래가는 기침, 열 없다고 감기 후유증으로 넘기면 놓치는 것",
+          "score": 7
+        },
+        {
+          "title": "기침 오래갈 때 병원 3주 vs 8주, 어느 기준이 맞을까",
+          "score": 8
+        },
+        {
+          "title": "기침 오래 가요, 8주 기다리다 경고 증상을 놓치는 경우",
+          "score": 8
+        }
+      ]
+    }
+  },
+  "experiment": {
+    "title": "짜증 나는 순간 한 장면"
+  },
+  "title_research": "상위 글(기침 3주 이상 감기와 다른 신호, 기침 오래갈 때 병원 가야 하는 기준, 누우면 심해지는 기침)은 3주·8주 구분과 병원 기준을 일반론으로 나열하는 데 그침 / 우리는 '감기약 끝났는데 기침만 남은' 장면에서 시작해 기간·패턴·동반 증상 3가지 판단 기준, 기간과 상관없이 가야 하는 경고 증상, 집에서 지켜봐도 되는 조건과 한계를 표와 체크리스트로 따로 제시",
+  "meta_description": "감기약이 끝났는데 기침만 남았다면 3주가 첫 갈림길이에요. 감기 기침과 다른 신호 3가지, 기간과 상관없이 병원에 가야 하는 경고 증상, 진료 전 적어 둘 항목을 표로 정리했어요.",
+  "hero_prompt": "Candid smartphone snapshot of a Korean man in his 40s sitting on a living room sofa in the evening, holding a warm mug with a hand near his chest as if he just coughed, a phone with a calendar app on the table beside him, soft uneven winter light from a window, slightly off-center framing, face not in close-up, no text, no pills or products as the main subject",
+  "thumb_text": "",
+  "category": "증상 관리",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "겨울 아침 주방 식탁에서 가볍게 기침하는 중년 여성과 벽에 걸린 달력",
+      "prompt": "Candid smartphone snapshot of a Korean middle-aged woman sitting at a home kitchen table in winter morning light, a mug and a wall calendar in the background, one hand loosely covering her mouth as if coughing lightly, slightly off-center framing, lived-in surroundings, face not in close-up, not a stock photo, no text, no pills or products as the main subject"
+    },
+    {
+      "file": "photo2.jpg",
+      "alt": "병원 대기실 의자에 앉아 진료를 기다리는 사람들",
+      "prompt": "Candid smartphone snapshot of a clinic waiting room in Korea with a few adults sitting on benches, one person in the distance wearing a mask, natural uneven light from a window, slightly off-center framing, real lived-in surroundings, faces not in close-up, no text, no medical gore"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "국가건강정보포털 기침(성인)",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6253"
+    },
+    {
+      "title": "국가건강정보포털 백일해",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6676"
+    },
+    {
+      "title": "대한결핵 및 호흡기학회 2020 개정 기침진료지침(요약본)",
+      "url": "https://new.lungkorea.org/common/fileDownload/only/board/eyJpdiI6InJ5NmMzc3NISFNjWlp3c0xoUkRhbFE9PSIsInZhbHVlIjoidjBqd0NOYnBPaVkxME91aEVUeDAyZz09IiwibWFjIjoiOTM2NDgxMTkwMzM0NGQ5MTc5MDI2ZjhlYTk2ZGQ2OWRkOGVjYjkwMzFlNDk1NmRjNDM5OWU4MDY0M2Y4NzFmOCIsInRhZyI6IiJ9?field=1"
+    },
+    {
+      "title": "대한결핵 및 호흡기학회 기침 안내",
+      "url": "https://www.lungkorea.org/general/syndrome/syndrome_01_b.php"
+    },
+    {
+      "title": "대한천식알레르기학회 성인 만성기침 바로알기",
+      "url": "https://www.allergy.or.kr/content/member/file/230308.pdf?t=1743453031"
+    },
+    {
+      "title": "서울대학교병원 예방접종별 세부정보 백일해",
+      "url": "https://m.health4u.snu.ac.kr/healthCare/Inoculation/shotDetails/_/11359/view.do"
+    },
+    {
+      "title": "서울아산병원 백일해",
+      "url": "https://m.amc.seoul.kr/asan/mobile/healthinfo/disease/diseaseDetail.do?contentId=31666&diseaseKindId=C000001"
+    },
+    {
+      "title": "멎지 않는 기침, 3주 이상 지속되면 (서울대 건강 아카이브)",
+      "url": "https://hqcenter.snu.ac.kr/archives/4096"
+    },
+    {
+      "title": "잘 낫지 않는 기침, 원인은? (서울대 건강 아카이브, 헬스조선 기사)",
+      "url": "https://hqcenter.snu.ac.kr/archives/31138"
+    },
+    {
+      "title": "기침, 8주 이상 지속된다?…만성 기침 (코리아헬스로그)",
+      "url": "https://www.koreahealthlog.com/news/articleView.html?idxno=51939"
+    },
+    {
+      "title": "[진료실에서] 감기약을 먹어도 기침이 낫지 않는다면? (대구일보)",
+      "url": "https://v.daum.net/v/20260719170003889"
+    }
+  ],
+  "platforms": [
+    "blog"
+  ],
+  "blog_platform": "wordpress",
+  "instagram": null,
+  "threads": null,
+  "revision": 2,
+  "signature": {
+    "myth_check": [
+      {
+        "myth": "감기 기침은 한 달 가도 정상이에요",
+        "fact": "3주 이상 8주 미만은 아급성 기침으로 분류하고 진료 때 흉부 X선 검사를 하도록 권고해요",
+        "source": "대한결핵 및 호흡기학회 2020 개정 기침진료지침(요약본)"
+      },
+      {
+        "myth": "열이 없으면 병원 안 가도 돼요",
+        "fact": "감기 증세 없이 기침만 3주 이상이면 감기 외 질환을 의심해야 해요",
+        "source": "멎지 않는 기침, 3주 이상 지속되면 (서울대 건강 아카이브)"
+      },
+      {
+        "myth": "8주 지나야 병원에 가는 거예요",
+        "fact": "8주는 만성기침의 분류 기준이고, 경고 증상은 기간과 상관없이 흉부 X선 검사 대상이에요",
+        "source": "대한결핵 및 호흡기학회 2020 개정 기침진료지침(요약본)"
+      },
+      {
+        "myth": "기침은 세게 해서 뱉어야 시원해요",
+        "fact": "일부러 세게 기침하면 성대와 후두에 미세한 염증이 생겨 더 나빠질 수 있어요",
+        "source": "잘 낫지 않는 기침, 원인은? (서울대 건강 아카이브, 헬스조선 기사)"
+      }
+    ]
+  },
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 10.0,
+      "left": []
+    },
+    "sns": {}
+  },
+  "factcheck": {
+    "checked": 13,
+    "missing": [],
+    "at": "2026-12-16T10:37+09:00"
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-16T10:37+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-16T10:36+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 4817자 (기준 2,500~3,500자)"
+    },
+    {
+      "at": "2026-12-16T10:36+09:00",
+      "kind": "블로그: 출처에서 못 찾은 숫자 'N명' → 출처에 적힌 숫자로 고치거나, 그 숫자가 나온 출처를 sources 에 넣거나, 문장에서 빼기",
+      "text": "블로그: 출처에서 못 찾은 숫자 '100명' → 출처에 적힌 숫자로 고치거나, 그 숫자가 나온 출처를 sources 에 넣거나, 문장에서 빼기"
+    },
+    {
+      "at": "2026-12-16T10:37+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 2482자 (기준 2,500~3,500자)"
+    },
+    {
+      "at": "2026-12-16T10:37+09:00",
+      "kind": "블로그: '## 참고 자료' 출처 목록이 없어요",
+      "text": "블로그: '## 참고 자료' 출처 목록이 없어요"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 17736,
+        "output_tokens": 12776,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.0082
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 208842,
+        "output_tokens": 46732,
+        "web_searches": 6,
+        "calls": 7,
+        "usd": 0.945
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 3,
+        "usd": 0.201
+      }
+    },
+    "usd": 1.1542,
+    "claude_usd": 0.8303,
+    "google_usd": 0.201,
+    "other_usd": 0.0,
+    "google_krw": 281,
+    "total_usd": 1.1542,
+    "total_krw": 1620,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
