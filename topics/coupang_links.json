@@ -650,6 +650,32 @@
       "picked": "epdm 고무 문풍지 문틈 가리개 외풍차단 창문 방문 틈새막이 테이프 총 5m 창문외풍 현관문틈",
       "price": 5660.0,
       "rocket": false
+    },
+    {
+      "key": "3",
+      "name": "충전 해머드릴 (진동드릴, 해머 모드 링 있는 것)",
+      "search": "충전 해머드릴 진동드릴 3모드",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9666616244&itemId=28900680385&vendorItemId=95832960001&traceid=V0-153-14122c686a52f582&clickBeacon=fb24dff0-f94a-11f1-bcfb-5b19b074b88a%7E3&requestid=20261216211946073043403043&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (12/16) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-16-impact-drill-vs-hammer-drill-concrete",
+      "after": "해머 기능 링이 있는 드릴로 고르면 돼요",
+      "site": "woodenjoy",
+      "picked": "QZMY 21V BLDC 무선 충전식 해머드릴 파쇄/타격/천공 3IN1 산업용 전동 함마드릴 4.0Ah 배터리 2개, 1개",
+      "price": 139000,
+      "rocket": true
+    },
+    {
+      "key": "sds-plus",
+      "name": "SDS-plus 로터리 해머드릴",
+      "search": "SDS plus 로터리 해머드릴",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9729905784&itemId=29116754712&vendorItemId=91685243462&traceid=V0-153-ad475654f2abc157&requestid=20261216211946492109525382&token=31850C%7CMIXED&pt=0&slot=6",
+      "status": "API 자동 (12/16) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-16-impact-drill-vs-hammer-drill-concrete",
+      "after": "해머 기능 링이 있는 드릴로 고르면 돼요",
+      "site": "woodenjoy",
+      "picked": "보쉬 유선 로타리 해머드릴 SDS PLUS GBH2-26 노미",
+      "price": 167500,
+      "rocket": false
     }
   ]
 }
