@@ -1,109 +1,109 @@
 {
   "id": "woodenjoy/2026-12-16-impact-drill-vs-hammer-drill-concrete",
   "site": "woodenjoy",
-  "title": "임팩드릴로 콘크리트 뚫다 드드득 소리만, 때리는 방향이 달라서",
+  "title": "해머드릴 임팩드릴 차이, 임팩드릴 샀는데 알고 보니 드라이버?",
   "status": "draft",
-  "created_at": "2026-12-16T21:21+09:00",
+  "created_at": "2026-12-16T23:36+09:00",
   "requested_topic": "임팩드릴 해머드릴 차이, 콘크리트에 임팩 쓰면 생기는 일",
   "keywords": {
-    "main": "임팩드릴 해머드릴 차이",
+    "main": "해머드릴 임팩드릴 차이",
     "sub": [
       "무선임팩드릴",
-      "콘크리트 벽 구멍",
-      "진동드릴",
-      "로터리 해머"
+      "임팩 드라이버 콘크리트",
+      "함마드릴",
+      "SDS 비트"
     ]
   },
   "brief": {
-    "reader": "선반·TV 거치대를 달려고 무선 임팩드릴로 콘크리트 벽을 뚫다가 구멍이 안 들어가 막힌 사람",
-    "question": "내 임팩드릴로 콘크리트가 왜 안 뚫리고 뭘 써야 하나?",
-    "answer": "육각 소켓 임팩(임팩 드라이버)은 회전 방향으로 때려서 콘크리트를 거의 못 파고, 앞으로 때리는 해머드릴(진동드릴·로터리 해머)이 있어야 뚫려요.",
-    "out_of_scope": "드릴비트 종류 상세(이전 글), 특정 브랜드 모델 추천, 전기 배선 작업",
-    "next_action": "드릴 앞부분(육각/척/SDS)을 확인하고 체크 개수에 따라 대여나 구매 결정"
+    "reader": "콘크리트 벽에 선반·거치대 앙카 구멍을 내려고 '임팩드릴'을 샀거나 사려는 사람",
+    "question": "임팩드릴로 콘크리트를 뚫을 수 있나, 내 공구는 어느 쪽인가",
+    "answer": "척이 6.35mm 육각이면 나사용 임팩 드라이버라서, 콘크리트 앙카 구멍은 앞뒤로 때리는 해머드릴이 맡아요",
+    "out_of_scope": "브랜드별 모델 추천, 전동공구 가격 비교, 앙카 종류별 시공법",
+    "next_action": "가진 공구의 척 모양과 망치 그림부터 확인하고, 없으면 주민센터 공구 대여 목록을 찾아본다"
   },
-  "why_this_topic": "사장님 지정 주제. 네이버 연관 검색어에서 '무선임팩드릴'이 월 710회로 7일 전(350회)보다 103% 늘었고, '전동드릴'은 월 29,500회. 겨울철 실내에서 선반·TV를 다는 사람이 많고, 강화군 공구 무료 대여에서도 임팩트 드릴과 충전 해머드릴이 가장 많이 대여됨(2026-10 보도)",
+  "why_this_topic": "사장님 지정 주제. 네이버 검색광고 키워드 도구에서 '무선임팩드릴'이 7일 전 350회에서 710회로 +103% 늘었고(2026-12-16), '전동드릴'도 월 29,500회예요. 이전 글 두 편이 '때리는 방향'과 '비트'를 다뤘으니 이번에는 이름 혼동과 내 공구 확인법, 사고 빌리는 기준으로 각도를 바꿨어요",
   "reader_research": {
     "questions": [
-      "임팩드라이버로 콘크리트벽에 구멍 가능한가요? (와싸다닷컴 질문)",
-      "해머드릴과 그냥 드릴의 차이점은? (공구프라자 질문과답변)",
-      "임팩 드라이버로 구멍을 뚫을 수 있나요? (ToolGear FAQ)"
+      "임팩드릴로 콘크리트 벽 뚫을 수 있나요?",
+      "해머드릴이랑 임팩드릴 차이가 뭔가요? 선반 하나 달려면 뭐 사야 돼요?",
+      "주민센터 드릴로는 콘크리트가 안 뚫린다는데 해머드릴 빌릴 데 있나요?"
     ],
     "reviews": [
-      "실패: '함마드릴'인 줄 알고 산 550W 드릴이 진동드릴이라 1.5센티 이상 안 들어가고 비트 끝만 닳음 (클리앙)",
-      "성공: 6만원대 드릴이라도 괜찮은 콘크리트 비트로 바꾸니 뚫렸다는 댓글 (클리앙)"
+      "실패: 6mm 칼블럭 구멍을 내려고 일반 전동드릴을 샀더니 하루 종일 갉아야 했고, 주민센터에도 해머드릴이 없었다 (당근마켓 동네생활)",
+      "실패와 해결: 진동드릴로는 앙카 넣을 5센티는커녕 2센티도 힘들었는데 해머드릴(함마드릴)을 대니 쉽게 뚫렸다 (클리앙)"
     ],
-    "issue": "강화군 생활공구 무료 대여 3년간 2071건, 가장 많이 빌린 품목이 임팩트 드릴과 충전 해머드릴 (신아일보, 2026-10)"
+    "issue": "겨울철 실내 셀프 작업이 늘면서 '무선임팩드릴' 검색이 일주일 새 약 2배 (네이버 키워드 도구 350→710회, 2026-12-16)"
   },
   "title_candidates": [
     {
-      "title": "임팩드릴 해머드릴 차이, 토크 센 임팩이 콘크리트는 갉기만 해요",
+      "title": "해머드릴 임팩드릴 차이, 임팩드릴 샀는데 알고 보니 드라이버?",
       "pattern": "반전",
       "score": 9
     },
     {
-      "title": "임팩드릴 해머드릴 차이, 육각 소켓이면 콘크리트 앞에서 멈춰요",
-      "pattern": "결론 먼저",
+      "title": "해머드릴 임팩드릴 차이, 6mm 칼블럭 구멍에 하루 걸리는 쪽",
+      "pattern": "숫자·기준",
       "score": 8
     },
     {
-      "title": "임팩드릴 해머드릴 차이, 앙카 구멍 5센티에 비트 끝만 닳는 쪽",
-      "pattern": "숫자·기준",
-      "score": 7
-    },
-    {
-      "title": "임팩드릴로 콘크리트 뚫다 드드득 소리만, 때리는 방향이 달라서",
-      "pattern": "짜증 장면",
-      "score": 7
-    },
-    {
-      "title": "임팩드릴 vs 해머드릴, 구멍 몇 개면 사기 전에 3일 무료 대여",
+      "title": "해머드릴 vs 임팩드릴, 콘크리트 2센티도 못 들어가는 이유",
       "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "해머드릴 임팩드릴 차이, 타일 벽에 해머부터 켜면 쪼개지는 이유",
+      "pattern": "실수·손해",
+      "score": 7
+    },
+    {
+      "title": "해머드릴 임팩드릴 차이, 비트만 빙빙 도는 벽 앞에서",
+      "pattern": "짜증 장면",
       "score": 7
     }
   ],
   "title_judge": {
     "model": "claude-haiku-5-5",
     "title": {
-      "before": "임팩드릴 해머드릴 차이, 토크 센 임팩이 콘크리트는 갉기만 해요",
-      "before_score": 6,
-      "best": "임팩드릴로 콘크리트 뚫다 드드득 소리만, 때리는 방향이 달라서",
-      "best_score": 8,
+      "before": "해머드릴 임팩드릴 차이, 임팩드릴 샀는데 알고 보니 드라이버?",
+      "before_score": 8,
+      "best": "해머드릴 임팩드릴 차이, 6mm 칼블럭 구멍에 하루 걸리는 쪽",
+      "best_score": 9,
       "scores": [
         {
-          "title": "임팩드릴 해머드릴 차이, 토크 센 임팩이 콘크리트는 갉기만 해요",
-          "score": 6
-        },
-        {
-          "title": "임팩드릴 해머드릴 차이, 육각 소켓이면 콘크리트 앞에서 멈춰요",
-          "score": 7
-        },
-        {
-          "title": "임팩드릴 해머드릴 차이, 앙카 구멍 5센티에 비트 끝만 닳는 쪽",
-          "score": 6
-        },
-        {
-          "title": "임팩드릴로 콘크리트 뚫다 드드득 소리만, 때리는 방향이 달라서",
+          "title": "해머드릴 임팩드릴 차이, 임팩드릴 샀는데 알고 보니 드라이버?",
           "score": 8
         },
         {
-          "title": "임팩드릴 vs 해머드릴, 구멍 몇 개면 사기 전에 3일 무료 대여",
+          "title": "해머드릴 임팩드릴 차이, 6mm 칼블럭 구멍에 하루 걸리는 쪽",
+          "score": 9
+        },
+        {
+          "title": "해머드릴 vs 임팩드릴, 콘크리트 2센티도 못 들어가는 이유",
           "score": 7
+        },
+        {
+          "title": "해머드릴 임팩드릴 차이, 타일 벽에 해머부터 켜면 쪼개지는 이유",
+          "score": 8
+        },
+        {
+          "title": "해머드릴 임팩드릴 차이, 비트만 빙빙 도는 벽 앞에서",
+          "score": 6
         }
-      ],
-      "changed": true
+      ]
     },
     "hook": {
-      "before": "드드득 소리는 공사장인데 구멍은 점 하나 ㅋㅋ",
-      "before_score": 8,
-      "best": "드드득 소리는 공사장인데 구멍은 점 하나 ㅋㅋ",
-      "best_score": 8
+      "before": "공구 하나만 산다면 임팩이야 해머야?",
+      "before_score": 7,
+      "best": "임팩드릴 샀는데 척이 육각이야?",
+      "best_score": 9,
+      "changed": true
     }
   },
   "experiment": {},
-  "title_research": "상위 제목들은 '임팩드릴 해머드릴 차이 총정리·비교·용도'처럼 원리 설명에서 끝남 / 우리는 쇼핑몰에서 '임팩드릴'이란 이름이 서로 다른 공구 두 개에 붙어 헷갈리는 점, 충전 해머드릴과 로터리 해머의 차이, 주민센터 무료 대여까지 채우고 제목에는 '토크가 센데 콘크리트엔 진다'는 반전을 앞에 둠",
-  "meta_description": "쇼핑몰의 '임팩드릴'은 사실 공구 두 가지예요. 육각 소켓이면 콘크리트를 못 파는 이유, 진동드릴은 10mm 이하까지라는 기준, 살지 빌릴지 정하는 체크리스트까지.",
-  "hero_prompt": "A slightly tilted, casual smartphone photo inside a Korean apartment: a bare gray concrete wall section with a shallow, scuffed drill mark and a small ring of gray dust below it, a cordless impact driver with a hex-shank drill bit lying on a worn laminate floor near the wall, a plastic anchor pack at the edge of the frame. Mixed warm indoor lighting, a little clutter on the edges, center of the frame fairly plain wall. No text, no people, no showroom look, no HDR.",
-  "thumb_text": "토크 센 임팩이\n콘크리트엔 져요",
+  "title_research": "상위 제목들(해머드릴과 일반 드릴의 차이 쉽게 이해하기 / 하나만 산다면? / 어떤걸 살까 완벽비교)은 원리 설명과 구매 비교가 공통점이에요. 그런데 '임팩드릴'이라는 이름 하나가 판매처마다 다른 공구를 가리키는 문제와, 내 공구가 어느 쪽인지 척 모양으로 확인하는 법은 빠져 있어요. 우리는 그 확인법과 콘크리트에 임팩을 쓰면 실제로 생기는 일로 갑니다",
+  "meta_description": "척이 6.35mm 육각이면 '임팩드릴'이라고 팔아도 나사 조이는 드라이버예요. 내 공구 확인법 3가지, 콘크리트에 임팩을 쓰면 생기는 일, 비트·대여 고르는 기준을 정리했어요.",
+  "hero_prompt": "A slightly tilted smartphone photo inside a Korean apartment: a bare grey concrete wall with a small shallow scratched dimple and a little concrete dust on the floor below, a cordless impact driver with a hex-shank masonry bit lying on a plastic step stool near the edge of the frame, mixed warm ceiling light and cool window light, a rolled-up tape measure and a few plastic wall plugs scattered at the corner, center area of the wall fairly plain, casual snapshot, no people, no text, no logos",
+  "thumb_text": "이름은 임팩드릴\n척은 드라이버?",
   "category": "",
   "kind": "tool",
   "summary": [],
@@ -113,60 +113,52 @@
   "real_photos": [],
   "sources": [
     {
-      "title": "뽐뿌 DIY포럼: '해머 드릴'과 '임팩 드릴', 그리고 '임팩 드라이버'",
-      "url": "https://ppomppu.co.kr/zboard/view.php?id=diy&no=7579&ppck=1"
+      "title": "서울신문, 드릴·드라이버는 알겠는데 '해머'와 '임팩트'는 뭐지?[김기자의 주말목공]",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20230506500002"
     },
     {
-      "title": "클리앙: 함마드릴과 임팩트드릴은 다른 거더군요",
+      "title": "클리앙, 함마드릴과 임팩트드릴은 다른 거더군요",
       "url": "https://www.clien.net/service/board/park/7332127"
     },
     {
-      "title": "클리앙: 임팩 드릴 잘 아시는분 계신가요?",
-      "url": "https://www.clien.net/service/board/kin/16637294"
+      "title": "Insight, 임팩트 드라이버 구매 전 꼭 알아야 할 선택 기준과 활용법",
+      "url": "https://picklinker.com/%EC%9E%84%ED%8C%A9%ED%8A%B8-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B2%84-%EA%B5%AC%EB%A7%A4%EC%A0%84-%EA%BC%AD-%EC%95%8C%EC%95%84%EC%95%BC%ED%95%A0-%EC%84%A0%ED%83%9D-%EA%B8%B0%EC%A4%80%EA%B3%BC-%ED%99%9C/"
     },
     {
-      "title": "와싸다닷컴: 임팩드라이버로 콘크리트벽에 구멍 가능한가요",
-      "url": "https://www.wassada.com/bbs_detail.php?bbs_num=577461&tb=board_freetalk&id=&num=&pg="
-    },
-    {
-      "title": "공구프라자 질문과답변: 해머드릴과 그냥 드릴의 차이점은?",
-      "url": "https://www.k-tools.co.kr/m/board.html?code=ktools&page=265&type=v&num1=999117&num2=10000&number=1023&lock=N"
-    },
-    {
-      "title": "ToolGear: 해머드릴과 일반 드릴의 차이, 쉽게 이해하기",
-      "url": "https://toolgear.co.kr/hammer-drill-vs-drill/"
-    },
-    {
-      "title": "ToolGear: 임팩 드라이버 전동드릴 차이",
-      "url": "https://toolgear.co.kr/impact-driver-drill-difference/"
-    },
-    {
-      "title": "BENYU: 임팩트 드릴과 로터리 해머의 차이점",
-      "url": "http://ko.benyutools.com/news/difference-between-impact-drill-and-rotary-hammer/"
-    },
-    {
-      "title": "루리웹: 전동공구 구입요령(임팩, 해머드릴)",
-      "url": "https://bbs.ruliweb.com/community/board/300143/read/73804154"
-    },
-    {
-      "title": "Insight: 전동해머드릴 어떤걸 살까?",
+      "title": "Insight, 전동해머드릴 어떤걸 살까?",
       "url": "https://picklinker.com/%EC%A0%84%EB%8F%99%ED%95%B4%EB%A8%B8%EB%93%9C%EB%A6%B4-%EC%96%B4%EB%96%A4%EA%B1%B8-%EC%82%B4%EA%B9%8C-2025%EB%85%84-%EC%9D%B8%EA%B8%B0%EB%AA%A8%EB%8D%B8-%EC%99%84%EB%B2%BD%EB%B9%84%EA%B5%90/"
     },
     {
-      "title": "Wikipedia: Hammer drill",
+      "title": "ToolGear, 해머드릴과 일반 드릴의 차이 쉽게 이해하기",
+      "url": "https://toolgear.co.kr/hammer-drill-vs-drill/"
+    },
+    {
+      "title": "ToolGear, 드릴 비트 종류 완벽 가이드",
+      "url": "https://toolgear.co.kr/drill-bit-types-guide/"
+    },
+    {
+      "title": "클리앙, 임팩트 드라이버를 위한 비트이야기",
+      "url": "https://www.clien.net/service/board/lecture/18724266"
+    },
+    {
+      "title": "KOOCUT, SDS 드릴 비트와 HSS 드릴 비트의 차이점",
+      "url": "https://www.koocut.com/ko/news/what-is-the-difference-between-sds-and-hss-drill-bits/"
+    },
+    {
+      "title": "당근마켓 동네생활, 콘크리트 뚫을 수 있는 드릴 빌릴 수 있는데",
+      "url": "https://www.daangn.com/kr/community/%EC%BD%98%ED%81%AC%EB%A6%AC%ED%8A%B8-%EB%9A%AB%EC%9D%84-%EC%88%98%EC%9E%88%EB%8A%94-%EB%93%9C%EB%A6%B4-%EB%B9%8C%EB%A6%B4-%EC%88%98%EC%9E%88%EB%8A%94%EB%8D%B0-mg51fngn3vn6/"
+    },
+    {
+      "title": "뽐뿌, '해머 드릴'과 '임팩 드릴', 그리고 '임팩 드라이버'",
+      "url": "https://ppomppu.co.kr/zboard/view.php?id=diy&no=7579&ppck=1"
+    },
+    {
+      "title": "Wikipedia, Hammer drill",
       "url": "https://en.wikipedia.org/wiki/Hammer_drill"
     },
     {
-      "title": "신아일보: 강화군, 생활공구 무료 대여 3년간 2071건",
-      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5070210"
-    },
-    {
-      "title": "금천구 공구대여소",
-      "url": "https://www.geumcheon.go.kr/portal/contents.do?key=3489"
-    },
-    {
-      "title": "대구광역시 북구 공구대여사업",
-      "url": "https://www.buk.daegu.kr/index.do?menu_id=00003201"
+      "title": "Wikipedia, Rotary hammer",
+      "url": "https://en.wikipedia.org/wiki/Rotary_hammer"
     }
   ],
   "platforms": [
@@ -176,121 +168,104 @@
   ],
   "blog_platform": "naver",
   "instagram": {
-    "framework": "자가진단형",
-    "ending": "저장",
+    "framework": "모음형",
+    "ending": "한 줄 결론",
     "cover_hooks": [
-      "이거 해당되면 벽이 안 뚫려요",
-      "토크 센 임팩이 콘크리트엔 져요",
-      "육각 소켓이면 앙카 구멍 못 파요"
+      "임팩드릴로 벽 뚫기 전 4가지",
+      "이름은 임팩드릴, 척은 드라이버?",
+      "콘크리트 앞에서 비트만 빙빙 도는 이유"
     ],
-    "caption": "앙카 하나 박으려다 벽에 동그란 자국만 남았다면.\n\n쇼핑몰의 '임팩드릴'은 육각 소켓 임팩 드라이버일 때가 많아요. 옆으로 때리는 공구라 콘크리트는 거의 못 파요.\n진동드릴은 10mm 이하 구멍 몇 개, 단단한 벽에 여러 개면 SDS 로터리 해머가 맞아요.\n한두 번이면 동네 주민센터 공구대여소부터 찾아보세요.\n\n선반 달 날 드릴 꺼내기 전에 이 체크리스트부터 열어 보게 저장해 두세요.\n\n집수리 노트 #25\n#셀프인테리어 #임팩드릴 #해머드릴 #콘크리트벽"
+    "caption": "이름은 임팩드릴인데 왜 벽에선 힘을 못 쓸까.\n\n임팩 드라이버는 도는 방향으로, 해머드릴은 앞뒤로 때려요.\n척이 6.35mm 육각이면 나사용이고, 콘크리트 앙카 구멍은 해머드릴 몫이에요.\n타일 벽은 해머를 끈 채 타일부터 통과해요.\n\n콘크리트는 돌리는 힘보다 앞으로 치는 힘으로 뚫려요.\n집수리 노트 #25\n#셀프인테리어 #해머드릴 #임팩드릴 #콘크리트타공"
   },
   "threads": {
-    "style": "공감 투덜",
+    "style": "편 가르기",
     "hooks": [
-      "드드득 소리는 공사장인데 구멍은 점 하나 (장면, 9점)",
-      "토크 센 거 샀는데 벽이 이겨 ㅋㅋ (반전, 8점)",
-      "앙카 하나에 벽이랑 30분째 씨름 중? (장면, 7점)"
+      "공구 하나만 산다면 임팩이야 해머야?",
+      "임팩 하나로 버티는 파, 손 들어 봐",
+      "임팩드릴 샀는데 척이 육각이야?"
     ],
     "posts": [
-      "드드득 소리는 공사장인데 구멍은 점 하나 ㅋㅋ\n선반 하나 달려고 꺼낸 게 육각 끼우는 임팩이면 그럴 수 있어.\n쇼핑몰에선 다 '임팩드릴'이라 부르니까 헷갈리는 게 당연하지.\n벽이랑 싸우다 비트 끝만 닳아 본 사람, 결국 뭐 빌려 왔어?",
-      "1. 육각 소켓에 끼우는 건 임팩 드라이버야. 옆으로 때려서 나사는 잘 박는데 콘크리트는 거의 못 파.\n2. 콘크리트는 앞으로 때리는 해머드릴(진동드릴)이 맞아. 척 뒤에 해머 기능 고르는 링이 있는지 봐.\n3. 진동드릴은 10mm 이하 구멍용이라 철근 콘크리트에 여러 개면 SDS 로터리 해머가 편해.\n4. 몇 개만 뚫을 거면 주민센터 공구대여소부터. 금천구는 3일 무료야.",
-      "내 드릴로 되는지 체크리스트로 정리해 놨어 {LINK}"
+      "임팩드릴 샀는데 척이 육각이야?\n\n임팩파는 나사 박고 가구 조립하는 데 이만한 게 없다 하고\n해머파는 선반 하나 달려 해도 결국 콘크리트 뚫어야 한다더라.\n둘 다 이름에 드릴이 붙어서 더 헷갈려 ㅋㅋ\n\n너는 첫 공구로 뭐 골랐어, 임팩파야 해머파야?",
+      "콘크리트 벽이면 해머 쪽이 맞아.\n1. 척이 6.35mm 육각이면 임팩 드라이버, 나사 조이는 용도야\n2. 몸통 다이얼에 망치 그림 있으면 해머 기능 드릴\n3. 타일 벽은 해머 끄고 타일 뚫은 다음 켜야 안 쪼개져\n나사랑 가구 조립만 할 거면 임팩파도 틀린 건 아니야.",
+      "내 공구가 어느 쪽인지 확인하는 법이랑 SDS 비트 얘기까지 정리해 놨어 {LINK}"
     ],
     "topic_tag": "셀프인테리어"
   },
-  "revision": 2,
+  "revision": 5,
   "coupang_wish": [
     {
-      "name": "충전 해머드릴 (진동드릴, 해머 모드 링 있는 것)",
-      "search": "충전 해머드릴 진동드릴 3모드",
-      "why": "10mm 이하 앙카 구멍을 몇 개씩 가끔 뚫는 집",
-      "after": "해머 기능 링이 있는 드릴로 고르면 돼요"
-    },
-    {
-      "name": "SDS-plus 로터리 해머드릴",
-      "search": "SDS plus 로터리 해머드릴",
-      "why": "오래된 건물 철근 콘크리트에 구멍을 여러 개 내야 하는 집",
-      "after": "해머 기능 링이 있는 드릴로 고르면 돼요"
+      "name": "충전 해머드릴 SDS-PLUS",
+      "search": "충전 해머드릴 SDS PLUS 18V",
+      "why": "선반·거치대처럼 앙카 구멍을 여러 번 낼 집",
+      "after": "공구가 이미 있으면 비트부터, 없으면 대여 목록부터"
     }
   ],
+  "dead_links_removed": [
+    "https://brunch.co.kr/@wellend/63",
+    "https://sharehub.kr/sharemap/sharemapProductList.do"
+  ],
   "factcheck": {
-    "checked": 11,
+    "checked": 7,
     "missing": [],
-    "at": "2026-12-16T21:22+09:00"
+    "at": "2026-12-16T23:37+09:00"
   },
   "checks": {
     "ok": false,
     "issues": [
-      "블로그: 글자 수 2879자 (기준 1,200~2,800자)",
-      "카드: 3장: 3번 항목 설명 '척 뒤 모두 고르는 링'은 오타입니다. 글에는 '해머 기능 링'이라고 되어 있으므로 '모드 고르는 링'으로 고쳐야 합니다."
+      "블로그: 글자 수 2953자 (기준 1,200~2,800자)"
     ],
-    "at": "2026-12-16T21:22+09:00"
+    "at": "2026-12-16T23:37+09:00"
   },
   "check_history": [
     {
-      "at": "2026-12-16T21:20+09:00",
+      "at": "2026-12-16T23:34+09:00",
       "kind": "블로그: 글자 수 N자 (기준 N~N자)",
-      "text": "블로그: 글자 수 4008자 (기준 1,200~2,800자)"
+      "text": "블로그: 글자 수 3463자 (기준 1,200~2,800자)"
     },
     {
-      "at": "2026-12-16T21:21+09:00",
+      "at": "2026-12-16T23:35+09:00",
       "kind": "블로그: 글자 수 N자 (기준 N~N자)",
-      "text": "블로그: 글자 수 3025자 (기준 1,200~2,800자)"
+      "text": "블로그: 글자 수 3042자 (기준 1,200~2,800자)"
     },
     {
-      "at": "2026-12-16T21:21+09:00",
-      "kind": "카드: N장: N번 항목 설명이 '척 뒤 모두 고르는 링'으로 되어 있음. 글·캡션 기준으로는 '모드 고르는 링'이어야 하므로 '모두'는 오타",
-      "text": "카드: 3장: 3번 항목 설명이 '척 뒤 모두 고르는 링'으로 되어 있음. 글·캡션 기준으로는 '모드 고르는 링'이어야 하므로 '모두'는 오타"
-    },
-    {
-      "at": "2026-12-16T21:21+09:00",
+      "at": "2026-12-16T23:36+09:00",
       "kind": "블로그: 글자 수 N자 (기준 N~N자)",
-      "text": "블로그: 글자 수 2879자 (기준 1,200~2,800자)"
-    },
-    {
-      "at": "2026-12-16T21:21+09:00",
-      "kind": "카드: N장: N번 항목 설명 '척 뒤 모두 고르는 링'은 오타입니다. 글에는 '해머 기능 링'이라고 되어 있으므로 '모드 고르는 링'으로 고쳐야 합니다.",
-      "text": "카드: 3장: 3번 항목 설명 '척 뒤 모두 고르는 링'은 오타입니다. 글에는 '해머 기능 링'이라고 되어 있으므로 '모드 고르는 링'으로 고쳐야 합니다."
+      "text": "블로그: 글자 수 2953자 (기준 1,200~2,800자)"
     }
   ],
   "cost": {
     "claude": {
       "claude-opus-5-5": {
-        "input_tokens": 310272,
-        "output_tokens": 33579,
+        "input_tokens": 319287,
+        "output_tokens": 29169,
         "web_searches": 5,
         "calls": 3,
-        "usd": 1.9627
+        "usd": 1.9105
       },
       "claude-haiku-5-5": {
-        "input_tokens": 7376,
-        "output_tokens": 6715,
+        "input_tokens": 7274,
+        "output_tokens": 5890,
         "web_searches": 0,
         "calls": 2,
-        "usd": 0.0041
+        "usd": 0.0037
       },
       "claude-sonnet-5-5": {
-        "input_tokens": 30877,
-        "output_tokens": 4699,
+        "input_tokens": 30556,
+        "output_tokens": 5101,
         "web_searches": 0,
-        "calls": 4,
-        "usd": 0.1087
+        "calls": 3,
+        "usd": 0.1121
       }
     },
-    "images": {
-      "gemini-3.1-flash-image": {
-        "count": 1,
-        "usd": 0.067
-      }
-    },
-    "usd": 2.1425,
-    "claude_usd": 1.4406,
+    "images": {},
+    "usd": 2.0263,
+    "claude_usd": 2.8244,
     "google_usd": 0.067,
     "other_usd": 0.0,
     "google_krw": 94,
-    "total_usd": 2.1425,
-    "total_krw": 3000,
+    "previous_usd": 2.1425,
+    "total_usd": 4.1688,
+    "total_krw": 5840,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
