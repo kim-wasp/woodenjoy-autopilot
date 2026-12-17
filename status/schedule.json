@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:18+09:00",
+  "updated": "2026-12-18T07:02+09:00",
   "items": [
     {
       "site": "sisibibi",
@@ -1757,8 +1757,9 @@
       "dir": "content/forsmartlife/2026-12-16-cough-lasting-3-weeks-cold-vs-warning-signs",
       "title": "기침 오래 가요, 감기약 끝났는데 기침만 남을 때 신호 3가지",
       "platform": "blog",
-      "at": "2026-12-18T07:00+09:00",
-      "state": "planned"
+      "at": "2026-12-18T07:01:59+09:00",
+      "state": "done",
+      "url": "https://forsmartlife.com/cough-lasting-3-weeks-cold-vs-warning-signs/"
     },
     {
       "site": "infobay",
@@ -1766,8 +1767,9 @@
       "dir": "content/infobay/2026-12-15-kakao-group-chat-leave-quietly-2026",
       "title": "카톡방 몰래 나가기, 체크 한 칸 놓치면 모두에게 보여요",
       "platform": "blog",
-      "at": "2026-12-18T07:00+09:00",
-      "state": "planned"
+      "at": "2026-12-18T07:02:05+09:00",
+      "state": "done",
+      "url": "https://myinfobay.com/blog/kakao-group-chat-leave-quietly-2026"
     },
     {
       "site": "woodenjoy",
