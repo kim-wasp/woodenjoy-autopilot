@@ -42,12 +42,12 @@ function renderLogin() {
 
 // ---------- 틀 ----------
 // 12/17 사장님: 할 일, 알아야 할 것 위주로. 자주 안 보는 화면은 더보기로
-const NAV = [['home', '홈'], ['review', '승인 대기'], ['threads', '스레드'], ['naver', '네이버'], ['search', '검색 성적'], ['coupang', '쿠팡 링크'], ['more', '더보기']];
+const NAV = [['home', '홈'], ['review', '승인 대기'], ['threads', '스레드'], ['naver', '네이버'], ['search', '검색 성적'], ['coupang', '쿠팡 링크']];
 const MORE = [['create', '만들기', '사진이나 주제로 글 직접 만들기'], ['ideas', '글감', '사이트별 다음 글감 후보'], ['trends', '트렌드, 순위', '뜨는 검색어, 발행 글 네이버 순위'], ['schedule', '일정', '앞으로 올라갈 글과 시간'], ['cards', '앱 카드', '커먼센스 투표 카드 늘리기'], ['sites', '사이트', '사이트별 설정'], ['usage', '사용량', 'AI 비용'], ['guide', '연결 가이드', '키, 토큰 다시 넣을 때']];
 const MORE_KEYS = MORE.map((x) => x[0]);
 function shell(active, inner) {
   app.innerHTML = `<header class="top"><div class="in"><div class="logo">콘텐츠 스튜디오</div>
-    <nav class="tabs">${NAV.map(([k, v]) => `<a href="#/${k}" class="${k === active || (k === 'more' && MORE_KEYS.includes(active)) ? 'on' : ''}">${v}</a>`).join('')}</nav>
+    <nav class="tabs">${NAV.map(([k, v]) => `<a href="#/${k}" class="${k === active || (k === 'home' && MORE_KEYS.includes(active)) ? 'on' : ''}">${v}</a>`).join('')}</nav>
     <div class="spacer"></div><button class="ghost small" id="out">로그아웃</button></div></header>
     <main class="wrap" id="main">${inner}</main>`;
   $('#out').onclick = async () => { await fetch('/api/auth', { method: 'DELETE' }); renderLogin(); };
@@ -57,9 +57,8 @@ const loading = (t) => `<div class="empty">${t || '불러오는 중…'}</div>`;
 // ---------- 홈 ----------
 async function viewHome() {
   shell('home', loading());
-  const [rv, sc, rn, cp, td] = await Promise.all([api('reviews'), api('schedule'), api('run'), api('coupang').catch(() => ({ items: [] })), api('todo').catch(() => ({ items: [], daily: [], facts: [] }))]);
+  const [rv, rn, cp, td] = await Promise.all([api('reviews'), api('run'), api('coupang').catch(() => ({ items: [] })), api('todo').catch(() => ({ items: [], daily: [], facts: [] }))]);
   const need = (cp.items || []).filter((x) => !x.url);
-  const planned = (sc.items || []).filter((x) => x.state === 'planned').slice(0, 4);
   const fails = (rn.runs || []).filter((r) => r.status === 'completed' && r.conclusion && !['success', 'skipped', 'cancelled'].includes(r.conclusion) && Date.now() - new Date(r.created) < 36 * 3600e3);
   const tdi = td.items || [];
   $('#main').innerHTML = `<div class="page-h"><h1>오늘</h1></div>
@@ -74,7 +73,7 @@ async function viewHome() {
     ${rv.items.length ? `<a class="item" href="#/review" style="color:inherit"><div class="t"><b>승인 대기 ${rv.items.length}편</b><span class="small muted">확인하고 승인하면 정해진 시간에 올라가요</span></div></a>` : ''}
     ${need.length ? `<a class="item" href="#/coupang" style="color:inherit"><div class="t"><b>쿠팡 링크 ${need.length}개 필요</b><span class="small muted">맞는 상품을 못 찾아 직접 넣어야 하는 것</span></div></a>` : ''}
   </div></div>
-  <div class="card"><h2>다음 업로드</h2><div class="list">${planned.map((x) => `<div class="item"><span class="pf">${PF[x.platform]}</span><div class="t"><b>${esc(x.title)}</b><span class="small muted">${esc(x.site_name)} · ${fmt(x.at)}</span></div></div>`).join('') || '<p class="muted small">예정된 업로드가 없어요</p>'}</div><p class="small" style="margin-top:8px"><a href="#/schedule">전체 일정</a></p></div>`;
+  <div class="grid g2">${MORE.map(([k, v, d]) => `<a class="card" href="#/${k}" style="color:inherit"><h2>${v}</h2><p class="muted small">${d}</p></a>`).join('')}</div>`;
   const tpost = async (b) => { try { const r = await api('todo', { method: 'POST', body: b }); toast(r.message || '저장했어요'); setTimeout(viewHome, 1000); } catch (e) { if (e.message !== 'login') toast(e.message); } };
   $('#main').querySelectorAll('[data-td]').forEach((b) => { b.onclick = () => tpost({ action: 'done', id: b.dataset.td }); });
   $('#tda').onclick = () => tpost({ action: 'add', title: $('#tdn').value.trim() });
@@ -510,11 +509,6 @@ async function viewGrow(sec = 'naver') {
   $('#main').querySelectorAll('[data-fb]').forEach((b) => { b.onclick = () => { const [site, user] = b.dataset.fb.split('|'); post({ action: 'fb_done', site, user }); }; });
 }
 
-function viewMore() {
-  shell('more', `<div class="page-h"><h1>더보기</h1></div><p class="muted small">자주 볼 필요 없는 화면이에요. 필요할 때만 들어오세요.</p>
-  <div class="grid g2">${MORE.map(([k, v, d]) => `<a class="card" href="#/${k}" style="color:inherit"><h2>${v}</h2><p class="muted small">${d}</p></a>`).join('')}</div>`);
-}
-
 // ---------- 앱 카드 (커먼센스) ----------
 async function viewCards(siteId) {
   shell('cards', loading());
@@ -596,7 +590,7 @@ async function route() {
     if (page === 'grow' || page === 'naver') return viewGrow('naver');
     if (page === 'threads') return viewGrow('threads');
     if (page === 'search') return viewGrow('search');
-    if (page === 'more') return viewMore();
+    if (page === 'more') return viewHome();
     if (page === 'sites') return arg ? viewSite(arg) : viewSites();
     if (page === 'usage') return viewUsage(arg);
     if (page === 'guide') return viewGuide();
