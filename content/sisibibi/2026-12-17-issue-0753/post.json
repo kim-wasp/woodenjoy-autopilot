@@ -1,7 +1,7 @@
 {
   "site": "sisibibi",
   "title": "⚡ 프랑스 15세 미만 SNS 금지, 4월 1일 시행 목표",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -60,5 +60,12 @@
       "스레드3": "A"
     }
   },
-  "approved_at": "2026-12-17T13:32+09:00"
+  "approved_at": "2026-12-17T13:32+09:00",
+  "published": {
+    "threads": [
+      "18104824883658333",
+      "18139077844684091"
+    ],
+    "threads_at": "2026-12-17T23:13:28+09:00"
+  }
 }
