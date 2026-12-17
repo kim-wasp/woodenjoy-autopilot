@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16",
- "period": "2026-11-16 ~ 2026-12-15",
+ "updated": "2026-12-17",
+ "period": "2026-11-17 ~ 2026-12-16",
  "total_30d": {
-  "click": 17,
-  "order": 4,
+  "click": 18,
+  "order": 5,
   "cancel": 0,
-  "commission": 3816.0,
-  "gmv": 127150.0
+  "commission": 4647.0,
+  "gmv": 154750.0
  },
  "daily": [
   {
@@ -88,6 +88,14 @@
    "cancel": 0,
    "commission": 567.0,
    "gmv": 18900.0
+  },
+  {
+   "date": "20261216",
+   "click": 1,
+   "order": 1,
+   "cancel": 0,
+   "commission": 831.0,
+   "gmv": 27600.0
   }
  ],
  "orders": [
@@ -139,6 +147,34 @@
    "qty": 10,
    "commission": 567.0,
    "ours": false
+  },
+  {
+   "date": "20261216",
+   "product": "[로켓프레시] 레커컷 미국산 대패 우삼겹 (냉동)",
+   "qty": 1,
+   "commission": 390.0,
+   "ours": false
+  },
+  {
+   "date": "20261216",
+   "product": "국내산 백오이",
+   "qty": 1,
+   "commission": 180.0,
+   "ours": false
+  },
+  {
+   "date": "20261216",
+   "product": "[로켓프레시] 서울우유 파머스 그릭 블루베리",
+   "qty": 2,
+   "commission": 214.0,
+   "ours": false
+  },
+  {
+   "date": "20261216",
+   "product": "CJ제일제당 행복한콩 아삭통통 숙주",
+   "qty": 1,
+   "commission": 47.0,
+   "ours": false
   }
  ],
  "by_post": {
@@ -147,17 +183,12 @@
    "orders": 0,
    "commission": 0
   },
-  "곰팡이 제거 스프레이 뿌렸다 벽지 하얗게? 젤·비염소 고르는 기준": {
-   "clicks": 2,
+  "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터": {
+   "clicks": 3,
    "orders": 0,
    "commission": 0
   },
   "아침마다 현관문 결로 줄줄? 습기보다 문틀 틈부터 보세요": {
-   "clicks": 1,
-   "orders": 0,
-   "commission": 0
-  },
-  "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터": {
    "clicks": 1,
    "orders": 0,
    "commission": 0
@@ -188,6 +219,11 @@
    "commission": 0
   },
   "탄성줄눈 덧발랐더니 또 들떠요? 사기 전 2~3mm 파낼 수 있나부터": {
+   "clicks": 1,
+   "orders": 0,
+   "commission": 0
+  },
+  "원룸 제습기 추천, 10리터 사도 겨울엔 물통이 안 차는 이유": {
    "clicks": 1,
    "orders": 0,
    "commission": 0
