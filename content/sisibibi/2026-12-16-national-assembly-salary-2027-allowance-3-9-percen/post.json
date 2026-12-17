@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-16-national-assembly-salary-2027-allowance-3-9-percen",
   "site": "sisibibi",
   "title": "국회의원 연봉 1억6540만 원, 3.9% 인상은 수당만이고 확정도 아직",
-  "status": "ready",
+  "status": "published",
   "created_at": "2026-12-16T23:26+09:00",
   "requested_topic": "국회의원 연봉 1억6540만 원, 수당 3.9% 올린다는데 확정은 아직",
   "keywords": {
@@ -293,6 +293,12 @@
   "published": {
     "blog": "posts/2026-12-17-national-assembly-salary-2027-allowance-3-9-percen",
     "blog_url": "https://sisibibinote.kr/posts/national-assembly-salary-2027-allowance-3-9-percen/",
-    "blog_at": "2026-12-17T12:03:06+09:00"
+    "blog_at": "2026-12-17T12:03:06+09:00",
+    "threads": [
+      "18177257737461337",
+      "18124084558758078",
+      "17876687754648356"
+    ],
+    "threads_at": "2026-12-17T23:38:09+09:00"
   }
 }

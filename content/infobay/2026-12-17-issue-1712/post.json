@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 일본 구와타 마스미 야구교실 \"장난치는 아이는 돌아가\" 훈육 논쟁",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -54,5 +54,12 @@
       "스레드3": "A"
     }
   },
-  "approved_at": "2026-12-17T18:47+09:00"
+  "approved_at": "2026-12-17T18:47+09:00",
+  "published": {
+    "threads": [
+      "18144579919722677",
+      "18131033965912256"
+    ],
+    "threads_at": "2026-12-17T23:37:30+09:00"
+  }
 }

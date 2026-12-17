@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:13+09:00",
+  "updated": "2026-12-17T23:38+09:00",
   "items": [
     {
       "site": "sisibibi",
@@ -1714,15 +1714,6 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-17-issue-1712",
-      "title": "⚡ 일본 구와타 마스미 야구교실 \"장난치는 아이는 돌아가\" 훈육 논쟁",
-      "platform": "threads",
-      "at": "2026-12-17T23:13+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-17-issue-1329",
       "title": "⚡ 오하라 브라스 '돈 없으면 집에서 먹어야' 발언, 외식은 사치일까",
       "platform": "threads",
@@ -1737,6 +1728,26 @@
       "title": "⚡ 프랑스 15세 미만 SNS 금지, 4월 1일 시행 목표",
       "platform": "threads",
       "at": "2026-12-17T23:13:28+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-17-issue-1712",
+      "title": "⚡ 일본 구와타 마스미 야구교실 \"장난치는 아이는 돌아가\" 훈육 논쟁",
+      "platform": "threads",
+      "at": "2026-12-17T23:37:30+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-16-national-assembly-salary-2027-allowance-3-9-percen",
+      "title": "국회의원 연봉 1억6540만 원, 3.9% 인상은 수당만이고 확정도 아직",
+      "platform": "threads",
+      "at": "2026-12-17T23:38:09+09:00",
       "state": "done",
       "url": null
     },
@@ -1824,8 +1835,8 @@
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-16-national-assembly-salary-2027-allowance-3-9-percen",
-      "title": "국회의원 연봉 1억6540만 원, 3.9% 인상은 수당만이고 확정도 아직",
+      "dir": "content/sisibibi/2026-12-14-confirmation-hearing-meaning-minister-appointed-4-",
+      "title": "인사청문회 뜻, 장관은 '통과'가 없어요: 4시간 만에 임명된 이유",
       "platform": "threads",
       "at": "2026-12-19T19:30+09:00",
       "state": "planned"
@@ -1833,8 +1844,8 @@
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-14-confirmation-hearing-meaning-minister-appointed-4-",
-      "title": "인사청문회 뜻, 장관은 '통과'가 없어요: 4시간 만에 임명된 이유",
+      "dir": "content/sisibibi/2026-12-14-real-estate-speculation-agency-bills-stalled-jongb",
+      "title": "부동산 투기 전담기구, 법안 4건 냈는데 심사조차 못 했다",
       "platform": "threads",
       "at": "2026-12-20T19:30+09:00",
       "state": "planned"
@@ -1873,15 +1884,6 @@
       "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
       "platform": "threads",
       "at": "2026-12-21T12:30+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-14-real-estate-speculation-agency-bills-stalled-jongb",
-      "title": "부동산 투기 전담기구, 법안 4건 냈는데 심사조차 못 했다",
-      "platform": "threads",
-      "at": "2026-12-21T19:30+09:00",
       "state": "planned"
     },
     {
