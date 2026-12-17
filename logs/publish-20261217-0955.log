@@ -1,0 +1,25 @@
+[상식 (커먼센스 · 블로그 + infobay_kr)] ⚡ 조합 경비 축의금 20만원에 직명·이름 적은 밀양 조합장 고발 (12/10) → threads
+  블로그 글 주소를 아직 확인 못 해서 스레드는 다음 차례(30분 뒤)에 올려요
+[정치 (시시비비노트)] ⚡ 한준호 청문회 '의혹 80여 개' 누가 센 건지, 확인된 것과 아직 안 된 것 → threads
+  블로그 글 주소를 아직 확인 못 해서 스레드는 다음 차례(30분 뒤)에 올려요
+[가구·인테리어 (우드엔조이)] ⚡ 원룸 결로·곰팡이 분쟁, 환기 탓 vs 단열 부실 보증금 80만원 공방 → threads
+  블로그 글 주소를 아직 확인 못 해서 스레드는 다음 차례(30분 뒤)에 올려요
+[가구·인테리어 (우드엔조이)] 드릴비트 종류, 임팩드릴에 콘크리트 비트 끼워도 벽이 안 뚫리는 이유 → blog
+  빠진 이미지 대표사진 → 지금 다시 만들어요
+  대표 이미지 생성 (gemini)
+  Claude 인증: WIF (키 없이 단기 토큰)
+  node:internal/modules/cjs/loader:1568
+  throw err;
+  ^
+
+Error: Cannot find module 'playwright'
+Require stack:
+- /home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/tools/render_thumb.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1564:15)
+    at wrapResolveFilename (node:i
+  이미지 전송 04.jpg: 200 
+  이미지 전송 02.jpg: 200 
+  이미지 전송 05.jpg: 200 
+  이미지 전송 hero.jpg: 200 
+완료: {'blog': 'post_6a7599dcc70f05b0', 'blog_url': 'https://blog.naver.com/cafe_peanut/224519874493'}
+이번 작업 비용(추정) [woodenjoy / 업로드]: Claude $0.002 · Google AI Studio 94원
