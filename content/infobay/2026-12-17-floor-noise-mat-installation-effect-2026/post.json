@@ -1,0 +1,289 @@
+{
+  "id": "infobay/2026-12-17-floor-noise-mat-installation-effect-2026",
+  "site": "infobay",
+  "title": "층간소음 매트 시공해도 아랫집 쿵쿵은 4~5dB만 줄었어요",
+  "status": "draft",
+  "created_at": "2026-12-17T20:20+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "층간소음 매트 시공",
+    "sub": [
+      "폴더매트",
+      "퍼즐매트",
+      "롤매트",
+      "층간소음해결방법"
+    ]
+  },
+  "brief": {
+    "reader": "아랫집 눈치나 항의 때문에 층간소음 매트 시공을 알아보는 20~40대 세입자·집주인, 영유아 부모",
+    "question": "층간소음 매트를 깔면 소리가 얼마나 줄고, 돈 쓰기 전에 뭘 확인해야 하나요?",
+    "answer": "소비자원 시험(4cm 폴더매트 8종)에서 의자 끄는 소리는 16~17dB, 뒤꿈치로 세게 걷는 소리는 4~5dB, 1m 낙하음은 1~2dB 줄었어요. 그래서 소리 종류를 먼저 보고 뛰는 시간과 자리를 같이 정해야 해요.",
+    "out_of_scope": "특정 제품 추천, 층간소음 법적 기준·손해배상, 윗집에 항의하는 순서",
+    "next_action": "견적을 받기 전에 아랫집에 어떤 소리가 언제 가장 크게 들리는지 물어보기"
+  },
+  "why_this_topic": "메인 키워드 '층간소음매트시공' 월 검색 2,780회(데이터랩 증감 자료 없음). 같은 목록의 급등 연관어가 층간소음매트 월 36,000회(새로 등장), 층간소음 11,820회, 층간소음해결방법 6,700회예요. 키워드 목록과 맞는 갈래가 없어서 안 쓴 갈래(식당·돈·가족·연애·반려동물)는 이번에 못 골랐어요. 이웃·주거는 최근 12편 중 2편이라 막힌 갈래가 아니고, 최근 층간소음 글이 요청 순서·규약 기준이었던 데 비해 이번엔 매트 효과 수치와 시공 전 점검으로 각도를 달리했어요. 조의금금액(월 760회, +45%)은 경조사가 최근 4편이고 기존 글도 있어서 뺐어요.",
+  "reader_research": {
+    "questions": [
+      "층간소음매트가 효과가 있을까요? 깔면 아랫집에 소리 안 들리나요? (클리앙 질문 글 말투)",
+      "층간소음 매트 두껍게 겹쳐 깔면 더 조용해지나요?",
+      "집 전체 바닥 매트시공 비용은 얼마쯤 하나요? 업체 시공 vs 셀프? (블라인드·브런치 질문)"
+    ],
+    "reviews": [
+      "블라인드 후기: 34평 거실·주방에 1.8cm 시공매트를 깔았고 깔끔해 보여 좋았지만, 시공 후 아랫집에 물으니 소음이 있다는 답을 들었다고 해요. 잘 된 점은 인테리어, 실패한 점은 소음이 남은 것.",
+      "브런치 후기: 퍼즐매트를 직접 시공해 날카로운 소리는 잡혔지만, 아이가 마구 뛰는 건 집 밖에서 하기로 했다고 해요. 잘 된 점은 경량음, 아쉬운 점은 쿵쿵 소리 통제를 따로 해야 한 것."
+    ],
+    "issue": "환경부 통계에서 층간소음 상담의 34%가 12~2월에 몰려 지금이 매트를 알아보는 철이고, 층간소음매트 검색이 월 36,000회로 새로 올라왔어요."
+  },
+  "title_candidates": [
+    {
+      "title": "층간소음 매트 시공해도 아랫집 쿵쿵은 4~5dB만 줄었어요",
+      "pattern": "숫자·기준",
+      "score": 9
+    },
+    {
+      "title": "층간소음 매트 두 겹으로 깔아도 중량음 수치는 비슷했어요",
+      "pattern": "반전",
+      "score": 7
+    },
+    {
+      "title": "층간소음 매트 깔았는데 아랫집이 또 인터폰, 안 줄어든 소리",
+      "pattern": "짜증 장면",
+      "score": 7
+    },
+    {
+      "title": "층간소음 매트 4cm, 의자 소리는 16~17dB 줄었는데 낙하음은",
+      "pattern": "대상·상황",
+      "score": 6
+    },
+    {
+      "title": "층간소음 매트 폴더 vs 롤 vs 퍼즐, 소비자원 시험 결과",
+      "pattern": "비교",
+      "score": 6
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "층간소음 매트 시공해도 아랫집 쿵쿵은 4~5dB만 줄었어요",
+      "before_score": 9,
+      "best": "층간소음 매트 시공해도 아랫집 쿵쿵은 4~5dB만 줄었어요",
+      "best_score": 9,
+      "scores": [
+        {
+          "title": "층간소음 매트 시공해도 아랫집 쿵쿵은 4~5dB만 줄었어요",
+          "score": 9
+        },
+        {
+          "title": "층간소음 매트 두 겹으로 깔아도 중량음 수치는 비슷했어요",
+          "score": 9
+        },
+        {
+          "title": "층간소음 매트 깔았는데 아랫집이 또 인터폰, 안 줄어든 소리",
+          "score": 7
+        },
+        {
+          "title": "층간소음 매트 4cm, 의자 소리는 16~17dB 줄었는데 낙하음은",
+          "score": 8
+        },
+        {
+          "title": "층간소음 매트 폴더 vs 롤 vs 퍼즐, 소비자원 시험 결과",
+          "score": 7
+        }
+      ]
+    },
+    "hook": {
+      "before": "매트 4cm 깔았는데 아랫집이 또 인터폰?",
+      "before_score": 7,
+      "best": "층간소음 매트, 뒤꿈치 쿵쿵은 4~5dB만 줄어",
+      "best_score": 9,
+      "changed": true
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 글 제목은 '효과 있을까', '솔직 후기', '100만원 아낀 후기'처럼 감상형이 많고 제목에 시험 수치가 없음 / 우리는 소비자원 시험의 소리별 감소폭(16~17dB·4~5dB·1~2dB)을 제목과 표에 넣고, 시험 범위의 한계까지 쓴다",
+  "meta_description": "소비자원 시험 기준 매트 설치 후 소리 감소폭은 의자 끄는 소리 16~17dB, 뒤꿈치 걸음 4~5dB, 1m 낙하 1~2dB. 시공비 후기와 아랫집 대처 순서까지 담았어요.",
+  "hero_prompt": "Candid smartphone snapshot of a Korean apartment living room floor covered with thick foam folding mats, a child's building blocks scattered on top, afternoon winter light from the balcony window, slightly off-center framing, ordinary household clutter, no faces, not a stock photo, no glossy CGI look, no text",
+  "thumb_text": "",
+  "category": "돈·생활",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "아이 장난감이 놓인 아파트 거실 바닥에 회색 퍼즐매트가 깔려 있는 모습",
+      "prompt": "Candid smartphone snapshot of a Korean apartment living room in winter, gray interlocking puzzle floor mats covering part of the laminate floor, a few kids' toys and a folding chair pushed to one side, slightly off-center framing, mixed daylight and ceiling light, ordinary clutter, no people faces in close-up, not a stock photo, no glossy CGI look, no text"
+    },
+    {
+      "file": "photo2.jpg",
+      "alt": "밤의 아파트 현관 앞 슬리퍼와 인터폰",
+      "prompt": "Candid smartphone snapshot of a Korean apartment hallway at night with a pair of slippers by the door and an intercom panel on the wall, slightly off-center framing, mixed real lighting, ordinary clutter, faces not in close-up, not a stock photo, no glossy CGI look, no text"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "한국소비자원 비교공감 제2025-23호 층간소음 저감 어린이 매트",
+      "url": "https://www.consumer.go.kr/user/ftc/consumer/cnsmrBBS/79/selectInfoRptDetail.do?infoId=A1081254&cntntsId=00000566&searchGbn=REGIST_DT"
+    },
+    {
+      "title": "경향신문 층간소음 매트, 소음 저감효과 비슷…내구성은 따져 봐야",
+      "url": "https://www.khan.co.kr/article/202512241513011"
+    },
+    {
+      "title": "소비자경제 층간소음 어린이 매트, 큰 충격 상황에선 소음 줄이기 역부족",
+      "url": "http://www.dailycnc.com/news/articleView.html?idxno=241018"
+    },
+    {
+      "title": "베이비뉴스 층간소음 매트, 소음 저감 효과는 비슷... 차이는 내구성",
+      "url": "https://www.ibabynews.com/news/articleView.html?idxno=145750"
+    },
+    {
+      "title": "네이트뉴스 층간소음 매트, 소음 저감효과 비슷…내구성은 따져 봐야",
+      "url": "https://news.nate.com/view/20251224n21905"
+    },
+    {
+      "title": "SBS 겹겹이 깔아둔 층간소음 방지 매트, 이 소음은 못 막았다",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1007209438"
+    },
+    {
+      "title": "중앙일보 '쿵쿵쿵' 겨울만 되면 찾아온다 (네이트뉴스)",
+      "url": "https://news.nate.com/view/20260124n01754"
+    },
+    {
+      "title": "머니투데이 아랫집에 200만원 주자…명절 층간소음 걱정",
+      "url": "https://www.mt.co.kr/society/2026/02/15/2026021510003747841"
+    },
+    {
+      "title": "브런치 층간소음 퍼즐매트 셀프시공을 하다",
+      "url": "https://brunch.co.kr/@felizdani410/117"
+    },
+    {
+      "title": "블라인드 집 전체 바닥 매트시공 비용",
+      "url": "https://www.teamblind.com/kr/post/%EC%A7%91-%EC%A0%84%EC%B2%B4-%EB%B0%94%EB%8B%A5-%EB%A7%A4%ED%8A%B8%EC%8B%9C%EA%B3%B5-%EB%B9%84%EC%9A%A9-V6uvNJPt"
+    },
+    {
+      "title": "클리앙 층간소음매트가 효과가 있을까요?",
+      "url": "https://www.clien.net/service/board/park/14558829"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "appblog",
+  "instagram": {
+    "framework": "순서형",
+    "ending": "의견",
+    "cover_hooks": [
+      "층간소음 매트,\n쿵쿵은 4~5dB만",
+      "매트 깔았으면\n뛰어도 될까?",
+      "의자 소리 16~17dB↓\n뒤꿈치 소리는?"
+    ],
+    "caption": "의자 끄는 소리는 16~17dB 줄었는데, 뒤꿈치 소리는?\n소비자원이 4cm 폴더매트 8개를 시험했어요.\n뒤꿈치로 세게 걷는 소리는 4~5dB, 1m 높이 낙하음은 1~2dB 줄었고, 사람이 구분하는 최소 폭은 4dB예요.\n시험 표와 시공비 후기는 프로필 링크 블로그에 있어요.\n매트 깔았다는 윗집 발소리, 아랫집이라면 얼마나 기다려 볼 수 있어요? 일주일 vs 한 달\n갈리는 상식 #20\n#층간소음 #층간소음매트 #층간소음매트시공 #이웃매너"
+  },
+  "threads": {
+    "style": "혼잣말 팁",
+    "hooks": [
+      "매트 4cm 깔았는데 아랫집이 또 인터폰?",
+      "매트 깔면 뛰어도 되는 줄 알았지?",
+      "층간소음 매트, 뒤꿈치 쿵쿵은 4~5dB만 줄어"
+    ],
+    "posts": [
+      "층간소음 매트, 뒤꿈치 쿵쿵은 4~5dB만 줄어\n혼잣말인데, 층간소음 매트는 소리 종류부터 봐야 하더라.\n의자 끄는 소리랑 뒤꿈치 쿵쿵은 줄어드는 폭이 완전 달라.\n이걸 왜 아무도 안 알려주나 몰라.\n너네는 매트 깔고 나서 달라졌어 vs 그대로야?",
+      "소비자원 시험(4cm 폴더매트 8종) 기준이야.\n1. 의자 끄는 소리 같은 경량 충격음 16~17dB 감소\n2. 뒤꿈치로 세게 걷는 소리(0.4m 중량) 4~5dB 감소\n3. 1m 높이 낙하 중량음 1~2dB 감소\n사람이 구분하는 최소 폭이 4dB라서 3번은 효과가 뚜렷하지 않대.",
+      "두 겹 깔기 결과랑 시공비 후기, 아랫집한테 말 걸기까지 정리한 건 여기야 {LINK}"
+    ],
+    "topic_tag": "층간소음"
+  },
+  "revision": 2,
+  "factcheck": {
+    "checked": 12,
+    "missing": [],
+    "at": "2026-12-17T20:20+09:00"
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "카드: 1장: 위쪽 박스의 '4cm 두께·폴더형·어린이 매트' 라벨이 아래 세 줄의 라벨과 똑같이 한 장 안에서 반복됨",
+      "카드: 5장: 위쪽 박스의 '소음 폭·내구성·유해물질' 라벨이 아래 세 줄의 라벨과 똑같이 한 장 안에서 반복됨"
+    ],
+    "at": "2026-12-17T20:20+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-17T20:18+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3393자 (기준 1,500~3,200자)"
+    },
+    {
+      "at": "2026-12-17T20:18+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 1장: 아래 빈 공간 큼 (488px)"
+    },
+    {
+      "at": "2026-12-17T20:18+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 7장: 아래 빈 공간 큼 (517px)"
+    },
+    {
+      "at": "2026-12-17T20:19+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3320자 (기준 1,500~3,200자)"
+    },
+    {
+      "at": "2026-12-17T20:19+09:00",
+      "kind": "카드: N장: '시험 표는 프로필 링크 블로그에 팔로우하면 #N 이어서 봐요'는 문장이 어색합니다. '블로그에 팔로우'는 말이 되지 않고, 팔로우 안내도 글·캡션에 없습니다. 블로그 글에는 '#N'이라는 번호도 나오",
+      "text": "카드: 7장: '시험 표는 프로필 링크 블로그에 팔로우하면 #21 이어서 봐요'는 문장이 어색합니다. '블로그에 팔로우'는 말이 되지 않고, 팔로우 안내도 글·캡션에 없습니다. 블로그 글에는 '#21'이라는 번호도 나오지 않고 이어 읽을 글만 소개되어 있어 어긋납니다."
+    },
+    {
+      "at": "2026-12-17T20:19+09:00",
+      "kind": "카드: N장·N장·N장: 같은 정보가 반복됩니다. 경량/N.Nm 중량/Nm 중량 N가지 소리와 그 dB 수치가 N장에 이미 나오고, N장은 같은 N가지 소리를 같은 라벨 칩과 줄 형태로 다시 보여주며, N장은 같은 ",
+      "text": "카드: 1장·3장·4장: 같은 정보가 반복됩니다. 경량/0.4m 중량/1m 중량 3가지 소리와 그 dB 수치가 1장에 이미 나오고, 3장은 같은 3가지 소리를 같은 라벨 칩과 줄 형태로 다시 보여주며, 4장은 같은 수치를 또 나열합니다. 장마다 새 정보와 다른 형태가 필요합니다."
+    },
+    {
+      "at": "2026-12-17T20:20+09:00",
+      "kind": "카드: N장: 위쪽 박스의 'Ncm 두께·폴더형·어린이 매트' 라벨이 아래 세 줄의 라벨과 똑같이 한 장 안에서 반복됨",
+      "text": "카드: 1장: 위쪽 박스의 '4cm 두께·폴더형·어린이 매트' 라벨이 아래 세 줄의 라벨과 똑같이 한 장 안에서 반복됨"
+    },
+    {
+      "at": "2026-12-17T20:20+09:00",
+      "kind": "카드: N장: 위쪽 박스의 '소음 폭·내구성·유해물질' 라벨이 아래 세 줄의 라벨과 똑같이 한 장 안에서 반복됨",
+      "text": "카드: 5장: 위쪽 박스의 '소음 폭·내구성·유해물질' 라벨이 아래 세 줄의 라벨과 똑같이 한 장 안에서 반복됨"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 19068,
+        "output_tokens": 9817,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.0068
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 473677,
+        "output_tokens": 97374,
+        "web_searches": 11,
+        "calls": 10,
+        "usd": 2.0311
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 3,
+        "usd": 0.201
+      }
+    },
+    "usd": 2.2389,
+    "claude_usd": 1.6631,
+    "google_usd": 0.201,
+    "other_usd": 0.0,
+    "google_krw": 281,
+    "total_usd": 2.2389,
+    "total_krw": 3130,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
