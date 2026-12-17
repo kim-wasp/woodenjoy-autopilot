@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-17-wallpaper-mold-prevention-spray-vs-paint",
   "site": "woodenjoy",
   "title": "벽지 곰팡이 방지제, 닦자마자 뿌리면 3천원도 아까운 이유",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-17T20:26+09:00",
   "requested_topic": "",
   "keywords": {
@@ -194,7 +194,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -264,7 +264,7 @@
     "usd": 2.1384,
     "claude_usd": 1.3963,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 2.1384,
     "total_krw": 2990,
