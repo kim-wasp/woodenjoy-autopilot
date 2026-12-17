@@ -1,0 +1,27 @@
+{
+"workflow": "스레드 댓글 답글",
+"event": "workflow_dispatch",
+"run_id": "49922661878",
+"argv": [
+"engine/threads_engage.py",
+"due"
+],
+"entries": [
+{
+"t": "2026-12-17T10:07:34+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "threads_engage",
+"purpose": "find",
+"where": "threads_engage.find",
+"model": "claude-haiku-5-5",
+"input": 697,
+"cache_write": 0,
+"cache_read": 0,
+"output": 291,
+"web_searches": 0,
+"sec": 2.2,
+"usd": 0.00022
+}
+]
+}
