@@ -76,6 +76,10 @@
       "https://www.threads.com/@one_plumbing/post/DhAp43ik_6R": {
         "at": "2026-12-16T22:19:28+09:00",
         "text": "간단하게 스하리 완 😄"
+      },
+      "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r": {
+        "at": "2026-12-17T22:26:00+09:00",
+        "text": "좋은 정보 나누고 싶다니 잘 왔어! 난 시사 쟁점 찬반으로 풀어 주는 계정이야, 스하리 하고 갈게 📰"
       }
     },
     "followed": {
@@ -157,7 +161,7 @@
       "one_plumbing": {
         "at": "2026-12-16T22:19:28+09:00",
         "from": "https://www.threads.com/@one_plumbing/post/DhAp43ik_6R",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-16T23:00:00+09:00"
       },
       "suwon_sink": {
         "at": "2026-12-16T22:19:28+09:00",
@@ -182,6 +186,46 @@
       "sjansk963": {
         "at": "2026-12-16T22:19:28+09:00",
         "from": "https://www.threads.com/@one_plumbing/post/DhAp43ik_6R",
+        "followed_back_at": null
+      },
+      "whatever.u.want_": {
+        "at": "2026-12-17T22:26:00+09:00",
+        "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
+        "followed_back_at": null
+      },
+      "yangcaptain04": {
+        "at": "2026-12-17T22:27:00+09:00",
+        "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
+        "followed_back_at": null
+      },
+      "ribbonon7": {
+        "at": "2026-12-17T22:28:00+09:00",
+        "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
+        "followed_back_at": null
+      },
+      "jihoonalexjung": {
+        "at": "2026-12-17T22:30:00+09:00",
+        "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
+        "followed_back_at": null
+      },
+      "livinglab00": {
+        "at": "2026-12-17T22:31:00+09:00",
+        "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
+        "followed_back_at": null
+      },
+      "_i_am_just_me___": {
+        "at": "2026-12-17T22:37:00+09:00",
+        "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
+        "followed_back_at": null
+      },
+      "yepppy282": {
+        "at": "2026-12-17T22:38:00+09:00",
+        "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
+        "followed_back_at": null
+      },
+      "y0ungol": {
+        "at": "2026-12-17T22:40:00+09:00",
+        "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
         "followed_back_at": null
       }
     },
@@ -221,6 +265,16 @@
         "back": 3,
         "followers": 17,
         "stopped": null
+      },
+      {
+        "date": "2026-12-17",
+        "comment": 1,
+        "follow": 8,
+        "like": 7,
+        "back": 1,
+        "followers": 19,
+        "stopped": null,
+        "note": "반하리 명단 1명(jclee_zip)은 이미 팔로잉이라 명단에서만 정리"
       }
     ]
   }
