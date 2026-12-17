@@ -33,7 +33,7 @@ KINDS = {
     "논쟁": "이 분야에서 사람들이 실제로 갈리는 선택 하나(A vs B). 양쪽 이유 한 줄씩, 마지막에 고르게.",
     "숫자": "확인된 숫자 하나로 놀라게(가격, 시간, 규격). 숫자는 우리 블로그 글이나 공식 자료에 있는 것만.",
     "질문": "팔로워에게 진짜 궁금한 걸 묻는 글. 다음 블로그 글감으로 쓸 수 있게 구체적으로.",
-    "썰+한마디": "아래 [소재]는 남이 겪은 실제 사연이고 [사장님 한마디]는 사장님이 직접 쓴 말이에요. 본문: 첫 줄은 소재에서 제일 센 장면(남의 일이라는 게 드러나게, 예: '원목 식탁 샀는데 한 달 만에 쩍 갈라졌대'), 다음 1~2줄은 '이런 글 봤어' 식으로 내 말로 요약(원문 베끼기 금지, 남의 이야기를 사장님 경험처럼 바꾸기 금지), 그다음 사장님 한마디를 살려서(뜻은 그대로, 말투만 반말로 다듬고 내용 덧붙이기 금지), 마지막은 사람들이 한마디 하고 싶어지는 질문. 정보 댓글(posts[1])은 '원글은 여기 👉 {URL}' 한 줄만.",
+    "사장님 글감": "아래 [사장님 글감]은 사장님이 이 계정에 꼭 올리고 싶다고 직접 적은 주제예요. 그 주제로만 써요. 사장님이 적은 사실은 뜻 그대로 살리고, 적지 않은 경험·숫자·디테일은 지어내지 않아요(모르는 부분은 '이런 경우 많더라' 같은 관찰 시점). 이 계정 분야와 말투에 맞게, 첫 줄은 제일 센 장면, 마지막은 사람들이 한마디 하고 싶어지는 질문. 정보 댓글(posts[1])은 주제와 관련된 확인된 정보 2~3줄.",
     "사장님 썰": "아래 [사장님 실제 이야기] 중 최근에 안 쓴 것 하나를 골라 사장님 1인칭으로. 언제, 어디서, 누구랑, 뭐가 보였는지 한 장면만. 목록에 없는 디테일은 붙이지 않아요(지어내기 금지). 교훈 정리 말고 그때 든 생각 한 줄로 끝.",
 }
 
@@ -46,13 +46,30 @@ HUMAN = """[사람이 쓴 것처럼 — 12/12 사장님]
 - 1인칭 경험은 [사장님 실제 이야기]에 있는 것만. 없으면 '이런 집 많더라', '다들 이러지 않아?' 같은 관찰 시점으로"""
 
 
+TOPICS = ROOT / "config" / "threads_topics.json"  # 12/17 사장님 스레드 글감 (관리화면 글감 → 스레드 글감)
+
+
+def pending_topic(sid):
+    return next((x for x in (load_json(TOPICS, {}) or {}).get(sid, []) if not x.get("used_at")), None)
+
+
+def mark_topic(sid, tid, ids):
+    d = load_json(TOPICS, {}) or {}
+    for x in d.get(sid, []):
+        if x.get("id") == tid:
+            x["used_at"] = now_kst().isoformat(timespec="minutes")
+            x["ids"] = ids
+    save_json(TOPICS, d)
+
+
 def due_slots(site, st):
     cfg = site.get("threads_extra") or {}
     now = now_kst()
     today = now.strftime("%Y-%m-%d")
     done = set((st.get(site["id"]) or {}).get("slots_done", []))
     out = []
-    for t in cfg.get("times", ["21:30"]) + cfg.get("cp_times", []):
+    mine_t = cfg.get("mine_times", []) if pending_topic(site["id"]) else []  # 글감이 있을 때만 도는 차례
+    for t in cfg.get("times", ["21:30"]) + cfg.get("cp_times", []) + mine_t:
         hh, mm = map(int, t.split(":"))
         if (now.hour, now.minute) >= (hh, mm) and f"{today} {t}" not in done and now.hour - hh < 3:
             out.append(f"{today} {t}")
@@ -66,29 +83,28 @@ def make(site, st):
     used = [h.get("kind") for h in hist[-3:]]
     sys.path.insert(0, str(ROOT / "engine"))
     from generate import experiences
-    import threads_sseol
     exp = experiences(site) or ""
-    kinds = [k for k in KINDS if k not in ("사장님 썰", "썰+한마디") or (k == "사장님 썰" and exp.strip())]
-    sseol = threads_sseol.pending_take(site["id"])
-    if sseol:  # 12/12: 사장님이 한마디 단 소재가 있으면 그게 먼저
-        kind = "썰+한마디"
+    kinds = [k for k in KINDS if k not in ("사장님 썰", "사장님 글감") or (k == "사장님 썰" and exp.strip())]
+    mine = pending_topic(site["id"])
+    if mine:  # 12/17: 사장님이 글감 화면에 적은 스레드 주제가 있으면 그게 먼저
+        kind = "사장님 글감"
     elif exp.strip() and "사장님 썰" not in [h.get("kind") for h in hist[-2:]]:
         kind = "사장님 썰"  # 하루 한 번꼴
     else:
         kind = next((k for k in kinds if k not in used), "투덜")
         import random  # 12/12: 순서대로만 돌지 않게 30%는 아무 종류나
         if random.random() < 0.3:
-            kind = random.choice([k for k in kinds if k != "썰+한마디"])
+            kind = random.choice(kinds)
     titles = [x["title"] for x in published_posts(site["id"])][-15:]
     prompt = "\n\n".join([
         f"[사이트]\n{site_profile(site)}", f"[지금] {now_kst():%Y-%m-%d %H:%M}",
         THREADS_GUIDE, skills.block("threads-kr"), threads_hook_block(site),
         f"[이번 글 종류: {kind}]\n{KINDS[kind]}", HUMAN,
-        (f"[소재 — 남의 실제 사연, 출처 {sseol.get('source', '')}]\n{sseol['title']}\n{sseol['summary']}\n[사장님 한마디 — 사장님이 직접 쓴 말]\n{sseol['take']}" if sseol else ""),
+        (f"[사장님 글감 — 사장님이 직접 적은 말]\n{mine['text']}" if mine else ""),
         "[사장님 실제 이야기 — 1인칭으로 쓸 수 있는 건 이것뿐]\n" + (exp.strip() or "(없음)"),
         "[최근 사장님 썰 — 같은 이야기 반복 금지]\n" + "\n".join(h.get("first", "") for h in hist if h.get("kind") == "사장님 썰") if hist else "",
         "[이 글은 블로그 링크가 없는 수다 글이에요]\n- posts 는 2개만: 본문(200자 이내), 정보 댓글(반말 2~3줄). 대댓글·링크·{LINK}·해시태그 없음.\n"
-        "- 우리 블로그 최근 글 주제 안에서 고르되, 글을 요약하지 말고 그 주제를 겪는 사람의 한 장면으로.",
+        + ("" if mine else "- 우리 블로그 최근 글 주제 안에서 고르되, 글을 요약하지 말고 그 주제를 겪는 사람의 한 장면으로."),
         "[최근 블로그 글 제목]\n" + "\n".join(titles or ["(없음)"]),
         "[최근 수다 글 첫 줄 — 겹치지 않게]\n" + "\n".join(h.get("first", "") for h in hist) if hist else "",
         '출력 JSON: {"hooks": ["첫 줄 후보 3개"], "hook_scores": [8, 7, 9], "posts": ["본문", "정보 댓글"], "topic_tag": "주제 태그 1개"}'])
@@ -96,22 +112,19 @@ def make(site, st):
     res = llm.ask_json("너는 이 스레드 계정을 운영하는 사람이야. JSON만 출력해.", prompt, model=model, web_search=False, max_tokens=2000,
                        mock_name="threads_extra")
     posts = [p for p in (res.get("posts") or []) if p][:2]
-    probs = th_problems(posts, res.get("topic_tag")) + (["링크 들어감"] if any("http" in p or "{LINK}" in p for p in (posts[:1] if sseol else posts)) else [])
+    probs = th_problems(posts, res.get("topic_tag")) + (["링크 들어감"] if any("http" in p or "{LINK}" in p for p in posts) else [])
     if probs:
         log("  점검 걸림 → 한 번 고치기: " + "; ".join(probs))
         res = llm.ask_json("너는 이 스레드 계정을 운영하는 사람이야. JSON만 출력해.",
                            prompt + "\n\n[고칠 점]\n" + "\n".join(probs), model=model, web_search=False, max_tokens=2000, mock_name="threads_extra")
         posts = [p for p in (res.get("posts") or []) if p][:2]
-        probs = th_problems(posts, res.get("topic_tag")) + (["링크 들어감"] if any("http" in p or "{LINK}" in p for p in (posts[:1] if sseol else posts)) else [])
+        probs = th_problems(posts, res.get("topic_tag")) + (["링크 들어감"] if any("http" in p or "{LINK}" in p for p in posts) else [])
     if posts and not probs:
         import judge  # 12/12 독립 채점관
         posts, jrec = judge.judge_hook(site, posts, res.get("hooks"))
         if jrec and jrec.get("changed"):
             probs = th_problems(posts, res.get("topic_tag"))
-    if sseol and posts:
-        posts = posts[:1] + [f"원글은 여기 👉 {sseol['url']}"]  # 링크는 우리가 확인한 주소로만
-        probs = [p for p in probs if p != "링크 들어감"]
-    return kind, posts, res.get("topic_tag", ""), probs, (sseol or {}).get("id")
+    return kind, posts, res.get("topic_tag", ""), probs, (mine or {}).get("id")
 
 
 CP_NOTE = "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
@@ -200,9 +213,6 @@ def due(dry=False):
         site = load_site(sid)
         if not site.get("enabled") or not (site.get("threads") or {}).get("enabled") or not (site.get("threads_extra") or {}).get("enabled"):
             continue
-        if (site.get("threads_sseol") or {}).get("enabled") and not dry:
-            import threads_sseol
-            threads_sseol.due_collect(sid)
         slots = due_slots(site, st)
         if not slots:
             continue
@@ -212,9 +222,13 @@ def due(dry=False):
         cp_key = None
         if is_cp:
             kind, posts, tag, probs, cp_key = make_cp(site, st)
-            sseol_id = None
+            topic_id = None
         else:
-            kind, posts, tag, probs, sseol_id = make(site, st)
+            kind, posts, tag, probs, topic_id = make(site, st)
+            if not topic_id and slot.split(" ")[1] in ((site.get("threads_extra") or {}).get("mine_times") or []):
+                rec0 = st.setdefault(sid, {"slots_done": [], "history": []})
+                rec0["slots_done"].append(slot)
+                continue
         rec = st.setdefault(sid, {"slots_done": [], "history": []})
         if probs or len(posts) < 1:
             log(f"  점검을 못 넘어서 이번 차례는 건너뛰어요: {probs}")
@@ -243,9 +257,8 @@ def due(dry=False):
                                                   "first": posts[0].split("\n")[0][:60], "text": posts[0][:200],
                                                   **({"cp_key": cp_key} if cp_key else {})}])[-60:]
             log(f"  올림: {posts[0].splitlines()[0]}")
-            if sseol_id:
-                import threads_sseol
-                threads_sseol.mark_used(sid, sseol_id, ids)
+            if topic_id:
+                mark_topic(sid, topic_id, ids)
     if not dry:
         st["updated"] = now_kst().isoformat(timespec="minutes")
         save_json(STATE, st)

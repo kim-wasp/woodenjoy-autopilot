@@ -73,9 +73,6 @@ def items():
     sr = ((j("status/sisibibi_banhari.json", {}) or {}).get("shari") or {}).get("runs") or []
     if sr and sr[-1].get("stopped"):
         out.append({"id": "shari-stopped", "title": f"시시비비 스하리 참여가 멈춤: {sr[-1]['stopped']}", "how": "크롬에 sisibibi.note 로그인된 창이 있는지 확인 후 Claude 에게 알려 주세요", "urgent": True})
-    ss = [x for x in ((j("status/threads_sseol.json", {}) or {}).get("woodenjoy") or {}).get("items", []) if not x.get("take") and not x.get("used_at") and not x.get("skipped")]
-    if ss:
-        out.append({"id": "sseol", "title": f"스레드 썰 소재 {len(ss)}개에 한마디", "how": "관리화면 스레드 → 썰 소재에서 마음에 드는 것에 한마디 적기 (안 적어도 돼요)", "link": "#/threads"})
     for m in (j("config/todo_manual.json", {}) or {}).get("items", []):
         if not m.get("done"):
             out.append({"id": "m:" + m["id"], "title": m["title"], "how": m.get("how", ""), "manual": True, "added": m.get("added")})

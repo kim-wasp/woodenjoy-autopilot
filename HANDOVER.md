@@ -381,3 +381,14 @@
 - 반하리 명단과 할 일에서 우드엔조이, 시시비비 제외 (둘 다 밤 자동). 인포베이만 손으로
 - tools/todo.py: facts() 추가, 링크를 #/threads, #/naver, #/search 로, 시시비비 스하리 멈춤 알림, 저녁 알림 문구를 22:13까지로
 - 연결 가이드 11, 12, 13번 현재 방식으로 고침
+
+## 12/17 밤 스레드 댓글 후보, 썰 소재 없앰 → 글감 화면 "스레드 글감"
+- 사장님: 두 카드는 이제 필요 없고, 글감에 세 계정 스레드로 넣고 싶은 주제를 적게
+- 없앤 것: engine/threads_engage.py, engine/threads_sseol.py, 상태 파일, 관리화면 카드, grow.js eg_/sseol_ 동작, 할 일의 썰 소재 항목. 되살릴 땐 git 기록에서 (이 커밋 직전)
+- 그래서 메타 앱 검수(keyword_search) 녹화도 할 필요 없어짐. 비즈니스 인증은 그대로 둠
+- 새로: config/threads_topics.json {site: [{id, text, added, used_at, ids}]}. 관리화면 글감 → 계정 탭 → 스레드 글감에 적기/빼기 (grow.js th_add, th_del, GET grow?topics=1)
+- engine/threads_extra.py: pending_topic 이 있으면 kind "사장님 글감"으로 먼저 씀(적은 사실 외 지어내기 금지), 올리면 mark_topic
+  - 우드엔조이: 평소 수다 차례(09:00, 21:00)에 글감이 있으면 그걸 먼저
+  - 인포베이, 시시비비: threads_extra times [] + mine_times [12:10, 20:10] → 글감이 있을 때만 하루 최대 2개, 없으면 아무것도 안 올림
+- threads-reply.yml: 댓글 후보 실행 줄 삭제, git add 에 config/threads_topics.json
+- notify_followback.py: 인포베이만, 링크 #/threads

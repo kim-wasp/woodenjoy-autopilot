@@ -1,4 +1,4 @@
-// 네이버 키우기: 서이추 후보 고르기 + 예전 글에 구매 가이드 링크 달기 승인
+// 네이버(서이추, 구매 가이드 링크), 스레드(반하리 명단, 스레드 글감), 검색 성적 화면용
 // 후보와 링크 목록은 매일 저녁 Claude 예약 작업이 채우고, 사장님이 고른 것만 다음 예약 때 실제로 보내요
 const { guard, send, body, readJson, writeFile } = require('./_lib');
 
@@ -7,65 +7,30 @@ const BL = 'status/backlinks.json';
 const TR = 'status/threads_replied.json';
 const IX = 'status/index.json';
 const GR = 'status/gsc_report.json';
-const SS = 'status/threads_sseol.json';
-const EG = 'status/threads_engage.json';
+const TT = 'config/threads_topics.json'; // 12/17 사장님 스레드 글감 (글감 화면)
 
 module.exports = guard(async (req, res) => {
   const nb = (await readJson(NB)) || { candidates: [], history: [] };
   const bl = (await readJson(BL)) || { items: [] };
   const tr = (await readJson(TR)) || {};
+  if (req.method === 'GET' && req.query && req.query.topics) return send(res, 200, { topics: (await readJson(TT)) || {} });
   if (req.method === 'GET') {
     const fb = Object.entries(tr).flatMap(([site, r]) => Object.entries((r && r.follow_back) || {}).map(([user, at]) => ({ site, user, at })));
     const ix = (await readJson(IX)) || {};
     const gr = (await readJson(GR)) || {};
-    const ss = (await readJson(SS)) || {};
-    const eg = (await readJson(EG)) || {};
-    return send(res, 200, { engage: eg, sseol: ss, gsc: gr, index: { late: ix.late || [], blog_missing: ix.blog_missing || [], updated: ix.updated, google_on: ix.google_on }, neighbors: nb, backlinks: bl, followback: fb.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
+    return send(res, 200, { gsc: gr, index: { late: ix.late || [], blog_missing: ix.blog_missing || [], updated: ix.updated, google_on: ix.google_on }, neighbors: nb, backlinks: bl, followback: fb.sort((a, b) => String(b.at).localeCompare(String(a.at))) });
   }
   const body0 = await body(req);
   const { action, blog, message, picks = [], id, site, user } = body0;
   const now = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 16).replace('T', ' ');
-  if (action === 'sseol_takes') {
-    // 12/12: 여러 소재의 한마디를 한 번에 저장 (하루 하나씩 올라가요)
-    const ss = (await readJson(SS)) || {};
-    let n = 0;
-    for (const { id: iid, take } of body0.takes || []) {
-      const it = ((ss[site] || {}).items || []).find((x) => x.id === iid);
-      const t = String(take || '').trim();
-      if (!it || it.used_at || t === (it.take || '')) continue;
-      if (t) { it.take = t.slice(0, 600); it.take_at = it.take_at || now; } else { delete it.take; delete it.take_at; }
-      n++;
-    }
-    if (n) await writeFile(SS, JSON.stringify(ss, null, 2) + '\n', `썰 소재 한마디 ${n}개`);
-    const q = ((ss[site] || {}).items || []).filter((x) => x.take && !x.used_at && !x.skipped).length;
-    return send(res, 200, { ok: true, message: `${n}개 저장했어요. 올라갈 줄에 ${q}개, 하루 하나씩 올라가요` });
-  }
-  if (action === 'sseol_take' || action === 'sseol_skip') {
-    // 12/12 스레드 썰 소재: 사장님 한마디 저장 (다음 수다 글 차례에 먼저 올라가요) 또는 빼기
-    const ss = (await readJson(SS)) || {};
-    const it = ((ss[site] || {}).items || []).find((x) => x.id === id);
-    if (!it) return send(res, 404, { error: '소재를 못 찾았어요. 새로고침해 주세요' });
-    if (action === 'sseol_skip') it.skipped = now; else { const t = String(body0.take || '').trim(); if (!t) return send(res, 400, { error: '한마디를 적어 주세요' }); it.take = t.slice(0, 600); it.take_at = now; }
-    await writeFile(SS, JSON.stringify(ss, null, 2) + '\n', action === 'sseol_skip' ? '썰 소재 빼기' : '썰 소재 한마디');
-    return send(res, 200, { ok: true, message: action === 'sseol_skip' ? '뺐어요' : '저장했어요. 다음 수다 글 차례(9시나 21시)에 올라가요' });
-  }
-  if (action === 'eg_research') {
-    // 12/13 검수 녹화용: 오늘 찾은 기록을 지워 다음 차례(20분 안)에 다시 찾게
-    const eg = (await readJson(EG)) || {};
-    eg[site] = eg[site] || { items: [] };
-    delete eg[site].searched_at;
-    await writeFile(EG, JSON.stringify(eg, null, 2) + '\n', '댓글 후보 다시 찾기');
-    return send(res, 200, { ok: true, message: '20분 안에 다시 찾아요' });
-  }
-  if (action === 'eg_ok' || action === 'eg_skip') {
-    // 12/13 스레드 댓글 후보: 사장님이 누른 것만 다음 차례(20분 안)에 달아요
-    const eg = (await readJson(EG)) || {};
-    const it = ((eg[site] || {}).items || []).find((x) => x.id === id);
-    if (!it || it.status !== '후보') return send(res, 404, { error: '후보를 못 찾았어요. 새로고침해 주세요' });
-    if (action === 'eg_skip') it.status = '건너뜀';
-    else { const t = String(body0.reply || '').trim(); if (!t) return send(res, 400, { error: '댓글을 적어 주세요' }); it.reply = t.slice(0, 500); it.status = '승인'; it.approved_at = now; }
-    await writeFile(EG, JSON.stringify(eg, null, 2) + '\n', action === 'eg_skip' ? '댓글 후보 건너뜀' : '댓글 후보 승인');
-    return send(res, 200, { ok: true, message: action === 'eg_skip' ? '건너뛰었어요' : '승인했어요. 20분 안에 달려요' });
+  if (action === 'th_add' || action === 'th_del') {
+    const tt = (await readJson(TT)) || {};
+    const q = (tt[site] = tt[site] || []);
+    if (action === 'th_del') { tt[site] = q.filter((x) => x.id !== id || x.used_at); }
+    else { const tx = String(body0.text || '').trim(); if (!tx) return send(res, 400, { error: '주제를 적어 주세요' }); q.push({ id: 't' + Date.now().toString(36), text: tx.slice(0, 500), added: now, used_at: null }); }
+    await writeFile(TT, JSON.stringify(tt, null, 2) + '\n', action === 'th_del' ? '스레드 글감 빼기' : '스레드 글감 추가');
+    const n = (tt[site] || []).filter((x) => !x.used_at).length;
+    return send(res, 200, { ok: true, message: action === 'th_del' ? '뺐어요' : `넣었어요. 기다리는 글감 ${n}개, 다음 차례에 올라가요` });
   }
   if (action === 'fb_done') {
     // 반하리 끝낸 사람은 명단에서 빼고 기록만 남겨요

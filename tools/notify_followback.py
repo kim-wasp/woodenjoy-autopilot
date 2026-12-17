@@ -14,12 +14,12 @@ st = json.loads(ST.read_text(encoding="utf-8"))
 today = now.strftime("%Y-%m-%d")
 if st.get("followback_notified") == today:
     raise SystemExit(0)
-names = {"infobay": "인포베이", "woodenjoy": "우드엔조이"}
+names = {"infobay": "인포베이"}  # 12/17: 우드엔조이, 시시비비는 자동 반하리
 cnt = {k: len((st.get(k) or {}).get("follow_back") or {}) for k in names}
 if not sum(cnt.values()):
     raise SystemExit(0)
 msg = ", ".join(f"{names[k]} {v}명" for k, v in cnt.items() if v) + " 반하리 기다려요. 눌러서 명단을 보고 앱에서 팔로우와 하트를 눌러 주세요."
-url = "https://woodenjoy-autopilot-studio.vercel.app/#/grow"
+url = "https://woodenjoy-autopilot-studio.vercel.app/#/threads"
 body = json.dumps({"topic": topic, "title": "스레드 반하리 명단", "message": msg, "click": url,
                    "actions": [{"action": "view", "label": "명단 보기", "url": url}]}, ensure_ascii=False).encode()
 urllib.request.urlopen(urllib.request.Request("https://ntfy.sh/", data=body, headers={"Content-Type": "application/json"}), timeout=20)
