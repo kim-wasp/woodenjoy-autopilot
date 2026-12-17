@@ -1,0 +1,41 @@
+{
+"workflow": "스튜디오 업로드",
+"event": "schedule",
+"run_id": "49945635300",
+"argv": [
+"engine/publish.py",
+"content/woodenjoy/2026-12-14-drill-bit-types-impact-vs-hamme",
+"blog"
+],
+"entries": [
+{
+"t": "2026-12-17T09:54:32+09:00",
+"kind": "image",
+"site": "woodenjoy",
+"task": "업로드",
+"purpose": "사진 만들기",
+"where": "imagegen.generate",
+"model": "gemini-3.1-flash-image",
+"provider": "gemini",
+"count": 1,
+"usd": 0.067,
+"krw": 94
+},
+{
+"t": "2026-12-17T09:54:34+09:00",
+"kind": "claude",
+"site": "woodenjoy",
+"task": "업로드",
+"purpose": "사진 방향 검수",
+"where": "imagegen.orientation",
+"model": "claude-sonnet-5-5",
+"input": 633,
+"cache_write": 0,
+"cache_read": 0,
+"output": 104,
+"web_searches": 0,
+"sec": 1.4,
+"usd": 0.00231
+}
+]
+}
