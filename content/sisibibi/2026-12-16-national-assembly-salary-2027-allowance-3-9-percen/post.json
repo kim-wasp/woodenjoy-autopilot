@@ -289,5 +289,10 @@
     "total_krw": 1140,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-16T23:30+09:00"
+  "approved_at": "2026-12-16T23:30+09:00",
+  "published": {
+    "blog": "posts/2026-12-17-national-assembly-salary-2027-allowance-3-9-percen",
+    "blog_url": "https://sisibibinote.kr/posts/national-assembly-salary-2027-allowance-3-9-percen/",
+    "blog_at": "2026-12-17T12:03:06+09:00"
+  }
 }
