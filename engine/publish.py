@@ -627,6 +627,24 @@ def threads_coupang(site, d, post, texts):
     return texts[:-1] + [last]
 
 
+def threads_texts(site, post):
+    """스레드 전용 글(속보)은 블로그 글이 없어요. 우리 글 주소(link)가 확인되면 그대로 올리고,
+    없으면 링크가 들어간 댓글만 빼고 올려요. (12/17: 속보 한 편이 블로그 주소를 기다리며 12/10부터 뒤의 글을 전부 막았어요)"""
+    texts = list(post["threads"]["posts"])
+    if "blog" in (post.get("platforms") or []):
+        return texts
+    link, home = (post.get("link") or "").strip(), (site.get("url") or "").rstrip("/")
+    if home and link.startswith(home + "/") and link.rstrip("/") != home:
+        import sources
+        if sources.alive(link):
+            return texts
+    out = [t for i, t in enumerate(texts) if i == 0 or "{LINK}" not in t]
+    out[0] = out[0].replace("{LINK}", "").rstrip()
+    if len(out) < len(texts):
+        log("  연결할 블로그 글이 없어서 링크 댓글은 빼고 올려요")
+    return out
+
+
 def publish_threads(site, d, post, dry):
     """본문 → 댓글 → 대댓글. 중간에 실패해도 올린 것까지 기록해서, 다음 실행 때 본문을 또 올리지 않고 이어서 올려요."""
     tok = "DRY" if dry else secret(site["threads"]["token_secret"])
@@ -634,7 +652,7 @@ def publish_threads(site, d, post, dry):
     prog = post.setdefault("threads_progress", {"ids": []})
     ids = list(prog.get("ids") or [])
     reply_to = ids[-1] if ids else None
-    texts = threads_coupang(site, d, post, list(post["threads"]["posts"]))
+    texts = threads_coupang(site, d, post, threads_texts(site, post))
     for i, text in enumerate(texts):
         if i < len(ids):
             continue
@@ -734,6 +752,13 @@ def fill_missing_images(site, d, post):
         log(f"  ::warning::이미지 {', '.join(left)} 를 끝내 못 만들었어요 (글은 이미지 없이 올라가요)")
 
 
+def threads_retry(d, post):
+    """못 올린 글 표시. scheduler 가 이 글을 맨 뒤로 보내서 다른 글이 막히지 않게 해요"""
+    if not TEST and not post.get("threads_retry"):
+        post["threads_retry"] = now_kst().isoformat(timespec="minutes")
+        save_json(d / "post.json", post)
+
+
 def publish(d, platform, dry=False):
     d = Path(d).resolve()
     post = load_json(d / "post.json")
@@ -767,10 +792,18 @@ def publish(d, platform, dry=False):
         res = publish_instagram(site, d, post, dry)
     elif platform == "threads":
         # 12/9 사장님: 스레드에 거는 블로그 링크는 검증해서 그 글의 주소로만 (블로그 첫 화면 링크 금지)
-        if not dry and not post_link_ok(site, d, post):
-            log("  블로그 글 주소를 아직 확인 못 해서 스레드는 다음 차례(30분 뒤)에 올려요")
+        # 12/17: 블로그가 없는 스레드 전용 글(속보)은 이 검사를 하지 않아요 (threads_texts 가 링크 댓글만 빼요)
+        if not dry and "blog" in (post.get("platforms") or []) and not post_link_ok(site, d, post):
+            log("  ::warning::블로그 글 주소를 아직 확인 못 해서 스레드는 다음 차례에 올려요 (그동안 뒤의 글 먼저)")
+            threads_retry(d, post)
             return
-        res = publish_threads(site, d, post, dry)
+        try:
+            res = publish_threads(site, d, post, dry)
+        except Exception:
+            if not dry:
+                threads_retry(d, post)
+            raise
+        post.pop("threads_retry", None)
     else:
         raise SystemExit(f"알 수 없는 플랫폼 {platform}")
     if dry:

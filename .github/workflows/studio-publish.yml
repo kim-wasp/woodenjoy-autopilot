@@ -82,8 +82,9 @@ jobs:
           NAVER_HUB_KEY: ${{ secrets.NAVER_HUB_KEY }}
         run: |
           fail=0
+          # < /dev/null: 안에서 도는 ffmpeg 가 due.txt 를 읽어 버려서 다음 글이 빠지던 문제 (12/17)
           while read -r d p; do
-            set +e; FORCE="${{ github.event.inputs.branch && '1' || '' }}" python3 engine/publish.py "$d" "$p" ${{ github.event.inputs.test == 'yes' && '--test' || '' }} 2>&1 | tee -a pub.log; [ ${PIPESTATUS[0]} = 0 ] || fail=1; set -e
+            set +e; FORCE="${{ github.event.inputs.branch && '1' || '' }}" python3 engine/publish.py "$d" "$p" ${{ github.event.inputs.test == 'yes' && '--test' || '' }} < /dev/null 2>&1 | tee -a pub.log; [ ${PIPESTATUS[0]} = 0 ] || fail=1; set -e
           done < due.txt
           exit $fail
       - name: 스레드 매일 투표 (커먼센스)

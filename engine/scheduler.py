@@ -9,6 +9,8 @@
 - 같은 사이트·같은 플랫폼에는 하루 한 편. 먼저 승인한 글부터
 - 블로그가 있는 사이트는 블로그가 올라간 뒤에 SNS (링크 연결)
 - 시간을 grace_hours 넘게 놓치면 다음 차례로 미뤄요
+- 12/17: 스레드를 못 올린 글(threads_retry)은 맨 뒤로 보내서 다른 글을 막지 않아요
+- 12/17: 속보는 승인 뒤 12시간이 지나면 안 올려요. threads_fresh_days 가 있는 사이트(시사)는 스레드를 새 글부터, 그 날짜가 지난 글은 안 올려요
 """
 import sys
 from datetime import datetime, timedelta
@@ -66,6 +68,27 @@ def ready_posts(site_id):
     return sorted(out, key=lambda x: x[1].get("approved_at") or "9999")
 
 
+RUSH_HOURS = 12
+
+
+def rush_expired(post, now):
+    at = post.get("approved_at")
+    return bool(at) and now - datetime.fromisoformat(at).astimezone(KST) > timedelta(hours=RUSH_HOURS)
+
+
+def threads_stale(site, post, now):
+    days = site.get("threads_fresh_days")
+    at = (post.get("published") or {}).get("blog_at") or post.get("approved_at")
+    return bool(days and at) and now - datetime.fromisoformat(at).astimezone(KST) > timedelta(days=days)
+
+
+def threads_order(site, posts):
+    """스레드 올릴 순서: 못 올렸던 글은 맨 뒤, threads_fresh_days 사이트는 새 글부터"""
+    if site.get("threads_fresh_days"):
+        posts = sorted(posts, key=lambda x: x[1].get("approved_at") or "", reverse=True)
+    return sorted(posts, key=lambda x: bool(x[1].get("threads_retry")))
+
+
 def plan(site, post, now):
     sch = site.get("schedule", {})
     slots, grace = sch.get("slots", {}), timedelta(hours=sch.get("grace_hours", 3))
@@ -94,19 +117,26 @@ def cmd_due():
         if not site.get("enabled") or site.get("legacy"):
             continue
         taken = set()
-        for d, post in ready_posts(sid):
+        posts = ready_posts(sid)
+        for d, post in posts:
             if not post.get("approved_at"):
                 post["approved_at"] = now.isoformat(timespec="minutes")
                 save_json(d / "post.json", post)
+        others = [(d, post, [p for p in ORDER if p != "threads"]) for d, post in posts]
+        for d, post, only in others + [(d, post, ["threads"]) for d, post in threads_order(site, posts)]:
             pub = post.get("published") or {}
             start = (site.get("schedule") or {}).get("start_from")
             if post.get("rush"):  # 속보: 승인되면 시간표를 기다리지 않고 바로
+                if rush_expired(post, now):
+                    continue
                 for p in post.get("platforms", []):
-                    if not pub.get(p) and p not in taken and p not in (post.get("hold") or []):
+                    if p in only and not pub.get(p) and p not in taken and p not in (post.get("hold") or []):
                         taken.add(p)
                         print(d.relative_to(ROOT).as_posix(), p)
                 continue
             for p, t in plan(site, post, now).items():
+                if p not in only:
+                    continue
                 st = start.get(p) if isinstance(start, dict) else start  # 플랫폼별 시작일도 가능
                 if st and now.strftime("%Y-%m-%d") < st:
                     continue
@@ -114,7 +144,7 @@ def cmd_due():
                     continue
                 if pub.get(p) or now < t or p in taken or recently(sid, p, now):
                     continue
-                if p == "threads" and threads_week_full(site, now):
+                if p == "threads" and (threads_week_full(site, now) or threads_stale(site, post, now)):
                     continue
                 if p != "blog" and "blog" in post["platforms"] and not pub.get("blog"):
                     continue
@@ -189,30 +219,34 @@ def cmd_board():
                 if pub.get(f"{p}_at"):
                     items.append({**base, "platform": p, "at": pub[f"{p}_at"], "state": "done",
                                   "url": pub.get("blog_url") if p == "blog" else None})
-        for d, post in ready_posts(sid):
-            if not post.get("approved_at"):
-                continue
-            pub = post.get("published") or {}
+        posts = [x for x in ready_posts(sid) if x[1].get("approved_at")]
+        blog_ts = {}
+        others = [(d, post, [p for p in ORDER if p != "threads"]) for d, post in posts]
+        for d, post, only in others + [(d, post, ["threads"]) for d, post in threads_order(site, posts)]:
+            pub, hold = post.get("published") or {}, post.get("hold") or []
             base = {"site": sid, "site_name": site.get("name"), "dir": d.relative_to(ROOT).as_posix(), "title": post.get("title")}
-            blog_t = None
             if post.get("rush"):
+                if rush_expired(post, now):
+                    continue
                 for p in post.get("platforms", []):
-                    if not pub.get(p):
+                    if p in only and p not in hold and not pub.get(p):
                         items.append({**base, "platform": p, "at": now.isoformat(timespec="minutes"), "state": "planned"})
                 continue
             for p, t in plan(site, post, now).items():
-                if pub.get(p):
+                if p not in only or p in hold or pub.get(p) or (p == "threads" and threads_stale(site, post, now)):
                     continue
-                floor = max([x for x in (now, start_dt(p), blog_t) if x is not None])
+                floor = max([x for x in (now, start_dt(p), blog_ts.get(d)) if x is not None])
                 if t < floor:
                     t = next_slot(slots[p], floor)
                 for _ in range(60):
                     if t.date() not in used.get(p, set()):
                         break
                     t = next_slot(slots[p], t + timedelta(minutes=1))
+                if p == "threads" and threads_stale(site, post, t):
+                    continue
                 used.setdefault(p, set()).add(t.date())
                 if p == "blog":
-                    blog_t = t
+                    blog_ts[d] = t
                 items.append({**base, "platform": p, "at": t.isoformat(timespec="minutes"), "state": "planned"})
     items.sort(key=lambda x: x["at"])
     save_json(ROOT / "status/schedule.json", {"updated": now.isoformat(timespec="minutes"), "items": items[-200:]})

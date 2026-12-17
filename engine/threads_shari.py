@@ -4,9 +4,11 @@
 - 그 글에 달린 스하리 댓글은 threads_reply 가 답글 없이 반하리 명단(status/threads_replied.json follow_back)에 모아요
 - 사장님이 관리화면 '네이버 키우기' 아래 반하리 명단을 보고 앱에서 직접 팔로우·하트를 눌러요 (API로는 팔로우·하트 불가)
 - 팔로워가 threads_shari.until_followers(기본 1000)를 넘으면 자동으로 멈춰요 (계속하면 저품질 위험)
+- 12/17 사장님: 최근 48시간 안에 올라간 내용 글(블로그 연결, 속보, 수다, 투표)이 없으면 모집 글을 쉬어요. 밤 스하리 작업도 같은 기준(content-ok)
 - 기록: status/threads_shari.json
 
 사용: python3 engine/threads_shari.py due [--dry-run]
+      python3 engine/threads_shari.py content-ok <사이트>   내용 글이 있으면 ok, 없으면 rest
 """
 import sys
 from pathlib import Path
@@ -14,7 +16,9 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).parent))
-from common import ROOT, load_json, load_site, log, now_kst, save_json, secret, site_ids  # noqa: E402
+from datetime import datetime, timedelta  # noqa: E402
+
+from common import KST, ROOT, load_json, load_site, log, now_kst, post_dirs, save_json, secret, site_ids  # noqa: E402
 from threads_extra import TH, _publish  # noqa: E402
 
 STATE = ROOT / "status" / "threads_shari.json"
@@ -28,6 +32,25 @@ def followers(tok):
         return r["data"][0]["total_value"]["value"]
     except (KeyError, IndexError, TypeError):
         return None  # 권한이 없는 계정은 모르는 걸로 두고 계속 올려요
+
+
+CONTENT_HOURS = 48
+
+
+def last_content_at(sid):
+    """그 계정 스레드에 마지막으로 올라간 내용 글 시각 (스하리 모집 글은 빼고). 없으면 None"""
+    ats = [((load_json(d / "post.json", {}) or {}).get("published") or {}).get("threads_at") for d in post_dirs(sid)]
+    extra = (load_json(ROOT / "status/threads_extra.json", {}) or {}).get(sid) or {}
+    polls = (load_json(ROOT / "status/threads_polls.json", {}) or {}).get(sid) or {}
+    ats += [h.get("at") for h in extra.get("history", [])] + [h.get("at") for h in polls.get("posted", [])]
+    times = [datetime.fromisoformat(a) for a in ats if a]
+    times = [t if t.tzinfo else t.replace(tzinfo=KST) for t in times]
+    return max(times).astimezone(KST) if times else None
+
+
+def content_ok(sid):
+    at = last_content_at(sid)
+    return bool(at) and now_kst() - at <= timedelta(hours=CONTENT_HOURS), at
 
 
 def due(dry=False):
@@ -48,6 +71,11 @@ def due(dry=False):
             continue
         rec = st.setdefault(sid, {"history": []})
         if any(h.get("date") == today for h in rec["history"]):
+            continue
+        ok, at = content_ok(sid)
+        if not ok:
+            log(f"[{sid}] ::warning::최근 {CONTENT_HOURS}시간 안에 내용 글이 없어서 스하리 모집 글을 쉬어요 (마지막 {at:%m/%d %H:%M})" if at
+                else f"[{sid}] ::warning::내용 글이 없어서 스하리 모집 글을 쉬어요")
             continue
         try:
             tok = secret(th["token_secret"])
@@ -81,5 +109,8 @@ def due(dry=False):
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "due":
         due("--dry-run" in sys.argv)
+    elif len(sys.argv) > 2 and sys.argv[1] == "content-ok":
+        ok, at = content_ok(sys.argv[2])
+        print("ok" if ok else "rest", f"마지막 내용 글 {at:%Y-%m-%d %H:%M}" if at else "내용 글 없음")
     else:
         print(__doc__)
