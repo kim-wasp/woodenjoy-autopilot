@@ -44,7 +44,12 @@
 
 1. 저장소 kim-wasp/woodenjoy-autopilot 를 받아 main 최신으로 맞춰요. 읽을 것: 표의 기록 파일(없으면 새로), status/threads_replied.json 의 그 계정 follow_back, status/threads_shari.json 의 그 계정 history(우리 모집 글 id 와 날짜).
    - 12/17 사장님 결정: 저장소를 받은 뒤 `python3 engine/threads_shari.py content-ok <threads_replied 칸 이름>` 을 먼저 돌려요. rest 가 나오면(최근 48시간 안에 내용 글이 없음) 오늘은 4번 스하리 참여를 통째로 쉬고 반하리만 해요. runs 에 comment 0 과 note 로 이유를 적고, 내용 글이 끊겼다고 보고 첫 줄에 알려요. 예약 작업 지시문의 하루 인원, 댓글 1개보다 이 규칙이 먼저예요
-2. 표의 크롬만 select_browser 로 골라 새 탭을 만들어요. https://www.threads.com/activity 를 열고 내 프로필 링크(화면 첫 /@ 링크)가 표의 아이디인지 확인해요. 아니면 아무것도 누르지 말고 멈춰서 보고해요. 그 deviceId 가 list_connected_browsers 에 없으면 다른 크롬을 고르지 말고 멈춰요.
+2. 표의 deviceId 로 select_browser 를 하고 새 탭을 만들어요. https://www.threads.com/activity 를 열고 내 프로필 링크(화면 첫 /@ 링크)가 표의 아이디인지 확인해요.
+   - 사장님은 세 크롬의 스레드 로그인을 바꾸지 않아요(12/17 확인: 세 deviceId 모두 표의 계정 그대로). Browser 1, 2, 3 같은 표시 이름은 자동으로 붙는 번호라 바뀔 수 있어요. 이름은 보지 말고 deviceId 만 써요
+   - 크롬 선택은 중간에 풀릴 수 있어요. 시작할 때, 3분 넘게 쉰 뒤, 탭 번호가 바뀌거나 탭 오류가 난 뒤, 사장님 답장으로 대화가 다시 이어질 때마다 select_browser 를 deviceId 로 다시 하고 새 탭에서 계정을 확인한 뒤에만 이어가요. 보기만 할 때도 같아요
+   - 계정이 다르면 먼저 우리가 크롬을 잘못 고른 것으로 봐요. 아무것도 누르지 말고 deviceId 로 다시 골라 새 탭에서 한 번 더 확인해요. 이 재확인까지 다르면 그때 멈추고, 실제로 확인한 것(고른 deviceId, 보인 아이디)과 해결 방법을 보고해요. 사장님이 계정을 바꿨다고 추측하지 않아요
+   - 긴 쉬기(3~5분) 동안 탭이 잠들 수 있어요(12/17). 쉬기 전에 탭을 닫고, 쉰 뒤 새 탭으로 시작해요
+   - 그 deviceId 가 list_connected_browsers 에 없으면 다른 크롬을 고르지 말고 멈춰요
 3. 반하리 (먼저 해요)
    - 대상 순서: (가) follow_back 명단, (나) 활동 화면 최근 7일 나를 팔로우함 중 맞팔로우 버튼이 있는 사람
    - 이미 팔로잉, 기록 파일 done 에 있는 사람, 스팸은 건너뛰어요. 건너뛴 follow_back 사람도 명단에서는 빼요(이미 팔로잉이면 처리한 것으로)
@@ -78,7 +83,7 @@
 | | 우드엔조이 | 시시비비 | 인포베이 |
 |---|---|---|---|
 | 아이디 | woodenjoy00 | sisibibi.note | infobay_kr |
-| 크롬 | Browser 3 (deviceId c62cedff-a7de-4b1e-a8b4-caa02a945d6c) | Browser 1 (deviceId 76474501-6d8b-4303-b718-b0f8e323e83b) | 종우 노트북(infobay_kr) (deviceId 8df33c6b-ce28-49dd-bc80-80ec5e7fd91f) |
+| 크롬 deviceId | c62cedff-a7de-4b1e-a8b4-caa02a945d6c | 76474501-6d8b-4303-b718-b0f8e323e83b | 8df33c6b-ce28-49dd-bc80-80ec5e7fd91f |
 | 기록 파일 | status/woodenjoy_banhari.json | status/sisibibi_banhari.json | status/infobay_banhari.json |
 | threads_replied 칸 | woodenjoy | sisibibi | infobay |
 | 하루 팔로우 | 12~20명 | 6~10명 | 12~20명 |

@@ -316,7 +316,7 @@
 - 12/13 토큰: 세 계정 새 토큰, 키워드 검색 권한 OK (개발 모드라 자기 글만 검색됨). threads_engage.include_self=true 녹화용 시험 모드 켬 → 앱 검수 승인 뒤 꼭 끄기. 관리화면 [지금 다시 찾기] 추가
 
 ## 2026-12-13 시시비비 스하리 참여 (1주일 시험)
-- 사장님 PC 크롬에 확장 연결 3개: Browser 1 infobay_kr, Browser 2 woodenjoy00, Browser 3 sisibibi.note (계정 전환 문제 해결, deviceId는 바뀔 수 있어 매번 로그인 계정으로 고름)
+- 사장님 PC 크롬에 확장 연결 3개: 계정마다 크롬이 하나씩 고정 (12/17 고침: Browser 번호는 바뀌니 쓰지 않고 docs/THREADS_SHARI.md 표의 deviceId 로만 고름)
 - 예약 작업 trig_01EZP85FmsNzES5HfEmd8u3f '시시비비 스레드 스하리 참여 (매일 밤)' 22:13: 남의 스하리 모집 글 하루 1~2개에 정해진 문구 4개 중 하나로 댓글, 그 글 참여자 하루 10명 팔로우+하트, 맞팔 비율 기록(status/sisibibi_banhari.json shari 칸). 12/20 실행 때 1주일 결과 보고
 - 처음으로 모르는 계정을 먼저 팔로우함(사장님 승인, 정책 위험 한 단계 높음). 제한 신호면 즉시 멈추고 5명으로 줄임
 
