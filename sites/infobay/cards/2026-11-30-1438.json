@@ -31,7 +31,7 @@
         "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01725286645650640"
       },
       "why": "일부는 나이로 놀리는 게 더 꼰대스럽다고 하고, 다른 쪽은 가벼운 밈으로 넘기면 된다고 해서 세대별로 갈릴 수 있음",
-      "status": "pending"
+      "status": "approved"
     },
     {
       "row": {
@@ -51,7 +51,7 @@
         "url": "https://supple.kr/news/cmwy3vhwtciqnkwp8lbchuwe2"
       },
       "why": "주차난·지각을 막으려는 배려라는 입장과 하객 시간을 뺏고 신뢰를 깨는 일이라는 입장이 맞서고 있음",
-      "status": "pending"
+      "status": "approved"
     },
     {
       "row": {
@@ -71,7 +71,7 @@
         "url": "https://m.news.nate.com/view/20261126n13034"
       },
       "why": "휴직 기간의 자기계발로 보는 시각과 휴직 취지에 어긋난다는 시각, 동료에게 미안하다는 시각이 갈림",
-      "status": "pending"
+      "status": "approved"
     },
     {
       "row": {
@@ -91,7 +91,7 @@
         "url": "https://www.segye.com/newsView/20261130503258"
       },
       "why": "안전·사고 대응처럼 긴급할 땐 불가피하다는 입장과 사실상 거부할 수 없는 지시라 휴식권 침해라는 입장이 갈림",
-      "status": "pending"
+      "status": "approved"
     },
     {
       "row": {
@@ -111,7 +111,7 @@
         "url": "https://m.news.nate.com/view/20261128n02586"
       },
       "why": "친목 행사를 업무 시간 밖에 하는 관행과 근무시간 안에서 자율 참석으로 하자는 의견이 연령·직급별로 갈림",
-      "status": "pending"
+      "status": "approved"
     },
     {
       "row": {
@@ -131,7 +131,7 @@
         "url": "https://news.nate.com/view/20261123n00056"
       },
       "why": "가게 규칙이니 당연하다는 입장과 아이 간식·이미 산 음식은 융통성 있게 봐줘야 한다는 입장이 갈릴 수 있음",
-      "status": "pending"
+      "status": "approved"
     },
     {
       "row": {
@@ -151,7 +151,7 @@
         "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864562"
       },
       "why": "후기는 후기일 뿐이라는 입장과 호의로 받은 음식엔 감사가 먼저라는 입장이 맞섬",
-      "status": "pending"
+      "status": "approved"
     },
     {
       "row": {
@@ -171,7 +171,7 @@
         "url": "https://www.hankyung.com/article/2026113077047"
       },
       "why": "공중도덕은 어른이 바로잡아야 한다는 입장과 남의 아이 훈육은 갈등 위험이 커 신고·관리 기관에 맡겨야 한다는 입장이 갈림",
-      "status": "pending"
+      "status": "approved"
     },
     {
       "row": {
@@ -191,7 +191,7 @@
         "url": "https://m.news.nate.com/view/20261129n15454"
       },
       "why": "공개된 산정 기준대로라면 정당하다는 입장과 사람 가수와 같은 선상에 두는 게 맞지 않다는 입장이 맞섬",
-      "status": "pending"
+      "status": "approved"
     },
     {
       "row": {
@@ -211,7 +211,7 @@
         "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288040"
       },
       "why": "사실이면 밝힐 수 있다는 입장과 사실이어도 사적 대화·제3자 정보 공개는 선을 넘는다는 입장이 갈릴 수 있음",
-      "status": "pending"
+      "status": "approved"
     }
   ]
 }
