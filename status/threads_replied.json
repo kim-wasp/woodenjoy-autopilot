@@ -1645,11 +1645,7 @@
         "why": "같은 사람 2번 한도"
       }
     },
-    "follow_back": {
-      "lovdeling": "2026-12-17T07:05+09:00",
-      "ordinary.sson": "2026-12-17T07:05+09:00",
-      "boky_travel": "2026-12-17T07:06+09:00"
-    },
+    "follow_back": {},
     "followed_back": {
       "mobssi44": "2026-12-02 21:14",
       "somaworks_studio": "2026-12-02 21:21",
@@ -1722,7 +1718,10 @@
       "life_ten_": "2026-12-16 23:40",
       "gold_taxkum": "2026-12-16 23:40",
       "tarot_wolcheon": "2026-12-16 23:40",
-      "little_cosmos2": "2026-12-16 23:40"
+      "little_cosmos2": "2026-12-16 23:40",
+      "lovdeling": "2026-12-17 22:11",
+      "ordinary.sson": "2026-12-17 22:11",
+      "boky_travel": "2026-12-17 22:11"
     }
   },
   "updated": "2026-12-17T22:10+09:00",

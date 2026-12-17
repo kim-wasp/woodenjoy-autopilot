@@ -20,6 +20,13 @@
         "like",
         "follow"
       ]
+    },
+    "croma_electricity": {
+      "at": "2026-12-17T22:10:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
     }
   },
   "runs": [
@@ -57,6 +64,16 @@
       "followers": 100,
       "stopped": null,
       "note": "12/15 중단 기록으로 최대 인원 절반(10명) 적용"
+    },
+    {
+      "date": "2026-12-17",
+      "comment": 1,
+      "follow": 9,
+      "like": 8,
+      "back": 6,
+      "followers": 117,
+      "stopped": null,
+      "note": "12/15 중단 기록으로 최대 인원 절반(10명) 적용. 반하리 명단 3명은 이미 팔로잉이라 명단에서만 정리"
     }
   ],
   "shari": {
@@ -68,6 +85,10 @@
       "https://www.threads.com/@zezesomi/post/DhAjrjZywM3": {
         "at": "2026-12-16T21:58:00+09:00",
         "text": "저녁반 출석 체크 ☔ 스하리 찍고 가!"
+      },
+      "https://www.threads.com/@zzin_log/post/DhDEMNoD5wi": {
+        "at": "2026-12-17T21:52:00+09:00",
+        "text": "늦은 밤에 스하리 슬쩍 🌙"
       }
     },
     "followed": {
@@ -109,7 +130,7 @@
       "zezesomi": {
         "at": "2026-12-16T21:58:00+09:00",
         "from": "https://www.threads.com/@zezesomi/post/DhAjrjZywM3",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-17T22:11:00+09:00"
       },
       "hee__deco": {
         "at": "2026-12-16T21:59:00+09:00",
@@ -124,21 +145,61 @@
       "coolbyung": {
         "at": "2026-12-16T22:02:00+09:00",
         "from": "https://www.threads.com/@zezesomi/post/DhAjrjZywM3",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-17T22:11:00+09:00"
       },
       "gansik_note": {
         "at": "2026-12-16T22:06:00+09:00",
         "from": "https://www.threads.com/@zezesomi/post/DhAjrjZywM3",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-17T22:11:00+09:00"
       },
       "___vv___love": {
         "at": "2026-12-16T22:08:00+09:00",
         "from": "https://www.threads.com/@zezesomi/post/DhAjrjZywM3",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-17T22:11:00+09:00"
       },
       "onepick_boss": {
         "at": "2026-12-16T22:09:00+09:00",
         "from": "https://www.threads.com/@zezesomi/post/DhAjrjZywM3",
+        "followed_back_at": "2026-12-17T22:11:00+09:00"
+      },
+      "zzin_log": {
+        "at": "2026-12-17T21:52:00+09:00",
+        "from": "https://www.threads.com/@zzin_log/post/DhDEMNoD5wi",
+        "followed_back_at": null
+      },
+      "nabi.garden_flower": {
+        "at": "2026-12-17T21:54:00+09:00",
+        "from": "https://www.threads.com/@zzin_log/post/DhDEMNoD5wi",
+        "followed_back_at": null
+      },
+      "from_today_to": {
+        "at": "2026-12-17T21:56:00+09:00",
+        "from": "https://www.threads.com/@zzin_log/post/DhDEMNoD5wi",
+        "followed_back_at": "2026-12-17T22:11:00+09:00"
+      },
+      "badakim_13": {
+        "at": "2026-12-17T21:57:00+09:00",
+        "from": "https://www.threads.com/@zzin_log/post/DhDEMNoD5wi",
+        "followed_back_at": null
+      },
+      "shim.space": {
+        "at": "2026-12-17T22:00:00+09:00",
+        "from": "https://www.threads.com/@zzin_log/post/DhDEMNoD5wi",
+        "followed_back_at": null
+      },
+      "pibu.jikwon": {
+        "at": "2026-12-17T22:04:00+09:00",
+        "from": "https://www.threads.com/@zzin_log/post/DhDEMNoD5wi",
+        "followed_back_at": null
+      },
+      "imjdya": {
+        "at": "2026-12-17T22:07:00+09:00",
+        "from": "https://www.threads.com/@zzin_log/post/DhDEMNoD5wi",
+        "followed_back_at": null
+      },
+      "landingk_official_": {
+        "at": "2026-12-17T22:09:00+09:00",
+        "from": "https://www.threads.com/@zzin_log/post/DhDEMNoD5wi",
         "followed_back_at": null
       }
     }
