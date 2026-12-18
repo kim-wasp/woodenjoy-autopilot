@@ -2,7 +2,7 @@
   "id": "forsmartlife/2026-12-18-constipation-symptoms-lifestyle-check-warning-sign",
   "site": "forsmartlife",
   "title": "변비 증상, 채소·물 늘렸는데 그대로인 사람이 놓친 것",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-18T00:49+09:00",
   "requested_topic": "변비증상 생활습관 체크, 화장실 가기 힘들 때 확인할 것\n카테고리: 증상 관리\n이 글이 답할 질문: 배변이 잘 안 될 때 식습관·수분·운동에서 먼저 점검할 것은 무엇이고, 병원에 가야 하는 신호는 무엇인가?\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 4,920회, 12월 시기 주제, 네이버 검색 최근 2주 -1%(데이터랩)",
   "keywords": {
@@ -189,7 +189,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {}
@@ -242,7 +242,7 @@
     "usd": 0.8175,
     "claude_usd": 0.6214,
     "google_usd": 0.201,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 281,
     "total_usd": 0.8175,
     "total_krw": 1140,
