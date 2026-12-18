@@ -1,0 +1,14 @@
+  이번 글 실험: {'threads': '아주 짧게 한 줄 + 질문'}
+[정치 (시시비비노트)] 글 만들기 시작 · 주제: 국회 위증죄 뜻, 임성근 '답변 회피는 위증 아냐' 대법 판단 3가지
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 0): 
+  출력 한도를 6000로 늘려 다시 받아요
+  채점관: 제목 7점, 그대로
+  대표 이미지 생성 (gemini)
+  점검에 걸림 → 고치기:
+   - 블로그: 근거 없는 과장 표현 '베스트'
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  비용 추정(누적): Claude $0.668 · Google AI Studio 94원
+완료: content/sisibibi/2026-12-18-gihwansong-meaning-im-seong-geun-perjury-supreme-c · 점검 통과
+::set-output-dir::content/sisibibi/2026-12-18-gihwansong-meaning-im-seong-geun-perjury-supreme-c
+이번 작업 비용(추정) [sisibibi / 글 만들기]: Claude $0.668 · Google AI Studio 94원
