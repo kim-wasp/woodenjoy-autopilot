@@ -27,6 +27,13 @@
         "follow",
         "like"
       ]
+    },
+    "steve_lee_0066": {
+      "at": "2026-12-18T22:27:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
     }
   },
   "runs": [
@@ -74,6 +81,16 @@
       "followers": 117,
       "stopped": null,
       "note": "12/15 중단 기록으로 최대 인원 절반(10명) 적용. 반하리 명단 3명은 이미 팔로잉이라 명단에서만 정리"
+    },
+    {
+      "date": "2026-12-18",
+      "comment": 1,
+      "follow": 15,
+      "like": 13,
+      "back": 3,
+      "followers": 141,
+      "stopped": null,
+      "note": "반하리 명단 10명은 이미 팔로잉(sexy_h_h 는 성인 의심으로 건너뜀)이라 명단에서만 정리. 모집 글 댓글 단 사람 중 광고 계정 4명(jclee_zip, gommasyawa, yeosu_114, honeysearchman)은 건너뜀"
     }
   ],
   "shari": {
@@ -89,6 +106,10 @@
       "https://www.threads.com/@zzin_log/post/DhDEMNoD5wi": {
         "at": "2026-12-17T21:52:00+09:00",
         "text": "늦은 밤에 스하리 슬쩍 🌙"
+      },
+      "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "text": "긴 말보다 이 한마디가 더 와닿네요 스하리 두고 갑니다🙂"
       }
     },
     "followed": {
@@ -180,7 +201,7 @@
       "badakim_13": {
         "at": "2026-12-17T21:57:00+09:00",
         "from": "https://www.threads.com/@zzin_log/post/DhDEMNoD5wi",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-18T22:27:00+09:00"
       },
       "shim.space": {
         "at": "2026-12-17T22:00:00+09:00",
@@ -195,11 +216,81 @@
       "imjdya": {
         "at": "2026-12-17T22:07:00+09:00",
         "from": "https://www.threads.com/@zzin_log/post/DhDEMNoD5wi",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-18T22:27:00+09:00"
       },
       "landingk_official_": {
         "at": "2026-12-17T22:09:00+09:00",
         "from": "https://www.threads.com/@zzin_log/post/DhDEMNoD5wi",
+        "followed_back_at": "2026-12-18T22:27:00+09:00"
+      },
+      "dulgi.goo9": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "octo_becoming": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "sleep.first365": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "now_here93": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "haruling.world": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "minou_701": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "baepunzel.rn": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "jihoonalexjung": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "meerkat_in_the_city2": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "s_ye_28": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "instead_lab": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "saliyangpoom": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "muyoungdong": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "chulwoonghonghong": {
+        "at": "2026-12-18T22:27:00+09:00",
+        "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
         "followed_back_at": null
       }
     }
