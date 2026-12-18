@@ -1,222 +1,175 @@
 {
   "ideas": [
     {
-      "title": "나경원 재판 첫 공판, 공소장이 바뀌었어요: '혼자' 아닌 '지지자와 함께'로",
-      "keyword": "나경원 재판",
-      "facts": "17일 서울중앙지법에서 나경원·김기현·윤상현·권영진 의원의 특수공무집행방해 혐의 첫 공판이 열렸어요. 재판부는 단독범에서 지지자들과의 공동범(현장에서 말없이 뜻을 모았다는 '묵시적 공모')으로 바꾸는 공소장 변경을 허가했어요. 의원 4명은 혐의를 부인했고, 다음 공판은 내년 1월 29일이에요.",
-      "sides": "종합특검 입장: 의원들이 지지자들과 '인간벽'을 만들어 위력을 행사했고, 공수처 검사·수사관 진술과 94GB 분량 영상이 근거예요. / 의원 측 입장: 폭행·협박 같은 물리력은 쓰지 않았고, 내란특검이 각하한 사건을 종합특검이 다시 기소한 건 부당하다고 해요(김기현 의원 측은 종합특검에 수사 권한이 없다며 공소기각도 주장했어요).",
-      "question": "의원들은 '정치 특검의 무리한 기소'라 하고 특검은 '관저 진입을 실제로 막았다'고 해요. 폭행·협박 없이 현장에 함께 서 있는 것만으로 특수공무집행방해가 되는지, 사장님은 어떻게 보세요?",
-      "links": [
-        {
-          "title": "尹체포방해 국힘 의원들 공소장 변경…단독정범→尹지지자와 공동정범 - 뉴스1",
-          "url": "https://www.news1.kr/society/court-prosecution/6390163"
-        },
-        {
-          "title": "피고인 나경원 \"끝없는 내란몰이 지긋지긋\" - 오마이뉴스",
-          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295156"
-        },
-        {
-          "title": "[속보]나경원 국민의힘 의원 “내란몰이 지긋지긋해”…‘윤석열 체포방해’ 첫 공판 시작 - 경향신문",
-          "url": "https://www.khan.co.kr/article/202612171019001/"
-        },
-        {
-          "title": "‘尹 체포방해 혐의’ 野 의원들 첫 공판…나경원 “내란 몰이 지긋지긋” - 시사저널",
-          "url": "https://www.sisajournal.com/news/articleView.html?idxno=397896"
-        },
-        {
-          "title": "'윤석열 체포방해' 나경원 등 국힘 의원 4명 첫 공판 - 더팩트",
-          "url": "https://news.tf.co.kr/read/life/2399191.htm"
-        },
-        {
-          "title": "'윤석열 체포방해' 나경원 등 4명 첫 재판서 혐의 부인 - 더팩트(네이트 뉴스)",
-          "url": "https://m.news.nate.com/view/20261217n19097"
-        }
-      ],
-      "metrics": {
-        "news_24h": 25,
-        "naver_month": 10
-      },
-      "why": "사장님 글감 · 구글 뉴스 24시간 기사 25건, 네이버 월간 검색 10회",
-      "mine": true,
-      "request": "나경원 “내란몰이 지긋지긋해”···‘윤석열 체포방해’ 첫 공판 시작",
-      "used_at": "2026-12-17T15:25+09:00"
-    },
-    {
-      "title": "한국은행 지방 이전설, 총재 '행정기관 아니다'…한은 노조는 대응 예고",
-      "keyword": "한국은행 지방 이전",
-      "search_query": "한국은행 지방 이전",
+      "title": "국회 위증죄 뜻, 임성근 '답변 회피는 위증 아냐' 대법 판단 3가지",
+      "keyword": "임성근 위증 파기환송",
+      "search_query": "파기환송 뜻",
       "search_alts": [
-        "한국은행 이전 반대 이유",
-        "중앙은행 독립성 뜻"
-      ],
-      "trend_keyword": "한국은행",
-      "facts": "신현송 한국은행 총재가 지방 이전설에 대해 한은은 행정기관이 아니라고 말했어요. 지방 이전 시 대외 신인도에 부정적이라는 발언도 보도됐고, 한은 노조는 강하게 반발하며 대응을 예고했어요.",
-      "sides": "이전 추진 측: 수도권 집중을 풀 국가 균형발전 과제다(정부 공식 입장 확인 필요) / 한은 측: 대외 신인도와 중앙은행 특수성을 해친다",
-      "question": "공공기관 지방 이전, 한국은행도 예외가 아니라고 보세요?",
-      "metrics": {
-        "news_24h": 100,
-        "news_6h": 100,
-        "news_capped": true,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
-        "naver_month": 170,
-        "naver_spike": 2.1,
-        "naver_spike_last": "2026-12-15",
-        "search_query": "한국은행 지방 이전",
-        "search_naver_month": 170,
-        "in_google_suggest": false
-      },
-      "google_suggest": [
-        "한국은행",
-        "한국은행 기준금리",
-        "한국은행 이전",
-        "한국은행 세종",
-        "한국은행 세종 이전",
-        "한국은행 통계조사보조원",
-        "한국은행 경제통계시스템",
-        "한국은행 총재"
-      ],
-      "links": [
-        {
-          "title": "한은 세종 이전설에…신현송 총재 \"경제 엄중한 상황, 타당치 않아\" - 조선일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%9D%80%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84%EC%84%A4%EC%97%90%E2%80%A6%EC%8B%A0%ED%98%84%EC%86%A1%20%EC%B4%9D%EC%9E%AC%20%22%EA%B2%BD%EC%A0%9C%20%EC%97%84%EC%A4%91%ED%95%9C%20%EC%83%81%ED%99%A9%2C%20%ED%83%80%EB%8B%B9%EC%B9%98%20%EC%95%8A%EC%95%84%22"
-        },
-        {
-          "title": "한은도 서울 떠나 지방 가나…일방적 추진에 직원들 '당혹' - 한국경제",
-          "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%9D%80%EB%8F%84%20%EC%84%9C%EC%9A%B8%20%EB%96%A0%EB%82%98%20%EC%A7%80%EB%B0%A9%20%EA%B0%80%EB%82%98%E2%80%A6%EC%9D%BC%EB%B0%A9%EC%A0%81%20%EC%B6%94%EC%A7%84%EC%97%90%20%EC%A7%81%EC%9B%90%EB%93%A4%20%27%EB%8B%B9%ED%98%B9%27"
-        },
-        {
-          "title": "긴박하게 돌아가는 한은 분위기…블라인드에 지방이전 성토 글만 수십개 - 연합인포맥스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B4%EB%B0%95%ED%95%98%EA%B2%8C%20%EB%8F%8C%EC%95%84%EA%B0%80%EB%8A%94%20%ED%95%9C%EC%9D%80%20%EB%B6%84%EC%9C%84%EA%B8%B0%E2%80%A6%EB%B8%94%EB%9D%BC%EC%9D%B8%EB%93%9C%EC%97%90%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EC%84%B1%ED%86%A0%20%EA%B8%80%EB%A7%8C%20%EC%88%98%EC%8B%AD%EA%B0%9C"
-        }
-      ],
-      "why": "검색어 '한국은행 지방 이전' 네이버 월 170회 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 100건) · 네이버 검색 최근 2일 2.1배 (데이터랩, 12-15까지)",
-      "score": 174.4
-    },
-    {
-      "title": "청문보고서 재송부 뜻, 강금실·임웅순·홍익표 임명 '강행' 수순이라는 이유",
-      "keyword": "청문보고서 재송부",
-      "search_query": "청문보고서 재송부 뜻",
-      "search_alts": [
-        "인사청문회 임명 강행",
-        "청문보고서 채택 안 되면"
-      ],
-      "trend_keyword": "임웅순",
-      "facts": "이재명 대통령이 강금실·임웅순·홍익표 후보자의 인사청문보고서를 국회에 다시 보내 달라고 요청했어요. 언론은 사실상 임명 강행 수순으로 봐요. 대통령은 한미회담에 신임 외교 인사가 참석해야 한다는 취지로 말했다고 보도됐어요.",
-      "sides": "여권 측: 인사청문 결과와 별개로 임명권은 대통령에게 있고 국정 공백을 막아야 한다 / 야권 측: 청문 절차를 무시한 강행이다",
-      "question": "청문회를 거쳤는데 보고서가 안 채택되면 대통령은 임명해도 될까요?",
-      "metrics": {
-        "news_24h": 99,
-        "news_6h": 0,
-        "news_capped": false,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
-        "naver_month": 10,
-        "search_query": "청문보고서 재송부 뜻",
-        "search_naver_month": 10,
-        "in_google_suggest": false
-      },
-      "google_suggest": [
-        "청문보고서 채택",
-        "청문보고서",
-        "청문보고서 채택 절차",
-        "청문보고서 재송부",
-        "청문보고서 채택 뜻",
-        "청문보고서 채택 불발",
-        "김지용 청문보고서",
-        "국세청장 청문보고서"
-      ],
-      "links": [
-        {
-          "title": "李대통령, 康·任·洪 인사청문보고서 재송부 요청…임명 수순(종합) - 연합뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EF%A7%A1%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%E5%BA%B7%C2%B7%E4%BB%BB%C2%B7%E6%B4%AA%20%EC%9D%B8%EC%82%AC%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%9E%AC%EC%86%A1%EB%B6%80%20%EC%9A%94%EC%B2%AD%E2%80%A6%EC%9E%84%EB%AA%85%20%EC%88%98%EC%88%9C%28%EC%A2%85%ED%95%A9%29"
-        },
-        {
-          "title": "尹 때도 '당일 시한' 청문보고서 재송부 요청…당시 민주 \"염치없는 임명\" - 뉴스1",
-          "url": "https://search.naver.com/search.naver?where=news&query=%E5%B0%B9%20%EB%95%8C%EB%8F%84%20%27%EB%8B%B9%EC%9D%BC%20%EC%8B%9C%ED%95%9C%27%20%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%9E%AC%EC%86%A1%EB%B6%80%20%EC%9A%94%EC%B2%AD%E2%80%A6%EB%8B%B9%EC%8B%9C%20%EB%AF%BC%EC%A3%BC%20%22%EC%97%BC%EC%B9%98%EC%97%86%EB%8A%94%20%EC%9E%84%EB%AA%85%22"
-        },
-        {
-          "title": "이재명 대통령, 외교·안보 3인 인선 속도…청문보고서 재송부로 국회 압박 - 인천일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%EC%99%B8%EA%B5%90%C2%B7%EC%95%88%EB%B3%B4%203%EC%9D%B8%20%EC%9D%B8%EC%84%A0%20%EC%86%8D%EB%8F%84%E2%80%A6%EC%B2%AD%EB%AC%B8%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EC%9E%AC%EC%86%A1%EB%B6%80%EB%A1%9C%20%EA%B5%AD%ED%9A%8C%20%EC%95%95%EB%B0%95"
-        }
-      ],
-      "why": "검색어 '청문보고서 재송부 뜻' 네이버 월 10회 · 구글 뉴스 24시간 기사 99건",
-      "score": 99.2
-    },
-    {
-      "title": "국회의원 연봉 1억6540만 원, 수당 3.9% 올린다는데 확정은 아직",
-      "keyword": "국회의원 수당 3.9%",
-      "search_query": "국회의원 연봉",
-      "search_alts": [
-        "국회의원 수당 인상",
-        "국회의원 월급 얼마"
+        "위증죄 처벌",
+        "파기환송 뜻"
       ],
       "trend_keyword": "",
-      "facts": "내년 국회의원 수당을 3.9% 올리는 안이 편성됐고, 2년 연속 인상이에요. 한국일보 보도 기준 연봉은 450만 원 오른 1억6540만 원이고, 이투데이는 확정 절차가 남았다고 전했어요.",
-      "sides": "인상 비판 측: 민생은 뒷전인데 셀프 인상이다 / 편성 측 논리: 공무원 보수 인상률과 연동한 편성 방식이라는 설명(출처 확인 필요)",
-      "question": "국회의원 보수는 누가, 어떤 기준으로 정해야 한다고 보세요?",
+      "facts": "대법원이 '국회 위증' 혐의를 받은 임성근 전 사단장 사건을 무죄 취지로 파기환송했어요. 남아 있던 유죄 부분도 뒤집혔고, 대법원은 '답변 회피는 위증이 아니다'라는 취지로 판단했다고 보도됐어요.",
+      "sides": "국회에서 거짓 답변을 하면 엄하게 물어야 한다는 쪽 / 답변을 피한 것과 거짓말은 다르니 위증으로 보면 안 된다는 대법원 판단",
+      "question": "국회에서 말을 얼버무린 것과 거짓말을 한 것, 법으로 어디까지 구분해야 한다고 보세요?",
       "metrics": {
-        "news_24h": 17,
+        "news_24h": 69,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "국회의원 연봉",
-        "search_naver_month": 10,
+        "search_query": "파기환송 뜻",
+        "search_naver_month": 39400,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "국회의원 선거",
-        "국회의원",
-        "국회의원 월급",
-        "국회의원 연봉",
-        "국회의원 탄핵",
-        "국회의원 연금",
-        "국회의원 임기",
-        "국회의원 영어로"
+        "파기환송",
+        "파기환송 뜻",
+        "파기환송심",
+        "파기환송심 뜻",
+        "파기환송 파기자판",
+        "파기환송 파기자판 차이",
+        "파기환송이란",
+        "파기환송 의미"
       ],
       "links": [
         {
-          "title": "내년 국회의원 수당 3.9% 인상 편성…2년 연속 인상 - 연합뉴스TV",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%20%EC%88%98%EB%8B%B9%203.9%25%20%EC%9D%B8%EC%83%81%20%ED%8E%B8%EC%84%B1%E2%80%A62%EB%85%84%20%EC%97%B0%EC%86%8D%20%EC%9D%B8%EC%83%81"
+          "title": "'국회 위증' 임성근 무죄 취지 파기환송…남은 유죄도 뒤집혀 - 연합뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%27%EA%B5%AD%ED%9A%8C%20%EC%9C%84%EC%A6%9D%27%20%EC%9E%84%EC%84%B1%EA%B7%BC%20%EB%AC%B4%EC%A3%84%20%EC%B7%A8%EC%A7%80%20%ED%8C%8C%EA%B8%B0%ED%99%98%EC%86%A1%E2%80%A6%EB%82%A8%EC%9D%80%20%EC%9C%A0%EC%A3%84%EB%8F%84%20%EB%92%A4%EC%A7%91%ED%98%80"
         },
         {
-          "title": "국회의원 ‘수당 인상’엔 與野 한마음…내년 3.9% 셀프로 올린다 - 동아일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%20%E2%80%98%EC%88%98%EB%8B%B9%20%EC%9D%B8%EC%83%81%E2%80%99%EC%97%94%20%E8%88%87%E9%87%8E%20%ED%95%9C%EB%A7%88%EC%9D%8C%E2%80%A6%EB%82%B4%EB%85%84%203.9%25%20%EC%85%80%ED%94%84%EB%A1%9C%20%EC%98%AC%EB%A6%B0%EB%8B%A4"
+          "title": "[속보] 대법, ‘국회 위증’ 임성근 전 사단장 무죄 취지 파기환송 - 경향신문",
+          "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%86%8D%EB%B3%B4%5D%20%EB%8C%80%EB%B2%95%2C%20%E2%80%98%EA%B5%AD%ED%9A%8C%20%EC%9C%84%EC%A6%9D%E2%80%99%20%EC%9E%84%EC%84%B1%EA%B7%BC%20%EC%A0%84%20%EC%82%AC%EB%8B%A8%EC%9E%A5%20%EB%AC%B4%EC%A3%84%20%EC%B7%A8%EC%A7%80%20%ED%8C%8C%EA%B8%B0%ED%99%98%EC%86%A1"
         },
         {
-          "title": "내년 국회의원 수당 3.9% 인상 편성…확정 절차 남아 - 이투데이",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EB%82%B4%EB%85%84%20%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%20%EC%88%98%EB%8B%B9%203.9%25%20%EC%9D%B8%EC%83%81%20%ED%8E%B8%EC%84%B1%E2%80%A6%ED%99%95%EC%A0%95%20%EC%A0%88%EC%B0%A8%20%EB%82%A8%EC%95%84"
+          "title": "[판결] 대법, 임성근 ‘국회 위증’ 무죄 취지 파기환송 - 법률신문",
+          "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8C%90%EA%B2%B0%5D%20%EB%8C%80%EB%B2%95%2C%20%EC%9E%84%EC%84%B1%EA%B7%BC%20%E2%80%98%EA%B5%AD%ED%9A%8C%20%EC%9C%84%EC%A6%9D%E2%80%99%20%EB%AC%B4%EC%A3%84%20%EC%B7%A8%EC%A7%80%20%ED%8C%8C%EA%B8%B0%ED%99%98%EC%86%A1"
         }
       ],
-      "why": "검색어 '국회의원 연봉' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 17건",
-      "score": 77.2
+      "why": "검색어 '파기환송 뜻' 네이버 월 39,400회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 69건",
+      "score": 529.0
+    },
+    {
+      "title": "한미 정상회담 의제, 대미투자·안보 뭘 얘기하나 (19일 마이애미)",
+      "keyword": "한미 정상회담 마이애미",
+      "search_query": "대미투자 뜻",
+      "search_alts": [
+        "대미투자 뜻",
+        "한미 정상회담 골프"
+      ],
+      "trend_keyword": "",
+      "facts": "이재명 대통령이 페루 방문을 마치고 미국 마이애미에 도착했고, 한미 정상회담은 19일 열려요. 대미투자와 안보 현안을 논의할 것으로 보도됐고, 청와대는 골프 회동설에 '계획된 일정 없다'고 밝혔어요.",
+      "sides": "투자 확대로 관세·안보 협상 여지를 넓혀야 한다는 쪽 / 투자 부담과 국익 손해를 따져봐야 한다는 쪽",
+      "question": "이번 회담에서 가장 지켜봐야 할 건 투자 규모인가요, 안보인가요?",
+      "metrics": {
+        "news_24h": 56,
+        "news_6h": 0,
+        "news_capped": false,
+        "trend": "",
+        "trend_traffic": 0,
+        "trend_label": "",
+        "naver_month": 10,
+        "search_query": "대미투자 뜻",
+        "search_naver_month": 60,
+        "in_google_suggest": true
+      },
+      "google_suggest": [
+        "대미투자",
+        "대미투자 발표",
+        "대미투자 원전",
+        "대미투자 뜻",
+        "대미투자특별법",
+        "대미투자 수혜주",
+        "대미투자 관련주",
+        "대미투자공사"
+      ],
+      "links": [
+        {
+          "title": "이 대통령, 미국 마이애미 도착… 마러라고서 한미정상회담 - 한국일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%EB%AF%B8%EA%B5%AD%20%EB%A7%88%EC%9D%B4%EC%95%A0%EB%AF%B8%20%EB%8F%84%EC%B0%A9%E2%80%A6%20%EB%A7%88%EB%9F%AC%EB%9D%BC%EA%B3%A0%EC%84%9C%20%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4"
+        },
+        {
+          "title": "이 대통령, 미국 도착…내일 마러라고서 한미 정상회담 - JTBC",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%EB%AF%B8%EA%B5%AD%20%EB%8F%84%EC%B0%A9%E2%80%A6%EB%82%B4%EC%9D%BC%20%EB%A7%88%EB%9F%AC%EB%9D%BC%EA%B3%A0%EC%84%9C%20%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4"
+        },
+        {
+          "title": "이 대통령, 美마이애미 도착…내일 트럼프와 한미 정상회담 - 뉴시스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%E7%BE%8E%EB%A7%88%EC%9D%B4%EC%95%A0%EB%AF%B8%20%EB%8F%84%EC%B0%A9%E2%80%A6%EB%82%B4%EC%9D%BC%20%ED%8A%B8%EB%9F%BC%ED%94%84%EC%99%80%20%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4"
+        }
+      ],
+      "why": "검색어 '대미투자 뜻' 네이버 월 60회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 56건",
+      "score": 117.2
+    },
+    {
+      "title": "행정수도특별법 뜻, 충청권 600명이 국회에 또 모인 이유와 지금 멈춘 곳",
+      "keyword": "행정수도특별법 충청권 국회",
+      "search_query": "행정수도특별법 내용",
+      "search_alts": [
+        "행정수도특별법 내용",
+        "세종 행정수도 완성"
+      ],
+      "trend_keyword": "",
+      "facts": "충청권 민·관·정 600여 명이 국회 앞에 다시 모여 행정수도특별법을 연내에 제정하라고 촉구했어요. 이들은 '24년간의 희망고문'을 끝내야 한다고 말했고, 법안은 국회에서 멈춰 있다고 보도됐어요.",
+      "sides": "충청권: 약속한 법이니 연내 제정해야 한다 / 반대·신중 측 논리는 자료 확인 후 같은 무게로 정리 필요",
+      "question": "행정수도특별법을 서둘러야 한다는 말과 더 논의해야 한다는 말, 어느 쪽 근거가 더 설득력 있나요?",
+      "metrics": {
+        "news_24h": 33,
+        "news_6h": 0,
+        "news_capped": false,
+        "trend": "",
+        "trend_traffic": 0,
+        "trend_label": "",
+        "naver_month": 10,
+        "search_query": "행정수도특별법 내용",
+        "search_naver_month": 15,
+        "in_google_suggest": true
+      },
+      "google_suggest": [
+        "행정수도특별법",
+        "행정수도특별법 공청회",
+        "행정수도특별법 내용",
+        "세종 행정수도특별법"
+      ],
+      "links": [
+        {
+          "title": "충청권 600여명 다시 국회로…“행정수도특별법, 이제는 국회가 약속 지킬 때” - 유교신문",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%B6%A9%EC%B2%AD%EA%B6%8C%20600%EC%97%AC%EB%AA%85%20%EB%8B%A4%EC%8B%9C%20%EA%B5%AD%ED%9A%8C%EB%A1%9C%E2%80%A6%E2%80%9C%ED%96%89%EC%A0%95%EC%88%98%EB%8F%84%ED%8A%B9%EB%B3%84%EB%B2%95%2C%20%EC%9D%B4%EC%A0%9C%EB%8A%94%20%EA%B5%AD%ED%9A%8C%EA%B0%80%20%EC%95%BD%EC%86%8D%20%EC%A7%80%ED%82%AC%20%EB%95%8C%E2%80%9D"
+        },
+        {
+          "title": "멈춰 선 '행정수도특별법'…충청권 민·관·정, 국회 앞 총결집 - 충청뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EB%A9%88%EC%B6%B0%20%EC%84%A0%20%27%ED%96%89%EC%A0%95%EC%88%98%EB%8F%84%ED%8A%B9%EB%B3%84%EB%B2%95%27%E2%80%A6%EC%B6%A9%EC%B2%AD%EA%B6%8C%20%EB%AF%BC%C2%B7%EA%B4%80%C2%B7%EC%A0%95%2C%20%EA%B5%AD%ED%9A%8C%20%EC%95%9E%20%EC%B4%9D%EA%B2%B0%EC%A7%91"
+        },
+        {
+          "title": "다시 국회 찾은 충청인 600여명 \"행정수도특별법 즉각 제정하라\" - 연합뉴스TV",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EB%8B%A4%EC%8B%9C%20%EA%B5%AD%ED%9A%8C%20%EC%B0%BE%EC%9D%80%20%EC%B6%A9%EC%B2%AD%EC%9D%B8%20600%EC%97%AC%EB%AA%85%20%22%ED%96%89%EC%A0%95%EC%88%98%EB%8F%84%ED%8A%B9%EB%B3%84%EB%B2%95%20%EC%A6%89%EA%B0%81%20%EC%A0%9C%EC%A0%95%ED%95%98%EB%9D%BC%22"
+        }
+      ],
+      "why": "검색어 '행정수도특별법 내용' 네이버 월 15회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 33건",
+      "score": 93.3
     }
   ],
-  "updated": "2026-12-17T15:12+09:00",
+  "updated": "2026-12-18T22:29+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 38173,
-        "output_tokens": 1772,
-        "web_searches": 2,
+        "input_tokens": 13260,
+        "output_tokens": 3994,
+        "web_searches": 0,
         "calls": 1,
-        "usd": 0.1141
+        "usd": 0.0665
       }
     },
     "images": {},
-    "usd": 0.1141,
-    "claude_usd": 0.1167,
+    "usd": 0.0665,
+    "claude_usd": 0.0665,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.1141,
-    "total_krw": 160,
+    "total_usd": 0.0665,
+    "total_krw": 90,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
