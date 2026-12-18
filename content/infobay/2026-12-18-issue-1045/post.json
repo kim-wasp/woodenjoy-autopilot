@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 기내 맨발 논란: 베트남발 한국행 비행기, 맨발이 통로·벽까지",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -53,5 +53,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-18T13:11+09:00",
+  "published": {
+    "threads": [
+      "18428978866154904",
+      "18661471381024834"
+    ],
+    "threads_at": "2026-12-18T13:12:39+09:00"
   }
 }
