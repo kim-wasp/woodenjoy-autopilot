@@ -39,6 +39,16 @@
       "followers": 565,
       "stopped": null,
       "note": "반하리 대상 없음(명단 비어 있고 최근 팔로워는 모두 이미 팔로잉), 모집 글 댓글 단 사람 중 이미 팔로잉 5명 건너뜀"
+    },
+    {
+      "date": "2026-12-18",
+      "comment": 2,
+      "follow": 17,
+      "like": 18,
+      "back": 1,
+      "followers": 568,
+      "stopped": null,
+      "note": "반하리 대상 없음(최근 팔로워 모두 이미 팔로잉). 하트 1개는 이미 팔로잉이던 bigpicture.mom 글"
     }
   ],
   "shari": {
@@ -58,6 +68,14 @@
       "https://www.threads.com/@4panel_stock/post/DhFSgYQGIs9": {
         "at": "2026-12-18T20:21:00+09:00",
         "text": "일주일 차에 댓글 이만큼이면 금방 크겠다ㅋㅋ 스하리 하고 감"
+      },
+      "https://www.threads.com/@sophiayoga_official/post/DhFfR8zExIS": {
+        "at": "2026-12-18T20:22:00+09:00",
+        "text": "불금 스하리~🫶"
+      },
+      "https://www.threads.com/@serendipity_logic/post/DhFREGRofdt": {
+        "at": "2026-12-18T20:50:00+09:00",
+        "text": "스하리 돌리는 날이면 나도 같이 굴러가야지ㅋㅋ 스하리완"
       }
     },
     "followed": {
@@ -364,6 +382,91 @@
       "coolvguy": {
         "at": "2026-12-18T20:55:00+09:00",
         "from": "https://www.threads.com/@4panel_stock/post/DhFSgYQGIs9",
+        "followed_back_at": null
+      },
+      "sophiayoga_official": {
+        "at": "2026-12-18T20:35:00+09:00",
+        "from": "https://www.threads.com/@sophiayoga_official/post/DhFfR8zExIS",
+        "followed_back_at": null
+      },
+      "ddosa.log": {
+        "at": "2026-12-18T20:35:00+09:00",
+        "from": "https://www.threads.com/@sophiayoga_official/post/DhFfR8zExIS",
+        "followed_back_at": null
+      },
+      "aglow_kki": {
+        "at": "2026-12-18T20:35:00+09:00",
+        "from": "https://www.threads.com/@sophiayoga_official/post/DhFfR8zExIS",
+        "followed_back_at": null
+      },
+      "son_glass__": {
+        "at": "2026-12-18T20:35:00+09:00",
+        "from": "https://www.threads.com/@sophiayoga_official/post/DhFfR8zExIS",
+        "followed_back_at": null
+      },
+      "gomsoba": {
+        "at": "2026-12-18T20:35:00+09:00",
+        "from": "https://www.threads.com/@sophiayoga_official/post/DhFfR8zExIS",
+        "followed_back_at": null
+      },
+      "jswlawyer": {
+        "at": "2026-12-18T20:35:00+09:00",
+        "from": "https://www.threads.com/@sophiayoga_official/post/DhFfR8zExIS",
+        "followed_back_at": null
+      },
+      "serendipity_logic": {
+        "at": "2026-12-18T21:05:00+09:00",
+        "from": "https://www.threads.com/@serendipity_logic/post/DhFREGRofdt",
+        "followed_back_at": null
+      },
+      "coolbyung": {
+        "at": "2026-12-18T21:05:00+09:00",
+        "from": "https://www.threads.com/@serendipity_logic/post/DhFREGRofdt",
+        "followed_back_at": null
+      },
+      "taleo.kr": {
+        "at": "2026-12-18T21:05:00+09:00",
+        "from": "https://www.threads.com/@serendipity_logic/post/DhFREGRofdt",
+        "followed_back_at": "2026-12-18T21:20:00+09:00"
+      },
+      "parkjeongrae": {
+        "at": "2026-12-18T21:05:00+09:00",
+        "from": "https://www.threads.com/@serendipity_logic/post/DhFREGRofdt",
+        "followed_back_at": null
+      },
+      "latte25.12.07": {
+        "at": "2026-12-18T21:05:00+09:00",
+        "from": "https://www.threads.com/@serendipity_logic/post/DhFREGRofdt",
+        "followed_back_at": null
+      },
+      "kimhwihyeong": {
+        "at": "2026-12-18T21:05:00+09:00",
+        "from": "https://www.threads.com/@serendipity_logic/post/DhFREGRofdt",
+        "followed_back_at": null
+      },
+      "hyajyun_25": {
+        "at": "2026-12-18T21:05:00+09:00",
+        "from": "https://www.threads.com/@serendipity_logic/post/DhFREGRofdt",
+        "followed_back_at": null
+      },
+      "shaun_pt": {
+        "at": "2026-12-18T21:05:00+09:00",
+        "from": "https://www.threads.com/@serendipity_logic/post/DhFREGRofdt",
+        "followed_back_at": null
+      },
+      "june_labs_golbeng01": {
+        "at": "2026-12-18T21:05:00+09:00",
+        "from": "https://www.threads.com/@serendipity_logic/post/DhFREGRofdt",
+        "followed_back_at": null
+      },
+      "manmui_sang": {
+        "at": "2026-12-18T21:05:00+09:00",
+        "from": "https://www.threads.com/@serendipity_logic/post/DhFREGRofdt",
+        "followed_back_at": null
+      },
+      "_mzfoodie_": {
+        "at": "2026-12-18T21:05:00+09:00",
+        "from": "https://www.threads.com/@serendipity_logic/post/DhFREGRofdt",
         "followed_back_at": null
       }
     }
