@@ -17,6 +17,12 @@
       "did": [
         "like"
       ]
+    },
+    "livinglab00": {
+      "at": "2026-12-18T22:25:00+09:00",
+      "did": [
+        "follow"
+      ]
     }
   },
   "runs": [
@@ -61,6 +67,16 @@
       "follow": 0,
       "like": 0,
       "stopped": null
+    },
+    {
+      "date": "2026-12-18",
+      "comment": 1,
+      "follow": 7,
+      "like": 5,
+      "back": 0,
+      "followers": 28,
+      "stopped": null,
+      "note": "반하리 대상 없음(팔로워 28명 모두 이미 팔로잉, livinglab00 은 12/17 팔로우 완료)"
     }
   ],
   "shari": {
@@ -80,6 +96,10 @@
       "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r": {
         "at": "2026-12-17T22:26:00+09:00",
         "text": "좋은 정보 나누고 싶다니 잘 왔어! 난 시사 쟁점 찬반으로 풀어 주는 계정이야, 스하리 하고 갈게 📰"
+      },
+      "https://www.threads.com/@ove.art.studio/post/DhFyRSBkeu9": {
+        "at": "2026-12-18T22:31:00+09:00",
+        "text": "배우면서 해보겠다는 마음 좋다ㅎㅎ 스하리 두고 갈게"
       }
     },
     "followed": {
@@ -96,7 +116,7 @@
       "penthouse_gogo": {
         "at": "2026-12-13T22:19:00+09:00",
         "from": "https://www.threads.com/@jjjeonmms/post/Dg423ZXDaQX",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-18T22:25:00+09:00"
       },
       "mungtier": {
         "at": "2026-12-13T22:21:00+09:00",
@@ -191,41 +211,76 @@
       "whatever.u.want_": {
         "at": "2026-12-17T22:26:00+09:00",
         "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-18T22:25:00+09:00"
       },
       "yangcaptain04": {
         "at": "2026-12-17T22:27:00+09:00",
         "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-18T22:25:00+09:00"
       },
       "ribbonon7": {
         "at": "2026-12-17T22:28:00+09:00",
         "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-18T22:25:00+09:00"
       },
       "jihoonalexjung": {
         "at": "2026-12-17T22:30:00+09:00",
         "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-18T22:25:00+09:00"
       },
       "livinglab00": {
         "at": "2026-12-17T22:31:00+09:00",
         "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-18T22:25:00+09:00"
       },
       "_i_am_just_me___": {
         "at": "2026-12-17T22:37:00+09:00",
         "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-18T22:25:00+09:00"
       },
       "yepppy282": {
         "at": "2026-12-17T22:38:00+09:00",
         "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-18T22:25:00+09:00"
       },
       "y0ungol": {
         "at": "2026-12-17T22:40:00+09:00",
         "from": "https://www.threads.com/@whatever.u.want_/post/DhB7PuDk-4r",
+        "followed_back_at": "2026-12-18T22:25:00+09:00"
+      },
+      "ove.art.studio": {
+        "at": "2026-12-18T22:32:00+09:00",
+        "from": "https://www.threads.com/@ove.art.studio/post/DhFyRSBkeu9",
+        "followed_back_at": null
+      },
+      "nuu.zip_": {
+        "at": "2026-12-18T22:34:00+09:00",
+        "from": "https://www.threads.com/@ove.art.studio/post/DhFyRSBkeu9",
+        "followed_back_at": null
+      },
+      "sara_tkfk": {
+        "at": "2026-12-18T22:36:00+09:00",
+        "from": "https://www.threads.com/@ove.art.studio/post/DhFyRSBkeu9",
+        "followed_back_at": null
+      },
+      "ghwan_kim": {
+        "at": "2026-12-18T22:38:00+09:00",
+        "from": "https://www.threads.com/@ove.art.studio/post/DhFyRSBkeu9",
+        "followed_back_at": null
+      },
+      "invader827": {
+        "at": "2026-12-18T22:40:00+09:00",
+        "from": "https://www.threads.com/@ove.art.studio/post/DhFyRSBkeu9",
+        "followed_back_at": null
+      },
+      "yhshin51": {
+        "at": "2026-12-18T22:47:00+09:00",
+        "from": "https://www.threads.com/@ove.art.studio/post/DhFyRSBkeu9",
+        "followed_back_at": null
+      },
+      "movieman.popcorn": {
+        "at": "2026-12-18T22:50:00+09:00",
+        "from": "https://www.threads.com/@ove.art.studio/post/DhFyRSBkeu9",
         "followed_back_at": null
       }
     },
