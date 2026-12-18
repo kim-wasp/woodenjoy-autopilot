@@ -1,5 +1,6 @@
 #!/bin/bash
 # 12/18 시시비비 제목 변경 효과 비교 (일회성)
+pip install -q cryptography PyJWT 2>/dev/null
 python3 - <<'PY'
 import sys; sys.path.insert(0, "tools")
 from gsc_report import query
