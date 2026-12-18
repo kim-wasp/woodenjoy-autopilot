@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:02+09:00",
+  "updated": "2026-12-18T21:04+09:00",
   "items": [
     {
       "site": "woodenjoy",
@@ -1817,8 +1817,9 @@
       "dir": "content/infobay/2026-12-15-kakao-group-chat-leave-quietly-2026",
       "title": "카톡방 몰래 나가기, 체크 한 칸 놓치면 모두에게 보여요",
       "platform": "instagram",
-      "at": "2026-12-18T21:00+09:00",
-      "state": "planned"
+      "at": "2026-12-18T21:03:11+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "woodenjoy",
@@ -1826,8 +1827,9 @@
       "dir": "content/woodenjoy/2026-12-14-drill-bit-types-impact-vs-hammer-concrete",
       "title": "드릴비트 종류, 임팩드릴에 콘크리트 비트 끼워도 벽이 안 뚫리는 이유",
       "platform": "instagram",
-      "at": "2026-12-18T21:00+09:00",
-      "state": "planned"
+      "at": "2026-12-18T21:04:32+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "sisibibi",
