@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-18T08:05+09:00",
+  "updated": "2026-12-18T09:46+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-23-livelihood-benefit-35-percent-2030-emergency-300k",
-      "title": "생계급여 35%? 2027년엔 32% 그대로…30만원은 선지급",
-      "platform": "threads",
-      "at": "2026-11-24T20:03:08+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1784,6 +1774,16 @@
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-18-issue-0701",
+      "title": "⚡ 약 배송 전면 허용 논의: 약사회 '약은 택배 아니다' vs 환자·소비자 단체 접근성",
+      "platform": "threads",
+      "at": "2026-12-18T09:46:28+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
       "dir": "content/sisibibi/2026-12-17-na-kyung-won-indictment-change-joint-principal-mea",
       "title": "공소장 변경 뜻, 나경원 재판 '단독정범'이 '지지자와 공모'로 바뀐 이유",
       "platform": "blog",
@@ -1809,15 +1809,6 @@
       "state": "planned"
     },
     {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-17-na-kyung-won-indictment-change-joint-principal-mea",
-      "title": "공소장 변경 뜻, 나경원 재판 '단독정범'이 '지지자와 공모'로 바뀐 이유",
-      "platform": "threads",
-      "at": "2026-12-18T19:30+09:00",
-      "state": "planned"
-    },
-    {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-15-kakao-group-chat-leave-quietly-2026",
@@ -1838,8 +1829,8 @@
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-14-confirmation-hearing-meaning-minister-appointed-4-",
-      "title": "인사청문회 뜻, 장관은 '통과'가 없어요: 4시간 만에 임명된 이유",
+      "dir": "content/sisibibi/2026-12-17-na-kyung-won-indictment-change-joint-principal-mea",
+      "title": "공소장 변경 뜻, 나경원 재판 '단독정범'이 '지지자와 공모'로 바뀐 이유",
       "platform": "threads",
       "at": "2026-12-19T19:30+09:00",
       "state": "planned"
@@ -1847,8 +1838,8 @@
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-14-real-estate-speculation-agency-bills-stalled-jongb",
-      "title": "부동산 투기 전담기구, 법안 4건 냈는데 심사조차 못 했다",
+      "dir": "content/sisibibi/2026-12-14-confirmation-hearing-meaning-minister-appointed-4-",
+      "title": "인사청문회 뜻, 장관은 '통과'가 없어요: 4시간 만에 임명된 이유",
       "platform": "threads",
       "at": "2026-12-20T19:30+09:00",
       "state": "planned"
@@ -1887,6 +1878,15 @@
       "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
       "platform": "threads",
       "at": "2026-12-21T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-14-real-estate-speculation-agency-bills-stalled-jongb",
+      "title": "부동산 투기 전담기구, 법안 4건 냈는데 심사조차 못 했다",
+      "platform": "threads",
+      "at": "2026-12-21T19:30+09:00",
       "state": "planned"
     },
     {
