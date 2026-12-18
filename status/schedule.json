@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-18T21:04+09:00",
+  "updated": "2026-12-18T22:25+09:00",
   "items": [
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-11-23-mohair-weatherstrip-size-gap-guide",
-      "title": "모헤어 문풍지 붙였더니 창문 뻑뻑? 털이 틈보다 길면 그래요",
-      "platform": "blog",
-      "at": "2026-11-25T08:13:23+09:00",
-      "state": "done",
-      "url": "https://blog.naver.com/cafe_peanut/224490950843"
-    },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
@@ -1828,6 +1818,16 @@
       "title": "드릴비트 종류, 임팩드릴에 콘크리트 비트 끼워도 벽이 안 뚫리는 이유",
       "platform": "instagram",
       "at": "2026-12-18T21:04:32+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-18-issue-1619",
+      "title": "⚡ 건설사 5곳 하자소송 2638억, 벽지 들뜸 사진 먼저 찍기",
+      "platform": "threads",
+      "at": "2026-12-18T22:25:45+09:00",
       "state": "done",
       "url": null
     },
