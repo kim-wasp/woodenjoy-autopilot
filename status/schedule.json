@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-18T09:46+09:00",
+  "updated": "2026-12-18T09:47+09:00",
   "items": [
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-11-22-window-condensation-tape-humidity",
-      "title": "창문 결로방지 테이프 붙였는데 유리는 그대로? 습도 60%부터 보세요",
-      "platform": "instagram",
-      "at": "2026-11-24T21:03:55+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "forsmartlife",
-      "site_name": "건강 (forsmartlife.com)",
-      "dir": "content/forsmartlife/2026-11-23-wrist-pain-numbness-after-housework-warning-signs",
-      "title": "손목 통증·저림에 밤마다 깬다면: 집안일 뒤 병원 갈 신호 6가지",
-      "platform": "blog",
-      "at": "2026-11-25T07:01:59+09:00",
-      "state": "done",
-      "url": "https://forsmartlife.com/wrist-pain-numbness-after-housework-warning-signs/"
-    },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
@@ -1782,21 +1762,22 @@
       "url": null
     },
     {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-18-issue-0701",
+      "title": "⚡ 거래처 AI 전화 끊었더니 10분 뒤 재전화, 받아 vs 끊어",
+      "platform": "threads",
+      "at": "2026-12-18T09:47:20+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
       "dir": "content/sisibibi/2026-12-17-na-kyung-won-indictment-change-joint-principal-mea",
       "title": "공소장 변경 뜻, 나경원 재판 '단독정범'이 '지지자와 공모'로 바뀐 이유",
       "platform": "blog",
       "at": "2026-12-18T12:00+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-10-bereavement-marriage-leave-use-annual-leave-2026",
-      "title": "경조사휴가 없다며 연차 쓰라는 회사, 합법일까",
-      "platform": "threads",
-      "at": "2026-12-18T12:30+09:00",
       "state": "planned"
     },
     {
@@ -1845,6 +1826,15 @@
       "state": "planned"
     },
     {
+      "site": "forsmartlife",
+      "site_name": "건강 (forsmartlife.com)",
+      "dir": "content/forsmartlife/2026-12-18-constipation-symptoms-lifestyle-check-warning-sign",
+      "title": "변비 증상, 채소·물 늘렸는데 그대로인 사람이 놓친 것",
+      "platform": "blog",
+      "at": "2026-12-21T07:00+09:00",
+      "state": "planned"
+    },
+    {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-17-floor-noise-mat-installation-effect-2026",
@@ -1865,8 +1855,8 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-13-wedding-thank-you-message-group-chat-2026",
-      "title": "결혼답례글 3일 vs 1주일, 안내 글마다 갈리는 기준",
+      "dir": "content/infobay/2026-12-10-bereavement-marriage-leave-use-annual-leave-2026",
+      "title": "경조사휴가 없다며 연차 쓰라는 회사, 합법일까",
       "platform": "threads",
       "at": "2026-12-21T12:30+09:00",
       "state": "planned"
@@ -1937,8 +1927,8 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-15-kakao-group-chat-leave-quietly-2026",
-      "title": "카톡방 몰래 나가기, 체크 한 칸 놓치면 모두에게 보여요",
+      "dir": "content/infobay/2026-12-13-wedding-thank-you-message-group-chat-2026",
+      "title": "결혼답례글 3일 vs 1주일, 안내 글마다 갈리는 기준",
       "platform": "threads",
       "at": "2026-12-23T12:30+09:00",
       "state": "planned"
@@ -1973,10 +1963,19 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-15-kakao-group-chat-leave-quietly-2026",
+      "title": "카톡방 몰래 나가기, 체크 한 칸 놓치면 모두에게 보여요",
+      "platform": "threads",
+      "at": "2026-12-25T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-17-floor-noise-mat-installation-effect-2026",
       "title": "층간소음 매트 시공해도 아랫집 쿵쿵은 4~5dB만 줄었어요",
       "platform": "threads",
-      "at": "2026-12-25T12:30+09:00",
+      "at": "2026-12-28T12:30+09:00",
       "state": "planned"
     }
   ]
