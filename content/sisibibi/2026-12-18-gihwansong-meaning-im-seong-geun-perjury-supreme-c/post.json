@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-18-gihwansong-meaning-im-seong-geun-perjury-supreme-c",
   "site": "sisibibi",
   "title": "파기환송 뜻, 임성근 '무죄 취지'인데 무죄 확정은 아닌 이유",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-18T22:46+09:00",
   "requested_topic": "국회 위증죄 뜻, 임성근 '답변 회피는 위증 아냐' 대법 판단 3가지",
   "keywords": {
@@ -240,7 +240,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -292,7 +292,7 @@
     "usd": 0.8529,
     "claude_usd": 0.668,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 0.8529,
     "total_krw": 1190,
