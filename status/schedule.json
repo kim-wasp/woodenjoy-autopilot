@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:33+09:00",
+  "updated": "2026-12-18T12:55+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1792,6 +1792,16 @@
       "url": null
     },
     {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-13-studio-dehumidifier-winter-10l-guide",
+      "title": "원룸 제습기 추천, 10리터 사도 겨울엔 물통이 안 차는 이유",
+      "platform": "threads",
+      "at": "2026-12-18T12:55:54+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-15-kakao-group-chat-leave-quietly-2026",
@@ -1866,8 +1876,8 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-13-studio-dehumidifier-winter-10l-guide",
-      "title": "원룸 제습기 추천, 10리터 사도 겨울엔 물통이 안 차는 이유",
+      "dir": "content/woodenjoy/2026-12-15-door-noise-gap-seal-buying-guide",
+      "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
       "platform": "threads",
       "at": "2026-12-21T12:30+09:00",
       "state": "planned"
@@ -1906,15 +1916,6 @@
       "title": "해머드릴 임팩드릴 차이, 임팩드릴 샀는데 알고 보니 드라이버?",
       "platform": "blog",
       "at": "2026-12-22T08:00+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-15-door-noise-gap-seal-buying-guide",
-      "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
-      "platform": "threads",
-      "at": "2026-12-22T12:30+09:00",
       "state": "planned"
     },
     {
