@@ -1,7 +1,7 @@
 {
   "site": "sisibibi",
   "title": "⚡ 마러라고 '골프보다 비즈니스' 발언, 이미 합의된 것과 아직 말뿐인 것 (19일 오전 기준)",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -65,5 +65,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-19T11:49+09:00",
+  "published": {
+    "threads": [
+      "17906416137676806",
+      "18121169993035847"
+    ],
+    "threads_at": "2026-12-19T11:50:30+09:00"
   }
 }
