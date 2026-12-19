@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-19T20:01+09:00",
+  "updated": "2026-12-19T21:02+09:00",
   "items": [
-    {
-      "id": "followback",
-      "title": "스레드 반하리 인포베이 1명",
-      "how": "관리화면 스레드 → 인포베이 반하리 명단 → 앱에서 팔로우, 하트 → 완료",
-      "link": "#/threads",
-      "urgent": true
-    },
     {
       "id": "m:ig-uplika-connect",
       "title": "인스타 woodenjoy00, infobay_kr 를 업리카에 연결 (댓글 자동 DM용)",
