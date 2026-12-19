@@ -1,129 +1,123 @@
 {
   "ideas": [
     {
-      "title": "국회 위증죄 뜻, 임성근 '답변 회피는 위증 아냐' 대법 판단 3가지",
-      "keyword": "임성근 위증 파기환송",
-      "search_query": "파기환송 뜻",
+      "title": "중수청 뜻, 중대범죄수사청법이 본회의를 넘은 뒤 검찰·경찰은 뭐가 달라질까",
+      "keyword": "중수청법 본회의 통과",
+      "search_query": "중수청 뜻",
       "search_alts": [
-        "위증죄 처벌",
-        "파기환송 뜻"
+        "중대범죄수사청 하는 일",
+        "중수청 검찰 차이"
       ],
-      "trend_keyword": "",
-      "facts": "대법원이 '국회 위증' 혐의를 받은 임성근 전 사단장 사건을 무죄 취지로 파기환송했어요. 남아 있던 유죄 부분도 뒤집혔고, 대법원은 '답변 회피는 위증이 아니다'라는 취지로 판단했다고 보도됐어요.",
-      "sides": "국회에서 거짓 답변을 하면 엄하게 물어야 한다는 쪽 / 답변을 피한 것과 거짓말은 다르니 위증으로 보면 안 된다는 대법원 판단",
-      "question": "국회에서 말을 얼버무린 것과 거짓말을 한 것, 법으로 어디까지 구분해야 한다고 보세요?",
+      "trend_keyword": "한준호",
+      "facts": "JTBC 등이 '중수청법'이 국회 본회의를 통과했다고 보도했어요. 중수청이 어떤 수사를 맡는지, 검찰·경찰과 어떻게 나뉘는지는 법안 원문과 의안정보시스템으로 확인이 필요해요. 한준호 의원 관련 논란에서도 '경찰청·중수청' 구별 발언이 나왔어요.",
+      "sides": "찬성 쪽: 수사와 기소를 나눠 권한 집중을 막는다 / 우려 쪽: 수사 공백과 새 기관의 권한 비대화 가능성을 본다",
+      "question": "수사·기소 분리와 중수청 신설에 대해 어떤 입장이신가요? 장점과 우려 중 어느 쪽을 더 강조하고 싶으세요?",
       "metrics": {
-        "news_24h": 69,
+        "news_24h": 1,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "파기환송 뜻",
-        "search_naver_month": 39400,
+        "search_query": "중수청 뜻",
+        "search_naver_month": 2550,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "파기환송",
-        "파기환송 뜻",
-        "파기환송심",
-        "파기환송심 뜻",
-        "파기환송 파기자판",
-        "파기환송 파기자판 차이",
-        "파기환송이란",
-        "파기환송 의미"
+        "중수청",
+        "중수청장",
+        "중수청 뜻",
+        "중수청 공소청",
+        "중수청 수사범위",
+        "중수청 공소청 차이",
+        "중수청 채용",
+        "중수청법"
       ],
       "links": [
         {
-          "title": "'국회 위증' 임성근 무죄 취지 파기환송…남은 유죄도 뒤집혀 - 연합뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%27%EA%B5%AD%ED%9A%8C%20%EC%9C%84%EC%A6%9D%27%20%EC%9E%84%EC%84%B1%EA%B7%BC%20%EB%AC%B4%EC%A3%84%20%EC%B7%A8%EC%A7%80%20%ED%8C%8C%EA%B8%B0%ED%99%98%EC%86%A1%E2%80%A6%EB%82%A8%EC%9D%80%20%EC%9C%A0%EC%A3%84%EB%8F%84%20%EB%92%A4%EC%A7%91%ED%98%80"
-        },
-        {
-          "title": "[속보] 대법, ‘국회 위증’ 임성근 전 사단장 무죄 취지 파기환송 - 경향신문",
-          "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%86%8D%EB%B3%B4%5D%20%EB%8C%80%EB%B2%95%2C%20%E2%80%98%EA%B5%AD%ED%9A%8C%20%EC%9C%84%EC%A6%9D%E2%80%99%20%EC%9E%84%EC%84%B1%EA%B7%BC%20%EC%A0%84%20%EC%82%AC%EB%8B%A8%EC%9E%A5%20%EB%AC%B4%EC%A3%84%20%EC%B7%A8%EC%A7%80%20%ED%8C%8C%EA%B8%B0%ED%99%98%EC%86%A1"
-        },
-        {
-          "title": "[판결] 대법, 임성근 ‘국회 위증’ 무죄 취지 파기환송 - 법률신문",
-          "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8C%90%EA%B2%B0%5D%20%EB%8C%80%EB%B2%95%2C%20%EC%9E%84%EC%84%B1%EA%B7%BC%20%E2%80%98%EA%B5%AD%ED%9A%8C%20%EC%9C%84%EC%A6%9D%E2%80%99%20%EB%AC%B4%EC%A3%84%20%EC%B7%A8%EC%A7%80%20%ED%8C%8C%EA%B8%B0%ED%99%98%EC%86%A1"
+          "title": "20년 이어진 ‘악연’ 종지부…‘중수청법’ 국회 본회의 통과 - JTBC",
+          "url": "https://search.naver.com/search.naver?where=news&query=20%EB%85%84%20%EC%9D%B4%EC%96%B4%EC%A7%84%20%E2%80%98%EC%95%85%EC%97%B0%E2%80%99%20%EC%A2%85%EC%A7%80%EB%B6%80%E2%80%A6%E2%80%98%EC%A4%91%EC%88%98%EC%B2%AD%EB%B2%95%E2%80%99%20%EA%B5%AD%ED%9A%8C%20%EB%B3%B8%ED%9A%8C%EC%9D%98%20%ED%86%B5%EA%B3%BC"
         }
       ],
-      "why": "검색어 '파기환송 뜻' 네이버 월 39,400회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 69건",
-      "score": 529.0
+      "why": "검색어 '중수청 뜻' 네이버 월 2,550회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 1건",
+      "score": 112.0
     },
     {
-      "title": "한미 정상회담 의제, 대미투자·안보 뭘 얘기하나 (19일 마이애미)",
-      "keyword": "한미 정상회담 마이애미",
-      "search_query": "대미투자 뜻",
+      "title": "만민공동회 뜻, 국회에서 열린 '탄핵 규탄' 집회는 왜 이 이름을 썼을까",
+      "keyword": "만민공동회 조희대",
+      "search_query": "만민공동회 뜻",
       "search_alts": [
-        "대미투자 뜻",
-        "한미 정상회담 골프"
+        "만민공동회 역사",
+        "대법원장 탄핵 시국선언"
       ],
       "trend_keyword": "",
-      "facts": "이재명 대통령이 페루 방문을 마치고 미국 마이애미에 도착했고, 한미 정상회담은 19일 열려요. 대미투자와 안보 현안을 논의할 것으로 보도됐고, 청와대는 골프 회동설에 '계획된 일정 없다'고 밝혔어요.",
-      "sides": "투자 확대로 관세·안보 협상 여지를 넓혀야 한다는 쪽 / 투자 부담과 국익 손해를 따져봐야 한다는 쪽",
-      "question": "이번 회담에서 가장 지켜봐야 할 건 투자 규모인가요, 안보인가요?",
+      "facts": "19일 국회에서 '대법원장 탄핵 규탄' 만민공동회가 열렸고 한동훈 의원 등이 참석했어요. 대학 151곳 시국선언과 대구에서 국회까지 360km 행진도 보도됐어요. 한편 조희대 파면을 요구하는 집회도 헌재 앞에서 열렸어요.",
+      "sides": "탄핵 반대 쪽: 다수 의석이 헌법 위에 설 수 없고 사법 독립이 무너진다 / 탄핵 찬성 쪽: 헌법 위반 책임을 묻는 정당한 절차이고 파면 요구도 시민의 의견이다",
+      "question": "집회와 시국선언이 헌재 심판에 영향을 줘야 한다고 보세요, 아니면 법리로만 판단해야 한다고 보세요?",
       "metrics": {
-        "news_24h": 56,
+        "news_24h": 37,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "대미투자 뜻",
-        "search_naver_month": 60,
+        "search_query": "만민공동회 뜻",
+        "search_naver_month": 90,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "대미투자",
-        "대미투자 발표",
-        "대미투자 원전",
-        "대미투자 뜻",
-        "대미투자특별법",
-        "대미투자 수혜주",
-        "대미투자 관련주",
-        "대미투자공사"
+        "만민공동회",
+        "만민공동회 관민공동회",
+        "만민공동회 뜻",
+        "만민공동회 개최",
+        "만민공동회 독립협회",
+        "만민공동회 및 관민공동회 개최",
+        "만민공동회 관민공동회 차이",
+        "만민공동회 관민공동회 순서"
       ],
       "links": [
         {
-          "title": "이 대통령, 미국 마이애미 도착… 마러라고서 한미정상회담 - 한국일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%EB%AF%B8%EA%B5%AD%20%EB%A7%88%EC%9D%B4%EC%95%A0%EB%AF%B8%20%EB%8F%84%EC%B0%A9%E2%80%A6%20%EB%A7%88%EB%9F%AC%EB%9D%BC%EA%B3%A0%EC%84%9C%20%ED%95%9C%EB%AF%B8%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4"
+          "title": "국회서 ‘曺탄핵 규탄’ 만민공동회… “다수 의석이 헌법 위에 있을 수 없다” - 조선일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%9A%8C%EC%84%9C%20%E2%80%98%E6%9B%BA%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%E2%80%99%20%EB%A7%8C%EB%AF%BC%EA%B3%B5%EB%8F%99%ED%9A%8C%E2%80%A6%20%E2%80%9C%EB%8B%A4%EC%88%98%20%EC%9D%98%EC%84%9D%EC%9D%B4%20%ED%97%8C%EB%B2%95%20%EC%9C%84%EC%97%90%20%EC%9E%88%EC%9D%84%20%EC%88%98%20%EC%97%86%EB%8B%A4%E2%80%9D"
         },
         {
-          "title": "이 대통령, 미국 도착…내일 마러라고서 한미 정상회담 - JTBC",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%EB%AF%B8%EA%B5%AD%20%EB%8F%84%EC%B0%A9%E2%80%A6%EB%82%B4%EC%9D%BC%20%EB%A7%88%EB%9F%AC%EB%9D%BC%EA%B3%A0%EC%84%9C%20%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4"
+          "title": "[현장] 한동훈 의원, 국회 만민공동회서 조희대 탄핵 규탄...\"민주공화정 파괴 안 돼\" 야권 연대 촉구 - 뉴스투데이",
+          "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%98%84%EC%9E%A5%5D%20%ED%95%9C%EB%8F%99%ED%9B%88%20%EC%9D%98%EC%9B%90%2C%20%EA%B5%AD%ED%9A%8C%20%EB%A7%8C%EB%AF%BC%EA%B3%B5%EB%8F%99%ED%9A%8C%EC%84%9C%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84...%22%EB%AF%BC%EC%A3%BC%EA%B3%B5%ED%99%94%EC%A0%95%20%ED%8C%8C%EA%B4%B4%20%EC%95%88%20%EB%8F%BC%22%20%EC%95%BC%EA%B6%8C%20%EC%97%B0%EB%8C%80%20%EC%B4%89%EA%B5%AC"
         },
         {
-          "title": "이 대통령, 美마이애미 도착…내일 트럼프와 한미 정상회담 - 뉴시스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%B4%20%EB%8C%80%ED%86%B5%EB%A0%B9%2C%20%E7%BE%8E%EB%A7%88%EC%9D%B4%EC%95%A0%EB%AF%B8%20%EB%8F%84%EC%B0%A9%E2%80%A6%EB%82%B4%EC%9D%BC%20%ED%8A%B8%EB%9F%BC%ED%94%84%EC%99%80%20%ED%95%9C%EB%AF%B8%20%EC%A0%95%EC%83%81%ED%9A%8C%EB%8B%B4"
+          "title": "한동훈, '시국선언 만민공동회' 연단…\"조희대 탄핵은 삼권분립에 대한 탄핵\" - 제민일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%8F%99%ED%9B%88%2C%20%27%EC%8B%9C%EA%B5%AD%EC%84%A0%EC%96%B8%20%EB%A7%8C%EB%AF%BC%EA%B3%B5%EB%8F%99%ED%9A%8C%27%20%EC%97%B0%EB%8B%A8%E2%80%A6%22%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%9D%80%20%EC%82%BC%EA%B6%8C%EB%B6%84%EB%A6%BD%EC%97%90%20%EB%8C%80%ED%95%9C%20%ED%83%84%ED%95%B5%22"
         }
       ],
-      "why": "검색어 '대미투자 뜻' 네이버 월 60회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 56건",
-      "score": 117.2
+      "why": "검색어 '만민공동회 뜻' 네이버 월 90회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 37건",
+      "score": 98.8
     },
     {
-      "title": "행정수도특별법 뜻, 충청권 600명이 국회에 또 모인 이유와 지금 멈춘 곳",
-      "keyword": "행정수도특별법 충청권 국회",
+      "title": "행정수도특별법 뜻, 충청권 600여 명이 국회 앞에 모인 이유와 쟁점",
+      "keyword": "행정수도특별법",
       "search_query": "행정수도특별법 내용",
       "search_alts": [
         "행정수도특별법 내용",
         "세종 행정수도 완성"
       ],
       "trend_keyword": "",
-      "facts": "충청권 민·관·정 600여 명이 국회 앞에 다시 모여 행정수도특별법을 연내에 제정하라고 촉구했어요. 이들은 '24년간의 희망고문'을 끝내야 한다고 말했고, 법안은 국회에서 멈춰 있다고 보도됐어요.",
-      "sides": "충청권: 약속한 법이니 연내 제정해야 한다 / 반대·신중 측 논리는 자료 확인 후 같은 무게로 정리 필요",
-      "question": "행정수도특별법을 서둘러야 한다는 말과 더 논의해야 한다는 말, 어느 쪽 근거가 더 설득력 있나요?",
+      "facts": "충청권 600여 명이 국회에 모여 '수도권 일극을 깨고 행정수도를 완성하라'며 특별법 제정을 촉구했다는 보도가 나왔어요. 세종시장도 국회가 국민과의 약속을 지켜야 한다며 조속한 제정을 재차 촉구했어요. 법안 내용과 반대 논리는 의안정보시스템과 언론으로 확인이 필요해요.",
+      "sides": "제정 촉구 쪽: 수도권 집중을 풀고 국가 균형발전을 이뤄야 한다 / 신중 쪽: 비용·이전 범위·헌법상 수도 문제 등 따져볼 점이 있다는 입장(근거 확인 필요)",
+      "question": "행정수도 완성과 수도권 집중 완화에 대해 어떤 견해이신가요? 법 제정 시점과 방식 중 무엇이 더 중요하다고 보세요?",
       "metrics": {
-        "news_24h": 33,
+        "news_24h": 0,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 10,
+        "naver_month": 14100,
+        "naver_spike": 0.8,
+        "naver_spike_last": "2026-12-18",
         "search_query": "행정수도특별법 내용",
-        "search_naver_month": 15,
+        "search_naver_month": 25,
         "in_google_suggest": true
       },
       "google_suggest": [
@@ -132,44 +126,31 @@
         "행정수도특별법 내용",
         "세종 행정수도특별법"
       ],
-      "links": [
-        {
-          "title": "충청권 600여명 다시 국회로…“행정수도특별법, 이제는 국회가 약속 지킬 때” - 유교신문",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%B6%A9%EC%B2%AD%EA%B6%8C%20600%EC%97%AC%EB%AA%85%20%EB%8B%A4%EC%8B%9C%20%EA%B5%AD%ED%9A%8C%EB%A1%9C%E2%80%A6%E2%80%9C%ED%96%89%EC%A0%95%EC%88%98%EB%8F%84%ED%8A%B9%EB%B3%84%EB%B2%95%2C%20%EC%9D%B4%EC%A0%9C%EB%8A%94%20%EA%B5%AD%ED%9A%8C%EA%B0%80%20%EC%95%BD%EC%86%8D%20%EC%A7%80%ED%82%AC%20%EB%95%8C%E2%80%9D"
-        },
-        {
-          "title": "멈춰 선 '행정수도특별법'…충청권 민·관·정, 국회 앞 총결집 - 충청뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EB%A9%88%EC%B6%B0%20%EC%84%A0%20%27%ED%96%89%EC%A0%95%EC%88%98%EB%8F%84%ED%8A%B9%EB%B3%84%EB%B2%95%27%E2%80%A6%EC%B6%A9%EC%B2%AD%EA%B6%8C%20%EB%AF%BC%C2%B7%EA%B4%80%C2%B7%EC%A0%95%2C%20%EA%B5%AD%ED%9A%8C%20%EC%95%9E%20%EC%B4%9D%EA%B2%B0%EC%A7%91"
-        },
-        {
-          "title": "다시 국회 찾은 충청인 600여명 \"행정수도특별법 즉각 제정하라\" - 연합뉴스TV",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EB%8B%A4%EC%8B%9C%20%EA%B5%AD%ED%9A%8C%20%EC%B0%BE%EC%9D%80%20%EC%B6%A9%EC%B2%AD%EC%9D%B8%20600%EC%97%AC%EB%AA%85%20%22%ED%96%89%EC%A0%95%EC%88%98%EB%8F%84%ED%8A%B9%EB%B3%84%EB%B2%95%20%EC%A6%89%EA%B0%81%20%EC%A0%9C%EC%A0%95%ED%95%98%EB%9D%BC%22"
-        }
-      ],
-      "why": "검색어 '행정수도특별법 내용' 네이버 월 15회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 33건",
-      "score": 93.3
+      "links": [],
+      "why": "검색어 '행정수도특별법 내용' 네이버 월 25회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 0건 · 네이버 검색 최근 2일 0.8배 (데이터랩, 12-18까지)",
+      "score": 68.5
     }
   ],
-  "updated": "2026-12-18T22:29+09:00",
+  "updated": "2026-12-19T23:55+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 13260,
-        "output_tokens": 3994,
+        "input_tokens": 27918,
+        "output_tokens": 10838,
         "web_searches": 0,
-        "calls": 1,
-        "usd": 0.0665
+        "calls": 2,
+        "usd": 0.1642
       }
     },
     "images": {},
-    "usd": 0.0665,
-    "claude_usd": 0.0665,
+    "usd": 0.1642,
+    "claude_usd": 0.1642,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.0665,
-    "total_krw": 90,
+    "total_usd": 0.1642,
+    "total_krw": 230,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
