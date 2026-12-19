@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-19T13:59+09:00",
+  "updated": "2026-12-19T19:43+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-24-confirmation-hearing-process-kang-geum-sil-hong-ik",
-      "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
-      "platform": "blog",
-      "at": "2026-11-25T12:02:40+09:00",
-      "state": "done",
-      "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/"
-    },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
@@ -1837,6 +1827,16 @@
       "dir": "content/sisibibi/2026-12-18-gihwansong-meaning-im-seong-geun-perjury-supreme-c",
       "title": "파기환송 뜻, 임성근 '무죄 취지'인데 무죄 확정은 아닌 이유",
       "platform": "threads",
+      "at": "2026-12-19T19:43:04+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-14-confirmation-hearing-meaning-minister-appointed-4-",
+      "title": "인사청문회 뜻, 장관은 '통과'가 없어요: 4시간 만에 임명된 이유",
+      "platform": "threads",
       "at": "2026-12-20T19:30+09:00",
       "state": "planned"
     },
@@ -1888,8 +1888,8 @@
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-14-confirmation-hearing-meaning-minister-appointed-4-",
-      "title": "인사청문회 뜻, 장관은 '통과'가 없어요: 4시간 만에 임명된 이유",
+      "dir": "content/sisibibi/2026-12-14-real-estate-speculation-agency-bills-stalled-jongb",
+      "title": "부동산 투기 전담기구, 법안 4건 냈는데 심사조차 못 했다",
       "platform": "threads",
       "at": "2026-12-21T19:30+09:00",
       "state": "planned"
