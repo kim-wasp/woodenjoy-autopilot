@@ -1338,7 +1338,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-19T00:57+09:00"
-      }
+      },
+      "g_requested": "2026-12-19 11:54"
     },
     "https://myinfobay.com/blog/wedding-thank-you-message-group-chat-2026": {
       "site": "infobay",
@@ -1424,15 +1425,7 @@
     "myinfobay.com": "sc-domain:myinfobay.com",
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
-  "late": [
-    {
-      "url": "https://forsmartlife.com/health-checkup-abnormal-findings-what-to-check/",
-      "engine": "google",
-      "site": "forsmartlife",
-      "title": "건강검진 이상 소견, 걱정부터 하면 놓치는 3월 31일 기한",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    }
-  ],
+  "late": [],
   "blog_missing": [],
   "updated": "2026-12-19T00:57+09:00",
   "google_on": true,
