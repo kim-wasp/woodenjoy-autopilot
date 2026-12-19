@@ -34,6 +34,20 @@
         "follow",
         "like"
       ]
+    },
+    "sara_tkfk": {
+      "at": "2026-12-19T21:47:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "mivecoding": {
+      "at": "2026-12-19T21:48:00+09:00",
+      "did": [
+        "like",
+        "follow"
+      ]
     }
   },
   "runs": [
@@ -91,6 +105,16 @@
       "followers": 141,
       "stopped": null,
       "note": "반하리 명단 10명은 이미 팔로잉(sexy_h_h 는 성인 의심으로 건너뜀)이라 명단에서만 정리. 모집 글 댓글 단 사람 중 광고 계정 4명(jclee_zip, gommasyawa, yeosu_114, honeysearchman)은 건너뜀"
+    },
+    {
+      "date": "2026-12-19",
+      "comment": 1,
+      "follow": 12,
+      "like": 10,
+      "back": 7,
+      "followers": 157,
+      "stopped": null,
+      "note": "반하리 명단 17명 중 2명 팔로우, 14명은 이미 팔로잉이라 명단에서만 정리, honeysearchman 은 광고로 건너뜀. 최근 팔로워 60명은 모두 이미 팔로잉. 모집 글 댓글 단 사람 중 가게 홍보 계정(im.jaeheon, dorisin_chilgok)은 건너뜀"
     }
   ],
   "shari": {
@@ -110,6 +134,10 @@
       "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q": {
         "at": "2026-12-18T22:27:00+09:00",
         "text": "긴 말보다 이 한마디가 더 와닿네요 스하리 두고 갑니다🙂"
+      },
+      "https://www.threads.com/@hello._.woody/post/DhH5tQAkvks": {
+        "at": "2026-12-19T21:53:02+09:00",
+        "text": "박람회 고생했어! 원목 가구 만드는 계정이라 반갑네 스하리, 반하리 부탁해🌳"
       }
     },
     "followed": {
@@ -231,7 +259,7 @@
       "octo_becoming": {
         "at": "2026-12-18T22:27:00+09:00",
         "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-19T21:50:00+09:00"
       },
       "sleep.first365": {
         "at": "2026-12-18T22:27:00+09:00",
@@ -241,7 +269,7 @@
       "now_here93": {
         "at": "2026-12-18T22:27:00+09:00",
         "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-19T21:50:00+09:00"
       },
       "haruling.world": {
         "at": "2026-12-18T22:27:00+09:00",
@@ -256,22 +284,22 @@
       "baepunzel.rn": {
         "at": "2026-12-18T22:27:00+09:00",
         "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-19T21:50:00+09:00"
       },
       "jihoonalexjung": {
         "at": "2026-12-18T22:27:00+09:00",
         "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-19T21:50:00+09:00"
       },
       "meerkat_in_the_city2": {
         "at": "2026-12-18T22:27:00+09:00",
         "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-19T21:50:00+09:00"
       },
       "s_ye_28": {
         "at": "2026-12-18T22:27:00+09:00",
         "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-19T21:50:00+09:00"
       },
       "instead_lab": {
         "at": "2026-12-18T22:27:00+09:00",
@@ -286,11 +314,61 @@
       "muyoungdong": {
         "at": "2026-12-18T22:27:00+09:00",
         "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-19T21:50:00+09:00"
       },
       "chulwoonghonghong": {
         "at": "2026-12-18T22:27:00+09:00",
         "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
+        "followed_back_at": null
+      },
+      "hello._.woody": {
+        "at": "2026-12-19T21:53:00+09:00",
+        "from": "https://www.threads.com/@hello._.woody/post/DhH5tQAkvks",
+        "followed_back_at": null
+      },
+      "gongguot": {
+        "at": "2026-12-19T21:54:00+09:00",
+        "from": "https://www.threads.com/@hello._.woody/post/DhH5tQAkvks",
+        "followed_back_at": null
+      },
+      "polarritual": {
+        "at": "2026-12-19T21:56:00+09:00",
+        "from": "https://www.threads.com/@hello._.woody/post/DhH5tQAkvks",
+        "followed_back_at": null
+      },
+      "clara_daily_log": {
+        "at": "2026-12-19T22:01:00+09:00",
+        "from": "https://www.threads.com/@hello._.woody/post/DhH5tQAkvks",
+        "followed_back_at": null
+      },
+      "brick_sprak": {
+        "at": "2026-12-19T22:03:00+09:00",
+        "from": "https://www.threads.com/@hello._.woody/post/DhH5tQAkvks",
+        "followed_back_at": null
+      },
+      "came_l9414": {
+        "at": "2026-12-19T22:04:00+09:00",
+        "from": "https://www.threads.com/@hello._.woody/post/DhH5tQAkvks",
+        "followed_back_at": null
+      },
+      "plmnkjh": {
+        "at": "2026-12-19T22:06:00+09:00",
+        "from": "https://www.threads.com/@hello._.woody/post/DhH5tQAkvks",
+        "followed_back_at": null
+      },
+      "d_hun_2": {
+        "at": "2026-12-19T22:07:00+09:00",
+        "from": "https://www.threads.com/@hello._.woody/post/DhH5tQAkvks",
+        "followed_back_at": null
+      },
+      "dorothyiiii": {
+        "at": "2026-12-19T22:09:00+09:00",
+        "from": "https://www.threads.com/@hello._.woody/post/DhH5tQAkvks",
+        "followed_back_at": null
+      },
+      "icheon_todam": {
+        "at": "2026-12-19T22:13:00+09:00",
+        "from": "https://www.threads.com/@hello._.woody/post/DhH5tQAkvks",
         "followed_back_at": null
       }
     }
