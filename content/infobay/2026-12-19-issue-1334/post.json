@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 성심당 딸기시루 대행 15만원 논란: 수고비 얼마까지 괜찮을까",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -61,5 +61,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-19T13:39+09:00",
+  "published": {
+    "threads": [
+      "18046531448654930",
+      "18117616369884356"
+    ],
+    "threads_at": "2026-12-19T13:39:46+09:00"
   }
 }
