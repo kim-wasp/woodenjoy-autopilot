@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:57+09:00",
+  "updated": "2026-12-19T16:03+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -22,8 +22,8 @@
         {
           "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
           "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
-          "position": 21.5,
-          "impressions": 14,
+          "position": 20.8,
+          "impressions": 15,
           "clicks": 0,
           "top_query": "탄핵소추 뜻"
         },
@@ -54,10 +54,18 @@
         {
           "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
           "title": "조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리",
-          "position": 4,
-          "impressions": 3,
+          "position": 5.5,
+          "impressions": 2,
           "clicks": 1,
-          "top_query": "이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과"
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/chief-justice-impeachment-procedure-constitutional/",
+          "title": "대법원장 탄핵 절차, 169표 가결돼도 재판관 4명이 막으면 기각",
+          "position": 6,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
         },
         {
           "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-enforced-app/",
@@ -108,14 +116,6 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/chief-justice-impeachment-procedure-constitutional/",
-          "title": "대법원장 탄핵 절차, 169표 가결돼도 재판관 4명이 막으면 기각",
-          "position": 5,
-          "impressions": 1,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://sisibibinote.kr/posts/cho-hee-dae-impeachment-party-line-why-now/",
           "title": "조희대 탄핵 왜 지금? 한덕수 판결, 뺐다가 같은 날 ‘검토’",
           "position": 10,
@@ -145,13 +145,6 @@
           "impressions": 3,
           "clicks": 0,
           "position": 8
-        },
-        {
-          "query": "이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과",
-          "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 1
         },
         {
           "query": "청문회",
@@ -236,11 +229,11 @@
       ],
       "week": {
         "clicks": 0,
-        "impressions": 25,
-        "prev_clicks": 3,
-        "prev_impressions": 22,
-        "from": "2026-12-10",
-        "to": "2026-12-16"
+        "impressions": 17,
+        "prev_clicks": 2,
+        "prev_impressions": 29,
+        "from": "2026-12-11",
+        "to": "2026-12-17"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
@@ -269,7 +262,14 @@
           "clicks": 0
         }
       ],
-      "lost_queries": [],
+      "lost_queries": [
+        {
+          "query": "이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과",
+          "position": 1,
+          "impressions": 21,
+          "clicks": 0
+        }
+      ],
       "decay": [],
       "cannibal": [],
       "all_queries": [
@@ -293,13 +293,6 @@
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
           "impressions": 3,
           "position": 8
-        },
-        {
-          "query": "이재명 대통령 사건 등 12개 의혹 수사할 조작기소 특검법 국무회의 통과",
-          "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
-          "title": "조작기소 특검법 국무회의 통과·공포, 이재명 대통령 사건 등 수사대상 12개 정리",
-          "impressions": 1,
-          "position": 1
         },
         {
           "query": "청문회",
@@ -360,7 +353,7 @@
       ],
       "pages": 22,
       "clicks28": 3,
-      "impressions28": 93
+      "impressions28": 94
     },
     "forsmartlife": {
       "top": [
@@ -368,15 +361,15 @@
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
           "position": 7.9,
-          "impressions": 154,
-          "clicks": 4,
+          "impressions": 152,
+          "clicks": 3,
           "top_query": "석류 씨 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "position": 11.5,
-          "impressions": 92,
+          "position": 11.2,
+          "impressions": 97,
           "clicks": 3,
           "top_query": "대봉감 하루 섭취량"
         },
@@ -415,8 +408,8 @@
         {
           "url": "https://forsmartlife.com/biumhwan-med-interaction-check/",
           "title": "",
-          "position": 5.3,
-          "impressions": 6,
+          "position": 4.4,
+          "impressions": 5,
           "clicks": 0,
           "top_query": ""
         },
@@ -427,14 +420,6 @@
           "impressions": 5,
           "clicks": 0,
           "top_query": "익힌 토마토 효능"
-        },
-        {
-          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
-          "title": "",
-          "position": 14.2,
-          "impressions": 4,
-          "clicks": 0,
-          "top_query": "ru21 복용법"
         },
         {
           "url": "https://forsmartlife.com/category/health-routine/",
@@ -483,6 +468,14 @@
           "impressions": 3,
           "clicks": 0,
           "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
+          "title": "",
+          "position": 6,
+          "impressions": 3,
+          "clicks": 0,
+          "top_query": ""
         }
       ],
       "queries": [
@@ -508,18 +501,18 @@
           "position": 64.2
         },
         {
-          "query": "석류 씨앗 먹어도 되나요",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "impressions": 4,
-          "clicks": 0,
-          "position": 13.8
-        },
-        {
           "query": "석류씨앗 먹어도 되나요",
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "impressions": 4,
           "clicks": 0,
           "position": 15.5
+        },
+        {
+          "query": "석류 씨앗 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 10
         },
         {
           "query": "석류씨 먹어도 되나요",
@@ -562,13 +555,6 @@
           "impressions": 2,
           "clicks": 0,
           "position": 29
-        },
-        {
-          "query": "ru21 복용법",
-          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 39
         },
         {
           "query": "운동 쉬는날 크레아틴",
@@ -625,6 +611,13 @@
           "impressions": 1,
           "clicks": 0,
           "position": 51
+        },
+        {
+          "query": "크레아틴 운동 전",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 59
         }
       ],
       "page2": [
@@ -632,10 +625,10 @@
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
           "dir": "content/forsmartlife/2026-11-25-daebong-persimmon-sugar-portion-diabetes-stomach",
-          "position": 11.5,
-          "impressions": 92,
+          "position": 11.2,
+          "impressions": 97,
           "clicks": 3,
-          "ctr": 3.3,
+          "ctr": 3.1,
           "top_query": "대봉감 하루 섭취량"
         },
         {
@@ -657,16 +650,6 @@
           "clicks": 0,
           "ctr": 0,
           "top_query": "익힌 토마토 효능"
-        },
-        {
-          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
-          "title": "",
-          "dir": "",
-          "position": 14.2,
-          "impressions": 4,
-          "clicks": 0,
-          "ctr": 0,
-          "top_query": "ru21 복용법"
         }
       ],
       "low_ctr": [],
@@ -674,16 +657,24 @@
         "clicks": 1,
         "impressions": 91,
         "prev_clicks": 3,
-        "prev_impressions": 135,
-        "from": "2026-12-10",
-        "to": "2026-12-16"
+        "prev_impressions": 133,
+        "from": "2026-12-11",
+        "to": "2026-12-17"
       },
       "fix": [
         "구글 색인 안 된 글 5편 → 관리화면 검색 색인에서 요청",
-        "'대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배' 11.5위 (검색어 '대봉감 하루 섭취량') → 본문 보강하면 1페이지 가능"
+        "'대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배' 11.2위 (검색어 '대봉감 하루 섭취량') → 본문 보강하면 1페이지 가능"
       ],
       "losers": [],
       "winners": [
+        {
+          "query": "석류 씨앗 먹어도 되나요",
+          "before": 13,
+          "after": 10,
+          "clicks_before": 0,
+          "clicks_after": 0,
+          "impressions": 3
+        },
         {
           "query": "석류씨 먹어도 되나요",
           "before": 32,
@@ -710,12 +701,6 @@
           "query": "역삼역 신경과 오른쪽 눈떨림 원인",
           "position": 64.2,
           "impressions": 5,
-          "clicks": 0
-        },
-        {
-          "query": "석류 씨앗 먹어도 되나요",
-          "position": 13.8,
-          "impressions": 4,
           "clicks": 0
         },
         {
@@ -751,18 +736,18 @@
           "position": 64.2
         },
         {
-          "query": "석류 씨앗 먹어도 되나요",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "title": "",
-          "impressions": 4,
-          "position": 13.8
-        },
-        {
           "query": "석류씨앗 먹어도 되나요",
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
           "impressions": 4,
           "position": 15.5
+        },
+        {
+          "query": "석류 씨앗 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 3,
+          "position": 10
         },
         {
           "query": "석류씨 먹어도 되나요",
@@ -805,13 +790,6 @@
           "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
           "impressions": 2,
           "position": 29
-        },
-        {
-          "query": "ru21 복용법",
-          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
-          "title": "",
-          "impressions": 1,
-          "position": 39
         },
         {
           "query": "운동 쉬는날 크레아틴",
@@ -1136,9 +1114,9 @@
           "position": 10
         }
       ],
-      "pages": 49,
-      "clicks28": 8,
-      "impressions28": 389
+      "pages": 50,
+      "clicks28": 7,
+      "impressions28": 392
     },
     "infobay": {
       "top": [
@@ -1146,7 +1124,7 @@
           "url": "https://myinfobay.com/",
           "title": "",
           "position": 3,
-          "impressions": 5,
+          "impressions": 4,
           "clicks": 0,
           "top_query": ""
         },
@@ -1166,9 +1144,9 @@
         "clicks": 0,
         "impressions": 3,
         "prev_clicks": 0,
-        "prev_impressions": 2,
-        "from": "2026-12-10",
-        "to": "2026-12-16"
+        "prev_impressions": 0,
+        "from": "2026-12-11",
+        "to": "2026-12-17"
       },
       "fix": [
         "구글 색인 안 된 글 19편 → 관리화면 검색 색인에서 요청"
@@ -1182,7 +1160,7 @@
       "all_queries": [],
       "pages": 2,
       "clicks28": 0,
-      "impressions28": 6
+      "impressions28": 5
     }
   },
   "sent": "2026-12-07"
