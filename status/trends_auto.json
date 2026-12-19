@@ -1,117 +1,124 @@
 {
- "updated": "2026-12-19T08:42+09:00",
+ "updated": "2026-12-20T08:00+09:00",
  "sites": {
   "forsmartlife": {
    "rising": [
     {
      "keyword": "혈관종",
-     "now": 41350,
-     "before": 11780,
-     "change": 2.51,
-     "since": "2026-12-12"
+     "now": 41300,
+     "before": 27940,
+     "change": 0.48,
+     "since": "2026-12-13"
     },
     {
      "keyword": "홍역예방접종",
-     "now": 2320,
-     "before": 1280,
-     "change": 0.81,
-     "since": "2026-12-12"
+     "now": 2270,
+     "before": 1440,
+     "change": 0.58,
+     "since": "2026-12-13"
+    },
+    {
+     "keyword": "감태추출물",
+     "now": 960,
+     "before": 720,
+     "change": 0.33,
+     "since": "2026-12-13"
     },
     {
      "keyword": "전동코세척기",
-     "now": 740,
-     "before": 520,
-     "change": 0.42,
-     "since": "2026-12-12"
+     "now": 770,
+     "before": 530,
+     "change": 0.45,
+     "since": "2026-12-13"
     },
     {
-     "keyword": "건조기후기",
-     "now": 850,
-     "before": 630,
-     "change": 0.35,
-     "since": "2026-12-12"
+     "keyword": "식물조명등",
+     "now": 420,
+     "before": 320,
+     "change": 0.31,
+     "since": "2026-12-13"
     }
    ],
    "top": [
     {
      "keyword": "미세먼지",
-     "now": 709000
+     "now": 708900
     },
     {
      "keyword": "이비인후과",
-     "now": 513600
+     "now": 515500
     },
     {
      "keyword": "내과",
-     "now": 425200
+     "now": 424400
     },
     {
      "keyword": "헬스장",
-     "now": 232500
+     "now": 234100
     },
     {
      "keyword": "병원",
-     "now": 159400
+     "now": 160000
     },
     {
      "keyword": "아이폰",
-     "now": 154600
+     "now": 154700
     },
     {
      "keyword": "한의원",
-     "now": 127600
+     "now": 128300
     },
     {
      "keyword": "소아과",
-     "now": 124730
+     "now": 126480
     },
     {
      "keyword": "노로바이러스",
-     "now": 124700
+     "now": 125500
     },
     {
      "keyword": "스포츠",
-     "now": 124010
+     "now": 123860
     },
     {
      "keyword": "건강검진",
-     "now": 122300
+     "now": 121100
     },
     {
      "keyword": "멜라토닌",
-     "now": 114400
+     "now": 113700
     },
     {
      "keyword": "공기청정기",
-     "now": 103400
+     "now": 103700
     },
     {
      "keyword": "대상포진",
-     "now": 103100
+     "now": 102800
     },
     {
      "keyword": "국가건강검진",
-     "now": 92500
+     "now": 91900
     },
     {
      "keyword": "세탁기",
-     "now": 88400
+     "now": 87300
     },
     {
      "keyword": "독감",
-     "now": 87400
+     "now": 86700
     },
     {
      "keyword": "혈압정상수치",
-     "now": 76020
+     "now": 75910
     },
     {
      "keyword": "이석증",
-     "now": 76000
+     "now": 75400
     },
     {
      "keyword": "대상포진증상",
-     "now": 72610
+     "now": 72400
     }
    ],
    "days": 15
@@ -120,285 +127,285 @@
    "rising": [
     {
      "keyword": "층간소음매트",
-     "now": 35240,
+     "now": 34890,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "아기매트",
-     "now": 29340,
+     "now": 29210,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "바닥매트",
-     "now": 17570,
+     "now": 17260,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "거실러그",
-     "now": 17390,
+     "now": 16810,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "거실매트",
-     "now": 15200,
+     "now": 14730,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "층간소음",
-     "now": 11750,
+     "now": 11820,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "롤매트",
-     "now": 11120,
+     "now": 10960,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "시공매트",
-     "now": 10650,
+     "now": 10590,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "퍼즐매트",
-     "now": 10620,
+     "now": 10380,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "스티로폼",
-     "now": 9510,
+     "now": 9240,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "데시벨측정기",
-     "now": 9010,
+     "now": 9090,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "운동매트",
-     "now": 8330,
+     "now": 8350,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "보일러분배기",
-     "now": 8210,
+     "now": 8140,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "거실바닥매트",
-     "now": 8150,
+     "now": 8060,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "그린링크",
-     "now": 7730,
+     "now": 7380,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "전기판넬",
-     "now": 7230,
+     "now": 7040,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
-     "new": true
-    },
-    {
-     "keyword": "유아매트",
-     "now": 7050,
-     "before": null,
-     "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "지역난방",
-     "now": 6920,
+     "now": 6810,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
-     "keyword": "폴더매트",
-     "now": 6610,
+     "keyword": "유아매트",
+     "now": 6800,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "층간소음해결방법",
-     "now": 6570,
+     "now": 6640,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
-     "keyword": "온도조절기",
-     "now": 5810,
+     "keyword": "폴더매트",
+     "now": 6360,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "흡음재",
-     "now": 5800,
+     "now": 5740,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
+     "new": true
+    },
+    {
+     "keyword": "온도조절기",
+     "now": 5650,
+     "before": null,
+     "change": null,
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "전기보일러",
-     "now": 5320,
+     "now": 5270,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
-     "new": true
-    },
-    {
-     "keyword": "난방",
-     "now": 5060,
-     "before": null,
-     "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
      "new": true
     },
     {
      "keyword": "셀프시공매트",
-     "now": 5000,
+     "now": 5040,
      "before": null,
      "change": null,
-     "since": "2026-12-12",
+     "since": "2026-12-13",
+     "new": true
+    },
+    {
+     "keyword": "난방",
+     "now": 4920,
+     "before": null,
+     "change": null,
+     "since": "2026-12-13",
      "new": true
     }
    ],
    "top": [
     {
      "keyword": "식당",
-     "now": 270600
+     "now": 273200
     },
     {
      "keyword": "초밥",
-     "now": 105790
+     "now": 106820
     },
     {
      "keyword": "성수맛집",
-     "now": 98600
+     "now": 100300
     },
     {
      "keyword": "내주변맛집",
-     "now": 94360
+     "now": 96700
     },
     {
      "keyword": "저녁메뉴추천",
-     "now": 87100
-    },
-    {
-     "keyword": "설날",
-     "now": 83100
+     "now": 86800
     },
     {
      "keyword": "서울가볼만한곳",
-     "now": 82640
+     "now": 84260
     },
     {
-     "keyword": "뷔페",
-     "now": 75200
+     "keyword": "설날",
+     "now": 84000
     },
     {
      "keyword": "돼지갈비",
-     "now": 75170
+     "now": 76980
+    },
+    {
+     "keyword": "뷔페",
+     "now": 76300
     },
     {
      "keyword": "대전가볼만한곳",
-     "now": 69260
+     "now": 70630
     },
     {
      "keyword": "소고기",
-     "now": 68090
+     "now": 68270
     },
     {
      "keyword": "영종도맛집",
-     "now": 66290
+     "now": 67830
     },
     {
      "keyword": "라멘",
-     "now": 61470
+     "now": 61580
     },
     {
      "keyword": "짜장면",
-     "now": 46560
+     "now": 46900
     },
     {
      "keyword": "부평맛집",
-     "now": 44940
+     "now": 45270
     },
     {
      "keyword": "오마카세",
-     "now": 44200
+     "now": 44190
     },
     {
      "keyword": "판교맛집",
-     "now": 40200
+     "now": 40290
     },
     {
      "keyword": "야끼니꾸",
-     "now": 36860
+     "now": 37190
     },
     {
      "keyword": "갈비",
-     "now": 36560
+     "now": 37110
     },
     {
-     "keyword": "층간소음매트",
-     "now": 35240
+     "keyword": "삼겹살맛집",
+     "now": 35450
     }
    ],
    "days": 15
@@ -407,99 +414,99 @@
    "rising": [
     {
      "keyword": "여론조사",
-     "now": 31110,
-     "before": 22510,
-     "change": 0.38,
-     "since": "2026-12-12"
+     "now": 30830,
+     "before": 22230,
+     "change": 0.39,
+     "since": "2026-12-13"
     },
     {
      "keyword": "주말아르바이트",
-     "now": 790,
-     "before": 490,
-     "change": 0.61,
-     "since": "2026-12-12"
+     "now": 820,
+     "before": 530,
+     "change": 0.55,
+     "since": "2026-12-13"
     }
    ],
    "top": [
     {
      "keyword": "여론조사",
-     "now": 31110
+     "now": 30830
     },
     {
      "keyword": "통관번호",
-     "now": 25260
+     "now": 25140
     },
     {
      "keyword": "상속세",
-     "now": 25030
+     "now": 24930
     },
     {
      "keyword": "세금계산기",
-     "now": 23880
+     "now": 23670
     },
     {
      "keyword": "관세",
-     "now": 21430
+     "now": 21280
     },
     {
      "keyword": "종합소득세세율",
-     "now": 17130
+     "now": 16830
     },
     {
      "keyword": "관세사",
-     "now": 16670
+     "now": 14130
     },
     {
      "keyword": "관부가세계산기",
-     "now": 13190
+     "now": 12980
     },
     {
      "keyword": "인공지능",
-     "now": 10390
+     "now": 10200
     },
     {
      "keyword": "형사소송법",
-     "now": 10350
+     "now": 10030
     },
     {
      "keyword": "수출",
-     "now": 9320
+     "now": 8670
     },
     {
      "keyword": "인보이스",
-     "now": 8600
-    },
-    {
-     "keyword": "특검",
-     "now": 7940
+     "now": 8330
     },
     {
      "keyword": "밀수",
-     "now": 7660
+     "now": 7710
     },
     {
-     "keyword": "HSCODE",
-     "now": 7230
+     "keyword": "특검",
+     "now": 7220
     },
     {
      "keyword": "통관",
-     "now": 7210
+     "now": 7080
     },
     {
-     "keyword": "HSCODE조회",
-     "now": 6750
+     "keyword": "HSCODE",
+     "now": 6730
     },
     {
      "keyword": "앱테크",
-     "now": 6230
+     "now": 6220
+    },
+    {
+     "keyword": "HSCODE조회",
+     "now": 5880
     },
     {
      "keyword": "SURVEY",
-     "now": 5330
+     "now": 5240
     },
     {
      "keyword": "설문조사",
-     "now": 5240
+     "now": 5140
     }
    ],
    "days": 15
@@ -508,136 +515,129 @@
    "rising": [
     {
      "keyword": "카라비너",
-     "now": 40980,
-     "before": 27640,
-     "change": 0.48,
-     "since": "2026-12-12"
+     "now": 42400,
+     "before": 29090,
+     "change": 0.46,
+     "since": "2026-12-13"
     },
     {
      "keyword": "전도",
-     "now": 9200,
-     "before": 6990,
+     "now": 9040,
+     "before": 6840,
      "change": 0.32,
-     "since": "2026-12-12"
+     "since": "2026-12-13"
     },
     {
      "keyword": "베란다곰팡이제거",
-     "now": 2350,
-     "before": 1700,
-     "change": 0.38,
-     "since": "2026-12-12"
+     "now": 2460,
+     "before": 1810,
+     "change": 0.36,
+     "since": "2026-12-13"
     },
     {
      "keyword": "창틀곰팡이제거",
-     "now": 1190,
-     "before": 820,
-     "change": 0.45,
-     "since": "2026-12-12"
+     "now": 1320,
+     "before": 890,
+     "change": 0.48,
+     "since": "2026-12-13"
     },
     {
      "keyword": "무선임팩드릴",
-     "now": 830,
-     "before": 500,
-     "change": 0.66,
-     "since": "2026-12-12"
-    },
-    {
-     "keyword": "베란다벽곰팡이",
      "now": 860,
-     "before": 550,
-     "change": 0.56,
-     "since": "2026-12-12"
+     "before": 530,
+     "change": 0.62,
+     "since": "2026-12-13"
     },
     {
      "keyword": "창틀곰팡이",
-     "now": 790,
-     "before": 530,
-     "change": 0.49,
-     "since": "2026-12-12"
-    },
-    {
-     "keyword": "연마봉",
-     "now": 1000,
-     "before": 760,
-     "change": 0.32,
-     "since": "2026-12-12"
-    },
-    {
-     "keyword": "실크벽지곰팡이제거",
      "now": 890,
-     "before": 670,
-     "change": 0.33,
-     "since": "2026-12-12"
+     "before": 570,
+     "change": 0.56,
+     "since": "2026-12-13"
+    },
+    {
+     "keyword": "베란다벽곰팡이",
+     "now": 920,
+     "before": 600,
+     "change": 0.53,
+     "since": "2026-12-13"
     },
     {
      "keyword": "베란다곰팡이제거제",
-     "now": 780,
-     "before": 560,
-     "change": 0.39,
-     "since": "2026-12-12"
+     "now": 820,
+     "before": 600,
+     "change": 0.37,
+     "since": "2026-12-13"
     },
     {
      "keyword": "결로곰팡이제거",
-     "now": 560,
-     "before": 410,
-     "change": 0.37,
-     "since": "2026-12-12"
+     "now": 620,
+     "before": 430,
+     "change": 0.44,
+     "since": "2026-12-13"
+    },
+    {
+     "keyword": "창문곰팡이제거",
+     "now": 350,
+     "before": 190,
+     "change": 0.84,
+     "since": "2026-12-13"
+    },
+    {
+     "keyword": "창문실리콘곰팡이제거",
+     "now": 600,
+     "before": 440,
+     "change": 0.36,
+     "since": "2026-12-13"
+    },
+    {
+     "keyword": "베란다곰팡이방지",
+     "now": 630,
+     "before": 480,
+     "change": 0.31,
+     "since": "2026-12-13"
     },
     {
      "keyword": "셀프인테리어벽지",
      "now": 520,
-     "before": 380,
-     "change": 0.37,
-     "since": "2026-12-12"
-    },
-    {
-     "keyword": "창문실리콘곰팡이제거",
-     "now": 560,
-     "before": 420,
+     "before": 390,
      "change": 0.33,
-     "since": "2026-12-12"
+     "since": "2026-12-13"
     },
     {
      "keyword": "벽지곰팡이방지제",
-     "now": 370,
-     "before": 240,
-     "change": 0.54,
-     "since": "2026-12-12"
-    },
-    {
-     "keyword": "베란다벽곰팡이제거",
-     "now": 360,
-     "before": 240,
-     "change": 0.5,
-     "since": "2026-12-12"
-    },
-    {
-     "keyword": "창문곰팡이제거",
-     "now": 310,
-     "before": 190,
-     "change": 0.63,
-     "since": "2026-12-12"
+     "now": 380,
+     "before": 250,
+     "change": 0.52,
+     "since": "2026-12-13"
     },
     {
      "keyword": "세탁실곰팡이",
+     "now": 390,
+     "before": 280,
+     "change": 0.39,
+     "since": "2026-12-13"
+    },
+    {
+     "keyword": "베란다벽곰팡이제거",
      "now": 370,
      "before": 270,
      "change": 0.37,
-     "since": "2026-12-12"
+     "since": "2026-12-13"
     }
    ],
    "top": [
     {
      "keyword": "미세먼지",
-     "now": 709000
+     "now": 708900
     },
     {
      "keyword": "제습기",
-     "now": 93700
+     "now": 92100
     },
     {
      "keyword": "도어락",
-     "now": 65800
+     "now": 65200
     },
     {
      "keyword": "쇼파",
@@ -645,67 +645,67 @@
     },
     {
      "keyword": "방풍비닐",
-     "now": 56600
+     "now": 55300
     },
     {
      "keyword": "카라비너",
-     "now": 40980
-    },
-    {
-     "keyword": "카메라",
-     "now": 40570
+     "now": 42400
     },
     {
      "keyword": "중문",
-     "now": 38350
+     "now": 38090
+    },
+    {
+     "keyword": "카메라",
+     "now": 37210
     },
     {
      "keyword": "붙박이장",
-     "now": 36890
+     "now": 36610
     },
     {
      "keyword": "현관문도어락",
-     "now": 31160
+     "now": 30880
     },
     {
      "keyword": "방문손잡이",
-     "now": 30850
+     "now": 30450
     },
     {
      "keyword": "전동드릴",
-     "now": 28870
+     "now": 28430
     },
     {
      "keyword": "창문방풍비닐",
-     "now": 27250
+     "now": 26340
     },
     {
      "keyword": "방풍커튼",
-     "now": 24360
+     "now": 23760
     },
     {
      "keyword": "도어클로저",
-     "now": 23330
+     "now": 22900
     },
     {
      "keyword": "NC",
-     "now": 22270
+     "now": 22020
     },
     {
      "keyword": "템바보드",
-     "now": 22110
-    },
-    {
-     "keyword": "방한커튼",
-     "now": 21950
+     "now": 21830
     },
     {
      "keyword": "실리콘",
-     "now": 21630
+     "now": 21340
+    },
+    {
+     "keyword": "방한커튼",
+     "now": 21180
     },
     {
      "keyword": "페인트",
-     "now": 20470
+     "now": 20410
     }
    ],
    "days": 15
@@ -713,83 +713,83 @@
  },
  "google": [
   {
-   "keyword": "안재현",
-   "traffic": "1000+",
-   "news": [
-    "안재현도 “1년 넘게 안 먹어” 짜장면보다 더 위험…한국인 소울푸드인데 나트륨 ‘1위’ [헬시타임]",
-    "“나트륨 폭탄” 안재현이 체형 관리 위해, 1년 끊은 ‘한 가지 음식’"
-   ]
-  },
-  {
-   "keyword": "연금",
-   "traffic": "5000+",
-   "news": [
-    "박현주ㆍ김용범은 되고 유상호ㆍ김성환은 안됐던 이유",
-    "한투證, 퇴직연금용 ELB 발행 중단한다"
-   ]
-  },
-  {
-   "keyword": "한준호",
-   "traffic": "5000+",
-   "news": [
-    "임은정 “한준호가 경찰청·중수청 구별하겠냐 걱정하는 시민·공직자 많아”",
-    "임은정 “헌혈·골수 구별 못하는데…한준호, 경찰청·중수청 구별하겠나”"
-   ]
-  },
-  {
-   "keyword": "s&p 500",
+   "keyword": "롯데 자이언츠",
    "traffic": "500+",
    "news": [
-    "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound",
-    "Wall Street Surges as AI Investment Expansion News Boosts Confidence"
+    "'롯데 온지 1년 만에 방출' 국가대표 투수 끝내 은퇴, 지도자로 새 출발 \"나는 이렇게 선수 생활을 마무리하지만…\"",
+    "롯데 자이언츠, 시즌 기념 포토카드 4종 출시...잠실서 판매"
    ]
   },
   {
-   "keyword": "개",
+   "keyword": "왕즈이",
    "traffic": "200+",
    "news": [
-    "이정현 역시 해결사…프로농구 소노, 삼성 꺾고 2연패 탈출",
-    "'이정현 30점' 고양 소노, 서울 삼성 79-71 제압…2연패 탈출·삼성 5연패"
+    "'안세영 57연승 박살낸 바로 그 선수' 벌써 15점제 적응 중이다! 왕즈이, 44분 혈투 끝 2-1 대역전승...내년이 더 무섭다",
+    "‘여제와 함께 꿈을’ 안세영, 덴마크 WBL 개막 앞두고 현지 소녀 30명과 특별 훈련"
    ]
   },
   {
-   "keyword": "tqqq",
-   "traffic": "200+",
+   "keyword": "ลำดับของ ลิเวอร์พูล พบ สเปอร์ส",
+   "traffic": "500+",
    "news": [
-    "TQQQ: 3x The Nasdaq, Minus A Lot",
-    "Invesco QQQ ETF Climbs 3.23% amid AI-Chip Rally After Jobless Claims Hit 57-Year Low. Here’s Why."
+    "ผลบอล ลิเวอร์พูล 2-1 สเปอร์ส: คักโปฮีโร่เบิ้ล! หงส์แดงแซงขึ้นที่ 3 พรีเมียร์ลีก",
+    "\"เต้ยเป๋าตุง\" ฟันธง (19 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง"
    ]
   },
   {
-   "keyword": "ionq",
-   "traffic": "200+",
-   "news": [
-    "This Quantum Computing Stock Looks Too Cheap to Ignore",
-    "BofA Stays Bullish on IonQ (IONQ) and Quantinuum (QNT) Heading into 2027"
-   ]
-  },
-  {
-   "keyword": "나스닥 지수",
-   "traffic": "200+",
-   "news": [
-    "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑",
-    "'산타 랠리' 시동 걸었나…나스닥 주간 5.5%↑"
-   ]
-  },
-  {
-   "keyword": "사직야구장",
+   "keyword": "마인츠 05 대 1. fc 쾰른",
    "traffic": "100+",
    "news": [
-    "동래구 사직야구장 재건축 추진협의체, 시민 서명부 국회로 전달",
-    "사직야구장 재건축 추진협, 서지영 의원에 7만7106명 서명부 전달"
+    "Preview: Mainz 05 vs FC Koln - prediction, team news, lineups",
+    "Licensable picture: Fußball Bundesliga: 1. FSV Mainz 05 – 1. FC Köln"
    ]
   },
   {
-   "keyword": "코트",
-   "traffic": "500+",
+   "keyword": "부동산",
+   "traffic": "2000+",
    "news": [
-    "아이젠코트 \"가자 옐로라인 군 철수 안 해\"...22일 트럼프와 회담",
-    "이스라엘 “가자 옐로라인서 군 철수 안해”…트럼프 구상과 엇박자"
+    "\"내년 부동산 결국 오른다\"…전문가가 꼽은 세 가지 이유",
+    "\"내년 월세 오른다\" 70% 첫 돌파…전셋값 상승 전망도 60% 육박"
+   ]
+  },
+  {
+   "keyword": "라이언 와이스",
+   "traffic": "100+",
+   "news": [
+    "'한화 복귀설 → 극적 생존' 비참한 평가 받았다 \"올해 가치는 -500만달러\"",
+    "'한화 복귀 NO, MLB 또 도전' 와이스, 신의 한 수 될까…美 매체 샌디에이고서 반등 가능성 주목→\"자신을 완전히 바꿀 기회\""
+   ]
+  },
+  {
+   "keyword": "와퍼",
+   "traffic": "100+",
+   "news": [
+    "[무엇이든 리뷰] '갈아타영' 할 만해? 닷츠에 물어보니…올리브영 vs 무신사",
+    "\"맥도날드 가면 버거킹 와퍼가 13원\"…무신사도 작정했다 [권용훈의 트렌드워치]"
+   ]
+  },
+  {
+   "keyword": "saint-pierre milizac 대 psg",
+   "traffic": "2000+",
+   "news": [
+    "Saint-Pierre Milizac vs Paris Saint-Germain: Coupe de France stats & head-to-head",
+    "SP Milizac 0-6 PSG (Dec 19, 2026) Game Analysis"
+   ]
+  },
+  {
+   "keyword": "김연경",
+   "traffic": "2000+",
+   "news": [
+    "새로운 변화와 새로운 시작! 26-27시즌 여자 프로배구🏐 : 네이버 블로그",
+    "김연경, KOVO 샐러리캡·FA 개편 연일 비판…\"연봉 어디까지 낮추나\""
+   ]
+  },
+  {
+   "keyword": "barcelona vs real sociedad",
+   "traffic": "1000+",
+   "news": [
+    "3-0. El Barça gana a la Real y mantiene su paso firme como líder antes del parón navideño",
+    "Raphinha a los 34': cuáles son los goles más rápidos de LaLiga"
    ]
   }
  ]
