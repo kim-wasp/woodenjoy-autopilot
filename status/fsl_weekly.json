@@ -69,10 +69,15 @@
    "period": "11.29~12.05",
    "value": 54.1,
    "source": "https://www.nuriilbo.com/news/article.html?no=959732"
+  },
+  "2026-W50": {
+   "period": "12.06~12.12",
+   "value": 48.6,
+   "source": "https://www.widedaily.com/news/articleView.html?idxno=306655"
   }
  },
  "threshold": 12.9,
  "season": "2026-2027",
- "threshold_source": "https://www.knewstv.kr/news/articleView.html?idxno=13957",
- "updated": "2026-12-13T00:33+09:00"
+ "threshold_source": "http://www.knongnews.com/news/articleView.html?idxno=24995",
+ "updated": "2026-12-19T15:07+09:00"
 }
