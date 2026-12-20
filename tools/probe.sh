@@ -12,7 +12,7 @@ a = requests.post(url + "/auth/v1/signup", headers=H, json={"data": {}}, timeout
 print("SIGNUP", a.status_code, a.headers.get("access-control-allow-origin"))
 s = a.json(); tok = s["access_token"]; uid = s["user"]["id"]
 v = requests.post(url + "/rest/v1/responses?on_conflict=card_id,user_id", headers={**H, "Authorization": "Bearer " + tok, "Prefer": "resolution=merge-duplicates,return=minimal"},
-                  json={"card_id": "SBB-17", "user_id": uid, "answer": "UNKNOWN"}, timeout=30)
+                  json={"card_id": "SBB-17", "user_id": uid, "answer": "AGREE"}, timeout=30)
 print("VOTE", v.status_code, v.text[:200])
 r = requests.post(url + "/rest/v1/rpc/card_results", headers={**H, "Authorization": "Bearer " + tok}, json={"p_card_id": "SBB-17"}, timeout=30)
 print("RESULT", r.status_code, r.text[:200])
