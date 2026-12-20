@@ -218,6 +218,8 @@ def schema(site):
         if cats:
             parts.append(f'"category": "글 분류 — 다음 중 하나만: {" / ".join(cats)}"')
         if blog_kind(site) == "static":
+            if site.get("poll"):
+                parts.append('"poll_statement": "독자 찬반 투표에 올릴 한 문장 주장 25~45자. 이 글의 핵심 쟁점에서 사람들이 실제로 찬반이 갈리는 것, 한쪽으로 기울지 않게, \'…해야 한다\' \'…는 정당하다\' \'…가 맞다\' 꼴. 찬성/반대로 답할 수 있게"')
             if r.get("detail_guide"):
                 parts.append('"term_def": "이 글이 설명하는 중심 용어(제목의 OO 뜻, OO 절차)의 일반 정의 한 줄 60~100자. 이번 뉴스 얘기 없이 사전처럼, 해요체. 법·제도 기준이 확실한 것만. 중심 용어가 없으면 빈 문자열 (사이트 정치 용어 사전에 올라가요)"')
             parts += ['"meta_description": "검색 결과 설명 80~110자. 앞 40자 안에 결론과 숫자(표결 수, 날짜, 금액, 기한 중 하나)를 넣어 검색 결과만 봐도 답의 절반이 보이고 나머지가 궁금하게. 제목 반복 금지, 정리했어요 같은 말로 끝내지 않기"',
@@ -681,6 +683,20 @@ def build_prompt(site, topic, notes, view=None):
             p.append("[커먼센스 실제 투표 결과 — 우리만 가진 데이터, 검색엔진과 AI 요약이 따라 할 수 없는 근거]\n" + "\n".join(vs[:25]) + "\n"
                      "주제와 관련된 카드가 있으면 본문에 「커먼센스 투표(○명 참여, " + f"{now_kst():%Y년 %m월}" + " 기준)」처럼 출처를 밝혀 숫자 그대로 인용하고, 투표 페이지로 가서 직접 투표해 보라고 한 줄 안내해요. "
                      "참여 수가 적으면 '참고용'이라고 밝혀요. 관련 카드가 없으면 쓰지 않아요. 숫자를 바꾸거나 지어내지 않아요.")
+    if site.get("poll"):
+        try:
+            import polls
+            past = [(json.loads(f.read_text(encoding="utf-8"))) for f in sorted((ROOT / "content" / site["id"]).glob("*/post.json"))[-20:]]
+            past = [x for x in past if x.get("poll_id")]
+            res = polls.results(site, [x["poll_id"] for x in past]) if past else {}
+            lines = [f"- {x['poll_statement']} → {res[x['poll_id']][0]}명 참여, 찬성 {res[x['poll_id']][1]}%" for x in past
+                     if x["poll_id"] in res and res[x["poll_id"]][0] >= 5 and res[x["poll_id"]][1] is not None]
+            if lines:
+                p.append("[시시비비 독자 투표 결과 — 우리 사이트에만 있는 데이터]\n" + "\n".join(lines) + "\n"
+                         "이번 주제와 관련 있을 때만 본문에 「시시비비 독자 투표(○명 참여, " + f"{now_kst():%m월 %d일}" + " 기준)」처럼 출처를 밝혀 숫자 그대로 인용해요. "
+                         "참여가 30명 미만이면 '참고용'이라고 밝혀요. 숫자를 바꾸거나 지어내지 않아요.")
+        except Exception as e:  # noqa: BLE001
+            log(f"  독자 투표 결과 못 읽음: {e}")
     if view:
         p.append("[편집자 견해 — 사장님이 직접 쓴 원문. 글의 관점과 '## 편집자 생각' 칸의 바탕]\n" + view + "\n\n"
                  "규칙: 1) 본문(사실 정리)은 견해와 상관없이 사실과 양쪽 입장을 공정하게 써요. "
@@ -920,6 +936,7 @@ def write_post(site, res, d, topic):
         "category": res.get("category", ""), "kind": res.get("kind", ""), "summary": res.get("summary") or old.get("summary") or [],
         "conclusion": res.get("conclusion") or old.get("conclusion", ""),
         "term_def": res.get("term_def") or old.get("term_def", ""),
+        "poll_statement": res.get("poll_statement") or old.get("poll_statement", ""),
         "opinion": old.get("opinion", ""),
         "photos": [{"file": f"photo{p['id']}.jpg", "alt": p.get("alt", ""), "prompt": p.get("prompt", ""), **({"real": True} if p.get("real") else {})} for p in res.get("photo_prompts") or []],
         "real_photos": res.get("real_photos") or old.get("real_photos") or [],

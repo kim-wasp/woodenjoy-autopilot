@@ -262,10 +262,18 @@ def publish_static(site, d, post, dry):
     # 출처 목록은 블로그 틀이 글 끝에 따로 보여 줘요 → 본문의 참고 자료 칸은 빼요
     md = re.sub(r"\n## (참고 자료|참고|출처)\s*\n.*?(?=\n## |\Z)", "\n", md, flags=re.S)
     md = re.sub(r"\n{3,}", "\n\n", md).strip() + "\n"
+    if site.get("poll") and post.get("poll_statement") and not post.get("poll_id") and not dry:
+        try:  # 12/20 독자 투표 카드 (커먼센스 Supabase)
+            import polls
+            post["poll_id"] = polls.create(site, post["poll_statement"])
+            log(f"  독자 투표 카드 {post['poll_id']}")
+        except Exception as e:  # noqa: BLE001
+            log(f"  독자 투표 카드 못 만듦(글은 그대로 올려요): {e}")
     cats = cfg.get("categories") or []
     meta = {"title": post["title"], "description": post.get("meta_description", ""), "date": today,
             "category": post.get("category") if post.get("category") in cats else cfg.get("category", ""),
-            "conclusion": post.get("conclusion", ""), **({"term_def": post["term_def"]} if post.get("term_def") else {}), "tags": [(post.get("keywords") or {}).get("main", "")] + (post.get("keywords") or {}).get("sub", []),
+            "conclusion": post.get("conclusion", ""), **({"term_def": post["term_def"]} if post.get("term_def") else {}),
+            **({"poll_id": post["poll_id"], "poll_statement": post["poll_statement"]} if post.get("poll_id") else {}), "tags": [(post.get("keywords") or {}).get("main", "")] + (post.get("keywords") or {}).get("sub", []),
             "sources": [{"title": x.get("title", ""), "url": x["url"]} for x in post.get("sources", []) if x.get("url")]}
     if (d / "hero.jpg").exists():
         meta["hero"] = "hero.jpg"
@@ -656,8 +664,12 @@ def publish_threads(site, d, post, dry):
     for i, text in enumerate(texts):
         if i < len(ids):
             continue
-        data = {"text": text.replace("{LINK}", link), "access_token": tok, "media_type": "TEXT"}  # 글만 (사장님 지시)
         is_link = i == len(texts) - 1 and i > 0 and "{LINK}" in text
+        if is_link and site.get("poll") and post.get("poll_id"):
+            # 12/20 사장님: 스레드에 투표 링크 → 데이터도 쌓이고 유입도 늘게
+            link = link.split("#")[0] + "#vote"
+            text = f"{post.get('poll_statement', '')}\n찬성? 반대? 투표하면 다른 사람들 생각도 바로 보여 👉 {{LINK}}"
+        data = {"text": text.replace("{LINK}", link), "access_token": tok, "media_type": "TEXT"}  # 글만 (사장님 지시)
         if is_link and ids:
             # 12/14 사장님: 링크 대댓글(댓글의 댓글, 3번째 칸)은 조회 0~9, 클릭 0 → 본문에 바로 단 댓글로 올리고 미리보기 카드를 붙여요
             reply_to = ids[0]
