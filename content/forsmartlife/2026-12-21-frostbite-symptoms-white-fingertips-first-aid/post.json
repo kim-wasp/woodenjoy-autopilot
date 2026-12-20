@@ -1,0 +1,253 @@
+{
+  "id": "forsmartlife/2026-12-21-frostbite-symptoms-white-fingertips-first-aid",
+  "site": "forsmartlife",
+  "title": "동상증상인데 감각이 없다면 난로가 오히려 화상 부르는 이유",
+  "status": "ready",
+  "created_at": "2026-12-21T00:17+09:00",
+  "requested_topic": "동상증상, 손끝이 하얗게 굳었을 때 문지르기 전에 할 일과 병원 신호\n카테고리: 계절 건강\n이 글이 답할 질문: 손끝·발끝이 하얗게 굳었을 때 집에서 할 응급 처치는 무엇이고, 언제 바로 병원에 가야 하나?\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 1,470회, 12월 시기 주제, 네이버 검색 최근 2주 -7%(데이터랩)",
+  "keywords": {
+    "main": "동상증상",
+    "sub": [
+      "동상 응급처치",
+      "손끝 하얗게 변함",
+      "동상 병원 가야 할 때",
+      "동상 물 온도",
+      "동창 차이",
+      "한랭질환"
+    ]
+  },
+  "brief": {
+    "reader": "추운 날 밖에 있다가 손끝·발끝이 하얗게 변하고 감각이 둔해져서 당황한 30~60대",
+    "question": "손끝·발끝이 하얗게 굳었을 때 집에서 할 응급 처치는 무엇이고, 언제 바로 병원에 가야 하나?",
+    "answer": "문지르거나 난로에 쬐지 말고 따뜻한 실내로 들어가 젖은 옷을 벗고 보온하며, 병원이 2시간 넘게 멀고 다시 얼 위험이 없을 때만 37~39℃ 물에 20~40분 담그고, 물집·단단함·감각 없음·저체온증 신호가 있으면 바로 병원에 가요.",
+    "out_of_scope": "동창 치료, 동상 연고·약 추천, 후유증 재활, 어린이·영유아 동상 관리, 등산·극지 상황의 전문 처치",
+    "next_action": "이번 겨울 외출 전 장갑·신발이 꽉 끼지 않는지, 젖었을 때 갈아 낄 여분이 있는지 확인해요"
+  },
+  "why_this_topic": "네이버 월간 검색 1,470회, 12월 시기 주제, 네이버 검색 최근 2주 -7%(데이터랩). 질병관리청이 2026년 12월 1일부터 한랭질환 응급실감시체계를 운영 중이라 시기도 맞아요.",
+  "reader_research": {
+    "questions": [
+      "손발이 하얗게 변하고 감각이 없는데 응급실에 가야 하나요?",
+      "동상 부위에 물집이 생겼는데 터뜨려도 되나요?",
+      "동상 부위에 직접 불을 쪼이면서 따뜻하게 해주는 것이 좋을까요?"
+    ],
+    "reviews": [
+      "확인 못 함: 검색 결과에서 실제 이용자 후기는 찾지 못했고, 출처가 불분명한 1인칭 블로그 글은 쓰지 않았어요.",
+      "확인 못 함: 후기 대신 공식 자료가 경고하는 실패 유형을 반영했어요. 감각이 없어서 화상을 입는 줄 모르는 경우(MSD 매뉴얼), 동상 부위를 문지르거나 직접 열을 대는 경우(질병관리청 국가건강정보포털)예요."
+    ],
+    "issue": "질병관리청이 2026년 12월 1일부터 2027년 2월 28일까지 전국 응급실 500여 곳이 참여하는 한랭질환 응급실감시체계를 운영 중이에요(보건의료신문 보도)."
+  },
+  "title_candidates": [
+    {
+      "title": "동상증상, 손끝 하얗다고 문지르고 난로 쬐면 손해예요: 37~39℃",
+      "pattern": "실수·손해",
+      "score": 9
+    },
+    {
+      "title": "동상증상 응급처치, 병원이 2시간 넘게 멀 때만 물에 담그는 이유",
+      "pattern": "숫자·기준",
+      "score": 8
+    },
+    {
+      "title": "동상증상인데 감각이 없다면 난로가 오히려 화상 부르는 이유",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "동상증상 손끝이 하얗고 딱딱해요, 집에서 녹이다 놓치는 병원 신호",
+      "pattern": "짜증 장면",
+      "score": 8
+    },
+    {
+      "title": "동상 vs 동창, 손끝 하얀데 물집이 생겼다면 어느 쪽일까",
+      "pattern": "비교",
+      "score": 7
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "동상증상, 손끝 하얗다고 문지르고 난로 쬐면 손해예요: 37~39℃",
+      "before_score": 7,
+      "best": "동상증상인데 감각이 없다면 난로가 오히려 화상 부르는 이유",
+      "best_score": 9,
+      "scores": [
+        {
+          "title": "동상증상, 손끝 하얗다고 문지르고 난로 쬐면 손해예요: 37~39℃",
+          "score": 7
+        },
+        {
+          "title": "동상증상 응급처치, 병원이 2시간 넘게 멀 때만 물에 담그는 이유",
+          "score": 7
+        },
+        {
+          "title": "동상증상인데 감각이 없다면 난로가 오히려 화상 부르는 이유",
+          "score": 9
+        },
+        {
+          "title": "동상증상 손끝이 하얗고 딱딱해요, 집에서 녹이다 놓치는 병원 신호",
+          "score": 8
+        },
+        {
+          "title": "동상 vs 동창, 손끝 하얀데 물집이 생겼다면 어느 쪽일까",
+          "score": 6
+        }
+      ],
+      "changed": true
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 제목들은 '응급처치 순서·몇 도 물·비비지 말고 병원'에 몰려 있어요 / 우리는 '손끝이 하얗게 굳은 그 순간'에 흔히 하는 행동(문지르기, 난로 쬐기)이 왜 손해인지와 '병원 2시간' 기준, 위험 신호 표를 한 글에 담아요",
+  "meta_description": "손끝이 하얗게 굳었을 때 문지르기·난로 쬐기가 왜 손해인지, 병원이 2시간 넘게 멀 때만 쓰는 37~39℃ 물 기준과 119·응급실 신호를 표로 정리했어요.",
+  "hero_prompt": "Candid smartphone photo of a Korean adult standing outdoors on a cold winter evening in a residential neighborhood in Korea, looking at their own bare fingertips that have turned pale after taking off a glove, breath visible in the air, natural dim light, face not in close-up, no text",
+  "thumb_text": "",
+  "category": "계절 건강",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "term_def": "",
+  "poll_statement": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "추운 날 밖에서 돌아와 현관에서 젖은 장갑과 외투를 벗는 모습",
+      "prompt": "Candid smartphone snapshot of a Korean adult at an apartment entrance in winter taking off wet knit gloves and a coat, a blanket on a nearby bench; natural uneven light, slightly off-center framing, real lived-in surroundings, not a stock photo, no glossy CGI look, face not in close-up, no text, no medical gore, no pills or products as the main subject"
+    },
+    {
+      "file": "photo2.jpg",
+      "alt": "집 식탁에서 미지근한 물이 담긴 대야에 손을 담그고 있는 모습",
+      "prompt": "Candid smartphone snapshot of a Korean adult's hands resting in a plastic basin of lukewarm water on a kitchen table at home, a wrist towel nearby, taken casually by a family member; natural uneven light, slightly off-center framing, real lived-in surroundings, not a stock photo, no glossy CGI look, face not visible, no text, no medical gore, no pills or products as the main subject"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "질병관리청 국가건강정보포털, 동상",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6670"
+    },
+    {
+      "title": "질병관리청 국가건강정보포털, 동상(초기 대처법)",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5354"
+    },
+    {
+      "title": "질병관리청 국가건강정보포털, 겨울철 동상 및 동창 예방요령",
+      "url": "https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=2050"
+    },
+    {
+      "title": "MSD 매뉴얼 일반인용, 동상",
+      "url": "https://www.msdmanuals.com/ko/home/%EB%B6%80%EC%83%81-%EB%B0%8F-%EC%A4%91%EB%8F%85/%ED%95%9C%EB%9E%AD-%EC%86%90%EC%83%81/%EB%8F%99%EC%83%81"
+    },
+    {
+      "title": "서울아산병원 질환백과, 동상",
+      "url": "https://www.amc.seoul.kr/asan/healthinfo/disease/diseaseDetail.do?contentId=32080"
+    },
+    {
+      "title": "Mayo Clinic, Frostbite: First aid",
+      "url": "https://www.mayoclinic.org/first-aid/first-aid-frostbite/basics/art-20056653"
+    },
+    {
+      "title": "American Red Cross, Frostbite",
+      "url": "https://www.redcross.org/take-a-class/resources/learn-first-aid/frostbite"
+    },
+    {
+      "title": "보건의료신문, 12월 1일 한랭질환 응급실감시체계 운영 시작",
+      "url": "http://www.bogunuilyo.com/news/573746"
+    },
+    {
+      "title": "메디파머헬스, 한파 사망자 75% 증가…고령층·인지장애 환자 겨울철 건강관리 '비상'",
+      "url": "https://www.medipharmhealth.co.kr/news/article.html?no=121847"
+    }
+  ],
+  "platforms": [
+    "blog"
+  ],
+  "blog_platform": "wordpress",
+  "instagram": null,
+  "threads": null,
+  "revision": 2,
+  "signature": {
+    "myth_check": [
+      {
+        "myth": "손끝이 얼면 비벼서 열을 내야 해요",
+        "fact": "동상 부위는 문지르거나 마사지하지 않아요",
+        "source": "질병관리청 국가건강정보포털 동상"
+      },
+      {
+        "myth": "뜨거운 물에 담가야 빨리 풀려요",
+        "fact": "40℃ 이상은 화상 우려, 37~39℃ 물에 20~40분이에요",
+        "source": "질병관리청 국가건강정보포털 동상"
+      },
+      {
+        "myth": "난로 앞에서 쬐면 빨리 녹아요",
+        "fact": "난로·전기담요 같은 직접 열은 화상 우려가 있어요",
+        "source": "질병관리청 국가건강정보포털 겨울철 동상 및 동창 예방요령"
+      },
+      {
+        "myth": "물집은 빨리 터뜨려야 해요",
+        "fact": "현장에서 터뜨리거나 만지지 말고 병원에서 처치받아요",
+        "source": "질병관리청 국가건강정보포털 동상"
+      }
+    ]
+  },
+  "factcheck": {
+    "checked": 9,
+    "missing": [],
+    "at": "2026-12-21T00:17+09:00"
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 글자 수 3503자 (기준 2,500~3,500자)"
+    ],
+    "at": "2026-12-21T00:17+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-21T00:16+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3973자 (기준 2,500~3,500자)"
+    },
+    {
+      "at": "2026-12-21T00:16+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3712자 (기준 2,500~3,500자)"
+    },
+    {
+      "at": "2026-12-21T00:17+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3503자 (기준 2,500~3,500자)"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 14962,
+        "output_tokens": 11305,
+        "web_searches": 0,
+        "calls": 3,
+        "usd": 0.0071
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 161287,
+        "output_tokens": 35001,
+        "web_searches": 6,
+        "calls": 6,
+        "usd": 0.7326
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 3,
+        "usd": 0.201
+      }
+    },
+    "usd": 0.9407,
+    "claude_usd": 0.6612,
+    "google_usd": 0.201,
+    "other_usd": 0,
+    "google_krw": 281,
+    "total_usd": 0.9407,
+    "total_krw": 1320,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
