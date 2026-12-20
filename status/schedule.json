@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:34+09:00",
+  "updated": "2026-12-20T21:35+09:00",
   "items": [
     {
       "site": "sisibibi",
@@ -1762,21 +1762,22 @@
       "url": null
     },
     {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-20-issue-2059",
-      "title": "⚡ 우울증 진단서 3번 냈는데 병가 불승인, 울산시설공단 형평성 논란",
-      "platform": "threads",
-      "at": "2026-12-20T21:34+09:00",
-      "state": "planned"
-    },
-    {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
       "dir": "content/sisibibi/2026-12-20-issue-0701",
       "title": "⚡ 서울 집값 97주 만에 하락 전환인데 월세는 1년 새 15.1% 올랐다",
       "platform": "threads",
       "at": "2026-12-20T21:34:21+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-20-issue-2059",
+      "title": "⚡ 우울증 진단서 3번 냈는데 병가 불승인, 울산시설공단 형평성 논란",
+      "platform": "threads",
+      "at": "2026-12-20T21:35:40+09:00",
       "state": "done",
       "url": null
     },
