@@ -1,0 +1,285 @@
+{
+  "id": "woodenjoy/2026-12-20-laundry-room-mold-removal-citric-acid-gel",
+  "site": "woodenjoy",
+  "title": "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요",
+  "status": "draft",
+  "created_at": "2026-12-20T20:27+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "세탁실 곰팡이 제거",
+    "sub": [
+      "세탁실곰팡이",
+      "베란다곰팡이제거제",
+      "결로곰팡이제거",
+      "베란다벽곰팡이제거"
+    ]
+  },
+  "brief": {
+    "reader": "겨울에 세탁실(베란다) 페인트 벽에 검은 곰팡이가 번져 제거제를 사려는 사람",
+    "question": "세탁실 벽 곰팡이에는 어떤 제거제를 사서 어떤 순서로 써야 하나?",
+    "answer": "넓은 페인트 벽은 뿌리는 제거제, 실리콘·모서리는 젤, 다 마른 벽엔 방지 코팅을 쓰고, 구연산 같은 산성 세정제와는 같은 날 쓰지 않는다.",
+    "out_of_scope": "세탁기 내부(세탁조·고무패킹) 청소, 벽지 곰팡이 상세 방법, 단열 시공 방법",
+    "next_action": "오늘 세탁실 벽에 구연산·식초를 쓴 적이 있는지 확인하고, 벽 자리에 맞는 제거제 하나만 고르기"
+  },
+  "why_this_topic": "메인 후보 '세탁실곰팡이제거' 월 300회, 데이터랩 최근 2주 +34%, 가장 많이 찾는 달 2월(지금 최고치의 33%)이라 지금부터 오르는 검색어. 연관 급등어 세탁실곰팡이 월 390회(+39%), 베란다벽곰팡이 월 920회(+53%), 베란다곰팡이제거제 월 820회(+37%), 결로곰팡이제거 월 620회(+44%). 더 큰 창문곰팡이제거·창문실리콘곰팡이제거는 최근 '창틀 곰팡이 제거' 글과 겹쳐 제외. 제거제를 사야 하는 주제라 구매 가이드에 맞음.",
+  "reader_research": {
+    "questions": [
+      "세탁실벽에 생긴 검은 곰팡이 제거 방법? (아하)",
+      "세탁기, 보일러 뒤쪽 벽 곰팡이 제거 어떻게 해요? (아하)",
+      "세탁실에 곰팡이가 벽에 계속 생겨요.. 해결 방안이 없을까요? (당근 동네생활)"
+    ],
+    "reviews": [
+      "실패: 곰팡이 제거제를 뿌리는 그 순간뿐이고 창문을 열어도 다시 생긴다는 불만, 댓글엔 구연산으로 닦고 젤 바르라는 조언까지 섞여 있음 (당근 동네생활)",
+      "잘 된 점·한계: 락스로 세탁실 벽을 솔질하니 결로 곰팡이가 옅어졌지만 창문 옆 심한 곳은 한 번 더 닦아야 했다는 후기 (오늘의집)"
+    ],
+    "issue": "겨울 결로철이라 세탁실·실외기실 벽 곰팡이 글이 다시 돌고, 구연산수 팁과 락스 계열 제거제 팁이 한 글에 섞여 퍼지는 중"
+  },
+  "title_candidates": [
+    {
+      "title": "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요",
+      "pattern": "반전",
+      "score": 9
+    },
+    {
+      "title": "세탁실 곰팡이 제거, 락스 뿌리고 15분 넘게 두면 페인트가 상해요",
+      "pattern": "숫자·기준",
+      "score": 8
+    },
+    {
+      "title": "세탁실 곰팡이 제거, 뿌리는 그 순간뿐인 집은 벽이 젖어 있어요",
+      "pattern": "짜증 장면",
+      "score": 8
+    },
+    {
+      "title": "세탁실 곰팡이 제거제, 스프레이·젤·방지 코팅은 벽 자리로 갈려요",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "세탁실 곰팡이 제거제 3종 다 사는 집이 제일 손해 보는 이유",
+      "pattern": "실수·손해",
+      "score": 7
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요",
+      "before_score": 7,
+      "best": "세탁실 곰팡이 제거, 락스 뿌리고 15분 넘게 두면 페인트가 상해요",
+      "best_score": 8,
+      "scores": [
+        {
+          "title": "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요",
+          "score": 7
+        },
+        {
+          "title": "세탁실 곰팡이 제거, 락스 뿌리고 15분 넘게 두면 페인트가 상해요",
+          "score": 8
+        },
+        {
+          "title": "세탁실 곰팡이 제거, 뿌리는 그 순간뿐인 집은 벽이 젖어 있어요",
+          "score": 5
+        },
+        {
+          "title": "세탁실 곰팡이 제거제, 스프레이·젤·방지 코팅은 벽 자리로 갈려요",
+          "score": 5
+        },
+        {
+          "title": "세탁실 곰팡이 제거제 3종 다 사는 집이 제일 손해 보는 이유",
+          "score": 7
+        }
+      ]
+    },
+    "hook": {
+      "before": "세탁실 벽에 락스 뿌리고 15분 넘긴 사람?",
+      "before_score": 8,
+      "best": "세탁실 벽에 락스 뿌리고 15분 넘긴 사람?",
+      "best_score": 8
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 글 공통점: '이거 뿌리고 닦으면 끝', 구연산수 하나로 해결, 세탁기 내부 청소가 섞여 있음 / 우리가 다르게 갈 점: 벽 자리별 제거제 3종(스프레이·젤·방지 코팅) 비교, 구연산과 락스 계열을 같은 날 쓰면 안 되는 이유, 15분 안에 닦아내기 기준을 앞세움",
+  "meta_description": "세탁실 벽 곰팡이, 넓은 페인트 벽은 스프레이, 실리콘·모서리는 젤, 다 마른 벽엔 방지 코팅. 구연산과 같은 날 쓰면 안 되는 이유, 15분 안에 닦아내는 기준, 업체 부를 경계까지 정리했어요.",
+  "hero_prompt": "A casual smartphone snapshot of a cramped Korean apartment balcony laundry room in winter: a front-loading washing machine pulled slightly away from a white painted concrete wall, black mold spots spreading along the wall corner next to an aluminum window frame with condensation droplets on the glass, a laundry detergent bottle and a folded rag at the edge of the frame, mixed cool daylight and warm indoor light, slightly tilted framing, realistic dust and scuffs, center of the image relatively plain wall area, no text, no people",
+  "thumb_text": "구연산 닦은 벽에\n곰팡이젤?",
+  "category": "",
+  "kind": "buy",
+  "summary": [],
+  "conclusion": "",
+  "term_def": "",
+  "poll_statement": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "유한클로락스 묻고답하기: 세탁실, 다용도실, 베란다 벽의 곰팡이 제거 방법 문의",
+      "url": "https://yuhanclorox.com/qna/?cmd=view_post&post_id=392014"
+    },
+    {
+      "title": "아시아경제: 욕실 청소에 락스와 같이 쓰면 절대 안돼…전문가 경고한 '이것'",
+      "url": "https://www.asiae.co.kr/article/2025111210524204992"
+    },
+    {
+      "title": "락스 희석 비율표, 욕실 세정제와 섞으면 안 되는 이유",
+      "url": "https://www.homehappyhelper.com/2026/10/bleach-dilution-ratio-bathroom.html"
+    },
+    {
+      "title": "욕실 곰팡이 제거제 혼용 위험 4가지 (TILNOTE)",
+      "url": "https://tilnote.io/en/pages/6b19974a787243b911615714"
+    },
+    {
+      "title": "아던트뉴스: 베란다 벽 곰팡이에 '이것'을 붓으로 발라 보세요",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=21802"
+    },
+    {
+      "title": "베란다 결로 곰팡이 잡는 법",
+      "url": "https://www.mungori.com/moon/content/veranda-condensation-mold.php"
+    },
+    {
+      "title": "베란다 곰팡이 제거 방법과 재발 방지 완전 정리",
+      "url": "https://h-yeoun.com/%EB%B2%A0%EB%9E%80%EB%8B%A4-%EA%B3%B0%ED%8C%A1%EC%9D%B4-%EC%A0%9C%EA%B1%B0-%EA%B7%B8%EB%83%A5-%EB%92%80%EB%8B%A4%EA%B0%80-%ED%9B%84%ED%9A%8C%ED%95%9C-%EC%9D%B4%EC%9C%A0/"
+    },
+    {
+      "title": "세탁기 곰팡이 제거 방법 6단계 (곰팡이젤 가격대)",
+      "url": "https://onjiplab.com/washer-mold-removal/"
+    },
+    {
+      "title": "당근: 결로때문에 세탁실 곰팡이 제거가 필요하다면?",
+      "url": "https://www.daangn.com/kr/business-post/%EA%B2%B0%EB%A1%9C%EB%95%8C%EB%AC%B8%EC%97%90-%EC%84%B8%ED%83%81%EC%8B%A4-%EA%B3%B0%ED%8C%A1%EC%9D%B4-%EC%A0%9C%EA%B1%B0%EA%B0%80-%ED%95%84%EC%9A%94%ED%95%98%EB%8B%A4%EB%A9%B4-bzjw9mjmsct4/"
+    },
+    {
+      "title": "당근 동네생활: 세탁실에 곰팡이가 벽에 계속생겨요..",
+      "url": "https://www.daangn.com/kr/community/%EC%84%B8%ED%83%81%EC%8B%A4%EC%97%90-%EA%B3%B0%ED%8C%A1%EC%9D%B4%EA%B0%80-%EB%B2%BD%EC%97%90-%EA%B3%84%EC%86%8D%EC%83%9D%EA%B2%A8%EC%9A%94-xg3ptnbtc9vx/"
+    },
+    {
+      "title": "아하: 세탁실벽에 생긴 검은 곰팡이 제거 방법?",
+      "url": "https://www.a-ha.io/questions/4279df73c141a53b87f10277592bee14"
+    },
+    {
+      "title": "아하: 세탁기, 보일러 뒤쪽 벽 곰팡이제거",
+      "url": "https://www.a-ha.io/questions/48963bf158499749a955678fc1fb068a"
+    },
+    {
+      "title": "오늘의집: 공간별 결로 곰팡이 제거법",
+      "url": "https://ohou.se/advices/10183"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "자가진단형",
+    "ending": "저장",
+    "cover_hooks": [
+      "세탁실 곰팡이\n이거 해당되면",
+      "구연산 닦고\n곰팡이젤?",
+      "락스 뿌리고\n15분 넘겼다면"
+    ],
+    "caption": "세탁실 벽, 구연산이랑 곰팡이젤 같은 날 썼어요?\n\n곰팡이 제거제는 상당수가 락스 성분이라 산성인 구연산과 만나면 염소가스가 생길 수 있어요.\n넓은 페인트 벽은 스프레이, 창틀 실리콘·모서리는 젤, 다 마른 벽엔 방지 코팅. 세 개를 다 살 필요는 없어요.\n\n다음 대청소 날 이 카드 열어서 체크 개수부터 세어 봐요. 저장 한 번이면 찾을 일 없어요.\n\n집수리 노트 #27\n#셀프집수리 #세탁실곰팡이 #곰팡이제거 #결로곰팡이"
+  },
+  "threads": {
+    "style": "숫자 한 방",
+    "hooks": [
+      "세탁실 벽에 락스 뿌리고 15분 넘긴 사람?",
+      "구연산으로 닦고 곰팡이젤 바로 바른 사람?",
+      "세탁실 곰팡이, 뿌리고 밤새 둠?"
+    ],
+    "posts": [
+      "세탁실 벽에 락스 뿌리고 15분 넘긴 사람?\n유한락스 쪽 답변 보니까 묽힌 락스도 최장 15분 두고 닦아내라더라. 페인트 벽은 그냥 두면 표면까지 상할 수 있고.\n근데 뿌려 놓고 다음 날 닦는 집 진짜 많잖아 ㅋㅋ\n너는 뿌리고 바로 닦아, 아니면 밤새 둬?",
+      "1. 구연산·식초 쓴 날엔 락스 계열 곰팡이 제거제는 쉬어. 섞이면 염소가스 나올 수 있어\n2. 넓은 페인트 벽은 뿌리는 제거제, 실리콘·모서리는 젤\n3. 묽힌 락스는 최장 15분 두고 닦아내. 페인트 벽은 마른 걸레로\n4. 벽 다 마른 다음에 방지 코팅",
+      "벽 자리별로 뭘 사야 하는지 표로 정리해 놨어 {LINK}"
+    ],
+    "topic_tag": "생활꿀팁"
+  },
+  "revision": 2,
+  "factcheck": {
+    "checked": 12,
+    "missing": [],
+    "at": "2026-12-20T20:27+09:00"
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 글자 수 2954자 (기준 1,200~2,800자)",
+      "카드: 3장: 체크 항목이 블로그 글과 어긋남. 글의 체크리스트는 5개(구연산·식초, 안 닦고 둠, 젖은 벽 방지제, 창문 닫음, 세 번째 재발)인데 카드는 '체크 4~7'로 총 7개. '세탁기 뒤 방치', '실리콘 속 검정'은 글의 체크리스트에 없음",
+      "카드: 4장: 체크 개수별 처방이 글과 어긋남. 글은 0개 / 1~2개 / 3개 이상인데 카드는 0개 / 1~3개 / 4개 이상으로 기준이 다름"
+    ],
+    "at": "2026-12-20T20:27+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-20T20:26+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3895자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-20T20:26+09:00",
+      "kind": "카드: N장: 제목은 '구연산 쓴 날엔 락스 계열 쉬기'인데 카드 네 칸(창문 열기·고무장갑·마스크·찬물만 쓰기)은 락스 계열을 쓸 때의 안전 수칙이라 제목과 맞지 않음. 쉬는 날에 할 일이 아니라 쓰는 날에 할 일",
+      "text": "카드: 6장: 제목은 '구연산 쓴 날엔 락스 계열 쉬기'인데 카드 네 칸(창문 열기·고무장갑·마스크·찬물만 쓰기)은 락스 계열을 쓸 때의 안전 수칙이라 제목과 맞지 않음. 쉬는 날에 할 일이 아니라 쓰는 날에 할 일이어서, 제목이나 칸 내용 중 하나를 고쳐야 함"
+    },
+    {
+      "at": "2026-12-20T20:27+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3294자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-20T20:27+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 2954자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-20T20:27+09:00",
+      "kind": "카드: N장: 체크 항목이 블로그 글과 어긋남. 글의 체크리스트는 N개(구연산·식초, 안 닦고 둠, 젖은 벽 방지제, 창문 닫음, 세 번째 재발)인데 카드는 '체크 N~N'로 총 N개. '세탁기 뒤 방치', '실리콘",
+      "text": "카드: 3장: 체크 항목이 블로그 글과 어긋남. 글의 체크리스트는 5개(구연산·식초, 안 닦고 둠, 젖은 벽 방지제, 창문 닫음, 세 번째 재발)인데 카드는 '체크 4~7'로 총 7개. '세탁기 뒤 방치', '실리콘 속 검정'은 글의 체크리스트에 없음"
+    },
+    {
+      "at": "2026-12-20T20:27+09:00",
+      "kind": "카드: N장: 체크 개수별 처방이 글과 어긋남. 글은 N개 / N~N개 / N개 이상인데 카드는 N개 / N~N개 / N개 이상으로 기준이 다름",
+      "text": "카드: 4장: 체크 개수별 처방이 글과 어긋남. 글은 0개 / 1~2개 / 3개 이상인데 카드는 0개 / 1~3개 / 4개 이상으로 기준이 다름"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 19542,
+        "output_tokens": 10520,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.0072
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 345627,
+        "output_tokens": 39176,
+        "web_searches": 5,
+        "calls": 3,
+        "usd": 2.216
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 31495,
+        "output_tokens": 4508,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.1081
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 2.3983,
+    "claude_usd": 1.6361,
+    "google_usd": 0.067,
+    "other_usd": 0.0,
+    "google_krw": 94,
+    "total_usd": 2.3983,
+    "total_krw": 3360,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
