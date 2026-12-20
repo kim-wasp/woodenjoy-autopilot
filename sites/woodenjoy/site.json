@@ -259,5 +259,6 @@
   "threads_blog_kinds": [
     "buy"
   ],
-  "threads_blog_per_week": 2
+  "threads_blog_per_week": 2,
+  "title_edge": "strong"
 }

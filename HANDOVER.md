@@ -412,3 +412,8 @@
 - 3) 소개 페이지: 대학에서 정치행정학 전공한 편집자
 - 4) 숨긴 15편 삭제는 재신청 때 글이 너무 적으면 그때
 - 5) 1/18 상황 다시 점검 (노션 할 일)
+
+## 12/20 제목 세기 (사장님)
+- site.json title_edge: woodenjoy=strong(네이버 홈피드, 더 세게), sisibibi/forsmartlife/infobay(myinfobay)=sharp(찾는 말 앞 + 갈등/반전/손해, 본문이 바로 답하는 것만). generate.py TITLE_EDGE 가 TITLE_GUIDE 뒤에 붙음. 본문 말투는 그대로
+- 투표 문장 더 세게: 시시비비 poll_statement 지시, 커먼센스 카드 collect 지시
+- 스레드 첫 줄은 기존 방침(conflict/strong) 그대로
