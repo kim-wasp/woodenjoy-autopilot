@@ -478,14 +478,6 @@
      "read": true,
      "briefing": false,
      "cited": false
-    },
-    {
-     "day": 14,
-     "at": "2026-11-29T15:13+09:00",
-     "rank": null,
-     "area": "블로그 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -502,14 +494,6 @@
      "read": true,
      "briefing": true,
      "cited": false
-    },
-    {
-     "day": 14,
-     "at": "2026-11-29T15:13+09:00",
-     "rank": 79,
-     "area": "블로그 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -1063,14 +1047,6 @@
    "site": "sisibibi",
    "checks": [
     {
-     "day": 1,
-     "at": "2026-11-29T15:13+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
-    },
-    {
      "day": 3,
      "at": "2026-11-30T19:36+09:00",
      "rank": null,
@@ -1093,14 +1069,6 @@
    "keyword": "동일노동 동일임금",
    "site": "sisibibi",
    "checks": [
-    {
-     "day": 1,
-     "at": "2026-11-29T15:13+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
-    },
     {
      "day": 3,
      "at": "2026-12-01T13:13+09:00",
@@ -1125,14 +1093,6 @@
    "site": "woodenjoy",
    "checks": [
     {
-     "day": 7,
-     "at": "2026-11-29T15:13+09:00",
-     "rank": 80,
-     "area": "블로그 검색",
-     "method": "api",
-     "read": true
-    },
-    {
      "day": 14,
      "at": "2026-12-02T09:23+09:00",
      "rank": 85,
@@ -1147,14 +1107,6 @@
    "keyword": "벽구멍 메우기",
    "site": "woodenjoy",
    "checks": [
-    {
-     "day": 7,
-     "at": "2026-11-29T15:13+09:00",
-     "rank": 84,
-     "area": "블로그 검색",
-     "method": "api",
-     "read": true
-    },
     {
      "day": 14,
      "at": "2026-12-03T17:04+09:00",
@@ -1171,14 +1123,6 @@
    "site": "woodenjoy",
    "checks": [
     {
-     "day": 3,
-     "at": "2026-11-29T15:13+09:00",
-     "rank": null,
-     "area": "블로그 검색",
-     "method": "api",
-     "read": true
-    },
-    {
      "day": 7,
      "at": "2026-11-30T19:36+09:00",
      "rank": null,
@@ -1193,14 +1137,6 @@
    "keyword": "창문결로방지",
    "site": "woodenjoy",
    "checks": [
-    {
-     "day": 3,
-     "at": "2026-11-29T15:13+09:00",
-     "rank": null,
-     "area": "블로그 검색",
-     "method": "api",
-     "read": true
-    },
     {
      "day": 7,
      "at": "2026-12-01T13:13+09:00",
@@ -1217,14 +1153,6 @@
    "site": "woodenjoy",
    "checks": [
     {
-     "day": 3,
-     "at": "2026-11-29T15:13+09:00",
-     "rank": 52,
-     "area": "블로그 검색",
-     "method": "api",
-     "read": true
-    },
-    {
      "day": 7,
      "at": "2026-12-02T09:23+09:00",
      "rank": 75,
@@ -1239,14 +1167,6 @@
    "keyword": "도어락 건전지 교체",
    "site": "woodenjoy",
    "checks": [
-    {
-     "day": 3,
-     "at": "2026-11-29T15:13+09:00",
-     "rank": null,
-     "area": "블로그 검색",
-     "method": "api",
-     "read": true
-    },
     {
      "day": 7,
      "at": "2026-12-03T08:23+09:00",
@@ -1555,6 +1475,6 @@
    ]
   }
  },
- "updated": "2026-12-20T00:11+09:00",
+ "updated": "2026-12-20T16:06+09:00",
  "last_error": "uplika 확장이 켜진 브라우저가 없어서 다음 시간에 다시 시도"
 }

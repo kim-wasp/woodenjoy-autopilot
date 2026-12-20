@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:11+09:00",
+  "updated": "2026-12-20T16:07+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -12,6 +12,14 @@
           "top_query": "당원권 정지 의미"
         },
         {
+          "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
+          "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
+          "position": 19.5,
+          "impressions": 18,
+          "clicks": 0,
+          "top_query": "대법원장 탄핵 소추 뜻"
+        },
+        {
           "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
           "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
           "position": 6,
@@ -20,18 +28,10 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
-          "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
-          "position": 20.8,
-          "impressions": 15,
-          "clicks": 0,
-          "top_query": "탄핵소추 뜻"
-        },
-        {
           "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
           "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
-          "position": 11.3,
-          "impressions": 7,
+          "position": 12.2,
+          "impressions": 6,
           "clicks": 0,
           "top_query": "추경호 1심 무죄"
         },
@@ -50,6 +50,14 @@
           "impressions": 4,
           "clicks": 0,
           "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/basic-pension-amount-2027-three-tiers-subcommittee/",
+          "title": "기초연금 금액 2027년 4월부터 3단계…38만·35.9만·35만원",
+          "position": 55.7,
+          "impressions": 3,
+          "clicks": 0,
+          "top_query": "2027년 기초연금 금액"
         },
         {
           "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
@@ -108,14 +116,6 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/basic-pension-amount-2027-three-tiers-subcommittee/",
-          "title": "기초연금 금액 2027년 4월부터 3단계…38만·35.9만·35만원",
-          "position": 25,
-          "impressions": 1,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://sisibibinote.kr/posts/cho-hee-dae-impeachment-party-line-why-now/",
           "title": "조희대 탄핵 왜 지금? 한덕수 판결, 뺐다가 같은 날 ‘검토’",
           "position": 10,
@@ -147,6 +147,13 @@
           "position": 8
         },
         {
+          "query": "2027년 기초연금 금액",
+          "url": "https://sisibibinote.kr/posts/basic-pension-amount-2027-three-tiers-subcommittee/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 69
+        },
+        {
           "query": "청문회",
           "url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
           "impressions": 1,
@@ -166,6 +173,13 @@
           "impressions": 1,
           "clicks": 0,
           "position": 50
+        },
+        {
+          "query": "대법원장 탄핵 소추 뜻",
+          "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 19
         },
         {
           "query": "탄핵소추 뜻",
@@ -205,11 +219,21 @@
       ],
       "page2": [
         {
+          "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
+          "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
+          "dir": "content/sisibibi/2026-12-06-impeachment-meaning-chief-justice-dec-15-vote-susp",
+          "position": 19.5,
+          "impressions": 18,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": "대법원장 탄핵 소추 뜻"
+        },
+        {
           "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
           "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
           "dir": "content/sisibibi/2026-11-18-choo-kyung-ho-acquittal-first-trial-reasons-appeal",
-          "position": 11.3,
-          "impressions": 7,
+          "position": 12.2,
+          "impressions": 6,
           "clicks": 0,
           "ctr": 0,
           "top_query": "추경호 1심 무죄"
@@ -229,16 +253,16 @@
       ],
       "week": {
         "clicks": 0,
-        "impressions": 17,
+        "impressions": 18,
         "prev_clicks": 2,
-        "prev_impressions": 29,
-        "from": "2026-12-11",
-        "to": "2026-12-17"
+        "prev_impressions": 32,
+        "from": "2026-12-12",
+        "to": "2026-12-18"
       },
       "fix": [
+        "사이트맵에 최근 글 18편이 빠져 있어요 → 구글이 새 글을 못 찾아요",
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
-        "'인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일' 노출 16회인데 클릭 0회 → 제목을 '' 찾는 사람에 맞게",
-        "'추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다' 11.3위 (검색어 '추경호 1심 무죄') → 본문 보강하면 1페이지 가능"
+        "'인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일' 노출 16회인데 클릭 0회 → 제목을 '' 찾는 사람에 맞게"
       ],
       "losers": [],
       "winners": [],
@@ -295,6 +319,13 @@
           "position": 8
         },
         {
+          "query": "2027년 기초연금 금액",
+          "url": "https://sisibibinote.kr/posts/basic-pension-amount-2027-three-tiers-subcommittee/",
+          "title": "기초연금 금액 2027년 4월부터 3단계…38만·35.9만·35만원",
+          "impressions": 1,
+          "position": 69
+        },
+        {
           "query": "청문회",
           "url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
           "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
@@ -314,6 +345,13 @@
           "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
           "impressions": 1,
           "position": 50
+        },
+        {
+          "query": "대법원장 탄핵 소추 뜻",
+          "url": "https://sisibibinote.kr/posts/impeachment-meaning-chief-justice-dec-15-vote-susp/",
+          "title": "탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지",
+          "impressions": 1,
+          "position": 19
         },
         {
           "query": "탄핵소추 뜻",
@@ -353,7 +391,7 @@
       ],
       "pages": 22,
       "clicks28": 3,
-      "impressions28": 94
+      "impressions28": 98
     },
     "forsmartlife": {
       "top": [
@@ -361,15 +399,15 @@
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
           "position": 7.9,
-          "impressions": 152,
+          "impressions": 154,
           "clicks": 3,
           "top_query": "석류 씨 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "position": 11.2,
-          "impressions": 97,
+          "position": 10.8,
+          "impressions": 104,
           "clicks": 3,
           "top_query": "대봉감 하루 섭취량"
         },
@@ -392,8 +430,8 @@
         {
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "title": "",
-          "position": 57.6,
-          "impressions": 8,
+          "position": 51.9,
+          "impressions": 9,
           "clicks": 1,
           "top_query": "독감 출근"
         },
@@ -446,6 +484,14 @@
           "top_query": "치매 안 걸리는 방법"
         },
         {
+          "url": "https://forsmartlife.com/medical-disclaimer/",
+          "title": "",
+          "position": 4,
+          "impressions": 4,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
           "url": "https://forsmartlife.com/spring-fatigue-causes/",
           "title": "",
           "position": 28.2,
@@ -465,14 +511,6 @@
           "url": "https://forsmartlife.com/about/",
           "title": "",
           "position": 1.3,
-          "impressions": 3,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
-          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
-          "title": "",
-          "position": 6,
           "impressions": 3,
           "clicks": 0,
           "top_query": ""
@@ -625,10 +663,10 @@
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
           "dir": "content/forsmartlife/2026-11-25-daebong-persimmon-sugar-portion-diabetes-stomach",
-          "position": 11.2,
-          "impressions": 97,
+          "position": 10.8,
+          "impressions": 104,
           "clicks": 3,
-          "ctr": 3.1,
+          "ctr": 2.9,
           "top_query": "대봉감 하루 섭취량"
         },
         {
@@ -654,16 +692,16 @@
       ],
       "low_ctr": [],
       "week": {
-        "clicks": 1,
-        "impressions": 91,
+        "clicks": 2,
+        "impressions": 97,
         "prev_clicks": 3,
-        "prev_impressions": 133,
-        "from": "2026-12-11",
-        "to": "2026-12-17"
+        "prev_impressions": 130,
+        "from": "2026-12-12",
+        "to": "2026-12-18"
       },
       "fix": [
-        "구글 색인 안 된 글 5편 → 관리화면 검색 색인에서 요청",
-        "'대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배' 11.2위 (검색어 '대봉감 하루 섭취량') → 본문 보강하면 1페이지 가능"
+        "구글 색인 안 된 글 6편 → 관리화면 검색 색인에서 요청",
+        "'대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배' 10.8위 (검색어 '대봉감 하루 섭취량') → 본문 보강하면 1페이지 가능"
       ],
       "losers": [],
       "winners": [
@@ -1114,17 +1152,17 @@
           "position": 10
         }
       ],
-      "pages": 50,
+      "pages": 52,
       "clicks28": 7,
-      "impressions28": 392
+      "impressions28": 405
     },
     "infobay": {
       "top": [
         {
           "url": "https://myinfobay.com/",
           "title": "",
-          "position": 3,
-          "impressions": 4,
+          "position": 3.4,
+          "impressions": 5,
           "clicks": 0,
           "top_query": ""
         },
@@ -1142,14 +1180,14 @@
       "low_ctr": [],
       "week": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 4,
         "prev_clicks": 0,
         "prev_impressions": 0,
-        "from": "2026-12-11",
-        "to": "2026-12-17"
+        "from": "2026-12-12",
+        "to": "2026-12-18"
       },
       "fix": [
-        "구글 색인 안 된 글 19편 → 관리화면 검색 색인에서 요청"
+        "구글 색인 안 된 글 20편 → 관리화면 검색 색인에서 요청"
       ],
       "losers": [],
       "winners": [],
@@ -1160,7 +1198,7 @@
       "all_queries": [],
       "pages": 2,
       "clicks28": 0,
-      "impressions28": 5
+      "impressions28": 6
     }
   },
   "sent": "2026-12-07"

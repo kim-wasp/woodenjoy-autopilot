@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19",
- "period": "2026-11-19 ~ 2026-12-18",
+ "updated": "2026-12-20",
+ "period": "2026-11-20 ~ 2026-12-19",
  "total_30d": {
-  "click": 24,
+  "click": 25,
   "order": 5,
   "cancel": 0,
   "commission": 4647.0,
@@ -104,6 +104,14 @@
    "cancel": 0,
    "commission": 0.0,
    "gmv": 0.0
+  },
+  {
+   "date": "20261219",
+   "click": 1,
+   "order": 0,
+   "cancel": 0,
+   "commission": 0.0,
+   "gmv": 0.0
   }
  ],
  "orders": [
@@ -191,8 +199,18 @@
    "orders": 0,
    "commission": 0
   },
+  "창틀 곰팡이 제거, 락스 덮어도 검은 줄 남으면 실리콘 속이에요": {
+   "clicks": 3,
+   "orders": 0,
+   "commission": 0
+  },
+  "아침마다 현관문 결로 줄줄? 습기보다 문틀 틈부터 보세요": {
+   "clicks": 1,
+   "orders": 0,
+   "commission": 0
+  },
   "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터": {
-   "clicks": 4,
+   "clicks": 1,
    "orders": 0,
    "commission": 0
   },
