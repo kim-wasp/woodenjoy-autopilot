@@ -30,6 +30,13 @@
         "follow",
         "like"
       ]
+    },
+    "average.9097": {
+      "at": "2026-12-20T22:22:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
     }
   },
   "runs": [
@@ -94,6 +101,16 @@
       "followers": 33,
       "stopped": null,
       "note": "반하리 az_jhj(팔로워 목록에서 맞팔로우 버튼). 모집 글 댓글러 중 tourbibi_17, kimchimandoo89 는 광고 계정이라 건너뜀"
+    },
+    {
+      "date": "2026-12-20",
+      "comment": 1,
+      "follow": 10,
+      "like": 8,
+      "back": 1,
+      "followers": 38,
+      "stopped": null,
+      "note": "정시 실행 때 크롬 연결이 안 돼 멈췄다가 사장님이 연결한 뒤 다시 함. 12/20 사장님 결정으로 하루 팔로우 10~15명. 모집 글 댓글러 중 mood.sunny, 100bubu_hani, bat.9229732, elast0418, eun991231 은 판매나 홍보 계정이라 건너뜀"
     }
   ],
   "shari": {
@@ -121,6 +138,10 @@
       "https://www.threads.com/@daran_dami/post/DhIThVWnVI9": {
         "at": "2026-12-19T22:27:00+09:00",
         "text": "스하리 완료했어요~ 🙌"
+      },
+      "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly": {
+        "at": "2026-12-20T22:25:00+09:00",
+        "text": "다시 도전하는 그 꾸준함 좋다ㅎㅎ 스하리~"
       }
     },
     "followed": {
@@ -312,7 +333,7 @@
       "sun_runner22": {
         "at": "2026-12-19T22:31:00+09:00",
         "from": "https://www.threads.com/@daran_dami/post/DhIThVWnVI9",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-20T22:21:00+09:00"
       },
       "familyops.5": {
         "at": "2026-12-19T22:33:00+09:00",
@@ -332,11 +353,56 @@
       "dilute.k": {
         "at": "2026-12-19T22:44:00+09:00",
         "from": "https://www.threads.com/@daran_dami/post/DhIThVWnVI9",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-20T22:21:00+09:00"
       },
       "zip.jeonju": {
         "at": "2026-12-19T22:47:00+09:00",
         "from": "https://www.threads.com/@daran_dami/post/DhIThVWnVI9",
+        "followed_back_at": "2026-12-20T22:21:00+09:00"
+      },
+      "fireroutine": {
+        "at": "2026-12-20T22:26:00+09:00",
+        "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
+        "followed_back_at": null
+      },
+      "hyajyun_25": {
+        "at": "2026-12-20T22:27:00+09:00",
+        "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
+        "followed_back_at": null
+      },
+      "daisy_.my": {
+        "at": "2026-12-20T22:28:00+09:00",
+        "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
+        "followed_back_at": null
+      },
+      "onul_mundeuk": {
+        "at": "2026-12-20T22:29:00+09:00",
+        "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
+        "followed_back_at": null
+      },
+      "ohee_loveo": {
+        "at": "2026-12-20T22:30:00+09:00",
+        "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
+        "followed_back_at": null
+      },
+      "zzai.radio": {
+        "at": "2026-12-20T22:36:00+09:00",
+        "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
+        "followed_back_at": null
+      },
+      "wheneverigo2": {
+        "at": "2026-12-20T22:37:00+09:00",
+        "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
+        "followed_back_at": null
+      },
+      "dlwl371811": {
+        "at": "2026-12-20T22:39:00+09:00",
+        "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
+        "followed_back_at": null
+      },
+      "otlab.official": {
+        "at": "2026-12-20T22:41:00+09:00",
+        "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
         "followed_back_at": null
       }
     },
