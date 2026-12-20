@@ -1,0 +1,45 @@
+{
+"workflow": "probe",
+"event": "push",
+"run_id": "50565108474",
+"argv": [
+"tools/sisibibi_upgrade.py",
+"/tmp/sb",
+"2026-11-29-jaechohwan",
+"2026-12-08-toheoje"
+],
+"entries": [
+{
+"t": "2026-12-20T10:32:10+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "sisibibi_upgrade",
+"purpose": "one",
+"where": "sisibibi_upgrade.one",
+"model": "claude-sonnet-5-5",
+"input": 10,
+"cache_write": 85381,
+"cache_read": 130416,
+"output": 21010,
+"web_searches": 7,
+"sec": 163.2,
+"usd": 0.51966
+},
+{
+"t": "2026-12-20T10:32:12+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "sisibibi_upgrade",
+"purpose": "one",
+"where": "sisibibi_upgrade.one",
+"model": "claude-sonnet-5-5",
+"input": 10,
+"cache_write": 67105,
+"cache_read": 113538,
+"output": 21281,
+"web_searches": 5,
+"sec": 165.0,
+"usd": 0.4533
+}
+]
+}
