@@ -405,3 +405,10 @@
 - 2) 기존 글 보강 15편, canonical 3편, 숨김 15편은 목록 보내고 사장님 확인 대기
 - 4) 노션 할 일: 1/18 재신청 (재신청 전 점검)
 - 12/20 실행 완료: 숨김 15편, canonical 3편(탄핵 12/11, 12/12 → 12/7 / 인사청문회 12/16 → 11/25), 보강 15편(tools/sisibibi_upgrade.py, 보강본 status/sisibibi_upgrade/, Sonnet+웹검색, 출처 링크 Actions 에서 확인 후 404/나무위키/위키 제외, 글당 최대 12개). 탄핵 12/7 제목만 '헌재 심리 중'으로. 용어 사전 16개(term 추가: 선거비용 반환, 특검, 대통령 탄핵 정족수, 기초연금)
+
+## 12/20 저녁 시시비비 승인 재점검 후 사장님 결정
+- 1) 편집자 생각: 43편 전부 있음(사장님 지적 맞음) → 지금처럼
+- 2) 독자 투표: engine/polls.py (커먼센스 Supabase cards, id SBB-n, category '시시비비', track NORM / 커먼센스 앱 목록에선 category 로 제외 커밋 fb1bea5). 새 글은 generate 가 poll_statement → publish_static 때 카드 생성, 글 정보 poll_id. 스레드 링크 댓글은 투표 문장 + post#vote. 다음 글 쓸 때 최근 20편 투표 결과(5명 이상)를 인용 자료로 넣음. 사이트: build.py 투표 칸 + static/js/poll.js(익명 가입 → responses → rpc card_results, 모르겠음은 집계 제외) + poll-config.js(공개 anon 키, myinfobay 공개 JS 에서 role=anon 확인 후). 기존 25편 SBB-1~25 붙임, 실제 흐름 시험 후 시험 표 지움
+- 3) 소개 페이지: 대학에서 정치행정학 전공한 편집자
+- 4) 숨긴 15편 삭제는 재신청 때 글이 너무 적으면 그때
+- 5) 1/18 상황 다시 점검 (노션 할 일)
