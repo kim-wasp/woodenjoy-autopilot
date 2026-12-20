@@ -1,0 +1,59 @@
+{
+"workflow": "스레드 댓글 답글",
+"event": "schedule",
+"run_id": "50518624259",
+"argv": [
+"engine/threads_extra.py",
+"due"
+],
+"entries": [
+{
+"t": "2026-12-20T09:15:00+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "threads_extra",
+"purpose": "make",
+"where": "threads_extra.make",
+"model": "claude-opus-5-5",
+"input": 11915,
+"cache_write": 0,
+"cache_read": 0,
+"output": 2000,
+"web_searches": 0,
+"sec": 25.1,
+"usd": 0.08766
+},
+{
+"t": "2026-12-20T09:15:22+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "threads_extra",
+"purpose": "make",
+"where": "threads_extra.make",
+"model": "claude-opus-5-5",
+"input": 11915,
+"cache_write": 0,
+"cache_read": 0,
+"output": 1911,
+"web_searches": 0,
+"sec": 22.2,
+"usd": 0.08588
+},
+{
+"t": "2026-12-20T09:15:29+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "threads_extra",
+"purpose": "_ask",
+"where": "judge._ask",
+"model": "claude-haiku-5-5",
+"input": 980,
+"cache_write": 0,
+"cache_read": 0,
+"output": 1189,
+"web_searches": 0,
+"sec": 6.8,
+"usd": 0.00069
+}
+]
+}
