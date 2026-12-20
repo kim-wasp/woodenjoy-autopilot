@@ -1,0 +1,27 @@
+{
+"workflow": "probe",
+"event": "push",
+"run_id": "50601573991",
+"argv": [
+"tools/sisibibi_polls.py",
+"/tmp/sb"
+],
+"entries": [
+{
+"t": "2026-12-20T17:25:15+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "sisibibi_polls",
+"purpose": "main",
+"where": "sisibibi_polls.main",
+"model": "claude-haiku-5-5",
+"input": 3324,
+"cache_write": 0,
+"cache_read": 0,
+"output": 3583,
+"web_searches": 0,
+"sec": 15.7,
+"usd": 0.00212
+}
+]
+}
