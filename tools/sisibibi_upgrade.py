@@ -6,6 +6,7 @@
 주소(slug), 날짜, 사진, 태그, 편집자 생각은 그대로 두고 본문과 결론, 설명, 출처만 새 형식으로 다시 써요.
 """
 import json
+import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -57,6 +58,7 @@ def one(site, folder):
 [지금 본문]
 {body.strip()}
 
+{os.environ.get("UPGRADE_NOTE", "")}
 JSON 하나로만 답해요:
 {{"title": "...", "description": "검색 결과 설명 80~110자, 앞 40자 안에 결론과 숫자", "conclusion": "한 줄 결론 70자 안팎(12월 20일 기준 최신 상황 반영)",
 "term_def": "중심 용어 일반 정의 한 줄 60~100자, 사전처럼, 이번 뉴스 얘기 없이. 없으면 빈 문자열",

@@ -1,9 +1,7 @@
 #!/bin/bash
-# 12/20 시시비비 기존 글 15편 보강 (사장님 승인, 일회성) → status/sisibibi_upgrade/ 에 저장만
+# 12/20 시시비비 보강 2편 다시 (재초환: 핵심이 너무 김 / 토허제: 너무 짧음)
 git clone -q --depth 1 "https://x-access-token:${SISIBIBI_TOKEN}@github.com/kim-wasp/sisibibinote.git" /tmp/sb
-python3 tools/sisibibi_upgrade.py /tmp/sb \
-  2026-11-08-fabricated 2026-11-30-party-membership 2026-12-07-impeachment 2026-11-25-confirmation 2026-11-05-yoon-election \
-  2026-11-09-ppp-rally 2026-12-05-hearing 2026-11-26-basic-pension 2026-11-29-jaechohwan 2026-12-08-toheoje \
-  2026-12-09-sanggo 2026-12-10-filibuster 2026-12-14-supreme-court 2026-12-18-na-kyung-won 2026-12-19-gihwansong
+UPGRADE_NOTE="[이번 글 특히] 핵심(## 더 자세히 위쪽)은 소제목 3개, 합계 600~1,000자를 꼭 지켜요(넘치는 내용은 더 자세히로). 더 자세히는 1,800~2,600자를 꼭 채워요. 전체 2,600~4,500자." \
+python3 tools/sisibibi_upgrade.py /tmp/sb 2026-11-29-jaechohwan 2026-12-08-toheoje
 git config user.name "autopilot"; git config user.email "autopilot@users.noreply.github.com"
-git add status/sisibibi_upgrade status/usage* 2>/dev/null; git commit -qm "시시비비 기존 글 보강본 (확인 전)" && git pull -q --rebase && git push -q && echo "저장 완료"
+git add status/sisibibi_upgrade status/usage* 2>/dev/null; git commit -qm "시시비비 보강본 2편 다시" && git pull -q --rebase && git push -q && echo "저장 완료"
