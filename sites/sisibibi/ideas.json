@@ -1,60 +1,119 @@
 {
   "ideas": [
     {
-      "title": "중수청 뜻, 중대범죄수사청법이 본회의를 넘은 뒤 검찰·경찰은 뭐가 달라질까",
-      "keyword": "중수청법 본회의 통과",
-      "search_query": "중수청 뜻",
+      "title": "종부세 개정, 5년간 세수 5.2조 원 늘어난다는 국회예산정책처 추계의 뜻",
+      "keyword": "종부세법 개정 세수",
+      "search_query": "종부세 기준",
       "search_alts": [
-        "중대범죄수사청 하는 일",
-        "중수청 검찰 차이"
+        "종부세 기준",
+        "종부세 세수 추계"
       ],
-      "trend_keyword": "한준호",
-      "facts": "JTBC 등이 '중수청법'이 국회 본회의를 통과했다고 보도했어요. 중수청이 어떤 수사를 맡는지, 검찰·경찰과 어떻게 나뉘는지는 법안 원문과 의안정보시스템으로 확인이 필요해요. 한준호 의원 관련 논란에서도 '경찰청·중수청' 구별 발언이 나왔어요.",
-      "sides": "찬성 쪽: 수사와 기소를 나눠 권한 집중을 막는다 / 우려 쪽: 수사 공백과 새 기관의 권한 비대화 가능성을 본다",
-      "question": "수사·기소 분리와 중수청 신설에 대해 어떤 입장이신가요? 장점과 우려 중 어느 쪽을 더 강조하고 싶으세요?",
+      "trend_keyword": "",
+      "facts": "국회예산정책처는 세제 개편을 반영하면 5년간 종부세수가 5.2조 원 늘어난다고 추계했어요(연합뉴스). 동아일보는 개정 종부세법이 시행되면 5년간 개인 세부담이 5조 원 이상 늘어난다고 보도했어요.",
+      "sides": "찬성 측: 고가 주택 보유세를 높여 부동산 과열과 세 형평성을 잡는다 / 반대 측: 실거주자와 1주택자까지 세 부담이 커진다",
+      "question": "종부세를 올리는 방향에 대해 사장님 생각은 어떤가요?",
       "metrics": {
-        "news_24h": 1,
+        "news_24h": 7,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "중수청 뜻",
-        "search_naver_month": 2550,
+        "search_query": "종부세 기준",
+        "search_naver_month": 58100,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "중수청",
-        "중수청장",
-        "중수청 뜻",
-        "중수청 공소청",
-        "중수청 수사범위",
-        "중수청 공소청 차이",
-        "중수청 채용",
-        "중수청법"
+        "종부세",
+        "종부세 기준",
+        "종부세 뜻",
+        "종부세 계산기",
+        "종부세 조회",
+        "종부세 납부시기",
+        "종부세 대상자",
+        "종부세 세율"
       ],
       "links": [
         {
-          "title": "20년 이어진 ‘악연’ 종지부…‘중수청법’ 국회 본회의 통과 - JTBC",
-          "url": "https://search.naver.com/search.naver?where=news&query=20%EB%85%84%20%EC%9D%B4%EC%96%B4%EC%A7%84%20%E2%80%98%EC%95%85%EC%97%B0%E2%80%99%20%EC%A2%85%EC%A7%80%EB%B6%80%E2%80%A6%E2%80%98%EC%A4%91%EC%88%98%EC%B2%AD%EB%B2%95%E2%80%99%20%EA%B5%AD%ED%9A%8C%20%EB%B3%B8%ED%9A%8C%EC%9D%98%20%ED%86%B5%EA%B3%BC"
+          "title": "종부세 개편, 5년간 세 부담 ‘5조→10조’ 2배 전망 - 에너지경제신문",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A2%85%EB%B6%80%EC%84%B8%20%EA%B0%9C%ED%8E%B8%2C%205%EB%85%84%EA%B0%84%20%EC%84%B8%20%EB%B6%80%EB%8B%B4%20%E2%80%985%EC%A1%B0%E2%86%9210%EC%A1%B0%E2%80%99%202%EB%B0%B0%20%EC%A0%84%EB%A7%9D"
+        },
+        {
+          "title": "“개정 종부세법 시행 땐 5년간 개인 세부담 5조원 이상 늘어” - 동아일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EA%B0%9C%EC%A0%95%20%EC%A2%85%EB%B6%80%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%20%EB%95%90%205%EB%85%84%EA%B0%84%20%EA%B0%9C%EC%9D%B8%20%EC%84%B8%EB%B6%80%EB%8B%B4%205%EC%A1%B0%EC%9B%90%20%EC%9D%B4%EC%83%81%20%EB%8A%98%EC%96%B4%E2%80%9D"
+        },
+        {
+          "title": "“종부세 개편 반영 시 5년간 세 부담 5조원 이상 확대” - Chosunbiz",
+          "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EC%A2%85%EB%B6%80%EC%84%B8%20%EA%B0%9C%ED%8E%B8%20%EB%B0%98%EC%98%81%20%EC%8B%9C%205%EB%85%84%EA%B0%84%20%EC%84%B8%20%EB%B6%80%EB%8B%B4%205%EC%A1%B0%EC%9B%90%20%EC%9D%B4%EC%83%81%20%ED%99%95%EB%8C%80%E2%80%9D"
         }
       ],
-      "why": "검색어 '중수청 뜻' 네이버 월 2,550회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 1건",
-      "score": 112.0
+      "why": "검색어 '종부세 기준' 네이버 월 58,100회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 7건",
+      "score": 467.0
     },
     {
-      "title": "만민공동회 뜻, 국회에서 열린 '탄핵 규탄' 집회는 왜 이 이름을 썼을까",
-      "keyword": "만민공동회 조희대",
-      "search_query": "만민공동회 뜻",
+      "title": "각하 뜻, 조희대 탄핵심판에서 '인용'과 뭐가 다른지 3분 정리",
+      "keyword": "조희대 탄핵심판 대리인단",
+      "search_query": "각하 뜻",
       "search_alts": [
-        "만민공동회 역사",
-        "대법원장 탄핵 시국선언"
+        "탄핵심판 인용 각하 차이",
+        "탄핵심판 대리인단 역할"
       ],
       "trend_keyword": "",
-      "facts": "19일 국회에서 '대법원장 탄핵 규탄' 만민공동회가 열렸고 한동훈 의원 등이 참석했어요. 대학 151곳 시국선언과 대구에서 국회까지 360km 행진도 보도됐어요. 한편 조희대 파면을 요구하는 집회도 헌재 앞에서 열렸어요.",
-      "sides": "탄핵 반대 쪽: 다수 의석이 헌법 위에 설 수 없고 사법 독립이 무너진다 / 탄핵 찬성 쪽: 헌법 위반 책임을 묻는 정당한 절차이고 파면 요구도 시민의 의견이다",
-      "question": "집회와 시국선언이 헌재 심판에 영향을 줘야 한다고 보세요, 아니면 법리로만 판단해야 한다고 보세요?",
+      "facts": "국회 소추위원 측은 한동수·서상범·이금규 등 변호사 9명으로 대리인단을 꾸렸어요. 조희대 대법원장 측은 이종석 전 재판관 등 4명이고, 언론은 조 대법원장 측이 '각하'에 힘을 싣는다고 보도했어요(KBS).",
+      "sides": "국회 측: 명백한 증거가 있어서 탄핵이 인용돼야 한다 / 조희대 측: 국회의 소추권 남용이라서 각하돼야 한다",
+      "question": "탄핵심판에서 '각하'와 '기각'이 다르다는 점을 독자가 꼭 알아야 할까요? 이번 심판에서 각하 주장에 대한 사장님 생각은요?",
+      "metrics": {
+        "news_24h": 99,
+        "news_6h": 0,
+        "news_capped": false,
+        "trend": "",
+        "trend_traffic": 0,
+        "trend_label": "",
+        "naver_month": 15,
+        "search_query": "각하 뜻",
+        "search_naver_month": 10,
+        "in_google_suggest": true
+      },
+      "google_suggest": [
+        "각하 뜻",
+        "각하",
+        "각하 정치를 좀 대국적으로 하십시오",
+        "각하 기각",
+        "각하 기각 차이",
+        "각하는 잘 계시죠",
+        "각하와 기각의 차이",
+        "각하 일본어"
+      ],
+      "links": [
+        {
+          "title": "‘조희대 탄핵심판’ 막 오른다…양측 대리인단 구성 완료 - JTBC",
+          "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%8B%AC%ED%8C%90%E2%80%99%20%EB%A7%89%20%EC%98%A4%EB%A5%B8%EB%8B%A4%E2%80%A6%EC%96%91%EC%B8%A1%20%EB%8C%80%EB%A6%AC%EC%9D%B8%EB%8B%A8%20%EA%B5%AC%EC%84%B1%20%EC%99%84%EB%A3%8C"
+        },
+        {
+          "title": "‘조희대 탄핵’ 국회 대리인단에 한동수·서상범·이금규 등 9명 - 한겨레",
+          "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%E2%80%99%20%EA%B5%AD%ED%9A%8C%20%EB%8C%80%EB%A6%AC%EC%9D%B8%EB%8B%A8%EC%97%90%20%ED%95%9C%EB%8F%99%EC%88%98%C2%B7%EC%84%9C%EC%83%81%EB%B2%94%C2%B7%EC%9D%B4%EA%B8%88%EA%B7%9C%20%EB%93%B1%209%EB%AA%85"
+        },
+        {
+          "title": "탄핵심판 대리인단 공개...조희대 측 내일 첫 답변서 - YTN",
+          "url": "https://search.naver.com/search.naver?where=news&query=%ED%83%84%ED%95%B5%EC%8B%AC%ED%8C%90%20%EB%8C%80%EB%A6%AC%EC%9D%B8%EB%8B%A8%20%EA%B3%B5%EA%B0%9C...%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EC%B8%A1%20%EB%82%B4%EC%9D%BC%20%EC%B2%AB%20%EB%8B%B5%EB%B3%80%EC%84%9C"
+        }
+      ],
+      "why": "검색어 '각하 뜻' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 99건",
+      "score": 159.2
+    },
+    {
+      "title": "특사경 뜻, 건보공단 직원에게 수사권을 주면 왜 의사들이 반발할까",
+      "keyword": "건보 특사경 법안",
+      "search_query": "특사경 뜻",
+      "search_alts": [
+        "건보공단 특사경 법안",
+        "특별사법경찰 권한"
+      ],
+      "trend_keyword": "",
+      "facts": "의사·치과의사 1천여 명이 국회 앞에 모여 건강보험공단 특사경(특별사법경찰) 법안 폐기를 요구했어요. 의료계는 이 법안이 곧 국회를 통과할 수 있다고 보고 총력 투쟁을 선언했어요.",
+      "sides": "의료계: 입법 폭주이고 수사권 남용이 우려된다 / 법안 추진 측: 건보 재정을 새게 하는 부정수급을 직접 조사할 수단이 필요하다 (추진 측 입장은 확인 필요)",
+      "question": "행정기관 직원에게 수사 권한을 주는 일, 사장님은 어디까지 괜찮다고 보세요?",
       "metrics": {
         "news_24h": 37,
         "news_6h": 0,
@@ -62,95 +121,59 @@
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 10,
-        "search_query": "만민공동회 뜻",
-        "search_naver_month": 90,
+        "naver_month": 15,
+        "search_query": "특사경 뜻",
+        "search_naver_month": 210,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "만민공동회",
-        "만민공동회 관민공동회",
-        "만민공동회 뜻",
-        "만민공동회 개최",
-        "만민공동회 독립협회",
-        "만민공동회 및 관민공동회 개최",
-        "만민공동회 관민공동회 차이",
-        "만민공동회 관민공동회 순서"
+        "특사경",
+        "특사경 뜻",
+        "특사경법",
+        "특사경 수사준칙",
+        "특사경송치",
+        "특사경 디시",
+        "특사경 수사지휘",
+        "특사경 공무원"
       ],
       "links": [
         {
-          "title": "국회서 ‘曺탄핵 규탄’ 만민공동회… “다수 의석이 헌법 위에 있을 수 없다” - 조선일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%9A%8C%EC%84%9C%20%E2%80%98%E6%9B%BA%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84%E2%80%99%20%EB%A7%8C%EB%AF%BC%EA%B3%B5%EB%8F%99%ED%9A%8C%E2%80%A6%20%E2%80%9C%EB%8B%A4%EC%88%98%20%EC%9D%98%EC%84%9D%EC%9D%B4%20%ED%97%8C%EB%B2%95%20%EC%9C%84%EC%97%90%20%EC%9E%88%EC%9D%84%20%EC%88%98%20%EC%97%86%EB%8B%A4%E2%80%9D"
+          "title": "\"건보 특사경 도입 반대\"…의사·치과의사 법안 폐기 촉구 - KBC광주방송",
+          "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B1%B4%EB%B3%B4%20%ED%8A%B9%EC%82%AC%EA%B2%BD%20%EB%8F%84%EC%9E%85%20%EB%B0%98%EB%8C%80%22%E2%80%A6%EC%9D%98%EC%82%AC%C2%B7%EC%B9%98%EA%B3%BC%EC%9D%98%EC%82%AC%20%EB%B2%95%EC%95%88%20%ED%8F%90%EA%B8%B0%20%EC%B4%89%EA%B5%AC"
         },
         {
-          "title": "[현장] 한동훈 의원, 국회 만민공동회서 조희대 탄핵 규탄...\"민주공화정 파괴 안 돼\" 야권 연대 촉구 - 뉴스투데이",
-          "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%98%84%EC%9E%A5%5D%20%ED%95%9C%EB%8F%99%ED%9B%88%20%EC%9D%98%EC%9B%90%2C%20%EA%B5%AD%ED%9A%8C%20%EB%A7%8C%EB%AF%BC%EA%B3%B5%EB%8F%99%ED%9A%8C%EC%84%9C%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B7%9C%ED%83%84...%22%EB%AF%BC%EC%A3%BC%EA%B3%B5%ED%99%94%EC%A0%95%20%ED%8C%8C%EA%B4%B4%20%EC%95%88%20%EB%8F%BC%22%20%EC%95%BC%EA%B6%8C%20%EC%97%B0%EB%8C%80%20%EC%B4%89%EA%B5%AC"
+          "title": "의사·치과의사 \"건보 특사경 법안 폐기해야\"…국회 앞 집회 - 연합뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9D%98%EC%82%AC%C2%B7%EC%B9%98%EA%B3%BC%EC%9D%98%EC%82%AC%20%22%EA%B1%B4%EB%B3%B4%20%ED%8A%B9%EC%82%AC%EA%B2%BD%20%EB%B2%95%EC%95%88%20%ED%8F%90%EA%B8%B0%ED%95%B4%EC%95%BC%22%E2%80%A6%EA%B5%AD%ED%9A%8C%20%EC%95%9E%20%EC%A7%91%ED%9A%8C"
         },
         {
-          "title": "한동훈, '시국선언 만민공동회' 연단…\"조희대 탄핵은 삼권분립에 대한 탄핵\" - 제민일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EB%8F%99%ED%9B%88%2C%20%27%EC%8B%9C%EA%B5%AD%EC%84%A0%EC%96%B8%20%EB%A7%8C%EB%AF%BC%EA%B3%B5%EB%8F%99%ED%9A%8C%27%20%EC%97%B0%EB%8B%A8%E2%80%A6%22%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%9D%80%20%EC%82%BC%EA%B6%8C%EB%B6%84%EB%A6%BD%EC%97%90%20%EB%8C%80%ED%95%9C%20%ED%83%84%ED%95%B5%22"
+          "title": "\"건보 특사경 반대\" 국회 집결한 의사들...치과의사도 '연대' - 의협신문",
+          "url": "https://search.naver.com/search.naver?where=news&query=%22%EA%B1%B4%EB%B3%B4%20%ED%8A%B9%EC%82%AC%EA%B2%BD%20%EB%B0%98%EB%8C%80%22%20%EA%B5%AD%ED%9A%8C%20%EC%A7%91%EA%B2%B0%ED%95%9C%20%EC%9D%98%EC%82%AC%EB%93%A4...%EC%B9%98%EA%B3%BC%EC%9D%98%EC%82%AC%EB%8F%84%20%27%EC%97%B0%EB%8C%80%27"
         }
       ],
-      "why": "검색어 '만민공동회 뜻' 네이버 월 90회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 37건",
-      "score": 98.8
-    },
-    {
-      "title": "행정수도특별법 뜻, 충청권 600여 명이 국회 앞에 모인 이유와 쟁점",
-      "keyword": "행정수도특별법",
-      "search_query": "행정수도특별법 내용",
-      "search_alts": [
-        "행정수도특별법 내용",
-        "세종 행정수도 완성"
-      ],
-      "trend_keyword": "",
-      "facts": "충청권 600여 명이 국회에 모여 '수도권 일극을 깨고 행정수도를 완성하라'며 특별법 제정을 촉구했다는 보도가 나왔어요. 세종시장도 국회가 국민과의 약속을 지켜야 한다며 조속한 제정을 재차 촉구했어요. 법안 내용과 반대 논리는 의안정보시스템과 언론으로 확인이 필요해요.",
-      "sides": "제정 촉구 쪽: 수도권 집중을 풀고 국가 균형발전을 이뤄야 한다 / 신중 쪽: 비용·이전 범위·헌법상 수도 문제 등 따져볼 점이 있다는 입장(근거 확인 필요)",
-      "question": "행정수도 완성과 수도권 집중 완화에 대해 어떤 견해이신가요? 법 제정 시점과 방식 중 무엇이 더 중요하다고 보세요?",
-      "metrics": {
-        "news_24h": 0,
-        "news_6h": 0,
-        "news_capped": false,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
-        "naver_month": 14100,
-        "naver_spike": 0.8,
-        "naver_spike_last": "2026-12-18",
-        "search_query": "행정수도특별법 내용",
-        "search_naver_month": 25,
-        "in_google_suggest": true
-      },
-      "google_suggest": [
-        "행정수도특별법",
-        "행정수도특별법 공청회",
-        "행정수도특별법 내용",
-        "세종 행정수도특별법"
-      ],
-      "links": [],
-      "why": "검색어 '행정수도특별법 내용' 네이버 월 25회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 0건 · 네이버 검색 최근 2일 0.8배 (데이터랩, 12-18까지)",
-      "score": 68.5
+      "why": "검색어 '특사경 뜻' 네이버 월 210회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 37건",
+      "score": 101.2
     }
   ],
-  "updated": "2026-12-19T23:55+09:00",
+  "updated": "2026-12-20T21:35+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 27918,
-        "output_tokens": 10838,
+        "input_tokens": 14115,
+        "output_tokens": 4257,
         "web_searches": 0,
-        "calls": 2,
-        "usd": 0.1642
+        "calls": 1,
+        "usd": 0.0708
       }
     },
     "images": {},
-    "usd": 0.1642,
-    "claude_usd": 0.1642,
+    "usd": 0.0708,
+    "claude_usd": 0.0708,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.1642,
-    "total_krw": 230,
+    "total_usd": 0.0708,
+    "total_krw": 100,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
