@@ -1,0 +1,289 @@
+{
+  "id": "infobay/2026-12-20-decibel-meter-app-noise-evidence-2026",
+  "site": "infobay",
+  "title": "데시벨 측정기 앱, 야간 34dB 넘겨도 증거로 약한 이유",
+  "status": "draft",
+  "created_at": "2026-12-20T20:19+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "데시벨 측정기",
+    "sub": [
+      "소음측정기",
+      "층간소음해결방법",
+      "층간소음 기준"
+    ]
+  },
+  "brief": {
+    "reader": "위층 소리를 폰 데시벨 측정기 앱으로 재 두고, 이걸로 신고나 항의가 되는지 궁금한 20~40대 세입자·집주인",
+    "question": "폰 데시벨 측정기 앱 수치는 층간소음 증거로 얼마나 쓸 수 있나",
+    "answer": "앱 수치는 참고자료이고, 공식 기준은 1분 평균 39dB(주간)·34dB(야간)라서 앱만으로 기준 초과를 확정하기는 어려워요. 공식 측정은 이웃사이센터가 무료로 해요.",
+    "out_of_scope": "층간소음 매트 제품 추천, 손해배상 금액 예측, 소송 전략, 개별 사건 법률 판단",
+    "next_action": "오늘 밤 소리부터 날짜·시각·소리 종류를 적고 영상·녹음을 같이 남긴 뒤 관리사무소에 접수하기"
+  },
+  "why_this_topic": "메인 키워드 '데시벨측정기'는 월 검색 9,090회, 최근 2주 검색 +37%(데이터랩)로 후보 중 가장 커요. 연관 검색어에 층간소음(월 11,820회), 소음측정기(월 3,710회), 층간소음해결방법(월 6,640회)도 같이 올랐어요. 후보 키워드 중 사이트 주제에 맞는 건 이쪽이 유일했고(퇴사연차수당은 월 270회에 -5%, 조의금봉투는 기존 글과 겹침), 이웃·주거 갈래는 최근 글이 있지만 매트·밤 샤워·요청 순서와 달리 이번 글은 '측정과 증거' 각도라 겹치지 않아요.",
+  "reader_research": {
+    "questions": [
+      "층간소음법에서 데시벨 측정 기준이 어떻게 되나요? (a-ha 질문)",
+      "어플로 소음측정을 했는데 데시벨 기준치를 넘어요, 이걸로 되나요? (법률지식인류 상담 질문)",
+      "층간소음 측정기 무료로 빌릴 수 있나요? 입주민도 신청되나요?"
+    ],
+    "reviews": [
+      "11번가 구매 후기: 호수에서 타는 제트보트 소음을 고발하려고 샀고, 저렴하고 조작이 쉽고 삼각대로 방향 변화를 줄일 수 있어 좋았다는 평(잘 된 점)",
+      "법률지식인 상담 사례: 2년 동안 밤 11시 30분부터 반복되는 소음을 앱으로 확인했지만, 앱 수치만으로 기준 초과를 확정하기 어렵고 소음 나는 세대 특정이 더 중요하다는 답변을 받음(실패한 점)"
+    ],
+    "issue": "데시벨측정기 검색이 최근 2주 +37%(데이터랩). 뚜렷한 뉴스 이슈는 확인하지 못했어요."
+  },
+  "title_candidates": [
+    {
+      "title": "데시벨 측정기 앱, 야간 34dB 넘겨도 증거로 약한 이유",
+      "pattern": "반전",
+      "score": 9
+    },
+    {
+      "title": "데시벨 측정기 무료 대여, 입주민은 못 빌려요",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "데시벨 측정기 앱으로 잰 위층 소리, 오차 3~10dB 실험",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "데시벨 측정기 앱 25일 치 기록, 헛수고가 될 때",
+      "pattern": "짜증 장면",
+      "score": 7
+    },
+    {
+      "title": "데시벨 측정기 앱 vs 4만~7만 원 소음계, 증거는 누가 셀까",
+      "pattern": "비교",
+      "score": 7
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "데시벨 측정기 앱, 야간 34dB 넘겨도 증거로 약한 이유",
+      "before_score": 8,
+      "best": "데시벨 측정기 앱, 야간 34dB 넘겨도 증거로 약한 이유",
+      "best_score": 8,
+      "scores": [
+        {
+          "title": "데시벨 측정기 앱, 야간 34dB 넘겨도 증거로 약한 이유",
+          "score": 8
+        },
+        {
+          "title": "데시벨 측정기 무료 대여, 입주민은 못 빌려요",
+          "score": 7
+        },
+        {
+          "title": "데시벨 측정기 앱으로 잰 위층 소리, 오차 3~10dB 실험",
+          "score": 8
+        },
+        {
+          "title": "데시벨 측정기 앱 25일 치 기록, 헛수고가 될 때",
+          "score": 0
+        },
+        {
+          "title": "데시벨 측정기 앱 vs 4만~7만 원 소음계, 증거는 누가 셀까",
+          "score": 8
+        }
+      ]
+    },
+    "hook": {
+      "before": "층간소음 앱 기록 25일 치, 헛수고야?",
+      "before_score": 6,
+      "best": "야간 34dB 넘겼는데 왜 증거가 약해?",
+      "best_score": 8,
+      "changed": true
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 글은 '측정기·앱 추천 3~4선'과 '기준 총정리'가 대부분이고 앱 수치가 증거로 얼마나 쓰이는지는 빠져 있어서, 우리는 앱의 한계 4가지, 무료 대여 자격, 공식 측정 신청 순서로 갈게요.",
+  "meta_description": "야간 34dB·주간 39dB 기준은 1분 평균이라 앱 최대값과 달라요. 앱 오차 3~10dB 실험, 무료 대여는 관리소장만, 공식 측정 신청 순서까지 정리했어요.",
+  "hero_prompt": "Candid smartphone snapshot of a Korean apartment living room at night, a person's hand holding a smartphone toward the ceiling with a decibel meter app open, slightly off-center framing, dim warm lamp light mixed with phone glow, ordinary household clutter, face not visible, not a stock photo, no text in the photo",
+  "thumb_text": "",
+  "category": "공공·매너",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "term_def": "",
+  "poll_statement": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "아파트 거실 바닥에 놓인 스마트폰 소음 측정 앱과 휴대용 소음계, 수첩",
+      "prompt": "Candid smartphone snapshot of an everyday situation in Korea: a smartphone lying on a wooden living room floor of an apartment showing a sound level app screen, a handheld sound meter and a small notebook beside it, slightly off-center framing, mixed real lighting from a window and ceiling lamp, ordinary clutter, no faces, not a stock photo, no glossy CGI look, no text"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "층간소음 이웃사이센터 FAQ",
+      "url": "https://floor.noiseinfo.or.kr/floornoise/home/notice/faq.do"
+    },
+    {
+      "title": "층간소음 이웃사이센터 소음측정기 무료대여 안내",
+      "url": "https://floor.noiseinfo.or.kr/floornoise/home/library/view.do?boardNo=96"
+    },
+    {
+      "title": "한국환경공단 층간소음 이웃사이 서비스 운영",
+      "url": "https://www.keco.or.kr/web/lay1/S1T194C1111/contents.do"
+    },
+    {
+      "title": "층간소음 분쟁 해결 방법과 상담 창구 총정리 (JKN)",
+      "url": "https://news.jkn.co.kr/post/1176462"
+    },
+    {
+      "title": "층간소음 기준 주간 39dB 야간 34dB (TILNOTE)",
+      "url": "https://tilnote.io/en/pages/6ae2912d91befeb4cdc2db7d"
+    },
+    {
+      "title": "층간소음 신고 방법과 기준 데시벨 (understandkorea)",
+      "url": "https://understandkorea.com/noise-between-floors/"
+    },
+    {
+      "title": "과연 스마트폰 소음측정어플은 정확한가요? (창원대신문)",
+      "url": "http://press.changwon.ac.kr/news/articleView.html?idxno=3048785"
+    },
+    {
+      "title": "층간소음 받고잇습니다 도움요청 법적 해결방법 (대한로)",
+      "url": "https://www.daehanlaw.com/articles/6a7d3a2fd00e480b865c0711"
+    },
+    {
+      "title": "데시벨 측정 사이트 참고용 안내 (janndk)",
+      "url": "https://janndk.com/tools/decibel/"
+    },
+    {
+      "title": "층간소음 이웃사이센터 신고 절차 및 처리 기간 (Official-Info)",
+      "url": "https://informationofficial.com/%EC%B8%B5%EA%B0%84%EC%86%8C%EC%9D%8C-%EC%9D%B4%EC%9B%83%EC%82%AC%EC%9D%B4%EC%84%BC%ED%84%B0-%EC%8B%A0%EA%B3%A0-%EC%A0%88%EC%B0%A8-%EB%B0%8F-%EC%B2%98%EB%A6%AC-%EA%B8%B0%EA%B0%84-%EC%99%84%EB%B2%BD/"
+    },
+    {
+      "title": "층간소음 앱 11번가 구매 후기 (공구파는남자들)",
+      "url": "https://www.11st.co.kr/products/2046852119"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "appblog",
+  "instagram": {
+    "framework": "모음형",
+    "ending": "보내기",
+    "cover_hooks": [
+      "데시벨 앱 34dB\n증거로 약한\n이유 4가지",
+      "앱으로 25일 쟀는데\n헛수고가 되는 순간",
+      "무료 소음측정기,\n입주민은 못 빌려요"
+    ],
+    "caption": "야간 34dB, 폰 앱 숫자만으로 신고해도 될까요?\n법 기준은 1분 평균이라 앱 화면의 최대값과 달라요.\n공식 측정은 이웃사이센터가 무료로 하고, 방문상담 뒤 소음 피해 세대가 신청해요.\n소음측정기 무료 대여는 관리소장만 신청할 수 있어요.\n위층 소리를 앱으로 재 놓고 신고를 망설이는 친구에게 보내 주세요.\n갈리는 상식 #21\n#층간소음 #데시벨측정기 #이웃사이센터 #층간소음기준"
+  },
+  "threads": {
+    "style": "손해 경고",
+    "hooks": [
+      "층간소음 앱 기록 25일 치, 헛수고야?",
+      "야간 34dB 넘겼는데 왜 증거가 약해?",
+      "무료 측정기 빌리려는데 입주민은 안 된다고?"
+    ],
+    "posts": [
+      "야간 34dB 넘겼는데 왜 증거가 약해?\n한 법률 상담 글에 올라온 사연이야. 2년째 밤 11시 반쯤부터 쿵쿵거려서, 30일 중 25일은 소리가 난다고 앱으로 확인했대.\n답변은 앱 수치만으론 기준 초과를 확정하기 어렵다는 거였어. 기기 오차도 있고 어느 집 소리인지도 문제거든.\n너라면 앱 계속 돌려 vs 관리사무소부터 가?",
+      "1. 기준은 1분 평균이야. 직접충격 소음은 주간 39dB, 야간(22~06시) 34dB\n2. 최고소음도는 1시간에 3번 이상 넘어야 초과로 봐 (주간 57dB, 야간 52dB)\n3. 앱은 참고자료고, 공식 측정은 이웃사이센터(1661-2642)가 무료로 해줘\n4. 신청은 방문상담 받은 뒤 소음 피해 세대가 30일 이내에 해야 돼",
+      "소음측정기 무료 대여는 관리소장만 신청돼서 입주민은 못 빌려. 신청 순서랑 앱 한계 4가지는 여기 정리했어 {LINK}"
+    ],
+    "topic_tag": "층간소음"
+  },
+  "revision": 2,
+  "dead_links_removed": [
+    "https://info-blog.kr/5"
+  ],
+  "factcheck": {
+    "checked": 10,
+    "missing": [],
+    "at": "2026-12-20T20:19+09:00"
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "카드: 1장: 계정명 자리 침범: \"4\"",
+      "카드: 1장: 계정명 자리 침범: \"앱은 소리 크기만 보여줘요\"",
+      "카드: 1장: 본문이 계정명 자리까지 내려옴"
+    ],
+    "at": "2026-12-20T20:19+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-20T20:18+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3845자 (기준 1,500~3,200자)"
+    },
+    {
+      "at": "2026-12-20T20:18+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 1장: 아래 빈 공간 큼 (428px)"
+    },
+    {
+      "at": "2026-12-20T20:18+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 6장: 아래 빈 공간 큼 (517px)"
+    },
+    {
+      "at": "2026-12-20T20:19+09:00",
+      "kind": "카드: N장: '최고 주간N·야간NdB'에서 '주간'과 N 사이, '야간'과 N 사이에 띄어쓰기가 빠졌어요. '최고 주간 N·야간 NdB'로 써야 해요.",
+      "text": "카드: 2장: '최고 주간57·야간52dB'에서 '주간'과 57 사이, '야간'과 52 사이에 띄어쓰기가 빠졌어요. '최고 주간 57·야간 52dB'로 써야 해요."
+    },
+    {
+      "at": "2026-12-20T20:19+09:00",
+      "kind": "카드: N장: 제목은 '이유 N가지'인데 아래 박스는 N개뿐이고, 내용도 N~N장의 이유 N가지와 달라요(야간 기준, 앱은 참고자료, 공식 측정 무료). 표지에서 약속한 'N가지'가 보이지 않아요.",
+      "text": "카드: 1장: 제목은 '이유 4가지'인데 아래 박스는 3개뿐이고, 내용도 2~5장의 이유 4가지와 달라요(야간 기준, 앱은 참고자료, 공식 측정 무료). 표지에서 약속한 '4가지'가 보이지 않아요."
+    },
+    {
+      "at": "2026-12-20T20:19+09:00",
+      "kind": "카드: N장: 계정명 자리 침범: \"N\"",
+      "text": "카드: 1장: 계정명 자리 침범: \"4\""
+    },
+    {
+      "at": "2026-12-20T20:19+09:00",
+      "kind": "카드: N장: 계정명 자리 침범: \"앱은 소리 크기만 보여줘요\"",
+      "text": "카드: 1장: 계정명 자리 침범: \"앱은 소리 크기만 보여줘요\""
+    },
+    {
+      "at": "2026-12-20T20:19+09:00",
+      "kind": "카드: N장: 본문이 계정명 자리까지 내려옴",
+      "text": "카드: 1장: 본문이 계정명 자리까지 내려옴"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 15656,
+        "output_tokens": 5914,
+        "web_searches": 0,
+        "calls": 3,
+        "usd": 0.0045
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 485601,
+        "output_tokens": 78048,
+        "web_searches": 12,
+        "calls": 7,
+        "usd": 1.8717
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 2,
+        "usd": 0.134
+      }
+    },
+    "usd": 2.0102,
+    "claude_usd": 1.4489,
+    "google_usd": 0.134,
+    "other_usd": 0.0,
+    "google_krw": 188,
+    "total_usd": 2.0102,
+    "total_krw": 2810,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
