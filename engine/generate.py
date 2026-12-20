@@ -218,6 +218,8 @@ def schema(site):
         if cats:
             parts.append(f'"category": "글 분류 — 다음 중 하나만: {" / ".join(cats)}"')
         if blog_kind(site) == "static":
+            if r.get("detail_guide"):
+                parts.append('"term_def": "이 글이 설명하는 중심 용어(제목의 OO 뜻, OO 절차)의 일반 정의 한 줄 60~100자. 이번 뉴스 얘기 없이 사전처럼, 해요체. 법·제도 기준이 확실한 것만. 중심 용어가 없으면 빈 문자열 (사이트 정치 용어 사전에 올라가요)"')
             parts += ['"meta_description": "검색 결과 설명 80~110자. 앞 40자 안에 결론과 숫자(표결 수, 날짜, 금액, 기한 중 하나)를 넣어 검색 결과만 봐도 답의 절반이 보이고 나머지가 궁금하게. 제목 반복 금지, 정리했어요 같은 말로 끝내지 않기"',
                       '"article_md": "짧고 쉬운 글 마크다운. 구조: ## 소제목(질문형, 아주 짧게) 3~4개, 각 2~4문장(쉬운 말, 중학생도 알게, 문장 짧게) → '
                       '(편집자 견해가 주어졌을 때만) ## 편집자 생각 → ## 더 자세히. 더 자세히는 서술형 문단 없이 자료 나열식으로 ' + (r.get("detail_guide") or '1,000~1,600자: 표 1~2개(숫자 비교·쟁점 비교), ### 작은 제목 아래 짧은 항목 목록(핵심 사실, 쟁점별 양쪽 근거, 관련 법·제도, 일정, 용어 풀이 중 이슈에 맞는 것), 항목마다 한 줄. ') +
@@ -917,6 +919,7 @@ def write_post(site, res, d, topic):
         "meta_description": res.get("meta_description", ""), "hero_prompt": res.get("hero_prompt", ""), "thumb_text": res.get("thumb_text", ""),
         "category": res.get("category", ""), "kind": res.get("kind", ""), "summary": res.get("summary") or old.get("summary") or [],
         "conclusion": res.get("conclusion") or old.get("conclusion", ""),
+        "term_def": res.get("term_def") or old.get("term_def", ""),
         "opinion": old.get("opinion", ""),
         "photos": [{"file": f"photo{p['id']}.jpg", "alt": p.get("alt", ""), "prompt": p.get("prompt", ""), **({"real": True} if p.get("real") else {})} for p in res.get("photo_prompts") or []],
         "real_photos": res.get("real_photos") or old.get("real_photos") or [],
