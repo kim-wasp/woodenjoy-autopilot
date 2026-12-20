@@ -1,5 +1,13 @@
 {
-  "done": {},
+  "done": {
+    "mandoonews": {
+      "at": "2026-12-20T20:17:28+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    }
+  },
   "runs": [
     {
       "date": "2026-12-15",
@@ -59,6 +67,16 @@
       "followers": 579,
       "stopped": null,
       "note": "반하리 대상 없음(명단 1명 ohthisisgood_kr 이미 팔로잉, 최근 팔로워 모두 이미 팔로잉). 첫 모집 글에서 광고나 핫딜 계정이 많아 건너뛰어 인원이 모자라 두 번째 글 참여"
+    },
+    {
+      "date": "2026-12-20",
+      "comment": 1,
+      "follow": 14,
+      "like": 10,
+      "back": 8,
+      "followers": 587,
+      "stopped": null,
+      "note": "반하리 1명(mandoonews). 모집 글 댓글 단 사람 중 광고성(쿠팡 제휴, 유료 타로, 보험, 로또, 홍보 사이트) 6명과 이미 팔로잉 1명 건너뜀, 정치 글 계정은 하트 없이 팔로우만"
     }
   ],
   "shari": {
@@ -94,6 +112,10 @@
       "https://www.threads.com/@eagerbeaver1004/post/DhHvvf2k8KU": {
         "at": "2026-12-19T20:06:00+09:00",
         "text": "스하링~ 🌮"
+      },
+      "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "text": "임장 다니다 찾은 맛집이면 믿고 가도 되겠다ㅋㅋ 스하리 찍고 감"
       }
     },
     "followed": {
@@ -195,7 +217,7 @@
       "yul._.in.seoul": {
         "at": "2026-12-16T20:20:05+09:00",
         "from": "https://www.threads.com/@leekangmyoung/post/Dg_V6W9EjiT",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-20T20:17:28+09:00"
       },
       "no2kdj": {
         "at": "2026-12-16T20:20:05+09:00",
@@ -525,17 +547,17 @@
       "eagerbeaver1004": {
         "at": "2026-12-19T20:06:31+09:00",
         "from": "https://www.threads.com/@eagerbeaver1004/post/DhHvvf2k8KU",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-20T20:17:28+09:00"
       },
       "thehotel_sokcho": {
         "at": "2026-12-19T20:07:39+09:00",
         "from": "https://www.threads.com/@eagerbeaver1004/post/DhHvvf2k8KU",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-20T20:17:28+09:00"
       },
       "movieman.popcorn": {
         "at": "2026-12-19T20:10:27+09:00",
         "from": "https://www.threads.com/@eagerbeaver1004/post/DhHvvf2k8KU",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-20T20:17:28+09:00"
       },
       "ran_again": {
         "at": "2026-12-19T20:12:11+09:00",
@@ -545,11 +567,76 @@
       "dilute.k": {
         "at": "2026-12-19T20:13:26+09:00",
         "from": "https://www.threads.com/@eagerbeaver1004/post/DhHvvf2k8KU",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-20T20:17:28+09:00"
       },
       "medinics_": {
         "at": "2026-12-19T20:15:09+09:00",
         "from": "https://www.threads.com/@eagerbeaver1004/post/DhHvvf2k8KU",
+        "followed_back_at": null
+      },
+      "realtorrrr_": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
+        "followed_back_at": "2026-12-20T20:17:28+09:00"
+      },
+      "g3polder": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
+        "followed_back_at": "2026-12-20T20:17:28+09:00"
+      },
+      "hankuiae54": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
+        "followed_back_at": null
+      },
+      "hoosbongs": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
+        "followed_back_at": null
+      },
+      "namhaeajossi_": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
+        "followed_back_at": null
+      },
+      "_pharmsquare": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
+        "followed_back_at": null
+      },
+      "somaworks_studio": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
+        "followed_back_at": null
+      },
+      "location_hunter90": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
+        "followed_back_at": "2026-12-20T20:17:28+09:00"
+      },
+      "medical_sw_room": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
+        "followed_back_at": null
+      },
+      "canola.jin": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
+        "followed_back_at": null
+      },
+      "jieun4158": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
+        "followed_back_at": null
+      },
+      "lm_dksoul": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
+        "followed_back_at": null
+      },
+      "doong.daddy": {
+        "at": "2026-12-20T20:17:28+09:00",
+        "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
         "followed_back_at": null
       }
     }
