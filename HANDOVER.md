@@ -404,3 +404,4 @@
 - 3) sisibibinote build.py: /glossary/ 정치 용어 사전(제목 'OO 뜻/절차' 또는 term, 정의는 term_def → 없으면 conclusion), 메뉴/푸터/사이트맵/글 끝 링크. 정보에 hidden: true(noindex, 목록/사이트맵/사전 제외, 주소 유지), canonical: /posts/x/ 지원. 기존 14편에 term_def 직접 넣음
 - 2) 기존 글 보강 15편, canonical 3편, 숨김 15편은 목록 보내고 사장님 확인 대기
 - 4) 노션 할 일: 1/18 재신청 (재신청 전 점검)
+- 12/20 실행 완료: 숨김 15편, canonical 3편(탄핵 12/11, 12/12 → 12/7 / 인사청문회 12/16 → 11/25), 보강 15편(tools/sisibibi_upgrade.py, 보강본 status/sisibibi_upgrade/, Sonnet+웹검색, 출처 링크 Actions 에서 확인 후 404/나무위키/위키 제외, 글당 최대 12개). 탄핵 12/7 제목만 '헌재 심리 중'으로. 용어 사전 16개(term 추가: 선거비용 반환, 특검, 대통령 탄핵 정족수, 기초연금)
