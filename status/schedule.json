@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-20T21:32+09:00",
+  "updated": "2026-12-20T21:34+09:00",
   "items": [
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-26-issue-0745",
-      "title": "⚡ 육휴 중 세무사 합격 수기 논란, 일요일 2시간 육아에 갈린 반응",
-      "platform": "threads",
-      "at": "2026-11-26T08:22:11+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-11-24-doorlock-battery-replacement-warning-again",
-      "title": "도어락 건전지 교체했는데 또 삐삐? 충전지 1.2V면 그래요",
-      "platform": "blog",
-      "at": "2026-11-26T08:23:10+09:00",
-      "state": "done",
-      "url": "https://blog.naver.com/cafe_peanut/224492549368"
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-26-issue-0745",
-      "title": "⚡ 美 과잉생산 관세안: 韓 15% 상한 유지, 25% 인상 여지",
-      "platform": "threads",
-      "at": "2026-11-26T08:24:27+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
@@ -1778,6 +1748,35 @@
       "title": "인사청문회 뜻, 장관은 '통과'가 없어요: 4시간 만에 임명된 이유",
       "platform": "threads",
       "at": "2026-12-20T20:02:52+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-20-issue-1717",
+      "title": "⚡ 퇴근 후 SNS 글로 해고된 79세 미국 공무원, 6억 합의",
+      "platform": "threads",
+      "at": "2026-12-20T21:33:40+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-20-issue-2059",
+      "title": "⚡ 우울증 진단서 3번 냈는데 병가 불승인, 울산시설공단 형평성 논란",
+      "platform": "threads",
+      "at": "2026-12-20T21:34+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-20-issue-0701",
+      "title": "⚡ 서울 집값 97주 만에 하락 전환인데 월세는 1년 새 15.1% 올랐다",
+      "platform": "threads",
+      "at": "2026-12-20T21:34:21+09:00",
       "state": "done",
       "url": null
     },

@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 퇴근 후 SNS 글로 해고된 79세 미국 공무원, 6억 합의",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -57,5 +57,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-20T21:33+09:00",
+  "published": {
+    "threads": [
+      "18220468390366572",
+      "18120768503184358"
+    ],
+    "threads_at": "2026-12-20T21:33:40+09:00"
   }
 }
