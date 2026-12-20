@@ -417,3 +417,8 @@
 - site.json title_edge: woodenjoy=strong(네이버 홈피드, 더 세게), sisibibi/forsmartlife/infobay(myinfobay)=sharp(찾는 말 앞 + 갈등/반전/손해, 본문이 바로 답하는 것만). generate.py TITLE_EDGE 가 TITLE_GUIDE 뒤에 붙음. 본문 말투는 그대로
 - 투표 문장 더 세게: 시시비비 poll_statement 지시, 커먼센스 카드 collect 지시
 - 스레드 첫 줄은 기존 방침(conflict/strong) 그대로
+
+## 12/21 사고: 임팩드릴 글(12/16 승인, 12/21 08:25 발행) 쿠팡 링크가 안 보임
+- 원인: 링크 2개가 목록(- ) 줄 안에만 있었고, publish.py 는 목록·표 줄의 쿠팡 링크엔 상품 카드(@card)를 안 붙였음 → 네이버에선 작은 글자 링크뿐. 12/1 현관문 가스켓 글도 같은 상태
+- 고침: 목록·표가 끝나는 자리에 카드 붙임. 발행 직전 관문 naver_gate: (1) buy/tool 글이나 coupang_wish 있는 글은 쿠팡 링크 1개 이상 (2) 링크 있으면 @card 1개 이상 (3) 대가성 문구가 맨 앞에 그대로, 한 번만. 어기면 발행 안 하고 휴대폰 알림. 링크 0개면 먼저 cp_fallback 이 확인된 링크 목록에서 메인 검색어와 맞는 상품을 '이 글에 쓴 준비물'에 넣음(보조 검색어는 엉뚱한 상품이 걸려 안 씀)
+- 같은 주제 중복: 2026-12-16-impact-drill-vs-hammer-drill-concrete (ready, 미발행), 12/14 drill-bit-types 와도 겹침

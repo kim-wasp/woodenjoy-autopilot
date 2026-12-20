@@ -132,6 +132,67 @@ def post_link_ok(site, d, post):
     return True
 
 
+NEED_CP_KINDS = ("buy", "tool")
+
+
+def cp_fallback(site, post, text):
+    """쿠팡이 들어가야 하는 글인데 링크가 0개면, 이미 확인해 둔 쿠팡 링크 목록에서 이 글 검색어와 맞는 상품을 찾아
+    '이 글에 쓴 준비물' 칸 + 상품 카드로 넣어요 (API 없이). 못 찾으면 그대로 두고 아래 관문에서 멈춰요."""
+    if re.search(r"https://link\.coupang\.com/", text) or not (post.get("kind") in NEED_CP_KINDS or post.get("coupang_wish")):
+        return text
+    import coupang
+    from generate import coupang_items
+    kws = [((post.get("keywords") or {}).get("main") or "")]  # 보조 검색어까지 쓰면 엉뚱한 상품(드릴 글에 건전지)이 걸려요
+    got = []
+    for it in coupang_items(site):
+        nm = it.get("picked") or it.get("name") or ""
+        if any(k and coupang.relevant(nm, k) for k in kws) and it["url"] not in [g["url"] for g in got]:
+            got.append({"name": it.get("name") or nm, "url": it["url"]})
+        if len(got) >= 2:
+            break
+    if not got:
+        return text
+    disc = ((site.get("monetization") or {}).get("coupang") or {}).get("disclosure", "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.")
+    rows = "\n\n".join(f"👉 [{g['name']} 가격, 후기 보기]({g['url']})\n\n@card({g['url']})" for g in got)
+    block = "## 이 글에 쓴 준비물\n\n" + rows + "\n\n"
+    i = text.find("## 자주 묻는 질문")
+    text = text[:i] + block + text[i:] if i >= 0 else text.rstrip() + "\n\n" + block
+    if disc not in text:
+        text = f"**{disc}** {{.size=19 .color=#e7000b}}\n\n" + text
+    log(f"  쿠팡 링크가 없어 확인된 목록에서 {len(got)}개 넣음: " + ", ".join(g["name"] for g in got))
+    return text
+
+
+def naver_gate(site, post, text):
+    """12/21 사장님: 새 규칙을 넣으면서 기존 규칙이 빠지면 안 돼요 → 네이버 발행 직전 마지막 관문.
+    지켜야 할 기존 규칙을 여기서 한 번 더 확인하고, 하나라도 어기면 발행하지 않고 멈춰요 (관리화면 실패 + 휴대폰 알림)."""
+    cp = ((site.get("monetization") or {}).get("coupang") or {})
+    if not cp.get("enabled"):
+        return
+    links = set(re.findall(r"https://link\.coupang\.com/[^\s)\]]+", text))
+    bad = []
+    if (post.get("kind") in NEED_CP_KINDS or post.get("coupang_wish")) and not links:
+        bad.append("쿠팡 상품이 들어가야 하는 글(구매 가이드, 공구 사용법)인데 쿠팡 링크가 0개")
+    if links:
+        if text.count("@card(") < 1:
+            bad.append("쿠팡 링크가 있는데 상품 카드(@card)가 하나도 없어 눈에 안 띔")
+        disc = cp.get("disclosure", "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.")
+        head = text[:400]
+        if disc not in head:
+            bad.append("쿠팡 대가성 문구가 글 맨 앞에 쿠팡이 준 문구 그대로 없음")
+        if text.count(disc) > 1:
+            bad.append("쿠팡 대가성 문구가 두 번 이상")
+    if bad:
+        msg = f"{post.get('title', '')}\n" + "\n".join("- " + b for b in bad)
+        try:  # 휴대폰 알림 (관리화면 홈에도 실패로 떠요)
+            sys.path.insert(0, str(ROOT / "tools"))
+            import todo
+            todo.ntfy("네이버 발행 멈춤: 규칙 위반", msg, prio=4)
+        except Exception as e:  # noqa: BLE001
+            log(f"  알림 못 보냄: {e}")
+        raise RuntimeError("발행 전 규칙 점검 실패 (발행 안 함): " + " / ".join(bad))
+
+
 def publish_naver(site, d, post, dry):
     import re
     if not dry:
@@ -156,14 +217,30 @@ def publish_naver(site, d, post, dry):
     text = re.sub(r"^[*_ ]*(이 포스팅은 쿠팡 파트너스 활동의 일환으로[^\n]*?)[*_ ]*$",
                   lambda m: f"**{m.group(1)}** {{.size=19 .color=#e7000b}}", text, count=1, flags=re.M)
     # 쿠팡 링크가 있는 문단 아래에 상품 이미지 카드(@card) 추가 → 눈에 잘 띄게 (네이버는 HTML 배너를 못 넣어요)
-    seen, lines = set(), []
+    # 12/21 사고: 링크가 목록(-)이나 표(|) 안에만 있으면 카드를 안 붙여서 본문에서 링크가 안 보였어요
+    #   (12/1 현관문 가스켓, 12/16 임팩드릴 글) → 목록·표가 끝나는 자리에 카드를 붙여요
+    seen, lines, wait = set(), [], []
+    def flush():
+        for u in wait:
+            lines.extend(["", f"@card({u})", ""])
+        wait.clear()
     for line in text.split("\n"):
+        in_block = line.lstrip().startswith(("-", "|", "*", "1.", "2.", "3.", "4.", "5."))
+        if wait and not in_block:
+            flush()
         lines.append(line)
         for u in re.findall(r"https://link\.coupang\.com/[^\s)\]]+", line):
-            if u not in seen and not line.lstrip().startswith(("-", "|")):
-                seen.add(u)
-                lines += ["", f"@card({u})", ""]
+            if u in seen:
+                continue
+            seen.add(u)
+            if in_block:
+                wait.append(u)
+            else:
+                lines.extend(["", f"@card({u})", ""])
+    flush()
     text = "\n".join(lines)
+    text = cp_fallback(site, post, text)
+    naver_gate(site, post, text)
     kw = post.get("keywords") or {}
     tags = [t.replace(" ", "") for t in [kw.get("main", "")] + kw.get("sub", []) if t][:10]
     cfg = site["blog"].get("naver", {})
