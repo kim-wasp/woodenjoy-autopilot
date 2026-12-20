@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 친정 한우로 차린 제사상, 남은 음식 챙긴 며느리에 시모 '복 도둑'",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -49,5 +49,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-21T08:25+09:00",
+  "published": {
+    "threads": [
+      "17995307439079328",
+      "18133220384477325"
+    ],
+    "threads_at": "2026-12-21T08:26:04+09:00"
   }
 }

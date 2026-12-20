@@ -1,7 +1,7 @@
 {
   "site": "sisibibi",
   "title": "⚡ 건보공단 특사경법 폐기 요구 집회: 의협 추산 1천 명, 경찰 추산 300명",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -65,5 +65,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-21T08:25+09:00",
+  "published": {
+    "threads": [
+      "18142816867640495",
+      "18085055678387011"
+    ],
+    "threads_at": "2026-12-21T08:26:28+09:00"
   }
 }
