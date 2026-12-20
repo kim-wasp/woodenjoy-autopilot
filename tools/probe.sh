@@ -1,10 +1,12 @@
 #!/bin/bash
-# 12/20 시시비비 독자 투표 붙이기 (한 번)
-set -e
-git clone -q "https://x-access-token:${SISIBIBI_TOKEN}@github.com/kim-wasp/sisibibinote.git" /tmp/sb
-python3 tools/sisibibi_polls.py /tmp/sb
-cd /tmp/sb && git config user.name "autopilot" && git config user.email "autopilot@users.noreply.github.com"
-git add -A static/js posts && git commit -qm "독자 투표 붙이기 (설정, 기존 글 투표 카드)" && git push -q && echo "사이트 반영 완료"
-cd - >/dev/null
-git config user.name "autopilot"; git config user.email "autopilot@users.noreply.github.com"
-git add content/sisibibi status/usage* 2>/dev/null; git commit -qm "시시비비 글 정보에 투표 카드 id" && git pull -q --rebase && git push -q && echo "스튜디오 반영 완료"
+# 12/20 독자 투표 문장 3개 고치기 (카드 표)
+python3 - <<'PY'
+import sys, json, requests
+sys.path.insert(0, "engine")
+import polls
+from common import load_site
+db = polls._db(load_site("sisibibi"))
+for cid, st in json.load(open("status/poll_fix.json")).items():
+    r = requests.patch(f"{db.url}/cards", headers=db.h, params={"id": f"eq.{cid}", "category": "eq.시시비비"}, json={"statement": st}, timeout=30)
+    print("FIX", cid, r.status_code)
+PY
