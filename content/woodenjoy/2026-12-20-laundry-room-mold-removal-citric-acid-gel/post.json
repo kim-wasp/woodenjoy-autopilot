@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-20-laundry-room-mold-removal-citric-acid-gel",
   "site": "woodenjoy",
   "title": "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-20T20:27+09:00",
   "requested_topic": "",
   "keywords": {
@@ -276,7 +276,7 @@
     "usd": 2.3983,
     "claude_usd": 1.6361,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 2.3983,
     "total_krw": 3360,
