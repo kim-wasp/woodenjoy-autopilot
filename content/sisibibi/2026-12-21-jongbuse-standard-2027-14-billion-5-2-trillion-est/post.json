@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-21-jongbuse-standard-2027-14-billion-5-2-trillion-est",
   "site": "sisibibi",
   "title": "종부세 기준 바뀌면 내 세금은? 5.2조 추계가 말 안 해 주는 것",
-  "status": "ready",
+  "status": "published",
   "created_at": "2026-12-21T09:24+09:00",
   "requested_topic": "종부세 개정, 5년간 세수 5.2조 원 늘어난다는 국회예산정책처 추계의 뜻",
   "keywords": {
@@ -328,7 +328,13 @@
   "published": {
     "blog": "posts/2026-12-21-jongbuse-standard-2027-14-billion-5-2-trillion-est",
     "blog_url": "https://sisibibinote.kr/posts/jongbuse-standard-2027-14-billion-5-2-trillion-est/",
-    "blog_at": "2026-12-21T12:02:11+09:00"
+    "blog_at": "2026-12-21T12:02:11+09:00",
+    "threads": [
+      "18441409720147254",
+      "17885330400546946",
+      "18061500281577779"
+    ],
+    "threads_at": "2026-12-21T20:02:52+09:00"
   },
   "poll_id": "SBB-26"
 }
