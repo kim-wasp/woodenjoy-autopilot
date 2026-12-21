@@ -1,0 +1,13 @@
+[정치 (시시비비노트)] 글 만들기 시작 · 주제: 한국은행 지방 이전, 공공기관 이전 대상에 한은도 들어갈까? 청와대 '독립성 무관' 입장
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 624): ```json
+{"titles": [{"i": 0, "score": 7, "why": "검색어·숫자(1조, 8년)·간극이 있으나 1조는 세종 이전 비용, 8년은 신축 기간이라 두 수치가 한 문장에 섞여 있어 정확성이 떨어짐"}, {"i": 1, "score": 7, "why": "검색어 포함, 법 개정 필요성은 본문과 맞지만 숫자·장면이 없고 손해감 자극도 약함"}, {"i": 2, "score": 8, "why": "OECD 38개국 중 36곳이라는 구체 숫자와 '인데'에서 끊는 간극이 좋고 본문 사실과 일치"}, {"i": 3,
+  출력 한도를 6000로 늘려 다시 받아요
+  채점관: 제목 9점, 그대로
+  채점관: 스레드 첫 줄 바꿈 (6점 → 8점) 한은 이전 헷갈리는 사람 모여 봐 → 한은 서울 떠나면 독립성 훼손이야?
+  대표 이미지 생성 (gemini)
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  비용 추정(누적): Claude $0.677 · Google AI Studio 94원
+완료: content/sisibibi/2026-12-21-bank-of-korea-relocation-second-public-institution · 점검 통과
+::set-output-dir::content/sisibibi/2026-12-21-bank-of-korea-relocation-second-public-institution
+이번 작업 비용(추정) [sisibibi / 글 만들기]: Claude $0.677 · Google AI Studio 94원
