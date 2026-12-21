@@ -689,6 +689,32 @@
       "picked": "크린위즈 멀티 코팅 곰팡이 방지 코팅스프레이 300ml",
       "price": 49800,
       "rocket": false
+    },
+    {
+      "key": "post-23",
+      "name": "디지털 온습도계",
+      "search": "디지털 온습도계 탁상용",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8365173203&itemId=24168386567&vendorItemId=91186653848&traceid=V0-153-8d07309ad366f7b2&clickBeacon=62cb0ac0-fd2f-11f1-8aa0-00d189ca7b9d%7E3&requestid=20261221201218741198307526&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (12/21) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-21-built-in-closet-mold-back-wall",
+      "after": "방 습도가 60%를 넘는지 숫자로 보는 용도예요",
+      "site": "woodenjoy",
+      "picked": "카스 디지털 온습도계 T037, 1개, 블랙",
+      "price": 10600,
+      "rocket": true
+    },
+    {
+      "key": "post-24",
+      "name": "옷장용 걸이형 제습제",
+      "search": "옷장 걸이형 제습제",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=6386250671&itemId=19157026030&vendorItemId=88549392868&traceid=V0-153-49a3427298ec39a4&clickBeacon=632056b0-fd2f-11f1-83c1-b63a39d521d6%7E3&requestid=20261221201219247255794416&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (12/21) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-21-built-in-closet-mold-back-wall",
+      "after": "장 안 습기를 줄이는 보조 수단이에요",
+      "site": "woodenjoy",
+      "picked": "물먹는뽀송 매일매일이 뽀송한 옷장용 옷걸이형 제습제 본품, 400g, 12개",
+      "price": 15400,
+      "rocket": true
     }
   ]
 }
