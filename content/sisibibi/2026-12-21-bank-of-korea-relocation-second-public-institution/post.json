@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-21-bank-of-korea-relocation-second-public-institution",
   "site": "sisibibi",
   "title": "한국은행 지방 이전, 한은 추산 1조·8년인데 청와대는 '독립성 무관'",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-21T23:19+09:00",
   "requested_topic": "한국은행 지방 이전, 공공기관 이전 대상에 한은도 들어갈까? 청와대 '독립성 무관' 입장",
   "keywords": {
@@ -285,7 +285,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -330,7 +330,7 @@
     "usd": 1.0278,
     "claude_usd": 0.6774,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 1.0278,
     "total_krw": 1440,
