@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-20",
- "period": "2026-11-20 ~ 2026-12-19",
+ "updated": "2026-12-21",
+ "period": "2026-11-21 ~ 2026-12-20",
  "total_30d": {
-  "click": 25,
+  "click": 26,
   "order": 5,
   "cancel": 0,
   "commission": 4647.0,
@@ -112,6 +112,14 @@
    "cancel": 0,
    "commission": 0.0,
    "gmv": 0.0
+  },
+  {
+   "date": "20261220",
+   "click": 1,
+   "order": 0,
+   "cancel": 0,
+   "commission": 0.0,
+   "gmv": 0.0
   }
  ],
  "orders": [
@@ -205,7 +213,7 @@
    "commission": 0
   },
   "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터": {
-   "clicks": 3,
+   "clicks": 4,
    "orders": 0,
    "commission": 0
   },
