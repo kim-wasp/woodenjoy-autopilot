@@ -62,7 +62,7 @@ def items():
     for host, x in (ix.get("ads_mismatch") or {}).items():
         out.append({"id": "ads-" + host, "title": f"{host} 애드센스 번호가 섞임: {', '.join(x['found'])}", "how": f"맞는 번호는 {x['want']}. Claude 에게 알려 주세요", "urgent": True})
     for sid, m in (ix.get("sitemap_missing") or {}).items():
-        out.append({"id": "sitemap-" + sid, "title": f"{sid} 사이트맵에 최근 글 {len(m)}편이 빠짐", "how": "워드프레스면 Rank Math → 사이트맵 설정 → 사이트당 링크 수를 1 바꿔 저장, 설정 → 고유주소 저장. Claude 에게 알려 주세요", "urgent": True})
+        out.append({"id": "sitemap-" + sid, "title": f"{sid} 사이트맵에 최근 글 {len(m)}편이 빠짐", "how": WP_SITEMAP_HOW if sid in WP_SITES else "Claude 에게 알려 주세요 (사장님이 할 일은 없어요. 사이트 프로그램 쪽에서 고쳐요)", "urgent": True})
     exp = (ROOT / "topics/experience.md").read_text(encoding="utf-8") if (ROOT / "topics/experience.md").exists() else ""
     wait = re.findall(r"^## (E\d+[^\n]*)\(사장님 확인 대기\)", exp, re.M)
     if wait:
@@ -78,6 +78,12 @@ def items():
             out.append({"id": "m:" + m["id"], "title": m["title"], "how": m.get("how", ""), "manual": True, "added": m.get("added")})
     return out
 
+
+# 12/21: 사이트맵 안내를 사이트 종류별로. 워드프레스는 forsmartlife 하나뿐이에요
+#   시시비비(sisibibinote.kr) = 정적 사이트 (저장소 kim-wasp/sisibibinote, Cloudflare), myinfobay = 커먼센스 Next.js (Vercel)
+WP_SITES = {p.parent.name for p in (ROOT / "sites").glob("*/site.json") if not p.parent.name.startswith("_")
+            and ((j(f"sites/{p.parent.name}/site.json", {}) or {}).get("blog") or {}).get("platform") == "wordpress"}
+WP_SITEMAP_HOW = "워드프레스 관리자 → Rank Math → 사이트맵 설정 → 사이트당 링크 수를 1 바꿔 저장, 설정 → 고유주소 저장. 그래도 남으면 Claude 에게 알려 주세요"
 
 DAILY = [
     {"time": "20:40~22:30", "title": "컴퓨터, 크롬, Claude 데스크톱 앱 켜 두기 (서이추 20:43, 우드엔조이 반하리 21:43, 시시비비 스하리 22:13)",

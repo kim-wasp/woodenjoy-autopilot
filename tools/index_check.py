@@ -179,6 +179,28 @@ ADS_PUB = {"forsmartlife.com": "pub-5200246837055912", "sisibibinote.kr": "pub-5
 ADS_IGNORE = {"pub-1226089826247541"}  # 워드프레스 Site Kit 플랫폼 번호 (정상)
 
 
+_EXCL = {}
+
+
+def excluded(url):
+    """12/21: 일부러 검색에서 뺀 글(시시비비 지나간 뉴스 noindex 15편, 대표 글로 canonical 3편)은
+    사이트맵 누락·색인 요청 목록에서 빼요. 페이지의 robots noindex / 다른 주소 canonical 로 판단"""
+    if url in _EXCL:
+        return _EXCL[url]
+    why = ""
+    try:
+        h = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0"}).text[:60000]
+        if re.search(r'<meta[^>]+name="robots"[^>]+noindex', h, re.I):
+            why = "noindex"
+        m = re.search(r'<link[^>]+rel="canonical"[^>]+href="([^"]+)"', h, re.I)
+        if m and m.group(1).rstrip("/") != url.rstrip("/"):
+            why = why or "canonical"
+    except Exception:  # noqa: BLE001
+        pass
+    _EXCL[url] = why
+    return why
+
+
 def ads_check():
     bad = {}
     for host, want in ADS_PUB.items():
@@ -261,6 +283,9 @@ def main():
     for url, r in data["posts"].items():
         if r.get("age", 0) < LATE_DAYS or r.get("age", 0) > 90:
             continue
+        if "blog.naver.com" not in url and (r.get("excluded") or excluded(url)):
+            r["excluded"] = r.get("excluded") or excluded(url)
+            continue
         g, n = r.get("google") or {}, r.get("naver") or {}
         own = "blog.naver.com" not in url
         if own and g.get("checked") and not g.get("ok") and not r.get("g_requested"):
@@ -280,7 +305,7 @@ def main():
         sm = sitemap_urls(home)
         if sm is None:
             continue
-        m = [u for u, r in data["posts"].items() if r["site"] == sid and r.get("age", 0) >= 1 and u.rstrip("/") not in sm]
+        m = [u for u, r in data["posts"].items() if r["site"] == sid and r.get("age", 0) >= 1 and u.rstrip("/") not in sm and not excluded(u)]
         if m:
             miss[sid] = m
             print(f"  사이트맵에 빠진 글 {sid}: {len(m)}편")

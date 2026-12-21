@@ -429,3 +429,9 @@
 - 12/20 21:33 이후 관리화면에서 들어온 만들기 실행이 GitHub 에 하나도 없음(취소된 실행도 없음). 원인 못 찾음(Vercel 로그 볼 수 없음). 견해 글도 어디에도 저장 안 됨
 - 대책: run.js 가 실행 전에 requests/<id>.json 에 요청(사이트, 주제, 견해, 메모)을 먼저 저장 → 실행(inputs.req) → 워크플로 끝에서 성공이면 지우고 실패면 last_error 기록. tick.js 가 20분 넘게 남은 요청을 최대 3번 다시 시작. 만들기 화면 위에 '진행 중인 만들기 요청' 표시
 - 12/21 12:53 사장님 승인: 12/8 세면대(224510991445), 12/13 제습기(224516574307), 12/14 드릴비트(224519874493) 원고 표시([구분선]→---, [형광]→굵게, [표 서식] 삭제) 고침. 다른 내용 그대로
+
+## 12/21 밤 '시시비비 사이트맵에 18편 빠짐' 거짓 경보
+- 18편 = 12/20 일부러 숨긴 15편(noindex) + 대표 글로 돌린 3편(canonical). 숨길 때 점검 도구(index_check)를 같이 안 고친 내 실수
+- todo.py 안내 문구가 워드프레스용 하나로 고정돼 있었음(12/3 forsmartlife 사이트맵 멈춤 때 만든 문구) → 사이트 종류별로: site.json blog.platform == wordpress(forsmartlife, itinfobay)만 Rank Math 안내, 나머지는 "Claude 에게 알려 주세요"
+- index_check.excluded(): 페이지의 noindex / 다른 주소 canonical 이면 사이트맵 누락, 색인 요청 목록에서 뺌. status/index.json 의 sisibibi 항목 지움
+- 사이트 종류: 우드엔조이=네이버 블로그(업리카 확장), 시시비비=정적 사이트(kim-wasp/sisibibinote → Cloudflare, build.py), myinfobay=커먼센스 Next.js(kim-wasp/commonsense → Vercel), forsmartlife=워드프레스
