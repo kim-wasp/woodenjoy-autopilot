@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T20:49:11+09:00",
+  "updated": "2026-12-21T20:47:55+09:00",
   "candidates": [
     {
       "blog": "kirkepick",
@@ -3804,6 +3804,186 @@
       "added": "2026-12-20T20:49:11+09:00",
       "at": "2026-12-20T20:49:11+09:00",
       "result": "pending"
+    },
+    {
+      "blog": "qorqnt",
+      "name": "엄마가 하는 일",
+      "url": "https://blog.naver.com/qorqnt",
+      "lastPostDate": "2026-12-21",
+      "posts": [
+        {
+          "title": "낡은 싱크대 그냥 쓰기 싫어서 \"이것만 손봤더니 새 주방 같아요\"",
+          "url": "https://blog.naver.com/qorqnt/224525360458"
+        }
+      ],
+      "why": "낡은 싱크대를 직접 손본 기록을 쓰는 엄마 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "거절됨",
+      "added": "2026-12-21T20:47:55+09:00",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "naver_follow_blocked"
+    },
+    {
+      "blog": "firs8750",
+      "name": "꼬봉엄마의일기",
+      "url": "https://blog.naver.com/firs8750",
+      "lastPostDate": "2026-12-21",
+      "posts": [
+        {
+          "title": "셀프 수리는 NO NO",
+          "url": "https://blog.naver.com/firs8750/224524988979"
+        }
+      ],
+      "why": "집 수리 이야기를 쓰는 개인 일기 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-21T20:47:55+09:00",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "euirime",
+      "name": "Have a kiho’ day.",
+      "url": "https://blog.naver.com/euirime",
+      "lastPostDate": "2026-12-21",
+      "posts": [
+        {
+          "title": "무인양품 20인치 캐리어 손잡이 부러짐 파손_ 부품 주문해 셀프 수리....",
+          "url": "https://blog.naver.com/euirime/224525448051"
+        }
+      ],
+      "why": "캐리어 손잡이를 부품 주문해 셀프 수리한 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "거절됨",
+      "added": "2026-12-21T20:47:55+09:00",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "naver_follow_blocked"
+    },
+    {
+      "blog": "osangsa47",
+      "name": "살다보니",
+      "url": "https://blog.naver.com/osangsa47",
+      "lastPostDate": "2026-12-21",
+      "posts": [
+        {
+          "title": "베란다 이중창 뽁뽁이 붙이기 전 닦을 곳, 유리 종류부터 봐요",
+          "url": "https://blog.naver.com/osangsa47/224521415155"
+        }
+      ],
+      "why": "창문 뽁뽁이 붙이기 등 겨울 집관리를 직접 쓰는 살림 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-21T20:47:55+09:00",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "hoholife-",
+      "name": "호호의 생활노트",
+      "url": "https://blog.naver.com/hoholife-",
+      "lastPostDate": "2026-12-21",
+      "posts": [
+        {
+          "title": "창문 뽁뽁이 붙였는데 자꾸 떨어져요 ｜물 하나로 10분, 제대로 붙이....",
+          "url": "https://blog.naver.com/hoholife-/224525507511"
+        }
+      ],
+      "why": "뽁뽁이 제대로 붙이기 등 생활 수리 팁을 쓰는 생활노트",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-21T20:47:55+09:00",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "jeongseo0",
+      "name": "살림 잘하는 집 | 청소·정리·육아 노트",
+      "url": "https://blog.naver.com/jeongseo0",
+      "lastPostDate": "2026-12-21",
+      "posts": [
+        {
+          "title": "세탁기 고무패킹 곰팡이 제거, 6시 방향 홈부터 닦아요",
+          "url": "https://blog.naver.com/jeongseo0/224524301625"
+        }
+      ],
+      "why": "청소·정리·육아를 직접 해 보고 쓰는 살림 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-21T20:47:55+09:00",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "cs10hei",
+      "name": "서윤의 취향과 살림 노트",
+      "url": "https://blog.naver.com/cs10hei",
+      "lastPostDate": "2026-12-21",
+      "posts": [
+        {
+          "title": "수건 쉰내 없애는 법 3단계 | 이틀 만에 냄새 났다면 세탁기 탓 아닙....",
+          "url": "https://blog.naver.com/cs10hei/224525476040"
+        }
+      ],
+      "why": "수건 쉰내 잡기 등 살림 경험을 쓰는 개인 살림 노트",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-21T20:47:55+09:00",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "jujg2118",
+      "name": "토마랑 엄마랑❤️",
+      "url": "https://blog.naver.com/jujg2118",
+      "lastPostDate": "2026-12-21",
+      "posts": [
+        {
+          "title": "아기 놀이매트 청소, 접힌 틈과 뒷면까지 관리하는 현실 루틴 총정....",
+          "url": "https://blog.naver.com/jujg2118/224525365338"
+        }
+      ],
+      "why": "아기 놀이매트 청소 루틴을 쓰는 육아 살림 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-21T20:47:55+09:00",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "binuspawar",
+      "name": ">_</♡",
+      "url": "https://blog.naver.com/binuspawar",
+      "lastPostDate": "2026-12-21",
+      "posts": [
+        {
+          "title": "수저 서랍 정리 전후, 물빠짐 수저통 하나로 뽀송하게 보관해요",
+          "url": "https://blog.naver.com/binuspawar/224525499509"
+        }
+      ],
+      "why": "수저 서랍 정리 전후를 직접 보여 주는 살림 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-21T20:47:55+09:00",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "kaol613",
+      "name": "미리 알면 덜 고생하는 생활노트",
+      "url": "https://blog.naver.com/kaol613",
+      "lastPostDate": "2026-12-21",
+      "posts": [
+        {
+          "title": "겨울철 난방비 절약, 요즘 우리 집에서 신경 쓰는 몇 가지",
+          "url": "https://blog.naver.com/kaol613/224525539803"
+        }
+      ],
+      "why": "우리 집 난방비 절약 경험을 쓰는 생활노트",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-21T20:47:55+09:00",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
     }
   ],
   "history": [
@@ -5065,6 +5245,66 @@
       "blog": "stiven_juns",
       "name": "살림육아연구소",
       "at": "2026-12-20T20:49:11+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "qorqnt",
+      "name": "엄마가 하는 일",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "naver_follow_blocked"
+    },
+    {
+      "blog": "firs8750",
+      "name": "꼬봉엄마의일기",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "euirime",
+      "name": "Have a kiho’ day.",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "naver_follow_blocked"
+    },
+    {
+      "blog": "osangsa47",
+      "name": "살다보니",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "hoholife-",
+      "name": "호호의 생활노트",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "jeongseo0",
+      "name": "살림 잘하는 집 | 청소·정리·육아 노트",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "cs10hei",
+      "name": "서윤의 취향과 살림 노트",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "jujg2118",
+      "name": "토마랑 엄마랑❤️",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "binuspawar",
+      "name": ">_</♡",
+      "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "kaol613",
+      "name": "미리 알면 덜 고생하는 생활노트",
+      "at": "2026-12-21T20:47:55+09:00",
       "result": "pending"
     }
   ]
