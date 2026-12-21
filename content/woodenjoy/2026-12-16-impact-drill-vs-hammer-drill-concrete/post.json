@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-16-impact-drill-vs-hammer-drill-concrete",
   "site": "woodenjoy",
   "title": "해머드릴 임팩드릴 차이, 임팩드릴 샀는데 알고 보니 드라이버?",
-  "status": "ready",
+  "status": "held",
   "created_at": "2026-12-16T23:36+09:00",
   "requested_topic": "임팩드릴 해머드릴 차이, 콘크리트에 임팩 쓰면 생기는 일",
   "keywords": {
@@ -268,5 +268,6 @@
     "total_krw": 5840,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-16T23:45+09:00"
+  "approved_at": "2026-12-16T23:45+09:00",
+  "held_reason": "2026-12-21 사장님: 같은 주제 중복(12/16 임팩드릴 해머드릴 차이 글이 12/21 발행됨, 12/14 드릴비트 글과도 겹침) → 발행 안 함"
 }

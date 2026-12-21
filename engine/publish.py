@@ -135,6 +135,19 @@ def post_link_ok(site, d, post):
 NEED_CP_KINDS = ("buy", "tool")
 
 
+MARKER_LEFT = re.compile(r"\[(?:/?인용구[^\]]*|/?형광|구분선|표 서식[^\]]*|표 이미지 후보|이미지:[^\]]*|사진:[^\]]*|쿠팡:[^\]]*)\]")
+
+
+def naver_markers(text):
+    """12/21: 원고 표시 형식([구분선], [형광], [인용구-팁] 등)이 네이버에 글자 그대로 보인 글이 있었어요
+    (12/1 현관문 패킹 글 등) → 네이버 형식으로 바꾸고, 남은 게 있으면 아래 관문에서 멈춰요"""
+    text = re.sub(r"^[ \t]*\[구분선\][ \t]*$", "---", text, flags=re.M)
+    text = re.sub(r"^[ \t]*\[표 서식[^\]]*\][ \t]*\n?", "", text, flags=re.M)
+    text = re.sub(r"\[형광\](.+?)\[/형광\]", lambda m: f"**{m.group(1).strip()}**", text, flags=re.S)
+    text = re.sub(r"^[ \t]*\[인용구[^\]]*\](.+?)\[/인용구\][ \t]*$", lambda m: "> " + " ".join(m.group(1).split()), text, flags=re.M | re.S)
+    return text
+
+
 def cp_fallback(site, post, text):
     """쿠팡이 들어가야 하는 글인데 링크가 0개면, 이미 확인해 둔 쿠팡 링크 목록에서 이 글 검색어와 맞는 상품을 찾아
     '이 글에 쓴 준비물' 칸 + 상품 카드로 넣어요 (API 없이). 못 찾으면 그대로 두고 아래 관문에서 멈춰요."""
@@ -182,6 +195,9 @@ def naver_gate(site, post, text):
             bad.append("쿠팡 대가성 문구가 글 맨 앞에 쿠팡이 준 문구 그대로 없음")
         if text.count(disc) > 1:
             bad.append("쿠팡 대가성 문구가 두 번 이상")
+    left = sorted(set(MARKER_LEFT.findall(text)))
+    if left:
+        bad.append("원고 표시 형식이 글자 그대로 남음: " + ", ".join(left[:4]))
     if bad:
         msg = f"{post.get('title', '')}\n" + "\n".join("- " + b for b in bad)
         try:  # 휴대폰 알림 (관리화면 홈에도 실패로 떠요)
@@ -239,6 +255,7 @@ def publish_naver(site, d, post, dry):
                 lines.extend(["", f"@card({u})", ""])
     flush()
     text = "\n".join(lines)
+    text = naver_markers(text)
     text = cp_fallback(site, post, text)
     naver_gate(site, post, text)
     kw = post.get("keywords") or {}
