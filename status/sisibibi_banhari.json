@@ -111,6 +111,16 @@
       "followers": 38,
       "stopped": null,
       "note": "정시 실행 때 크롬 연결이 안 돼 멈췄다가 사장님이 연결한 뒤 다시 함. 12/20 사장님 결정으로 하루 팔로우 10~15명. 모집 글 댓글러 중 mood.sunny, 100bubu_hani, bat.9229732, elast0418, eun991231 은 판매나 홍보 계정이라 건너뜀"
+    },
+    {
+      "date": "2026-12-21",
+      "comment": 0,
+      "follow": 0,
+      "like": 0,
+      "back": 4,
+      "followers": 46,
+      "stopped": null,
+      "note": "최근 6일(12/15~12/20) 연속 댓글이라 오늘은 스하리 쉬고 반하리만. follow_back 5명(gift_mung_, jclee_zip, life_ten_, carenote.pick, gremlin_devil)은 이미 팔로잉, 팔로워 46명 모두 이미 팔로잉이라 새로 누른 것 없음"
     }
   ],
   "shari": {
@@ -363,17 +373,17 @@
       "fireroutine": {
         "at": "2026-12-20T22:26:00+09:00",
         "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-21T22:25:00+09:00"
       },
       "hyajyun_25": {
         "at": "2026-12-20T22:27:00+09:00",
         "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-21T22:25:00+09:00"
       },
       "daisy_.my": {
         "at": "2026-12-20T22:28:00+09:00",
         "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-21T22:25:00+09:00"
       },
       "onul_mundeuk": {
         "at": "2026-12-20T22:29:00+09:00",
@@ -398,7 +408,7 @@
       "dlwl371811": {
         "at": "2026-12-20T22:39:00+09:00",
         "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-21T22:25:00+09:00"
       },
       "otlab.official": {
         "at": "2026-12-20T22:41:00+09:00",
