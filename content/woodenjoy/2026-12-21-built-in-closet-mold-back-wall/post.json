@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-21-built-in-closet-mold-back-wall",
   "site": "woodenjoy",
   "title": "붙박이장 곰팡이, 장 안만 닦나요? 뒤 벽 0.93㎡ 넘으면 셀프 무리",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-21T20:13+09:00",
   "requested_topic": "",
   "keywords": {
@@ -269,7 +269,7 @@
     "usd": 2.2194,
     "claude_usd": 1.467,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 2.2194,
     "total_krw": 3110,
