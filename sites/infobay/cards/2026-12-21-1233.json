@@ -1,0 +1,157 @@
+{
+  "created": "2026-12-21T12:33+09:00",
+  "table": "cards",
+  "fields": [
+    "statement",
+    "track",
+    "category",
+    "region_scope",
+    "locale",
+    "source",
+    "correct_answer",
+    "is_event",
+    "status"
+  ],
+  "items": [
+    {
+      "row": {
+        "statement": "관리비를 내는 입주민 아이만 단지 놀이터를 써야 한다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "서울 반포의 고가 아파트 두 단지가 어린이 놀이터 이용 문제로 갈등을 빚었고, 애꿎은 아이들만 피해를 본다는 지적이 나왔다.",
+      "source": {
+        "title": "'국평 50억' 반포 아파트 단지 간 갈등에…불똥 튄 아이들",
+        "url": "https://view.asiae.co.kr/article/2026121616483960596"
+      },
+      "why": "관리비를 낸 사람이 우선이라는 쪽과 아이 놀이터까지 막는 건 야박하다는 쪽이 갈립니다. 손해 보는 쪽은 관리비를 낸 입주민 아이일 수도, 옆 단지 아이일 수도 있습니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "아파트 단지 안 길은 입주민 땅이니 외부인 통행을 막아도 된다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "한 아파트가 쓰레기 투기 등을 이유로 담장을 세우자 이웃 아파트도 출입을 제한했고, 모든 단지가 그러면 이웃 시설과 보행로를 쓸 수 없게 된다.",
+      "source": {
+        "title": "반포 천룡인 아파트 전쟁…분쟁 원인 거슬러 올라가 보니 ‘판레기’ 때문?",
+        "url": "https://weekly.khan.co.kr/article/202612142128011"
+      },
+      "why": "내 재산과 안전을 지킬 권리를 앞세우는 쪽과 동네 길은 함께 쓰는 것이라는 쪽이 부딪칩니다. 막으면 통행이 불편해지는 쪽은 인근 주민과 등하교하는 아이들입니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "아파트는 배달 오토바이가 단지 안으로 못 들어오게 막는 게 맞다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "서울 강남의 한 아파트가 배달 오토바이 출입을 막으면서 항의가 이어졌다.",
+      "source": {
+        "title": "'국평 50억' 반포 아파트 단지 간 갈등에…불똥 튄 아이들",
+        "url": "https://view.asiae.co.kr/article/2026121616483960596"
+      },
+      "why": "단지 안 아이들 안전과 소음을 먼저 따지는 입주민과, 배달 일을 하려면 들어가야 하는 라이더의 입장이 맞섭니다. 막히면 돌아가는 수고는 라이더가, 뚫리면 위험과 소음은 주민이 떠안습니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "아이 선물을 훤히 보이는 투명 비닐로 보낸 업체는 보상해야 한다",
+        "track": "NORM",
+        "category": "돈",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "아이들 몰래 준비한 크리스마스 선물이 투명 비닐에 담겨 배송되어 산타 이벤트를 준비하던 부모들이 당황했다.",
+      "source": {
+        "title": "크리스마스 선물 몰래 주문했는데 투명 비닐에 배송…부모들 '난감'",
+        "url": "https://m.news.nate.com/view/20261210n03021"
+      },
+      "why": "포장은 업체가 신경 써야 할 서비스라는 쪽과, 선물 숨기기는 부모가 알아서 할 일이라는 쪽으로 갈립니다. 손해는 부모가 보고, 비용 부담은 업체로 갑니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "부모가 인맥으로 자녀에게 기회를 열어주는 건 특혜가 아니라 부모 노릇이다",
+        "track": "NORM",
+        "category": "가정/가족",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "연예인 부모를 둔 덕에 일반 지망생보다 특별한 기회를 얻는 것 아니냐는 지적이 나왔다. 이 논쟁을 일반 가정의 상황으로 바꿔 썼습니다.",
+      "source": {
+        "title": "연예인 자녀 특혜 논란 터졌다…이지혜 딸, 리센느와 연말 합동무대 갑론을박[Oh!쎈 이슈]",
+        "url": "https://m.news.nate.com/view/20261220n09620"
+      },
+      "why": "자식에게 해줄 수 있는 걸 해주는 건 당연하다는 쪽과, 인맥 없는 아이만 손해라는 쪽으로 갈립니다. 손해 보는 쪽은 같은 기회를 얻기 어려운 또래입니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "상사의 폭언은 몰래 녹음해서라도 증거를 남겨야 한다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "한 제약 계열사 대표가 직원을 질책하며 욕설을 섞은 20분 분량의 녹취가 언론에 공개됐다. 회사는 그 대표의 직무를 정지했다.",
+      "source": {
+        "title": "제약업계 '갑질' 또 터졌다… 녹십자MS 대표 '폭언 녹취'에 직무정지",
+        "url": "https://www.ajunews.com/view/20261215100916233"
+      },
+      "why": "자기방어의 유일한 수단이라는 쪽과 동료 사이 신뢰를 깨는 행동이라는 쪽이 갈립니다. 녹음 없이 버티는 직원이 손해라는 시각과, 몰래 녹음당하는 직장 분위기가 모두에게 손해라는 시각이 맞섭니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "사내 갑질은 익명 커뮤니티에 폭로하는 게 가장 빠르다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "심야 소집 사태 이후 직장인 익명 커뮤니티를 중심으로 폭언과 인격 모독, 사직서 강요 등 추가 의혹이 잇따라 제기됐다. 다만 폭로 내용은 사실 미확인 상태다.",
+      "source": {
+        "title": "[주간핫이슈] 10년 만에 또 ‘갑질’ 논란…이해욱 DL그룹 회장, 제왕적 경영 도마 위",
+        "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197090"
+      },
+      "why": "내부 신고는 묻히기 쉬워서 공개 폭로가 먼저라는 쪽과, 사실이 아닌 글에 당하는 사람이 생긴다는 쪽이 갈립니다. 참고 일해 온 직원과, 확인 안 된 글로 평판을 잃을 수 있는 사람이 각각 손해를 봅니다.",
+      "status": "pending"
+    }
+  ]
+}
