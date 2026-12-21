@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-21T12:33+09:00",
+  "updated": "2026-12-21T12:53+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-26-issue-1129",
-      "title": "⚡ 한은 기준금리 3.25% 인상, 금통위 7명 중 2명은 동결 의견",
-      "platform": "threads",
-      "at": "2026-11-26T14:15:17+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
@@ -1828,6 +1818,16 @@
       "title": "결혼답례글 3일 vs 1주일, 안내 글마다 갈리는 기준",
       "platform": "threads",
       "at": "2026-12-21T12:33:04+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-21-issue-1141",
+      "title": "⚡ 공항버스 앞좌석에 신발째 발 올린 승객 논란, 의자 젖히기는 되나",
+      "platform": "threads",
+      "at": "2026-12-21T12:53:18+09:00",
       "state": "done",
       "url": null
     },

@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 공항버스 앞좌석에 신발째 발 올린 승객 논란, 의자 젖히기는 되나",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -49,5 +49,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-21T12:52+09:00",
+  "published": {
+    "threads": [
+      "17970885104981176",
+      "18138950692759733"
+    ],
+    "threads_at": "2026-12-21T12:53:18+09:00"
   }
 }
