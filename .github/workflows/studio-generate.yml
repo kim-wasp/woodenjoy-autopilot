@@ -13,6 +13,7 @@ on:
       view: { description: "편집자 견해 (정치 블로그: 사장님 의견을 바탕으로 글 쓰기)", required: false }
       mode: { description: "post / ideas / threads / thumb / opinion / polls", required: false, default: "post" }
       photos: { description: "사진으로 글쓰기: 관리화면에서 올린 사진 폴더 (uploads/...)", required: false }
+      req: { description: "관리화면 요청 기록 id (requests/<id>.json, 끝나면 지워요)", required: false }
 permissions:
   contents: write
   id-token: write  # Claude WIF (키 없이 단기 토큰)
@@ -203,6 +204,19 @@ jobs:
               sleep 5
             done
           done
+      - name: 요청 기록 정리 (만들기 끝나면 지우고, 실패면 남겨서 다시 시도)
+        if: always() && github.event.inputs.req != ''
+        env:
+          REQ: ${{ github.event.inputs.req }}
+          OK: ${{ job.status == 'success' && 'yes' || '' }}
+        run: |
+          f="requests/$REQ.json"
+          git fetch -q origin main && git checkout -q -B req-clean origin/main
+          [ -f "$f" ] || exit 0
+          git config user.name "studio"; git config user.email "studio@users.noreply.github.com"
+          if [ -n "$OK" ]; then git rm -q "$f" && git commit -qm "만들기 요청 끝: $REQ"
+          else python3 -c "import json,sys;p='$f';d=json.load(open(p));d['last_error']='실패 (실행 ${{ github.run_id }})';json.dump(d,open(p,'w'),ensure_ascii=False,indent=2)" && git add "$f" && git commit -qm "만들기 요청 실패 기록: $REQ"; fi
+          git push -q origin HEAD:main || (git pull -q --rebase origin main && git push -q origin HEAD:main) || true
       - name: 사용량 기록 저장
         if: always()
         run: bash tools/save_usage.sh

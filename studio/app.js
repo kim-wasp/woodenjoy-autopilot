@@ -144,8 +144,9 @@ async function viewReview(n) {
 async function viewCreate(pre = {}) {
   shell('create', loading());
   const st = (await sites()).filter((s) => s.enabled && !s.legacy && !s.id.startsWith('_'));
-  const { runs } = await api('run');
+  const { runs, pending = [] } = await api('run');
   $('#main').innerHTML = `<div class="page-h"><h1>글 만들기</h1></div>
+  ${pending.length ? `<div class="card" style="margin-bottom:12px"><h2>진행 중인 만들기 요청 (${pending.length})</h2><div class="list">${pending.map((r) => `<div class="item"><div class="t"><b>${esc(r.topic || '자동 주제')}</b><span class="small muted">${esc(r.site)} · ${fmt(r.at)} 요청 · ${r.tries}번째 시도${r.last_error ? ' · ' + esc(r.last_error) : ''}</span></div></div>`).join('')}</div><p class="small muted" style="margin-top:6px">끝나면 승인 대기로 가고 여기서 사라져요. 실패하면 자동으로 다시 시작해요(최대 3번).</p></div>` : ''}
   <div class="grid g2"><form class="card" id="cf">
     <label class="f"><span>사이트</span><select id="site">${st.map((s) => `<option value="${s.id}" ${pre.site === s.id ? 'selected' : ''}>${esc(s.name)}</option>`).join('')}</select></label>
     <label class="f"><span>주제나 제목 (비우면 검색량·시기를 보고 자동으로 골라요)</span><input type="text" id="topic" value="${esc(pre.topic || '')}" placeholder="예: 축의금 얼마가 적당할까"></label>
@@ -185,8 +186,8 @@ async function viewCreate(pre = {}) {
           photos = r.path;
         }
       }
-      await api('run', { method: 'POST', body: { site: $('#site').value, topic: $('#topic').value, notes: $('#cnotes').value, view: $('#view')?.value || '', photos } });
-      toast('만들기 시작! 5~10분 뒤 승인 대기를 확인하세요'); setTimeout(() => viewCreate(), 4000);
+      const rr = await api('run', { method: 'POST', body: { site: $('#site').value, topic: $('#topic').value, notes: $('#cnotes').value, view: $('#view')?.value || '', photos } });
+      toast(rr && rr.message ? rr.message : '만들기 시작! 5~10분 뒤 승인 대기를 확인하세요'); setTimeout(() => viewCreate(), 4000);
     } catch (e2) { if (e2.message !== 'login') toast(e2.message); }
   };
 }
