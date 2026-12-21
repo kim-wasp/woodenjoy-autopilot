@@ -77,6 +77,16 @@
       "followers": 587,
       "stopped": null,
       "note": "반하리 1명(mandoonews). 모집 글 댓글 단 사람 중 광고성(쿠팡 제휴, 유료 타로, 보험, 로또, 홍보 사이트) 6명과 이미 팔로잉 1명 건너뜀, 정치 글 계정은 하트 없이 팔로우만"
+    },
+    {
+      "date": "2026-12-21",
+      "comment": 0,
+      "follow": 0,
+      "like": 0,
+      "back": 3,
+      "followers": 593,
+      "stopped": null,
+      "note": "12/15~12/20 6일 연속 댓글이라 스하리 쉬는 날. 반하리 명단 3명(fast.fire777, daytree.app, son_glass_) 모두 이미 팔로잉, 최근 팔로워 99명도 모두 이미 팔로잉이라 팔로우 0"
     }
   ],
   "shari": {
@@ -177,7 +187,7 @@
       "jeonggyu.a": {
         "at": "2026-12-15T22:34:26+09:00",
         "from": "https://www.threads.com/@mol_meok_eon/post/Dg9scB5E8Zg",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-21T19:53+09:00"
       },
       "kbyeolmusic": {
         "at": "2026-12-15T22:34:26+09:00",
@@ -482,7 +492,7 @@
       "kimhwihyeong": {
         "at": "2026-12-18T21:05:00+09:00",
         "from": "https://www.threads.com/@serendipity_logic/post/DhFREGRofdt",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-21T19:53+09:00"
       },
       "hyajyun_25": {
         "at": "2026-12-18T21:05:00+09:00",
@@ -637,7 +647,7 @@
       "doong.daddy": {
         "at": "2026-12-20T20:17:28+09:00",
         "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-21T19:53+09:00"
       }
     }
   }
