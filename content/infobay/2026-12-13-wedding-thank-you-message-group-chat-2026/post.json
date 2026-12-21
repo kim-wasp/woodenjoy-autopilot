@@ -2,7 +2,7 @@
   "id": "infobay/2026-12-13-wedding-thank-you-message-group-chat-2026",
   "site": "infobay",
   "title": "결혼답례글 3일 vs 1주일, 안내 글마다 갈리는 기준",
-  "status": "ready",
+  "status": "published",
   "created_at": "2026-12-13T20:16+09:00",
   "requested_topic": "",
   "keywords": {
@@ -248,6 +248,12 @@
     "blog_at": "2026-12-14T07:02:05+09:00",
     "instagram": "17976253440193570",
     "instagram_format": "reels",
-    "instagram_at": "2026-12-14T21:02:56+09:00"
+    "instagram_at": "2026-12-14T21:02:56+09:00",
+    "threads": [
+      "18131165839925136",
+      "18515538181098145",
+      "18022237094745671"
+    ],
+    "threads_at": "2026-12-21T12:33:04+09:00"
   }
 }

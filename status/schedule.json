@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:02+09:00",
+  "updated": "2026-12-21T12:33+09:00",
   "items": [
     {
       "site": "sisibibi",
@@ -1822,13 +1822,14 @@
       "url": "https://sisibibinote.kr/posts/jongbuse-standard-2027-14-billion-5-2-trillion-est/"
     },
     {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-15-door-noise-gap-seal-buying-guide",
-      "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-13-wedding-thank-you-message-group-chat-2026",
+      "title": "결혼답례글 3일 vs 1주일, 안내 글마다 갈리는 기준",
       "platform": "threads",
-      "at": "2026-12-21T12:30+09:00",
-      "state": "planned"
+      "at": "2026-12-21T12:33:04+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "infobay",
@@ -1860,8 +1861,8 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-17-wallpaper-mold-prevention-spray-vs-paint",
-      "title": "벽지 곰팡이 방지제, 닦자마자 뿌리면 3천원도 아까운 이유",
+      "dir": "content/woodenjoy/2026-12-15-door-noise-gap-seal-buying-guide",
+      "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
       "platform": "threads",
       "at": "2026-12-22T12:30+09:00",
       "state": "planned"
@@ -1914,8 +1915,8 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-13-wedding-thank-you-message-group-chat-2026",
-      "title": "결혼답례글 3일 vs 1주일, 안내 글마다 갈리는 기준",
+      "dir": "content/infobay/2026-12-15-kakao-group-chat-leave-quietly-2026",
+      "title": "카톡방 몰래 나가기, 체크 한 칸 놓치면 모두에게 보여요",
       "platform": "threads",
       "at": "2026-12-23T12:30+09:00",
       "state": "planned"
@@ -1923,8 +1924,8 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-20-laundry-room-mold-removal-citric-acid-gel",
-      "title": "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요",
+      "dir": "content/woodenjoy/2026-12-17-wallpaper-mold-prevention-spray-vs-paint",
+      "title": "벽지 곰팡이 방지제, 닦자마자 뿌리면 3천원도 아까운 이유",
       "platform": "threads",
       "at": "2026-12-23T12:30+09:00",
       "state": "planned"
@@ -1952,17 +1953,17 @@
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-20-laundry-room-mold-removal-citric-acid-gel",
       "title": "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요",
-      "platform": "instagram",
-      "at": "2026-12-24T21:00+09:00",
+      "platform": "threads",
+      "at": "2026-12-24T12:30+09:00",
       "state": "planned"
     },
     {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-15-kakao-group-chat-leave-quietly-2026",
-      "title": "카톡방 몰래 나가기, 체크 한 칸 놓치면 모두에게 보여요",
-      "platform": "threads",
-      "at": "2026-12-25T12:30+09:00",
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-20-laundry-room-mold-removal-citric-acid-gel",
+      "title": "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요",
+      "platform": "instagram",
+      "at": "2026-12-24T21:00+09:00",
       "state": "planned"
     },
     {
@@ -1971,7 +1972,7 @@
       "dir": "content/infobay/2026-12-17-floor-noise-mat-installation-effect-2026",
       "title": "층간소음 매트 시공해도 아랫집 쿵쿵은 4~5dB만 줄었어요",
       "platform": "threads",
-      "at": "2026-12-28T12:30+09:00",
+      "at": "2026-12-25T12:30+09:00",
       "state": "planned"
     },
     {
@@ -1980,7 +1981,7 @@
       "dir": "content/infobay/2026-12-20-decibel-meter-app-noise-evidence-2026",
       "title": "데시벨 측정기 앱, 야간 34dB 넘겨도 증거로 약한 이유",
       "platform": "threads",
-      "at": "2026-12-30T12:30+09:00",
+      "at": "2026-12-28T12:30+09:00",
       "state": "planned"
     }
   ]
