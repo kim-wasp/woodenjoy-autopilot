@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 송년회 취소, 직장인은 만세인데 먹자골목은 텅 비었다",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -53,5 +53,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-22T23:43+09:00",
+  "published": {
+    "threads": [
+      "18287939182305903",
+      "18102781850470828"
+    ],
+    "threads_at": "2026-12-22T23:44:19+09:00"
   }
 }
