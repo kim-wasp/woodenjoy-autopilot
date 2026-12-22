@@ -21,7 +21,7 @@ jobs:
     timeout-minutes: 370
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with: { python-version: "3.12" }
       - run: pip install -q -r requirements.txt
       - name: 답글·수다 글·스하리 글 (한 번 시작하면 6시간 동안 1시간마다)
