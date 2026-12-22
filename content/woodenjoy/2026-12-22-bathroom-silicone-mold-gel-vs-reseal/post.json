@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-22-bathroom-silicone-mold-gel-vs-reseal",
   "site": "woodenjoy",
   "title": "욕실 실리콘 곰팡이, 젤 두 번 발라도 회색이면 돈 버리는 중",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-22T20:29+09:00",
   "requested_topic": "",
   "keywords": {
@@ -268,7 +268,7 @@
     "usd": 1.9407,
     "claude_usd": 1.4748,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 1.9407,
     "total_krw": 2720,
