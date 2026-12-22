@@ -87,6 +87,16 @@
       "followers": 593,
       "stopped": null,
       "note": "12/15~12/20 6일 연속 댓글이라 스하리 쉬는 날. 반하리 명단 3명(fast.fire777, daytree.app, son_glass_) 모두 이미 팔로잉, 최근 팔로워 99명도 모두 이미 팔로잉이라 팔로우 0"
+    },
+    {
+      "date": "2026-12-22",
+      "comment": 1,
+      "follow": 19,
+      "like": 17,
+      "back": 3,
+      "followers": 598,
+      "stopped": null,
+      "note": "반하리 대상 없음(명단 6명 모두 이미 팔로잉, 최근 팔로워 모두 이미 팔로잉). 모집 글 댓글 단 사람 중 이미 팔로잉 azae_den 등 건너뜀, 병원 장례 세무 비자 공구 타로 계정 건너뜀"
     }
   ],
   "shari": {
@@ -126,6 +136,10 @@
       "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr": {
         "at": "2026-12-20T20:17:28+09:00",
         "text": "임장 다니다 찾은 맛집이면 믿고 가도 되겠다ㅋㅋ 스하리 찍고 감"
+      },
+      "https://www.threads.com/@maeil_10/post/DhPNSS1GepI": {
+        "at": "2026-12-22T20:10:00+09:00",
+        "text": "화요일 밤 스하리 🌃"
       }
     },
     "followed": {
@@ -372,7 +386,7 @@
       "yhshin51": {
         "at": "2026-12-18T20:55:00+09:00",
         "from": "https://www.threads.com/@4panel_stock/post/DhFSgYQGIs9",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-22T20:55+09:00"
       },
       "meur_salt.__.b": {
         "at": "2026-12-18T20:55:00+09:00",
@@ -648,6 +662,96 @@
         "at": "2026-12-20T20:17:28+09:00",
         "from": "https://www.threads.com/@realtorrrr_/post/DhKd71rGInr",
         "followed_back_at": "2026-12-21T19:53+09:00"
+      },
+      "maeil_10": {
+        "at": "2026-12-22T20:13:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": "2026-12-22T20:55+09:00"
+      },
+      "today.browse": {
+        "at": "2026-12-22T20:13:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "mandleda_story": {
+        "at": "2026-12-22T20:15:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "lineculture_kr": {
+        "at": "2026-12-22T20:17:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "malsuja2": {
+        "at": "2026-12-22T20:20:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "mando708": {
+        "at": "2026-12-22T20:21:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "all_in_everyth_ing": {
+        "at": "2026-12-22T20:26:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "stardoong": {
+        "at": "2026-12-22T20:27:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "gguljamsee": {
+        "at": "2026-12-22T20:29:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "toron_on": {
+        "at": "2026-12-22T20:32:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "the.dear.zip": {
+        "at": "2026-12-22T20:35:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "nowtotal": {
+        "at": "2026-12-22T20:40:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": "2026-12-22T20:55+09:00"
+      },
+      "lovely_rams2": {
+        "at": "2026-12-22T20:42:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "dear_my_day_s2": {
+        "at": "2026-12-22T20:44:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "honsi_logo": {
+        "at": "2026-12-22T20:45:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "farmlogkr": {
+        "at": "2026-12-22T20:48:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "moneyview.world": {
+        "at": "2026-12-22T20:49:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
+      },
+      "ha.ha676": {
+        "at": "2026-12-22T20:51:00+09:00",
+        "from": "https://www.threads.com/@maeil_10/post/DhPNSS1GepI",
+        "followed_back_at": null
       }
     }
   }
