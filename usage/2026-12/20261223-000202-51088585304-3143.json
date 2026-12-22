@@ -1,0 +1,90 @@
+{
+"workflow": "스튜디오 글 만들기",
+"event": "workflow_dispatch",
+"run_id": "51088585304",
+"argv": [
+"engine/generate.py",
+"sisibibi",
+"--topic",
+"주말 알바, 토·일 7시간씩이면 주휴수당 0원 8시간씩이면?"
+],
+"entries": [
+{
+"t": "2026-12-23T00:01:08+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "글 쓰기(본문·SNS)",
+"where": "generate.generate",
+"model": "claude-sonnet-5-5",
+"input": 8,
+"cache_write": 108658,
+"cache_read": 123215,
+"output": 27249,
+"web_searches": 6,
+"sec": 220.8,
+"usd": 0.62879
+},
+{
+"t": "2026-12-23T00:01:23+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "_ask",
+"where": "judge._ask",
+"model": "claude-haiku-5-5",
+"input": 3678,
+"cache_write": 0,
+"cache_read": 0,
+"output": 2855,
+"web_searches": 0,
+"sec": 14.3,
+"usd": 0.0018
+},
+{
+"t": "2026-12-23T00:01:34+09:00",
+"kind": "image",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 만들기",
+"where": "imagegen.generate",
+"model": "gemini-3.1-flash-image",
+"provider": "gemini",
+"count": 1,
+"usd": 0.067,
+"krw": 94
+},
+{
+"t": "2026-12-23T00:01:36+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 방향 검수",
+"where": "imagegen.orientation",
+"model": "claude-sonnet-5-5",
+"input": 481,
+"cache_write": 0,
+"cache_read": 0,
+"output": 131,
+"web_searches": 0,
+"sec": 1.8,
+"usd": 0.00227
+},
+{
+"t": "2026-12-23T00:02:02+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "AI 티 다듬기",
+"where": "generate.humanize",
+"model": "claude-sonnet-5-5",
+"input": 14253,
+"cache_write": 0,
+"cache_read": 0,
+"output": 1162,
+"web_searches": 0,
+"sec": 8.9,
+"usd": 0.04013
+}
+]
+}
