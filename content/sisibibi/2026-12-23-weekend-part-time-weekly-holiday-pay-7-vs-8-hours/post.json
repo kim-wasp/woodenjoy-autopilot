@@ -1,0 +1,322 @@
+{
+  "id": "sisibibi/2026-12-23-weekend-part-time-weekly-holiday-pay-7-vs-8-hours",
+  "site": "sisibibi",
+  "title": "주말알바 주휴수당, 하루 1시간 차이로 0원 vs 34,240원",
+  "status": "ready",
+  "created_at": "2026-12-23T00:01+09:00",
+  "requested_topic": "주말 알바, 토·일 7시간씩이면 주휴수당 0원 8시간씩이면?",
+  "keywords": {
+    "main": "주말알바 주휴수당",
+    "sub": [
+      "주말 알바 주휴수당 계산",
+      "주휴수당 15시간",
+      "주휴수당 조건",
+      "쪼개기 알바",
+      "2027 주휴수당"
+    ]
+  },
+  "brief": {
+    "reader": "토·일만 일하는 알바생, 또는 주말 알바를 쓰려는 사장님. 계약서 시간이 주휴수당에 걸리는지 궁금한 상황",
+    "question": "토·일 7시간씩이면 주휴수당이 0원이고 8시간씩이면 얼마인가",
+    "answer": "계약한 주 근로시간이 15시간 미만이면 0원이고, 토·일 8시간씩 16시간에 개근하면 2027년 최저시급 기준 주 34,240원이에요",
+    "out_of_scope": "퇴직금·4대보험 상세, 휴일가산수당 계산, 개별 사업장 분쟁 판단",
+    "next_action": "내 근로계약서에서 휴게시간을 뺀 소정근로시간이 주 15시간 이상인지 확인하기"
+  },
+  "why_this_topic": "네이버 검색광고 키워드 도구에서 연관어 '주말아르바이트'가 월 1,110회로 7일 전 550회보다 102% 올랐어요. 주휴수당은 15시간 기준선, 개근, 쪼개기 논란처럼 계속 검색되는 제도 설명이 중심이고, 2027년 1월 1일 최저시급 10,700원 적용을 앞두고 금액을 다시 찾는 시기예요.",
+  "reader_research": {
+    "questions": [
+      "주말 알바 토일 16시간을 하고 있습니다. 이럴 경우 주휴수당 받을 수 있나요? (아하 질문)",
+      "토요일 일요일 7시간씩 일하면 14시간이라 주휴수당 못 받는 건가요?",
+      "주말 알바인데 일요일 근무라서 휴일근무 수당이랑 주휴수당을 둘 다 받아야 하는 거 아닌가요? (아하 질문)"
+    ],
+    "reviews": [
+      "자영업자 커뮤니티 글: 알바 쪼개기도 지긋지긋하다, 주휴수당을 없애고 일한 만큼 주면 되는 것 아니냐는 불만 (더쿠에 옮겨진 기사 인용)",
+      "알바 공고가 주 14시간 59분으로 맞춰져 있다며 누리꾼들이 주휴수당을 안 주려고 시간을 쪼갠 것 아니냐고 비판 (TJB 보도 영상)"
+    ],
+    "issue": "2027년 1월 1일부터 최저시급이 10,700원으로 오르고, KDI가 주휴수당 재검토를 제안한 뒤 쪼개기 계약 논쟁이 이어지고 있어요."
+  },
+  "title_candidates": [
+    {
+      "title": "주말알바 주휴수당, 하루 1시간 차이로 0원 vs 34,240원",
+      "pattern": "숫자·기준",
+      "score": 9
+    },
+    {
+      "title": "주말알바 주휴수당, 8시간 출근해도 0원일 수 있는 이유",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "주말알바 주휴수당 받는 알바 vs 14시간 55분 계약 사장",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "주말알바 주휴수당, 계약서 휴게시간 칸에서 갈리는 돈",
+      "pattern": "실수·손해",
+      "score": 7
+    },
+    {
+      "title": "주말알바 주휴수당 못 받았어요, 토·일 7시간씩이면 정상?",
+      "pattern": "짜증 장면",
+      "score": 8
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "주말알바 주휴수당, 하루 1시간 차이로 0원 vs 34,240원",
+      "before_score": 8,
+      "best": "주말알바 주휴수당, 하루 1시간 차이로 0원 vs 34,240원",
+      "best_score": 8,
+      "scores": [
+        {
+          "title": "주말알바 주휴수당, 하루 1시간 차이로 0원 vs 34,240원",
+          "score": 8
+        },
+        {
+          "title": "주말알바 주휴수당, 8시간 출근해도 0원일 수 있는 이유",
+          "score": 8
+        },
+        {
+          "title": "주말알바 주휴수당 받는 알바 vs 14시간 55분 계약 사장",
+          "score": 6
+        },
+        {
+          "title": "주말알바 주휴수당, 계약서 휴게시간 칸에서 갈리는 돈",
+          "score": 8
+        },
+        {
+          "title": "주말알바 주휴수당 못 받았어요, 토·일 7시간씩이면 정상?",
+          "score": 8
+        }
+      ]
+    },
+    "hook": {
+      "before": "하루 1시간이 주 34,240원이야.",
+      "before_score": 7,
+      "best": "8시간 출근했는데 계약은 7시간, 이거 억울하지 않아?",
+      "best_score": 9,
+      "changed": true
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 글은 '주 15시간 이상·개근' 조건과 계산식 중심의 총정리형이 많음 / 우리는 토·일 7시간 대 8시간 비교, 휴게시간 때문에 7시간이 되는 함정, 사장 쪽 쪼개기 논란을 한 번에 다룸",
+  "meta_description": "토·일 7시간씩은 주 14시간이라 0원, 8시간씩은 주 16시간이라 2027년 기준 34,240원이에요. 휴게시간 함정과 사장님 쪽 쪼개기 논란까지 짚었어요.",
+  "hero_prompt": "A part-time job contract and a calculator on a wooden cafe counter in soft weekend morning light, a coffee cup beside them, no people, no readable text",
+  "thumb_text": "",
+  "category": "정책과 법안",
+  "kind": "",
+  "summary": [],
+  "conclusion": "주 15시간 미만이면 0원이고, 15시간 이상에 개근하면 줘요. 토·일 8시간씩은 2027년 기준 주 34,240원이에요.",
+  "term_def": "주휴수당은 1주에 15시간 이상 일하기로 하고 정해진 근무일을 다 나온 근로자에게 주는 유급휴일 하루치 임금이에요.",
+  "poll_statement": "주휴수당은 폐지하고 그만큼 시급에 얹어 주는 게 맞다",
+  "opinion": "인건비를 줄 정도가 안되면 사람을 쓰지말고 사장이 직접 혼자 해야되는게 맞다고 생각을 하기도 하지만\n우리나라에서는 진보정권들이 정해놓은 소위 국민을 위한다는 정책과 법들을 지키면서는 장사를 정말 하기 힘든 현실이라는걸 그들은 알까 싶다.\n정말 자기의 피같은 돈을 들여 가게 혹은 사업을 시작했는데 이런 말도 안되는 정책들로 알바나 직원들이 사장보다 돈도 더 가져가는 결과와 뒷치다꺼리는 사장이 해야하는 결과를 가져오게 되는 이 사태는 누구에게 하소연하고 수정이 되리라고 기대할수 있을까 싶다. 사장이면 무조건 돈많고 강자는 아니라는 점을 알아줬으면 좋겠다.",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "주휴수당 조건, 주 15시간 알바도 받을까? 시간별 금액표 (주 2일 7시간·8시간 사례)",
+      "url": "https://moneyroan.com/weekly-holiday-pay-conditions/"
+    },
+    {
+      "title": "2026년 주휴수당 계산법, 주 15시간 조건과 금액 (제18조 3항, 4주 평균)",
+      "url": "https://esgbusiness.kr/blog/weekly-holiday-pay-2026/"
+    },
+    {
+      "title": "2027년 최저임금 시급 1만 700원 확정 고시 (파이낸스투데이)",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=389742"
+    },
+    {
+      "title": "2027년 최저임금 시급 1만700원 확정, 2027년 1월 1일 적용 (대전인터넷신문)",
+      "url": "http://daejeonpress.co.kr/news/70158"
+    },
+    {
+      "title": "주말 알바 추천 6가지, 토·일 16시간이면 주휴수당까지 (월급 계산)",
+      "url": "https://financialwook.co.kr/weekend-part-time-jobs/"
+    },
+    {
+      "title": "주휴수당 계산기 2026 (개근·5인 미만 적용)",
+      "url": "https://twoh.kr/quick-calc/holiday-pay"
+    },
+    {
+      "title": "주말 알바, 휴일근무 수당 & 주휴수당 계산 (아하)",
+      "url": "https://www.a-ha.io/questions/44674004432b18a08456188e570cb053"
+    },
+    {
+      "title": "주말 알바 토일 16시간 주휴수당 질문 (아하, 휴게시간 제외 소정근로시간)",
+      "url": "https://www.a-ha.io/questions/42af35c407fe34b79c8cb4d8abd8934e"
+    },
+    {
+      "title": "KDI 주휴수당이 초단시간 노동 부추겨, 재검토 해야 (네이트뉴스)",
+      "url": "https://news.nate.com/view/20251224n27875"
+    },
+    {
+      "title": "근로기준법상 주휴수당 지급기준 및 계산법 (2026년 개정 쟁점)",
+      "url": "https://www.aspiring-ceo.com/labor-standards-act-weekly-holiday-allowance-criteria/"
+    },
+    {
+      "title": "2026년 최저임금 심의 시작, 주휴수당 폐지 논란 (토픽트리)",
+      "url": "https://topictree.co.kr/economy/2026-minimum-wage-deliberations-begin/"
+    },
+    {
+      "title": "한국당 주휴수당 폐지하자 공론화 착수, 민주당은 난색 (한국경제)",
+      "url": "https://www.hankyung.com/article/201904193585i"
+    },
+    {
+      "title": "최저임금 올려 쪼개기 알바 늘었다? 한국당 주장 가짜 (미디어오늘)",
+      "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=203363"
+    },
+    {
+      "title": "주휴수당 폐지를 위한 제도 개선 연구 (연세법학)",
+      "url": "https://kiss.kstudy.com/Detail/Ar?key=4007866"
+    },
+    {
+      "title": "주휴수당 폐지가 노동개혁? (매일노동뉴스 김기덕의 노동과 법)",
+      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=212907"
+    },
+    {
+      "title": "2026 주휴수당 조건과 계산법, 대타 근무와 소정근로시간 (다플러스)",
+      "url": "https://daplus.com/money/weekly-holiday-pay-calculation/"
+    },
+    {
+      "title": "몰라서 못 받는 주말 알바 주휴수당의 지급 조건과 계산 방법 (20% 계산)",
+      "url": "https://grootnote.com/entry/%EB%AA%B0%EB%9D%BC%EC%84%9C-%EB%AA%BB-%EB%B0%9B%EB%8A%94-%EC%A3%BC%EB%A7%90-%EC%95%8C%EB%B0%94-%EC%A3%BC%ED%9C%B4%EC%88%98%EB%8B%B9%EC%9D%98-%EC%A7%80%EA%B8%89-%EC%A1%B0%EA%B1%B4%EA%B3%BC-%EA%B3%84%EC%82%B0-%EB%B0%A9%EB%B2%95"
+    },
+    {
+      "title": "27년 최저임금 고시, 시급 10700원 확정 (주휴수당 포함 시급 예시)",
+      "url": "https://keyzard.cc/views/nb/MTAyKjswLTZlZW1ta2xobG5tb2tmbw"
+    },
+    {
+      "title": "2027년 최저임금 시급 10,700원 확정, 2026년 12월까지 10,320원 (월급연구소)",
+      "url": "https://wolgeuplab.com/minimum-wage-2027/"
+    },
+    {
+      "title": "2026 초단시간 근로자 주휴수당부터 4대 보험·퇴직금까지 (앤드류의 이것저것)",
+      "url": "https://www.andrewinform.kr/2025/12/2026-4.html"
+    },
+    {
+      "title": "근로기준법 제55조 휴일 (국가법령정보센터)",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1015677471&chrClsCd=010202&ancYnChk="
+    },
+    {
+      "title": "법제처 국민참여입법센터 법령해석 (근로기준법 제18조 3항, 제55조)",
+      "url": "https://opinion.lawmaking.go.kr/nl4li/lsItptEmp/443553?mode=all&yType=O"
+    },
+    {
+      "title": "알바 쪼개기도 지긋지긋 힘받는 주휴수당 폐지 목소리 (더쿠 게시)",
+      "url": "https://theqoo.net/hot/3323648882"
+    },
+    {
+      "title": "주휴수당 피하려 시간 쪼개기 황당한 알바 공지에 누리꾼 공분 (TJB)",
+      "url": "https://www.youtube.com/shorts/lbp70pCTZ-0"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads"
+  ],
+  "blog_platform": "static",
+  "instagram": null,
+  "threads": {
+    "style": "숫자 한 방",
+    "hooks": [
+      "하루 1시간이 주 34,240원이야",
+      "토·일 7시간씩 일했는데 주휴수당 0원, 맞아?",
+      "8시간 출근했는데 계약은 7시간, 이거 억울하지 않아?"
+    ],
+    "posts": [
+      "8시간 출근했는데 계약은 7시간, 이거 억울하지 않아?\n토·일 7시간씩이면 주휴수당이 0원인데, 8시간씩이면 받거든.\n사장님들은 이 선을 피하려고 주 14시간 55분으로 쪼갠다더라. 알바는 1시간 더 일하고 싶은데 사장은 그 1시간이 부담인 거지.\n알바면 1시간 더 일하고 받을래, 사장이면 14시간에 끊을래?",
+      "1. 기준은 계약한 주 소정근로시간 15시간이야. 15시간 미만이면 0원이야\n2. 토·일 8시간씩 16시간이면 주휴 3.2시간분이 붙어. 2027년 시급 10,700원 기준 주 34,240원이야\n3. 하루 결근하면 그 주는 0원이고, 지각·조퇴는 개근으로 봐\n4. 휴게시간은 빼고 세니까 출근 8시간이어도 계약은 7시간일 수 있어",
+      "계산식이랑 사장 쪽 사정까지 블로그에 정리해놨어. {LINK}"
+    ],
+    "topic_tag": "아르바이트"
+  },
+  "revision": 0,
+  "signature": {
+    "verdict": {
+      "issue": "주 14시간으로 계약하면 주휴수당을 안 줘도 되는가?",
+      "rows": [
+        {
+          "who": "근로기준법(법제처 국가법령정보센터)",
+          "claim": "4주 평균 1주 소정근로시간이 15시간 미만이면 주휴일 규정이 적용되지 않는다",
+          "check": "법제처 법령해석 자료에도 제18조 3항으로 제55조 적용 대상에서 제외되는 근로자가 있다고 나와 있어요",
+          "status": "사실"
+        },
+        {
+          "who": "KDI(한국개발연구원)",
+          "claim": "주 15시간 전후로 노동비용이 크게 뛰어 초단시간 계약이 늘었다",
+          "check": "월 60시간 이상이면 시간당 노동비용이 최소 25%에서 최대 40% 늘고 초단시간 비율이 2012년 3.7%에서 8.5%가 됐다고 분석했어요. 다만 원인을 주휴수당 하나로만 볼지는 논쟁 중이에요",
+          "status": "일부 사실"
+        },
+        {
+          "who": "소상공인연합회",
+          "claim": "주휴수당 체계가 고용을 살리기보다 오히려 악영향을 준다",
+          "check": "2025년 최저임금 심의 시기 발언으로 보도됐고, 효과를 직접 측정한 공식 통계는 확인하지 못했어요",
+          "status": "의견"
+        },
+        {
+          "who": "매일노동뉴스 칼럼(노동계 시각)",
+          "claim": "쪼개기 문제는 폐지가 아니라 계약 규제나 15시간 미만 지급으로 풀어야 한다",
+          "check": "쪼개기 계약이 형식상 합법이라는 점은 인정하되 해법은 제도 설계의 문제라는 주장이에요",
+          "status": "의견"
+        }
+      ],
+      "unknown": "주휴수당 폐지나 초단시간 근로자 확대는 2026년 12월 기준 확정된 개정안이 없어요."
+    }
+  },
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 10,
+      "left": []
+    },
+    "sns": {
+      "스레드1": "A",
+      "스레드2": "A",
+      "스레드3": "A"
+    }
+  },
+  "factcheck": {
+    "checked": 13,
+    "missing": [],
+    "at": "2026-12-23T00:02+09:00"
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-23T00:02+09:00"
+  },
+  "cost": {
+    "claude": {
+      "claude-sonnet-5-5": {
+        "input_tokens": 246615,
+        "output_tokens": 28542,
+        "web_searches": 6,
+        "calls": 3,
+        "usd": 0.8387
+      },
+      "claude-haiku-5-5": {
+        "input_tokens": 3678,
+        "output_tokens": 2855,
+        "web_searches": 0,
+        "calls": 1,
+        "usd": 0.0018
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 0.9074,
+    "claude_usd": 0.673,
+    "google_usd": 0.067,
+    "other_usd": 0,
+    "google_krw": 94,
+    "total_usd": 0.9074,
+    "total_krw": 1270,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
