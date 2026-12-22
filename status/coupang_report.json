@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-21",
- "period": "2026-11-21 ~ 2026-12-20",
+ "updated": "2026-12-22",
+ "period": "2026-11-22 ~ 2026-12-21",
  "total_30d": {
-  "click": 26,
-  "order": 5,
+  "click": 29,
+  "order": 6,
   "cancel": 0,
-  "commission": 4647.0,
-  "gmv": 154750.0
+  "commission": 6207.0,
+  "gmv": 206710.0
  },
  "daily": [
   {
@@ -120,6 +120,14 @@
    "cancel": 0,
    "commission": 0.0,
    "gmv": 0.0
+  },
+  {
+   "date": "20261221",
+   "click": 3,
+   "order": 1,
+   "cancel": 0,
+   "commission": 1560.0,
+   "gmv": 51960.0
   }
  ],
  "orders": [
@@ -199,6 +207,27 @@
    "qty": 1,
    "commission": 47.0,
    "ours": false
+  },
+  {
+   "date": "20261221",
+   "product": "보디가드 여성용 피치기모 발열 내의 상하 세트",
+   "qty": 1,
+   "commission": 479.0,
+   "ours": false
+  },
+  {
+   "date": "20261221",
+   "product": "아임리얼 100 고농축 블루베리",
+   "qty": 4,
+   "commission": 557.0,
+   "ours": false
+  },
+  {
+   "date": "20261221",
+   "product": "케라시스 PDRN 프로틴샷 100 단백질 고영양 샴푸",
+   "qty": 2,
+   "commission": 524.0,
+   "ours": false
   }
  ],
  "by_post": {
@@ -258,7 +287,12 @@
    "commission": 0
   },
   "해머드릴 임팩드릴 차이, 임팩드릴 샀는데 알고 보니 드라이버?": {
-   "clicks": 6,
+   "clicks": 8,
+   "orders": 0,
+   "commission": 0
+  },
+  "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유": {
+   "clicks": 1,
    "orders": 0,
    "commission": 0
   }

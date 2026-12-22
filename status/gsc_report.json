@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22T04:29+09:00",
+  "updated": "2026-12-22T17:03+09:00",
   "sites": {
     "sisibibi": {
       "top": [
         {
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
-          "position": 5.9,
-          "impressions": 25,
+          "position": 6.0,
+          "impressions": 26,
           "clicks": 1,
           "top_query": "당원권 정지 의미"
         },
@@ -44,20 +44,20 @@
           "top_query": "2027년 기초연금 금액"
         },
         {
-          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
-          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
-          "position": 17.8,
-          "impressions": 4,
-          "clicks": 0,
-          "top_query": "추경호 1심 무죄"
-        },
-        {
           "url": "https://sisibibinote.kr/posts/ppp-rally-impeachment-after-special-counsel-bill/",
           "title": "국민의힘 ‘이재명 탄핵’ 외쳤지만 필요한 건 200표…왜 거리로?",
           "position": 7.5,
           "impressions": 4,
           "clicks": 0,
           "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
+          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
+          "position": 15,
+          "impressions": 3,
+          "clicks": 0,
+          "top_query": "추경호 1심 무죄"
         },
         {
           "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
@@ -133,18 +133,25 @@
           "position": 5.2
         },
         {
-          "query": "추경호 1심 무죄",
-          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 22.3
-        },
-        {
           "query": "당원권 정지 뜻",
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "impressions": 3,
           "clicks": 0,
           "position": 8
+        },
+        {
+          "query": "추경호 1심 무죄",
+          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 20.5
+        },
+        {
+          "query": "당원권정지란",
+          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 6
         },
         {
           "query": "2027년 기초연금 금액",
@@ -203,13 +210,6 @@
           "position": 12
         },
         {
-          "query": "당원권정지란",
-          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 2
-        },
-        {
           "query": "68년생 정년연장",
           "url": "https://sisibibinote.kr/posts/retirement-age-65-bill-labor-talks-fail-national-a/",
           "impressions": 1,
@@ -232,8 +232,8 @@
           "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
           "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
           "dir": "content/sisibibi/2026-11-18-choo-kyung-ho-acquittal-first-trial-reasons-appeal",
-          "position": 17.8,
-          "impressions": 4,
+          "position": 15,
+          "impressions": 3,
           "clicks": 0,
           "ctr": 0,
           "top_query": "추경호 1심 무죄"
@@ -253,11 +253,11 @@
       ],
       "week": {
         "clicks": 0,
-        "impressions": 16,
+        "impressions": 15,
         "prev_clicks": 2,
-        "prev_impressions": 35,
-        "from": "2026-12-13",
-        "to": "2026-12-19"
+        "prev_impressions": 36,
+        "from": "2026-12-14",
+        "to": "2026-12-20"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
@@ -276,12 +276,6 @@
         {
           "query": "당원권 정지 뜻",
           "position": 8,
-          "impressions": 3,
-          "clicks": 0
-        },
-        {
-          "query": "추경호 1심 무죄",
-          "position": 22.3,
           "impressions": 3,
           "clicks": 0
         }
@@ -305,18 +299,25 @@
           "position": 5.2
         },
         {
-          "query": "추경호 1심 무죄",
-          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
-          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
-          "impressions": 3,
-          "position": 22.3
-        },
-        {
           "query": "당원권 정지 뜻",
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
           "impressions": 3,
           "position": 8
+        },
+        {
+          "query": "추경호 1심 무죄",
+          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
+          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
+          "impressions": 2,
+          "position": 20.5
+        },
+        {
+          "query": "당원권정지란",
+          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
+          "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
+          "impressions": 2,
+          "position": 6
         },
         {
           "query": "2027년 기초연금 금액",
@@ -375,13 +376,6 @@
           "position": 12
         },
         {
-          "query": "당원권정지란",
-          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
-          "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
-          "impressions": 1,
-          "position": 2
-        },
-        {
           "query": "68년생 정년연장",
           "url": "https://sisibibinote.kr/posts/retirement-age-65-bill-labor-talks-fail-national-a/",
           "title": "정년 연장 법안, 68년생은 재고용 1년·73년생부터 65세",
@@ -398,16 +392,16 @@
         {
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
-          "position": 7.9,
-          "impressions": 155,
+          "position": 7.8,
+          "impressions": 158,
           "clicks": 4,
           "top_query": "석류 씨 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "position": 11.0,
-          "impressions": 110,
+          "position": 10.7,
+          "impressions": 115,
           "clicks": 3,
           "top_query": "대봉감 하루 섭취량"
         },
@@ -430,16 +424,16 @@
         {
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "title": "",
-          "position": 45.3,
-          "impressions": 11,
+          "position": 45.6,
+          "impressions": 10,
           "clicks": 1,
           "top_query": "독감 출근"
         },
         {
           "url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
           "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
-          "position": 19,
-          "impressions": 8,
+          "position": 17.9,
+          "impressions": 9,
           "clicks": 0,
           "top_query": "수면안대 부작용"
         },
@@ -525,18 +519,25 @@
           "position": 16.5
         },
         {
-          "query": "독감 출근",
-          "url": "https://forsmartlife.com/flu-isolation-return-work/",
-          "impressions": 5,
-          "clicks": 1,
-          "position": 61.2
-        },
-        {
           "query": "역삼역 신경과 오른쪽 눈떨림 원인",
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
           "impressions": 5,
           "clicks": 0,
           "position": 64.2
+        },
+        {
+          "query": "독감 출근",
+          "url": "https://forsmartlife.com/flu-isolation-return-work/",
+          "impressions": 4,
+          "clicks": 1,
+          "position": 66
+        },
+        {
+          "query": "석류씨 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 10.8
         },
         {
           "query": "석류씨앗 먹어도 되나요",
@@ -551,13 +552,6 @@
           "impressions": 3,
           "clicks": 0,
           "position": 10
-        },
-        {
-          "query": "석류씨 먹어도 되나요",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 12.3
         },
         {
           "query": "운동안하고 크레아틴",
@@ -663,18 +657,18 @@
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
           "dir": "content/forsmartlife/2026-11-25-daebong-persimmon-sugar-portion-diabetes-stomach",
-          "position": 11.0,
-          "impressions": 110,
+          "position": 10.7,
+          "impressions": 115,
           "clicks": 3,
-          "ctr": 2.7,
+          "ctr": 2.6,
           "top_query": "대봉감 하루 섭취량"
         },
         {
           "url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
           "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
           "dir": "content/forsmartlife/2026-12-04-sleep-mask-bedroom-light-checklist-caution",
-          "position": 19,
-          "impressions": 8,
+          "position": 17.9,
+          "impressions": 9,
           "clicks": 0,
           "ctr": 0,
           "top_query": "수면안대 부작용"
@@ -700,16 +694,6 @@
           "top_query": "당뇨 소변 횟수 디시"
         },
         {
-          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
-          "title": "",
-          "dir": "",
-          "position": 11,
-          "impressions": 3,
-          "clicks": 0,
-          "ctr": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://forsmartlife.com/category/symptom-management/page/3/",
           "title": "",
           "dir": "",
@@ -733,30 +717,30 @@
       "low_ctr": [],
       "week": {
         "clicks": 2,
-        "impressions": 102,
+        "impressions": 106,
         "prev_clicks": 4,
-        "prev_impressions": 105,
-        "from": "2026-12-13",
-        "to": "2026-12-19"
+        "prev_impressions": 99,
+        "from": "2026-12-14",
+        "to": "2026-12-20"
       },
       "fix": [
         "구글 색인 안 된 글 5편 → 관리화면 검색 색인에서 요청",
-        "'대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배' 11.0위 (검색어 '대봉감 하루 섭취량') → 본문 보강하면 1페이지 가능"
+        "'대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배' 10.7위 (검색어 '대봉감 하루 섭취량') → 본문 보강하면 1페이지 가능"
       ],
       "losers": [],
       "winners": [
         {
+          "query": "석류씨 먹어도 되나요",
+          "before": 32,
+          "after": 10.8,
+          "clicks_before": 0,
+          "clicks_after": 0,
+          "impressions": 4
+        },
+        {
           "query": "석류 씨앗 먹어도 되나요",
           "before": 13,
           "after": 10,
-          "clicks_before": 0,
-          "clicks_after": 0,
-          "impressions": 3
-        },
-        {
-          "query": "석류씨 먹어도 되나요",
-          "before": 32,
-          "after": 12.3,
           "clicks_before": 0,
           "clicks_after": 0,
           "impressions": 3
@@ -768,12 +752,6 @@
           "position": 16.5,
           "impressions": 6,
           "clicks": 0
-        },
-        {
-          "query": "독감 출근",
-          "position": 61.2,
-          "impressions": 5,
-          "clicks": 1
         },
         {
           "query": "역삼역 신경과 오른쪽 눈떨림 원인",
@@ -800,18 +778,25 @@
           "position": 16.5
         },
         {
-          "query": "독감 출근",
-          "url": "https://forsmartlife.com/flu-isolation-return-work/",
-          "title": "",
-          "impressions": 5,
-          "position": 61.2
-        },
-        {
           "query": "역삼역 신경과 오른쪽 눈떨림 원인",
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
           "title": "",
           "impressions": 5,
           "position": 64.2
+        },
+        {
+          "query": "독감 출근",
+          "url": "https://forsmartlife.com/flu-isolation-return-work/",
+          "title": "",
+          "impressions": 4,
+          "position": 66
+        },
+        {
+          "query": "석류씨 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 4,
+          "position": 10.8
         },
         {
           "query": "석류씨앗 먹어도 되나요",
@@ -826,13 +811,6 @@
           "title": "",
           "impressions": 3,
           "position": 10
-        },
-        {
-          "query": "석류씨 먹어도 되나요",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "title": "",
-          "impressions": 3,
-          "position": 12.3
         },
         {
           "query": "운동안하고 크레아틴",
@@ -1199,9 +1177,9 @@
           "position": 41
         }
       ],
-      "pages": 57,
+      "pages": 59,
       "clicks28": 8,
-      "impressions28": 439
+      "impressions28": 450
     },
     "infobay": {
       "top": [
@@ -1227,11 +1205,11 @@
       "low_ctr": [],
       "week": {
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 3,
         "prev_clicks": 0,
-        "prev_impressions": 0,
-        "from": "2026-12-13",
-        "to": "2026-12-19"
+        "prev_impressions": 1,
+        "from": "2026-12-14",
+        "to": "2026-12-20"
       },
       "fix": [
         "구글 색인 안 된 글 20편 → 관리화면 검색 색인에서 요청"
