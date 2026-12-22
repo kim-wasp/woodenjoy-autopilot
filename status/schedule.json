@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:53+09:00",
+  "updated": "2026-12-23T07:02+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1787,8 +1787,9 @@
       "dir": "content/forsmartlife/2026-12-21-frostbite-symptoms-white-fingertips-first-aid",
       "title": "동상증상인데 감각이 없다면 난로가 오히려 화상 부르는 이유",
       "platform": "blog",
-      "at": "2026-12-23T07:00+09:00",
-      "state": "planned"
+      "at": "2026-12-23T07:01:59+09:00",
+      "state": "done",
+      "url": "https://forsmartlife.com/frostbite-symptoms-white-fingertips-first-aid/"
     },
     {
       "site": "infobay",
@@ -1796,8 +1797,9 @@
       "dir": "content/infobay/2026-12-20-decibel-meter-app-noise-evidence-2026",
       "title": "데시벨 측정기 앱, 야간 34dB 넘겨도 증거로 약한 이유",
       "platform": "blog",
-      "at": "2026-12-23T07:00+09:00",
-      "state": "planned"
+      "at": "2026-12-23T07:02:03+09:00",
+      "state": "done",
+      "url": "https://myinfobay.com/blog/decibel-meter-app-noise-evidence-2026"
     },
     {
       "site": "woodenjoy",
