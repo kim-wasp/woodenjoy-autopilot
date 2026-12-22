@@ -48,6 +48,33 @@
         "like",
         "follow"
       ]
+    },
+    "gremlin_devil": {
+      "at": "2026-12-22T22:25:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "fillyourgroove": {
+      "at": "2026-12-22T22:25:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "limati.studio": {
+      "at": "2026-12-22T22:25:00+09:00",
+      "did": [
+        "follow"
+      ]
+    },
+    "yoseokseo": {
+      "at": "2026-12-22T22:25:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
     }
   },
   "runs": [
@@ -135,6 +162,16 @@
       "followers": 165,
       "stopped": null,
       "note": "최근 6일 연속 댓글이라 오늘은 스하리 댓글을 쉬고 반하리만. 반하리 명단 2명(famousrestaurant7, hyeonnnna0)과 새 팔로워 happy._.bbu_muk 는 이미 팔로잉이라 명단에서만 정리. 팔로워 목록 155명 모두 이미 팔로잉"
+    },
+    {
+      "date": "2026-12-22",
+      "comment": 1,
+      "follow": 14,
+      "like": 11,
+      "back": 2,
+      "followers": 184,
+      "stopped": null,
+      "note": "반하리 명단 14명 중 3명 팔로우(gremlin_devil, fillyourgroove, limati.studio), 8명은 이미 팔로잉이라 명단에서만 정리, 홍보 계정(jj815222, benews66, im.jaeheon)은 건너뜀. 새 팔로워 yoseokseo 맞팔, hotchan82 는 쿠팡 파트너스 홍보라 건너뜀. 모집 글 댓글 단 사람 중 홍보, 판매 계정(sikyeobom_judge0, oksoondaek, la.plaine_, ongeuru, a0102357, househome1171, pio_topper, jookdang_b, otlab.official)은 건너뜀"
     }
   ],
   "shari": {
@@ -166,6 +203,10 @@
       "https://www.threads.com/@el070727/post/DhK5dNxo8pI": {
         "at": "2026-12-20T22:07:00+09:00",
         "text": "행운 좀 나눠줘 스하링🍀"
+      },
+      "https://www.threads.com/@lulluralra315/post/DhO_ewTI_i_": {
+        "at": "2026-12-22T22:05:00+09:00",
+        "text": "열라면까지 먹는 6살이라니 대단한데ㅋㅋ 스하리 하고 가🌶️"
       }
     },
     "followed": {
@@ -307,7 +348,7 @@
       "minou_701": {
         "at": "2026-12-18T22:27:00+09:00",
         "from": "https://www.threads.com/@dulgi.goo9/post/DhFV4wWFu2Q",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-22T22:25:00+09:00"
       },
       "baepunzel.rn": {
         "at": "2026-12-18T22:27:00+09:00",
@@ -372,7 +413,7 @@
       "brick_sprak": {
         "at": "2026-12-19T22:03:00+09:00",
         "from": "https://www.threads.com/@hello._.woody/post/DhH5tQAkvks",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-22T22:25:00+09:00"
       },
       "came_l9414": {
         "at": "2026-12-19T22:04:00+09:00",
@@ -472,6 +513,56 @@
       "gongho_art": {
         "at": "2026-12-20T22:25:00+09:00",
         "from": "https://www.threads.com/@el070727/post/DhK5dNxo8pI",
+        "followed_back_at": null
+      },
+      "lulluralra315": {
+        "at": "2026-12-22T22:25:00+09:00",
+        "from": "https://www.threads.com/@lulluralra315/post/DhO_ewTI_i_",
+        "followed_back_at": null
+      },
+      "toppark.unni": {
+        "at": "2026-12-22T22:25:00+09:00",
+        "from": "https://www.threads.com/@lulluralra315/post/DhO_ewTI_i_",
+        "followed_back_at": null
+      },
+      "mr.zzozzo": {
+        "at": "2026-12-22T22:25:00+09:00",
+        "from": "https://www.threads.com/@lulluralra315/post/DhO_ewTI_i_",
+        "followed_back_at": null
+      },
+      "baebaene_": {
+        "at": "2026-12-22T22:25:00+09:00",
+        "from": "https://www.threads.com/@lulluralra315/post/DhO_ewTI_i_",
+        "followed_back_at": null
+      },
+      "table.hyun_1984": {
+        "at": "2026-12-22T22:25:00+09:00",
+        "from": "https://www.threads.com/@lulluralra315/post/DhO_ewTI_i_",
+        "followed_back_at": null
+      },
+      "jin.sh91": {
+        "at": "2026-12-22T22:25:00+09:00",
+        "from": "https://www.threads.com/@lulluralra315/post/DhO_ewTI_i_",
+        "followed_back_at": null
+      },
+      "vnznfsl0909": {
+        "at": "2026-12-22T22:25:00+09:00",
+        "from": "https://www.threads.com/@lulluralra315/post/DhO_ewTI_i_",
+        "followed_back_at": null
+      },
+      "charismacho7": {
+        "at": "2026-12-22T22:25:00+09:00",
+        "from": "https://www.threads.com/@lulluralra315/post/DhO_ewTI_i_",
+        "followed_back_at": null
+      },
+      "sodam_editor": {
+        "at": "2026-12-22T22:25:00+09:00",
+        "from": "https://www.threads.com/@lulluralra315/post/DhO_ewTI_i_",
+        "followed_back_at": null
+      },
+      "yaksa_notes": {
+        "at": "2026-12-22T22:25:00+09:00",
+        "from": "https://www.threads.com/@lulluralra315/post/DhO_ewTI_i_",
         "followed_back_at": null
       }
     }
