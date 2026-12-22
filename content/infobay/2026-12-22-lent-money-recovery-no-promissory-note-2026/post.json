@@ -1,0 +1,307 @@
+{
+  "id": "infobay/2026-12-22-lent-money-recovery-no-promissory-note-2026",
+  "site": "infobay",
+  "title": "빌려준 돈 받는법, 차용증 없어도 되는데 내용증명은 6개월 함정",
+  "status": "draft",
+  "created_at": "2026-12-22T20:20+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "빌려준 돈 받는법",
+    "sub": [
+      "차용증 없이 빌려준 돈",
+      "내용증명",
+      "지급명령",
+      "소액재판"
+    ]
+  },
+  "brief": {
+    "reader": "친구나 동료에게 돈을 빌려줬는데 갚지 않고, 차용증도 없어서 어디서부터 해야 할지 모르는 20~40대",
+    "question": "차용증이 없어도 빌려준 돈을 받을 수 있고, 어떤 순서로 해야 손해가 없을까",
+    "answer": "이체 내역과 카톡이 증거가 되고, 내용증명은 도착 후 6개월 안에 지급명령이나 소송으로 이어 가야 하며, 단톡방 독촉은 피하는 게 안전해요.",
+    "out_of_scope": "가족 간 증여세, 대부업·사채, 보증 문제, 개별 사건의 승소 가능성 판단",
+    "next_action": "오늘 이체 내역과 카톡 대화를 따로 저장하고, 내용증명을 보냈다면 도착일 + 6개월 날짜를 달력에 적기"
+  },
+  "why_this_topic": "메인 키워드 '빌려준돈받는법' 월 검색 1,530회, 최근 2주 검색 +16%(데이터랩), 정보형. 최근 12편에 돈·더치페이 갈래가 없었고, 직장상사선물은 최근 직장 크리스마스 선물 글과 겹쳐서 다음 후보로 넘겼어요. 기존 글이 네이버 10위권 밖이라 '차용증 없이', '내용증명 6개월', '단톡방 독촉'처럼 더 구체적인 질문에 답하는 쪽으로 잡았어요.",
+  "reader_research": {
+    "questions": [
+      "차용증 없이 빌려준 돈도 받을 수 있나요?",
+      "돈 안 갚는 친구 가족에게 연락해도 되나요?",
+      "빌려준 지 오래됐는데 지금이라도 받을 수 있나요?"
+    ],
+    "reviews": [
+      "헤럴드경제(네이트 뉴스 2026-02-27)가 전한 법무법인 소개 사례: 3,000만원을 빌려주고 연락이 끊겨 동창 단톡방에 글을 올렸더니 상대가 명예훼손 고소를 거론했지만, 카톡과 이체 내역으로 원금 승소. 잘 된 점은 증거, 불리해질 뻔한 점은 단톡방 공개",
+      "법무법인 이현 블로그 시효 글의 경고: 내용증명만 보내고 6개월을 넘기면 시효 중단 효력이 처음부터 없던 것이 된다는 실패 사례"
+    ],
+    "issue": "없음 (뚜렷한 뉴스 없이 검색량만 최근 2주 +16%)"
+  },
+  "title_candidates": [
+    {
+      "title": "빌려준 돈 받는법, 차용증 없어도 되는데 내용증명은 6개월 함정",
+      "pattern": "반전",
+      "score": 9
+    },
+    {
+      "title": "빌려준 돈 받는법, 단톡방에 올렸다가 내가 역풍 맞는 이유",
+      "pattern": "짜증 장면",
+      "score": 8
+    },
+    {
+      "title": "빌려준 돈 받는법, 3,500만원을 쪼개 내면 안 되는 이유",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "빌려준 돈 받는법, 차용증 없다고 포기하면 이체 내역이 아까워요",
+      "pattern": "실수·손해",
+      "score": 6
+    },
+    {
+      "title": "빌려준 돈 받는법, 지급명령 vs 소액재판 뭐가 더 싸고 빠를까",
+      "pattern": "비교",
+      "score": 6
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "빌려준 돈 받는법, 차용증 없어도 되는데 내용증명은 6개월 함정",
+      "before_score": 8,
+      "best": "빌려준 돈 받는법, 단톡방에 올렸다가 내가 역풍 맞는 이유",
+      "best_score": 9,
+      "scores": [
+        {
+          "title": "빌려준 돈 받는법, 차용증 없어도 되는데 내용증명은 6개월 함정",
+          "score": 8
+        },
+        {
+          "title": "빌려준 돈 받는법, 단톡방에 올렸다가 내가 역풍 맞는 이유",
+          "score": 9
+        },
+        {
+          "title": "빌려준 돈 받는법, 3,500만원을 쪼개 내면 안 되는 이유",
+          "score": 9
+        },
+        {
+          "title": "빌려준 돈 받는법, 차용증 없다고 포기하면 이체 내역이 아까워요",
+          "score": 9
+        },
+        {
+          "title": "빌려준 돈 받는법, 지급명령 vs 소액재판 뭐가 더 싸고 빠를까",
+          "score": 8
+        }
+      ]
+    },
+    "hook": {
+      "before": "내용증명 한 통에 안심한 사람?",
+      "before_score": 7,
+      "best": "차용증 없는데 3천만원, 어떡해?",
+      "best_score": 9
+    }
+  },
+  "experiment": {
+    "threads": "고백형(이거 몰랐던 사람?)"
+  },
+  "title_research": "상위 글은 대부분 법무법인 글로 '차용증 없어도 받을 수 있다'는 결론과 변호사 상담 유도가 공통이에요 / 우리는 내용증명 뒤 6개월, 단톡방 독촉 역풍, 소액재판 3,000만원 기준을 숫자와 상황별 순서표로 붙여 가요.",
+  "meta_description": "차용증이 없어도 이체 내역과 카톡으로 대여금을 입증할 수 있어요. 내용증명은 도착 후 6개월 안에 이어 가야 하고, 소액재판은 원금 3,000만원 이하예요.",
+  "hero_prompt": "Candid smartphone snapshot of a young Korean person at a home desk at night looking at a phone showing a chat screen, a laptop and a bank card nearby, slightly off-center framing, mixed lamp and window lighting, ordinary clutter, face not in close-up, not a stock photo, no glossy CGI look, no text",
+  "thumb_text": "",
+  "category": "돈·생활",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "term_def": "",
+  "poll_statement": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "카페에서 휴대폰으로 카톡 대화와 이체 내역을 확인하는 직장인",
+      "prompt": "Candid smartphone snapshot of a young Korean office worker sitting at a cafe table late in the evening, scrolling a messenger chat on a phone with a bank app open beside it, slightly off-center framing, mixed warm and fluorescent lighting, coffee cup and paper napkins as ordinary clutter, face not in close-up, not a stock photo, no glossy CGI look, no text"
+    },
+    {
+      "file": "photo2.jpg",
+      "alt": "우체국 창구에서 내용증명 우편을 접수하는 모습",
+      "prompt": "Candid smartphone snapshot of a post office counter in Korea with a person's hands holding a registered mail envelope, slightly off-center framing, mixed real lighting, ordinary clutter of forms and pens, face not in frame, not a stock photo, no glossy CGI look, no text"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "소액재판 절차 방법, 재경일보",
+      "url": "https://news.jkn.co.kr/post/1084224"
+    },
+    {
+      "title": "소액재판 분할 청구 금지 설명, 재경일보",
+      "url": "https://news.jkn.co.kr/post/1039782"
+    },
+    {
+      "title": "지급명령 vs 소액심판 비교, 더체크",
+      "url": "https://thecheck.co.kr/%EC%A7%80%EA%B8%89%EB%AA%85%EB%A0%B9-vs-%EC%86%8C%EC%95%A1%EC%8B%AC%ED%8C%90-%EB%B9%84%EA%B5%90-3%EC%B2%9C%EB%A7%8C-%EC%9B%90-%EC%9D%B4%ED%95%98-%EB%82%98%ED%99%80%EB%A1%9C-%EC%86%8C%EC%86%A1/"
+    },
+    {
+      "title": "지급명령 인지대와 이의 변수, TILNOTE",
+      "url": "https://tilnote.io/en/pages/6ae0cc62e402ea9db2a26937"
+    },
+    {
+      "title": "차용증 없이 빌려준 돈 받는 방법, 로엘법무법인",
+      "url": "https://lawl.co.kr/brand/lawinfoView.html?idx=753"
+    },
+    {
+      "title": "빌려준 돈 받는법, 법무법인 이현",
+      "url": "https://blog.ehyun.co.kr/money-recovery-lawsuit-guide"
+    },
+    {
+      "title": "차용증 없이 빌려준 돈 받는방법, 로톡",
+      "url": "https://www.lawtalk.co.kr/posts/64296"
+    },
+    {
+      "title": "내용증명만으로는 소멸시효 안 멈춘다, 미디어파인",
+      "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=92647"
+    },
+    {
+      "title": "빌려준 돈 차용증 없어도 돌려받을 수 있나요, 고은법률",
+      "url": "https://www.gounlaw.com/legal-information/legal-knowledge/130"
+    },
+    {
+      "title": "대여금 소멸시효, 법무법인 이현",
+      "url": "https://blog.ehyun.co.kr/loan-prescription-calculation"
+    },
+    {
+      "title": "이자제한법 최고이자율, 법무법인 비에이치",
+      "url": "https://bh-law.kr/ko/news/column/interest-limitation-act-penalty-guide"
+    },
+    {
+      "title": "법정 최고금리는 연 20%입니다, 호주머니",
+      "url": "https://hojumoney.co.kr/legal-maximum-interest-rate/"
+    },
+    {
+      "title": "개인 간 돈 빌려줄 때 이자 약정, 알법",
+      "url": "https://albup.co.kr/page/column_detail.php?content_id=323"
+    },
+    {
+      "title": "단톡방서 '내 돈 안 갚아 감옥 갔어' 대법 '명예훼손 아냐', 뉴시스",
+      "url": "https://mobile.newsis.com/view.html?ar_id=NISX20220818_0001982383"
+    },
+    {
+      "title": "대법원 2022도4171 정리",
+      "url": "https://lawinformation.co.kr/%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90-%EB%8F%99%EC%B0%BD%EC%9D%98-%EC%82%AC%EA%B8%B0-%EC%82%AC%EA%B1%B4%EC%9D%84-%EB%8B%A8%ED%86%A1%EB%B0%A9%EC%97%90%EC%84%9C-%EA%B3%B5%EC%9C%A0%ED%95%98%EB%A9%B4/"
+    },
+    {
+      "title": "틱톡에서 '돈 안 갚는다' 저격, 로톡뉴스",
+      "url": "https://lawtalknews.co.kr/article/D60D0QHEWPZD"
+    },
+    {
+      "title": "3천만원 빌리고 잠수탄 친구, 헤럴드경제(네이트 뉴스)",
+      "url": "https://m.news.nate.com/view/20260227n26940"
+    },
+    {
+      "title": "돈 안갚는 친구 가족에게 연락해도되나요?, 아하",
+      "url": "https://www.a-ha.io/questions/4a2e1599c0f1c92b84416063196d5345"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "appblog",
+  "instagram": {
+    "framework": "오해와 진실형",
+    "ending": "의견",
+    "cover_hooks": [
+      "받을 돈 놓치는 오해 4가지",
+      "내용증명 보내고 6개월 지나면 어떻게 될까",
+      "차용증 없으면 못 받는다? 이체 내역이 증거예요"
+    ],
+    "caption": "빌려준 건 난데 왜 내가 눈치를 보지\n\n차용증이 없어도 계좌이체 내역과 카톡 기록이 있으면 대여금 소송은 할 수 있어요.\n내용증명은 도착한 날부터 6개월 안에 소송이나 지급명령 같은 다음 단계를 안 하면 시효 중단 효과가 사라져요.\n원금 3,000만원 이하라면 변호사 없이 전자소송으로 소액재판을 낼 수 있어요. 상황별 순서표는 프로필 링크 글에 있어요.\n\n친구에게 빌려준 돈, 첫 독촉 문자는 며칠 뒤에 보내는 게 맞다고 보세요? 숫자 하나로 남겨 주세요.\n\n갈리는 상식 #22\n\n#생활상식 #빌려준돈받는법 #내용증명 #소액재판"
+  },
+  "threads": {
+    "style": "손해 경고",
+    "hooks": [
+      "내용증명 한 통에 안심한 사람?",
+      "빌려준 건 난데 명예훼손 얘기를 들어",
+      "차용증 없는데 3천만원, 어떡해?"
+    ],
+    "posts": [
+      "내용증명 한 통에 안심한 사람?\n우체국에서 부친 그 한 통, 도착하고 6개월 안에 소송이든 지급명령이든 안 이어 가면 효과가 없어진대.\n멈춘 줄 알았던 받을 권리 기한이 그냥 흘러가는 거야.\n이거 몰랐던 사람, 내용증명 다음은 바로 지급명령 vs 한 번 더 연락해 보기, 어느 쪽이야?",
+      "1. 내용증명이 상대한테 도착한 날부터 6개월 안에 소송, 지급명령, 가압류 중 하나를 해야 해 (민법 제174조)\n2. 차용증 없어도 이체 내역이랑 카톡 대화로 빌려준 걸 입증할 수 있어\n3. 단톡방 독촉은 사실이어도 명예훼손 얘기가 나올 수 있어서 1:1로만 하는 게 안전해\n금액이 크면 변호사 상담 먼저 받아봐.",
+      "소액재판 3,000만원 기준이랑 상황별 순서표는 여기에 정리했어 {LINK}"
+    ],
+    "topic_tag": "생활상식"
+  },
+  "revision": 2,
+  "dead_links_removed": [
+    "https://ecfs.scourt.go.kr/psp/index.on?m=PSP730M12"
+  ],
+  "factcheck": {
+    "checked": 15,
+    "missing": [],
+    "at": "2026-12-22T20:21+09:00"
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "카드: 캡션: '상황별 순서표는 프로필 링크 글에 있어요'라고 했지만 블로그 글에는 상황별 순서표가 없음 (증거표, 지급명령·소액재판 비교표만 있음)"
+    ],
+    "at": "2026-12-22T20:21+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-22T20:19+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 5036자 (기준 1,500~3,200자)"
+    },
+    {
+      "at": "2026-12-22T20:19+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 6장: 아래 빈 공간 큼 (517px)"
+    },
+    {
+      "at": "2026-12-22T20:20+09:00",
+      "kind": "카드: N장: '순서표는 프로필 링크에'라고 안내했지만, 연결된 블로그 글에는 상황별 순서표가 없고 '다음에 할 일' 문단만 있음. 캡션에는 없는 '팔로우하면 #N 이어서 봐요' 문구도 카드에만 있어 캡션과 어긋남",
+      "text": "카드: 6장: '순서표는 프로필 링크에'라고 안내했지만, 연결된 블로그 글에는 상황별 순서표가 없고 '다음에 할 일' 문단만 있음. 캡션에는 없는 '팔로우하면 #23 이어서 봐요' 문구도 카드에만 있어 캡션과 어긋남"
+    },
+    {
+      "at": "2026-12-22T20:20+09:00",
+      "kind": "카드: N장: 제목은 'N천만원 이하는 혼자도 돼요'인데, 같은 장에서 지급명령은 '금액 제한 없음'이라고 함. 블로그 글도 지급명령과 소액재판 모두 변호사 없이 전자소송으로 낼 수 있다고 하므로, N천만원을 넘으면",
+      "text": "카드: 5장: 제목은 '3천만원 이하는 혼자도 돼요'인데, 같은 장에서 지급명령은 '금액 제한 없음'이라고 함. 블로그 글도 지급명령과 소액재판 모두 변호사 없이 전자소송으로 낼 수 있다고 하므로, 3천만원을 넘으면 혼자 못 한다는 오해를 줌"
+    },
+    {
+      "at": "2026-12-22T20:21+09:00",
+      "kind": "카드: 캡션: '상황별 순서표는 프로필 링크 글에 있어요'라고 했지만 블로그 글에는 상황별 순서표가 없음 (증거표, 지급명령·소액재판 비교표만 있음)",
+      "text": "카드: 캡션: '상황별 순서표는 프로필 링크 글에 있어요'라고 했지만 블로그 글에는 상황별 순서표가 없음 (증거표, 지급명령·소액재판 비교표만 있음)"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 14493,
+        "output_tokens": 5273,
+        "web_searches": 0,
+        "calls": 3,
+        "usd": 0.0041
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 501450,
+        "output_tokens": 87523,
+        "web_searches": 12,
+        "calls": 9,
+        "usd": 1.9981
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 3,
+        "usd": 0.201
+      }
+    },
+    "usd": 2.2032,
+    "claude_usd": 1.5692,
+    "google_usd": 0.201,
+    "other_usd": 0.0,
+    "google_krw": 281,
+    "total_usd": 2.2032,
+    "total_krw": 3080,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
