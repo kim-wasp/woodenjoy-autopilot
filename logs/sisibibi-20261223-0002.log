@@ -1,0 +1,11 @@
+::used-topic::sisibibi::주말 알바
+[정치 (시시비비노트)] 글 만들기 시작 · 주제: 주말 알바, 토·일 7시간씩이면 주휴수당 0원 8시간씩이면?
+  Claude 인증: WIF (키 없이 단기 토큰)
+  채점관: 제목 8점, 그대로
+  채점관: 스레드 첫 줄 바꿈 (7점 → 9점) 하루 1시간이 주 34,240원이야. → 8시간 출근했는데 계약은 7시간, 이거 억울하지 않아?
+  대표 이미지 생성 (gemini)
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  비용 추정(누적): Claude $0.673 · Google AI Studio 94원
+완료: content/sisibibi/2026-12-23-weekend-part-time-weekly-holiday-pay-7-vs-8-hours · 점검 통과
+::set-output-dir::content/sisibibi/2026-12-23-weekend-part-time-weekly-holiday-pay-7-vs-8-hours
+이번 작업 비용(추정) [sisibibi / 글 만들기]: Claude $0.673 · Google AI Studio 94원
