@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:47:55+09:00",
+  "updated": "2026-12-22T20:48:24+09:00",
   "candidates": [
     {
       "blog": "kirkepick",
@@ -3984,6 +3984,186 @@
       "added": "2026-12-21T20:47:55+09:00",
       "at": "2026-12-21T20:47:55+09:00",
       "result": "pending"
+    },
+    {
+      "blog": "ojw03",
+      "name": "왕코의 일상",
+      "url": "https://blog.naver.com/ojw03",
+      "lastPostDate": "2026-12-22",
+      "posts": [
+        {
+          "title": "Seol’s House 출입문 손잡이, 셀프 교체 하기",
+          "url": "https://blog.naver.com/ojw03/224526690573"
+        }
+      ],
+      "why": "출입문 손잡이를 직접 교체한 개인 일상 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-22T20:48:24+09:00",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "mongcam2003",
+      "name": "mongcam2003님의 블로그",
+      "url": "https://blog.naver.com/mongcam2003",
+      "lastPostDate": "2026-12-22",
+      "posts": [
+        {
+          "title": "남동구 욕조 대리석 보수 셀프수리하다",
+          "url": "https://blog.naver.com/mongcam2003/224526827622"
+        }
+      ],
+      "why": "욕조 대리석을 셀프 수리한 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-22T20:48:24+09:00",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "threecords",
+      "name": "마음과 시선 사이",
+      "url": "https://blog.naver.com/threecords",
+      "lastPostDate": "2026-12-22",
+      "posts": [
+        {
+          "title": "셀프 도배와 LED 교체",
+          "url": "https://blog.naver.com/threecords/224526901546"
+        }
+      ],
+      "why": "셀프 도배와 LED 교체를 직접 한 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "거절됨",
+      "added": "2026-12-22T20:48:24+09:00",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "naver_follow_blocked"
+    },
+    {
+      "blog": "yenye-",
+      "name": "프리옌",
+      "url": "https://blog.naver.com/yenye-",
+      "lastPostDate": "2026-12-22",
+      "posts": [
+        {
+          "title": "이사 후 소소한 수리",
+          "url": "https://blog.naver.com/yenye-/224526464582"
+        }
+      ],
+      "why": "이사 후 소소한 수리를 직접 한 기록",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-22T20:48:24+09:00",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "soravan",
+      "name": "쫄보 투자자 알뜰 생존기",
+      "url": "https://blog.naver.com/soravan",
+      "lastPostDate": "2026-12-22",
+      "posts": [
+        {
+          "title": "타일페인트 친환경 자연정원 셀프페인트 후기",
+          "url": "https://blog.naver.com/soravan/224526481367"
+        }
+      ],
+      "why": "타일페인트 셀프 페인트 후기를 쓴 알뜰 생활 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-22T20:48:24+09:00",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "lateornot",
+      "name": "달리의 마라톤육아",
+      "url": "https://blog.naver.com/lateornot",
+      "lastPostDate": "2026-12-22",
+      "posts": [
+        {
+          "title": "욕실타일페인트 한 통으로 20년 된 구축 아파트 욕실 벽을 바꿔봤어....",
+          "url": "https://blog.naver.com/lateornot/224526929477"
+        }
+      ],
+      "why": "구축 아파트 욕실을 타일페인트로 직접 바꾼 육아 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-22T20:48:24+09:00",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "shjinsil",
+      "name": "책육아 아기책 정보 하온맘 최트루",
+      "url": "https://blog.naver.com/shjinsil",
+      "lastPostDate": "2026-12-22",
+      "posts": [
+        {
+          "title": "구옥 주택 셀프 리모델링 시작, 공사 전 우리 집 비포 공개",
+          "url": "https://blog.naver.com/shjinsil/224526961273"
+        }
+      ],
+      "why": "구옥 주택 셀프 리모델링을 기록하는 육아 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-22T20:48:24+09:00",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "zzzo113578",
+      "name": "우리집 살림 도감",
+      "url": "https://blog.naver.com/zzzo113578",
+      "lastPostDate": "2026-12-22",
+      "posts": [
+        {
+          "title": "욕실 수건걸이 흔들림 셀프 수리·브라켓 확인·나사 조임 순서",
+          "url": "https://blog.naver.com/zzzo113578/224526835544"
+        }
+      ],
+      "why": "욕실 수건걸이 흔들림을 셀프 수리한 살림 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-22T20:48:24+09:00",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "salim_ondo",
+      "name": "살림의 온도",
+      "url": "https://blog.naver.com/salim_ondo",
+      "lastPostDate": "2026-12-22",
+      "posts": [
+        {
+          "title": "방문 손끼임, 저는 경첩 쪽 '이것'부터 막았어요",
+          "url": "https://blog.naver.com/salim_ondo/224526777234"
+        }
+      ],
+      "why": "방문 손끼임을 경첩 쪽에서 막은 살림 경험 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-22T20:48:24+09:00",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "pink-pocket",
+      "name": "핑포의 작은집 연구소",
+      "url": "https://blog.naver.com/pink-pocket",
+      "lastPostDate": "2026-12-22",
+      "posts": [
+        {
+          "title": "창문 안개시트 붙이는 법, 원룸 사생활 가리고 깔끔하게 떼는 순서",
+          "url": "https://blog.naver.com/pink-pocket/224526239853"
+        }
+      ],
+      "why": "창문 안개시트를 직접 붙인 작은집 살림 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-22T20:48:24+09:00",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
     }
   ],
   "history": [
@@ -5305,6 +5485,66 @@
       "blog": "kaol613",
       "name": "미리 알면 덜 고생하는 생활노트",
       "at": "2026-12-21T20:47:55+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "ojw03",
+      "name": "왕코의 일상",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "mongcam2003",
+      "name": "mongcam2003님의 블로그",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "threecords",
+      "name": "마음과 시선 사이",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "naver_follow_blocked"
+    },
+    {
+      "blog": "yenye-",
+      "name": "프리옌",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "soravan",
+      "name": "쫄보 투자자 알뜰 생존기",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "lateornot",
+      "name": "달리의 마라톤육아",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "shjinsil",
+      "name": "책육아 아기책 정보 하온맘 최트루",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "zzzo113578",
+      "name": "우리집 살림 도감",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "salim_ondo",
+      "name": "살림의 온도",
+      "at": "2026-12-22T20:48:24+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "pink-pocket",
+      "name": "핑포의 작은집 연구소",
+      "at": "2026-12-22T20:48:24+09:00",
       "result": "pending"
     }
   ]
