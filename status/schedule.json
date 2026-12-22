@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-22T23:57+09:00",
+  "updated": "2026-12-23T00:03+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-27-issue-1112",
-      "title": "⚡ 수도권 신규택지 99% 경기도 쏠림, 경기도 보고서와 국토부 발표 정리",
-      "platform": "threads",
-      "at": "2026-11-27T16:43:01+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-26-cheonghae-unit-dispatch-national-assembly-consent-",
-      "title": "청해부대 파병, 대통령 혼자 못 보낸다…오만 남방 2배·395명",
-      "platform": "threads",
-      "at": "2026-11-27T20:02:51+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
@@ -1829,6 +1809,15 @@
       "state": "planned"
     },
     {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-23-weekend-part-time-weekly-holiday-pay-7-vs-8-hours",
+      "title": "주말알바 주휴수당, 하루 1시간 차이로 0원 vs 34,240원",
+      "platform": "blog",
+      "at": "2026-12-23T12:00+09:00",
+      "state": "planned"
+    },
+    {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-15-kakao-group-chat-leave-quietly-2026",
@@ -1844,6 +1833,15 @@
       "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
       "platform": "threads",
       "at": "2026-12-23T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-23-weekend-part-time-weekly-holiday-pay-7-vs-8-hours",
+      "title": "주말알바 주휴수당, 하루 1시간 차이로 0원 vs 34,240원",
+      "platform": "threads",
+      "at": "2026-12-23T19:30+09:00",
       "state": "planned"
     },
     {
