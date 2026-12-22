@@ -1,0 +1,277 @@
+{
+  "id": "woodenjoy/2026-12-22-bathroom-silicone-mold-gel-vs-reseal",
+  "site": "woodenjoy",
+  "title": "욕실 실리콘 곰팡이, 젤 두 번 발라도 회색이면 돈 버리는 중",
+  "status": "ready",
+  "created_at": "2026-12-22T20:29+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "욕실 실리콘 곰팡이",
+    "sub": [
+      "곰팡이 제거젤",
+      "욕실 실리콘 재시공",
+      "화장실 곰팡이 청소"
+    ]
+  },
+  "brief": {
+    "reader": "욕조·세면대 옆 실리콘 까만 줄이 젤이나 락스로 안 지워져서 젤을 또 살지 다시 쏠지 고민하는 사람",
+    "question": "곰팡이 제거젤을 더 살까, 실리콘을 뜯고 새로 쏠까?",
+    "answer": "실리콘이 말랑하게 붙어 있고 점만 까마면 젤, 젤을 두 번 발라도 회색이 남거나 들뜸·갈라짐이 있으면 뜯고 새로 쏘는 쪽이에요.",
+    "out_of_scope": "타일 줄눈 곰팡이, 욕실 천장 곰팡이, 누수 공사",
+    "next_action": "샤워 전에 실리콘을 손가락으로 눌러 탄력과 들뜸을 확인하기"
+  },
+  "why_this_topic": "후보 중 욕실실리콘곰팡이가 월 검색 520회, 최근 2주 검색 +12%(데이터랩)로 아직 오르는 중이에요. 이 블로그에서 쓴 곰팡이 글은 창틀·벽지·세탁실·붙박이장이라 욕실 실리콘은 겹치지 않아요. 젤과 재시공 세트 중 하나를 사야 하는 주제라 구매 가이드로 맞아요. 연관 급등어 창틀실리콘곰팡이(+31%), 창문실리콘곰팡이제거(+40%)도 실리콘 곰팡이 수요가 겨울에 늘고 있다는 신호예요.",
+  "reader_research": {
+    "questions": [
+      "곰팡이 난 욕실 실리콘 위에 그대로 덧바를 수 있는 제품 있을까요? (82cook 자유게시판)",
+      "한 번 뿌렸는데 곰팡이가 안 지워져요 (곰팡이 제거제 FAQ에 반복되는 질문)",
+      "욕실에 실리콘을 새로 바르면 마르는 데 며칠 걸릴까요? (아하 질문)"
+    ],
+    "reviews": [
+      "덧바른 사람들 후기에 곰팡이가 밑에서 올라오고, 위에 덧바르면 매끈하게 안 발라진다는 댓글 (82cook)",
+      "곰팡이 제거젤을 실리콘 선에 바르고 랩 덮어 3~4시간 뒀는데, 틈 안쪽이 검던 구간은 두 번 해도 회색빛이 남았다는 후기 (TILNOTE)"
+    ],
+    "issue": "큰 뉴스는 없음. 겨울에 환기가 줄며 욕실 실리콘 곰팡이 검색이 최근 2주 +12%로 오르는 중"
+  },
+  "title_candidates": [
+    {
+      "title": "욕실 실리콘 곰팡이, 젤 두 번 발라도 회색이면 돈 버리는 중",
+      "pattern": "실수·손해",
+      "score": 9
+    },
+    {
+      "title": "욕실 실리콘 곰팡이, 위에 덧바른 실리콘이 또 까매지는 이유",
+      "pattern": "짜증 장면",
+      "score": 8
+    },
+    {
+      "title": "욕실 실리콘 곰팡이, 젤 2천원 vs 다시 쏘기 갈리는 손가락 기준",
+      "pattern": "비교",
+      "score": 8
+    },
+    {
+      "title": "욕실 실리콘 곰팡이, 락스 부을수록 하얗게 부푸는 줄의 정체",
+      "pattern": "반전",
+      "score": 7
+    },
+    {
+      "title": "욕실 실리콘 곰팡이, 3~5년 된 욕실은 젤 살 돈으로 새로 쏴요",
+      "pattern": "숫자·기준",
+      "score": 8
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "욕실 실리콘 곰팡이, 젤 두 번 발라도 회색이면 돈 버리는 중",
+      "before_score": 9,
+      "best": "욕실 실리콘 곰팡이, 젤 두 번 발라도 회색이면 돈 버리는 중",
+      "best_score": 9,
+      "scores": [
+        {
+          "title": "욕실 실리콘 곰팡이, 젤 두 번 발라도 회색이면 돈 버리는 중",
+          "score": 9
+        },
+        {
+          "title": "욕실 실리콘 곰팡이, 위에 덧바른 실리콘이 또 까매지는 이유",
+          "score": 9
+        },
+        {
+          "title": "욕실 실리콘 곰팡이, 젤 2천원 vs 다시 쏘기 갈리는 손가락 기준",
+          "score": 9
+        },
+        {
+          "title": "욕실 실리콘 곰팡이, 락스 부을수록 하얗게 부푸는 줄의 정체",
+          "score": 0
+        },
+        {
+          "title": "욕실 실리콘 곰팡이, 3~5년 된 욕실은 젤 살 돈으로 새로 쏴요",
+          "score": 7
+        }
+      ]
+    },
+    "hook": {
+      "before": "욕조 옆 까만 줄, 젤 바를래 뜯을래?",
+      "before_score": 7,
+      "best": "욕조 옆 까만 줄, 젤 바를래 뜯을래?",
+      "best_score": 7
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 제목은 「락스 vs 젤」「셀프 제거법 4가지」「100% 제거」처럼 방법 나열이나 과장이 많고, 언제 젤을 그만 사고 다시 쏘는지 가르는 기준이 제목에 없어요 / 우리는 「두 번 발라도 회색」이라는 멈출 시점과 그 뒤에 살 것을 앞세워요",
+  "meta_description": "젤을 두 번 발라도 회색이 남으면 곰팡이가 실리콘 속까지 들어간 거예요. 손가락으로 눌러 보는 기준, 젤 2~3시간 바르는 법, 재시공 4단계와 24시간 물 금지까지 정리했어요.",
+  "hero_prompt": "Close-up phone snapshot of an old white silicone caulk line between a bathtub edge and wall tiles in a Korean apartment bathroom, the caulk stained with dark gray-black mold spots that look soaked in, slightly peeling at one end, a few water droplets on the tile, a half-used shampoo bottle blurred at the edge of frame, mixed warm ceiling light and cool daylight, slightly tilted framing, ordinary everyday realism, plain tile wall in the center of the frame, no text, no people",
+  "thumb_text": "젤 두 번 발라도\n까만 줄 그대로?",
+  "category": "",
+  "kind": "buy",
+  "summary": [],
+  "conclusion": "",
+  "term_def": "",
+  "poll_statement": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "원룸 욕실 실리콘 곰팡이, 제거제 vs 재시공 (TILNOTE)",
+      "url": "https://tilnote.io/en/pages/6afb7b937dd76b62dfb07990"
+    },
+    {
+      "title": "원룸 욕실 곰팡이 제거제, 락스형 vs 젤형 (TILNOTE)",
+      "url": "https://tilnote.io/en/pages/6a8683ead8941a4cdaf8f94c"
+    },
+    {
+      "title": "여름 원룸 욕실 곰팡이 제거제, 락스 vs 곰팡이 젤 (TILNOTE)",
+      "url": "https://tilnote.io/en/pages/6a775258102bb8fb84f56b83"
+    },
+    {
+      "title": "원룸 욕실 실리콘 곰팡이, 재시공 전 제거제로 먼저 시도해 볼 조건 2가지 (TILNOTE)",
+      "url": "https://tilnote.io/en/pages/6b284dad3cfc52f976b6afda"
+    },
+    {
+      "title": "곰팡이제거젤 사용방법 (오늘습관)",
+      "url": "https://www.dailyhabit.co.kr/board/view.php?bdId=howtouse&sno=7"
+    },
+    {
+      "title": "닥터오렌지 곰팡이 제거 젤 150g (다이소몰)",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1038629"
+    },
+    {
+      "title": "욕실 실리콘 곰팡이 4가지 셀프 제거법 (인사이트랩24)",
+      "url": "https://insightlab24.com/bathroom-silicone-mold-removal/"
+    },
+    {
+      "title": "욕실 실리콘 곰팡이, 셀프로 다시 쏘는 법 (allzip)",
+      "url": "https://allzip.kr/posts/%EC%8B%A4%EB%A6%AC%EC%BD%98-%EA%B3%B0%ED%8C%A1%EC%9D%B4-%EB%B3%B4%EC%88%98/"
+    },
+    {
+      "title": "경기광주 송정동 욕실 실리콘 재시공, 덧발라도 되나 (용인119)",
+      "url": "https://value119.com/blog/%EA%B2%BD%EA%B8%B0%EA%B4%91%EC%A3%BC-%EC%86%A1%EC%A0%95%EB%8F%99-%EC%9A%95%EC%8B%A4-%EC%8B%A4%EB%A6%AC%EC%BD%98-%EC%9E%AC%EC%8B%9C%EA%B3%B5-%EA%B3%B0%ED%8C%A1%EC%9D%B4%EC%99%80-%EA%B0%88%EB%9D%BC%EC%A7%90-%EB%8D%A7%EB%B0%9C%EB%9D%BC%EB%8F%84-%EB%90%98%EB%82%98-631"
+    },
+    {
+      "title": "욕실 곰팡이 제거 방법, 타일 줄눈·실리콘·천장별 (info-rainmaker)",
+      "url": "https://info-rainmaker.co.kr/guides/bathroom-mold-removal/"
+    },
+    {
+      "title": "곰팡이 난 욕실 실리콘... 이렇게 해도 되나요? (82cook)",
+      "url": "https://www.82cook.com/entiz/read.php?bn=15&num=1319874"
+    },
+    {
+      "title": "욕실에 실리콘을 새로 바르면 마르는데 며칠 걸릴까요? (아하)",
+      "url": "https://www.a-ha.io/questions/49c730ff1236f4a8b571878c36d9c9e4"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "순서형",
+    "ending": "의견",
+    "cover_hooks": [
+      "젤로 안 빠진 줄\n새로 쏘는 4단계",
+      "젤 두 번에도\n까만 줄 그대로?",
+      "덧바른 실리콘\n왜 또 까매질까"
+    ],
+    "caption": "욕조 옆 까만 줄, 젤 짜 놓고 몇 시간 기다려 봤어요?\n\n실리콘이 말랑하고 점만 까마면 젤을 3mm로 덮고 2~3시간이면 돼요. 두 번 해도 회색이 남거나 들떠 있으면 속까지 들어간 거라 뜯고 새로 쏘는 쪽이에요. 헌 실리콘 위에 덧바르면 곰팡이가 안에 갇혀요.\n\n새로 쏘는 날 순서 헷갈리지 않게 저장해 두세요.\n\n여러분 욕실 실리콘은 마지막으로 새로 쏜 게 몇 년 전인지 기억나요?\n\n집수리 노트 #28\n#셀프집수리 #욕실실리콘곰팡이 #실리콘재시공 #곰팡이제거젤"
+  },
+  "threads": {
+    "style": "편 가르기",
+    "hooks": [
+      "욕조 옆 까만 줄, 젤 바를래 뜯을래? (9점)",
+      "곰팡이젤 두 통째인데 줄이 아직 회색 (8점)",
+      "실리콘 곰팡이랑 싸우는 사람 손 (7점)"
+    ],
+    "posts": [
+      "욕조 옆 까만 줄, 젤 바를래 뜯을래?\n\n젤파는 랩 덮고 몇 시간 두면 된다는 쪽이고\n뜯기파는 속까지 먹은 건 두 번 발라도 회색 남는다는 쪽이야.\n\n너는 젤 한 통 더 사, 아님 칼 들고 뜯어?",
+      "가르는 법은 손가락 하나면 돼.\n1. 꾹 눌렀을 때 말랑하고 점만 까매 → 젤 3mm로 덮고 2~3시간\n2. 젤 두 번에도 회색이거나 들떠 있어 → 뜯고 새로 쏘기\n3. 헌 실리콘 위에 덧바르기는 하지 마. 곰팡이가 안에 갇히거든\n4. 새로 쐈으면 최소 24시간은 물 닿으면 안 돼",
+      "살 거 비교표랑 다시 쏘는 순서는 블로그에 정리해 놨어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "dead_links_removed": [
+    "https://xn--oy2b97bf3glpfsqcl9wm9f.kr/guides/silicone/diy/"
+  ],
+  "factcheck": {
+    "checked": 10,
+    "missing": [],
+    "at": "2026-12-22T20:29+09:00"
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 글자 수 2862자 (기준 1,200~2,800자)",
+      "카드: 7장: 제목의 '물기 안 닦으면 2~4주 만에 다시'가 블로그 글과 캡션 어디에도 없는 내용이에요. 글에는 이 기간의 근거나 언급이 없어서 카드와 글이 어긋나요."
+    ],
+    "at": "2026-12-22T20:29+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-22T20:27+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 4031자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-22T20:27+09:00",
+      "kind": "카드: N장: '초보 작업 N~N시간'은 블로그 글에 없는 시간입니다. 글에는 젤만 랩 덮고 N~N시간 두라고 되어 있습니다. 여기에 뜯기, 말리기, 쏘기까지 더하면 N시간을 넘을 수 있어 글과 맞지 않습니다.",
+      "text": "카드: 3장: '초보 작업 2~4시간'은 블로그 글에 없는 시간입니다. 글에는 젤만 랩 덮고 2~3시간 두라고 되어 있습니다. 여기에 뜯기, 말리기, 쏘기까지 더하면 4시간을 넘을 수 있어 글과 맞지 않습니다."
+    },
+    {
+      "at": "2026-12-22T20:28+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3289자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-22T20:29+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 2862자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-22T20:29+09:00",
+      "kind": "카드: N장: 제목의 '물기 안 닦으면 N~N주 만에 다시'가 블로그 글과 캡션 어디에도 없는 내용이에요. 글에는 이 기간의 근거나 언급이 없어서 카드와 글이 어긋나요.",
+      "text": "카드: 7장: 제목의 '물기 안 닦으면 2~4주 만에 다시'가 블로그 글과 캡션 어디에도 없는 내용이에요. 글에는 이 기간의 근거나 언급이 없어서 카드와 글이 어긋나요."
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 19242,
+        "output_tokens": 10700,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.0073
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 251248,
+        "output_tokens": 32590,
+        "web_searches": 4,
+        "calls": 3,
+        "usd": 1.6968
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 44288,
+        "output_tokens": 8109,
+        "web_searches": 0,
+        "calls": 5,
+        "usd": 0.1697
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 1.9407,
+    "claude_usd": 1.4748,
+    "google_usd": 0.067,
+    "other_usd": 0,
+    "google_krw": 94,
+    "total_usd": 1.9407,
+    "total_krw": 2720,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
