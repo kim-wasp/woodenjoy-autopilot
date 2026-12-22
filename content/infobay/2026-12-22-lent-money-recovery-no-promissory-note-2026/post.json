@@ -2,7 +2,7 @@
   "id": "infobay/2026-12-22-lent-money-recovery-no-promissory-note-2026",
   "site": "infobay",
   "title": "빌려준 돈 받는법, 차용증 없어도 되는데 내용증명은 6개월 함정",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-22T20:20+09:00",
   "requested_topic": "",
   "keywords": {
@@ -298,7 +298,7 @@
     "usd": 2.2032,
     "claude_usd": 1.5692,
     "google_usd": 0.201,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 281,
     "total_usd": 2.2032,
     "total_krw": 3080,
