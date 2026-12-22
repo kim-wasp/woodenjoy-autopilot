@@ -121,6 +121,16 @@
       "followers": 46,
       "stopped": null,
       "note": "최근 6일(12/15~12/20) 연속 댓글이라 오늘은 스하리 쉬고 반하리만. follow_back 5명(gift_mung_, jclee_zip, life_ten_, carenote.pick, gremlin_devil)은 이미 팔로잉, 팔로워 46명 모두 이미 팔로잉이라 새로 누른 것 없음"
+    },
+    {
+      "date": "2026-12-22",
+      "comment": 1,
+      "follow": 10,
+      "like": 8,
+      "back": 1,
+      "followers": 47,
+      "stopped": null,
+      "note": "반하리 대상 없음(follow_back 비어 있고 팔로워 47명 모두 이미 팔로잉). 모집 글 댓글러 중 poolime__, hwangnam_myeonga, nammae_farmer, forthem_object, muulle_aesthetic, prompop.ai 는 판매나 홍보 계정이라 건너뜀"
     }
   ],
   "shari": {
@@ -152,6 +162,10 @@
       "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly": {
         "at": "2026-12-20T22:25:00+09:00",
         "text": "다시 도전하는 그 꾸준함 좋다ㅎㅎ 스하리~"
+      },
+      "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P": {
+        "at": "2026-12-22T22:22:00+09:00",
+        "text": "크리스마스 아직 설레는 거 나만 아니구나ㅋㅋ 스하리🎄"
       }
     },
     "followed": {
@@ -328,7 +342,7 @@
       "yhshin51": {
         "at": "2026-12-18T22:47:00+09:00",
         "from": "https://www.threads.com/@ove.art.studio/post/DhFyRSBkeu9",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-22T23:10:00+09:00"
       },
       "movieman.popcorn": {
         "at": "2026-12-18T22:50:00+09:00",
@@ -413,6 +427,56 @@
       "otlab.official": {
         "at": "2026-12-20T22:41:00+09:00",
         "from": "https://www.threads.com/@fireroutine/post/DhKsMmJH0Ly",
+        "followed_back_at": null
+      },
+      "jyp3.511": {
+        "at": "2026-12-22T23:10:00+09:00",
+        "from": "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P",
+        "followed_back_at": null
+      },
+      "kms17.02": {
+        "at": "2026-12-22T23:10:00+09:00",
+        "from": "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P",
+        "followed_back_at": null
+      },
+      "yuro__papa": {
+        "at": "2026-12-22T23:10:00+09:00",
+        "from": "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P",
+        "followed_back_at": null
+      },
+      "soxlx4": {
+        "at": "2026-12-22T23:10:00+09:00",
+        "from": "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P",
+        "followed_back_at": null
+      },
+      "mantong_calli": {
+        "at": "2026-12-22T23:10:00+09:00",
+        "from": "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P",
+        "followed_back_at": null
+      },
+      "hairsenselee": {
+        "at": "2026-12-22T23:10:00+09:00",
+        "from": "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P",
+        "followed_back_at": null
+      },
+      "jl.treasure": {
+        "at": "2026-12-22T23:10:00+09:00",
+        "from": "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P",
+        "followed_back_at": null
+      },
+      "briefroom_news": {
+        "at": "2026-12-22T23:10:00+09:00",
+        "from": "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P",
+        "followed_back_at": null
+      },
+      "jobdastory": {
+        "at": "2026-12-22T23:10:00+09:00",
+        "from": "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P",
+        "followed_back_at": null
+      },
+      "humancatlab": {
+        "at": "2026-12-22T23:10:00+09:00",
+        "from": "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P",
         "followed_back_at": null
       }
     },
