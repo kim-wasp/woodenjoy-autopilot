@@ -1,0 +1,11 @@
+  이번 글 실험: {'title': 'A vs B 비교'}
+[정치 (시시비비노트)] 글 만들기 시작 · 주제: 삼권분립 뜻, 대학생 8500명이 국회로 행진한 이유와 탄핵이 사법부 압박인지 논란
+  Claude 인증: WIF (키 없이 단기 토큰)
+  채점관: 실험 글이라 제목은 그대로 둬요 (8점)
+  채점관: 스레드 첫 줄 바꿈 (6점 → 8점) 탄핵도 삼권분립인데 왜 아무도 안 알려줘? → 대학생 8500명 행진, 헌법 몇 조 때문인지 알아?
+  대표 이미지 생성 (gemini)
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  비용 추정(누적): Claude $0.697 · Google AI Studio 94원
+완료: content/sisibibi/2026-12-23-separation-of-powers-meaning-students-8500-impeach · 점검 통과
+::set-output-dir::content/sisibibi/2026-12-23-separation-of-powers-meaning-students-8500-impeach
+이번 작업 비용(추정) [sisibibi / 글 만들기]: Claude $0.697 · Google AI Studio 94원
