@@ -131,6 +131,16 @@
       "followers": 47,
       "stopped": null,
       "note": "반하리 대상 없음(follow_back 비어 있고 팔로워 47명 모두 이미 팔로잉). 모집 글 댓글러 중 poolime__, hwangnam_myeonga, nammae_farmer, forthem_object, muulle_aesthetic, prompop.ai 는 판매나 홍보 계정이라 건너뜀"
+    },
+    {
+      "date": "2026-12-23",
+      "comment": 1,
+      "follow": 10,
+      "like": 8,
+      "back": 1,
+      "followers": 48,
+      "stopped": null,
+      "note": "반하리 대상 없음(follow_back 비어 있고 팔로워 48명 모두 이미 팔로잉). 모집 글 댓글러 중 barim.tarot, s.sean2, blanc_b1, herrymom1, selectfactory_official 은 판매나 홍보 계정이라 건너뜀"
     }
   ],
   "shari": {
@@ -166,6 +176,10 @@
       "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P": {
         "at": "2026-12-22T22:22:00+09:00",
         "text": "크리스마스 아직 설레는 거 나만 아니구나ㅋㅋ 스하리🎄"
+      },
+      "https://www.threads.com/@goldray486/post/DhStKkWEugp": {
+        "at": "2026-12-23T22:43:00+09:00",
+        "text": "굿밤~ 뉴스 찬반 짧게 정리하는 계정이야 스하리하고 가 반하리 부탁해"
       }
     },
     "followed": {
@@ -467,7 +481,7 @@
       "briefroom_news": {
         "at": "2026-12-22T23:10:00+09:00",
         "from": "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-23T23:05:00+09:00"
       },
       "jobdastory": {
         "at": "2026-12-22T23:10:00+09:00",
@@ -477,6 +491,56 @@
       "humancatlab": {
         "at": "2026-12-22T23:10:00+09:00",
         "from": "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P",
+        "followed_back_at": null
+      },
+      "goldray486": {
+        "at": "2026-12-23T23:05:00+09:00",
+        "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
+        "followed_back_at": null
+      },
+      "bboongs___": {
+        "at": "2026-12-23T23:05:00+09:00",
+        "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
+        "followed_back_at": null
+      },
+      "7eongwoo_tax": {
+        "at": "2026-12-23T23:05:00+09:00",
+        "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
+        "followed_back_at": null
+      },
+      "shinikhwan": {
+        "at": "2026-12-23T23:05:00+09:00",
+        "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
+        "followed_back_at": null
+      },
+      "hahai42751": {
+        "at": "2026-12-23T23:05:00+09:00",
+        "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
+        "followed_back_at": null
+      },
+      "hoghee83": {
+        "at": "2026-12-23T23:05:00+09:00",
+        "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
+        "followed_back_at": null
+      },
+      "__2.23k": {
+        "at": "2026-12-23T23:05:00+09:00",
+        "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
+        "followed_back_at": null
+      },
+      "danl.baby": {
+        "at": "2026-12-23T23:05:00+09:00",
+        "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
+        "followed_back_at": null
+      },
+      "loviegom2": {
+        "at": "2026-12-23T23:05:00+09:00",
+        "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
+        "followed_back_at": null
+      },
+      "kangdaeyong514": {
+        "at": "2026-12-23T23:05:00+09:00",
+        "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
         "followed_back_at": null
       }
     },
