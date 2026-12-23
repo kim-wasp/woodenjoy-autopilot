@@ -435,3 +435,7 @@
 - todo.py 안내 문구가 워드프레스용 하나로 고정돼 있었음(12/3 forsmartlife 사이트맵 멈춤 때 만든 문구) → 사이트 종류별로: site.json blog.platform == wordpress(forsmartlife, itinfobay)만 Rank Math 안내, 나머지는 "Claude 에게 알려 주세요"
 - index_check.excluded(): 페이지의 noindex / 다른 주소 canonical 이면 사이트맵 누락, 색인 요청 목록에서 뺌. status/index.json 의 sisibibi 항목 지움
 - 사이트 종류: 우드엔조이=네이버 블로그(업리카 확장), 시시비비=정적 사이트(kim-wasp/sisibibinote → Cloudflare, build.py), myinfobay=커먼센스 Next.js(kim-wasp/commonsense → Vercel), forsmartlife=워드프레스
+
+## 12/23 forsmartlife 건강 계산기 2개 다 멈춤
+- 원인: 워드프레스가 페이지 속 스크립트의 && 중 하나를 &#038;&#038; 로 바꿈 → 스크립트 전체 문법 오류 → BMI, 독감 계산기 둘 다 멈춤
+- 고침: tools/fsl_pages.py 스크립트에서 & 없앰(조건식을 삼항으로), & 가 있으면 페이지 안 올리게 assert. 실제 페이지에서 & 0개, node --check 통과 확인
