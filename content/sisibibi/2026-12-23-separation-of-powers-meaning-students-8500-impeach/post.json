@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-23-separation-of-powers-meaning-students-8500-impeach",
   "site": "sisibibi",
   "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-23T23:38+09:00",
   "requested_topic": "삼권분립 뜻, 대학생 8500명이 국회로 행진한 이유와 탄핵이 사법부 압박인지 논란",
   "keywords": {
@@ -331,7 +331,7 @@
     "usd": 0.8999,
     "claude_usd": 0.697,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 0.8999,
     "total_krw": 1260,
