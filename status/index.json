@@ -1421,7 +1421,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-23T02:15+09:00"
-      }
+      },
+      "g_requested": "2026-12-23 15:10"
     },
     "https://sisibibinote.kr/posts/confirmation-hearing-meaning-minister-appointed-4-/": {
       "site": "sisibibi",
@@ -1467,7 +1468,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-22T16:59+09:00"
-      }
+      },
+      "g_requested": "2026-12-23 15:10"
     },
     "https://myinfobay.com/blog/kakao-group-chat-leave-quietly-2026": {
       "site": "infobay",
@@ -1516,24 +1518,10 @@
   },
   "late": [
     {
-      "url": "https://forsmartlife.com/cough-lasting-3-weeks-cold-vs-warning-signs/",
-      "engine": "google",
-      "site": "forsmartlife",
-      "title": "기침 오래 가요, 감기약 끝났는데 기침만 남을 때 신호 3가지",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    },
-    {
       "url": "https://myinfobay.com/blog/kakao-group-chat-leave-quietly-2026",
       "engine": "google",
       "site": "infobay",
       "title": "카톡방 몰래 나가기, 체크 한 칸 놓치면 모두에게 보여요",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    },
-    {
-      "url": "https://forsmartlife.com/hypothermia-symptoms-shivering-stops-frostbite-fir/",
-      "engine": "google",
-      "site": "forsmartlife",
-      "title": "저체온증 증상, 떨림이 멈추면 나은 게 아닐 수 있어요",
       "state": "Google에는 아직 알려지지 않은 URL입니다."
     }
   ],
