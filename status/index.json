@@ -1482,7 +1482,8 @@
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
         "checked": "2026-12-22T16:59+09:00"
-      }
+      },
+      "g_requested": "2026-12-23 16:02"
     },
     "https://sisibibinote.kr/posts/na-kyung-won-indictment-change-joint-principal-mea/": {
       "site": "sisibibi",
@@ -1516,15 +1517,7 @@
     "myinfobay.com": "sc-domain:myinfobay.com",
     "sisibibinote.kr": "sc-domain:sisibibinote.kr"
   },
-  "late": [
-    {
-      "url": "https://myinfobay.com/blog/kakao-group-chat-leave-quietly-2026",
-      "engine": "google",
-      "site": "infobay",
-      "title": "카톡방 몰래 나가기, 체크 한 칸 놓치면 모두에게 보여요",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
-    }
-  ],
+  "late": [],
   "blog_missing": [],
   "updated": "2026-12-23T02:15+09:00",
   "google_on": true,
