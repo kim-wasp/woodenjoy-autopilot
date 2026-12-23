@@ -1,0 +1,26 @@
+{
+"workflow": "스레드 댓글 답글",
+"event": "workflow_dispatch",
+"run_id": "51181094518",
+"argv": [
+"engine/threads_reply.py"
+],
+"entries": [
+{
+"t": "2026-12-23T10:15:29+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "threads_reply",
+"purpose": "write_replies",
+"where": "threads_reply.write_replies",
+"model": "claude-sonnet-5-5",
+"input": 1491,
+"cache_write": 0,
+"cache_read": 0,
+"output": 750,
+"web_searches": 0,
+"sec": 7.3,
+"usd": 0.01048
+}
+]
+}
