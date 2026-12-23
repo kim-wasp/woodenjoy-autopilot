@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T16:49+09:00",
+  "updated": "2026-12-23T20:03+09:00",
   "items": [
     {
       "site": "sisibibi",
@@ -1822,6 +1822,16 @@
       "url": null
     },
     {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-23-weekend-part-time-weekly-holiday-pay-7-vs-8-hours",
+      "title": "주말알바 주휴수당, 하루 1시간 차이로 0원 vs 34,240원",
+      "platform": "threads",
+      "at": "2026-12-23T20:02:59+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-20-decibel-meter-app-noise-evidence-2026",
@@ -1855,15 +1865,6 @@
       "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
       "platform": "threads",
       "at": "2026-12-24T12:30+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-23-weekend-part-time-weekly-holiday-pay-7-vs-8-hours",
-      "title": "주말알바 주휴수당, 하루 1시간 차이로 0원 vs 34,240원",
-      "platform": "threads",
-      "at": "2026-12-24T19:30+09:00",
       "state": "planned"
     },
     {

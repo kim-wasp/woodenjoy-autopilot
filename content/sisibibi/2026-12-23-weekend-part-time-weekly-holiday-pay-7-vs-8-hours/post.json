@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-23-weekend-part-time-weekly-holiday-pay-7-vs-8-hours",
   "site": "sisibibi",
   "title": "주말알바 주휴수당, 하루 1시간 차이로 0원 vs 34,240원",
-  "status": "ready",
+  "status": "published",
   "created_at": "2026-12-23T00:01+09:00",
   "requested_topic": "주말 알바, 토·일 7시간씩이면 주휴수당 0원 8시간씩이면?",
   "keywords": {
@@ -323,7 +323,13 @@
   "published": {
     "blog": "posts/2026-12-23-weekend-part-time-weekly-holiday-pay-7-vs-8-hours",
     "blog_url": "https://sisibibinote.kr/posts/weekend-part-time-weekly-holiday-pay-7-vs-8-hours/",
-    "blog_at": "2026-12-23T12:02:16+09:00"
+    "blog_at": "2026-12-23T12:02:16+09:00",
+    "threads": [
+      "18136191067814504",
+      "18104241503093346",
+      "18108247688535021"
+    ],
+    "threads_at": "2026-12-23T20:02:59+09:00"
   },
   "poll_id": "SBB-28"
 }
