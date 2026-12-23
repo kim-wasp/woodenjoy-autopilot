@@ -319,5 +319,11 @@
     "total_krw": 1270,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-23T00:03+09:00"
+  "approved_at": "2026-12-23T00:03+09:00",
+  "published": {
+    "blog": "posts/2026-12-23-weekend-part-time-weekly-holiday-pay-7-vs-8-hours",
+    "blog_url": "https://sisibibinote.kr/posts/weekend-part-time-weekly-holiday-pay-7-vs-8-hours/",
+    "blog_at": "2026-12-23T12:02:16+09:00"
+  },
+  "poll_id": "SBB-28"
 }

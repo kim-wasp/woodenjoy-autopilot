@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:18+09:00",
+  "updated": "2026-12-23T12:02+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1817,8 +1817,9 @@
       "dir": "content/sisibibi/2026-12-23-weekend-part-time-weekly-holiday-pay-7-vs-8-hours",
       "title": "주말알바 주휴수당, 하루 1시간 차이로 0원 vs 34,240원",
       "platform": "blog",
-      "at": "2026-12-23T12:00+09:00",
-      "state": "planned"
+      "at": "2026-12-23T12:02:16+09:00",
+      "state": "done",
+      "url": "https://sisibibinote.kr/posts/weekend-part-time-weekly-holiday-pay-7-vs-8-hours/"
     },
     {
       "site": "infobay",
