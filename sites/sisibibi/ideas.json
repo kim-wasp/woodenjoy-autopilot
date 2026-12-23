@@ -1,202 +1,181 @@
 {
   "ideas": [
     {
-      "title": "주말 알바, 토·일 7시간씩이면 주휴수당 0원 8시간씩이면?",
-      "keyword": "주말 알바 주휴수당",
-      "why_this_topic": "네이트 검색광고 키워드 도구 기준 '주말아르바이트' 월 1,110회(7일 전 550회, +102%)로 급등했어요. 주말 알바가 주휴수당을 받는지는 15시간 기준 하나로 갈려요. 이 기준은 제도·절차형 글감이에요. 최근 뉴스(초단시간 취업자 203만 명, 2027년 최저임금 10,700원 확정, 주휴수당 개편 논쟁)가 사례로 붙어요. 고용노동부·법제처 원문 페이지는 이번 검색에서 직접 확인하지 못했어요. 글에서 법 조문 번호와 지급 조건을 쓸 때는 공식 자료로 한 번 더 확인해야 해요.",
-      "facts": "주말 알바도 4주 평균 주 15시간 이상이고 개근하면 주휴수당을 받아요. 토·일 7시간씩(주 14시간)이면 못 받고, 8시간씩(주 16시간)이면 받아요. 세계일보에 따르면 올해 7월 주 15시간 미만 취업자는 203만 명으로 7월 기준 처음 200만 명을 넘었어요. 2027년 최저임금은 내년 1월 1일부터 시급 10,700원이에요.",
-      "sides": "주휴수당 손봐야 한다(KDI·소상공인 업계) KDI는 주 15시간 기준에서 비용이 확 뛰는 구조가 초단시간 노동을 늘린다고 보고 주휴수당 재검토를 제안했어요. / 짧게 일해도 권리를 넓혀야 한다(노동계·일부 의원) 용혜인 의원 등 13인은 초단시간 노동자의 유급휴일·연차 적용 제외 규정을 삭제하는 근로기준법 개정안을 냈어요. 노동계는 쪼개기 알바를 임금 절감 꼼수라고 보고, 자영업자들은 주휴수당이 인건비에 큰 부담이라고 맞서요.",
-      "question": "주 14시간 59분으로 쪼개는 계약은 '합법이니 어쩔 수 없다'와 '꼼수니 막아야 한다' 중 어느 쪽에 가까우세요? 그 이유와 대안(주휴수당 유지·폐지·시간 비례 지급)도 알려 주세요.",
-      "links": [
-        {
-          "title": "인건비 줄이려 '쪼개기 고용'… 초단시간 근로자 200만명 돌파 (세계일보, 2026.8.18)",
-          "url": "https://segye.com/newsView/20260818519151"
-        },
-        {
-          "title": "\"주휴수당 다 줘라\"…'용혜인 법안' 길 열어준 정부 지침 (한국경제, 2026.9)",
-          "url": "https://www.hankyung.com/article/202609044803g"
-        },
-        {
-          "title": "근로기준법 일부개정법률안(용혜인의원 등 13인, 제2203845호) (법제처 국민참여입법센터, 2024.9.10 발의)",
-          "url": "https://opinion.lawmaking.go.kr/gcom/nsmLmSts/out/2203845/detailRP"
-        },
-        {
-          "title": "[2025] KDI \"주휴수당이 초단시간 노동 부추겨…재검토 해야\" (동아일보)",
-          "url": "https://v.daum.net/v/20251224174300902"
-        },
-        {
-          "title": "2027년 최저임금 드디어 확정... 알바·직장인 월급 이렇게 달라집니다 (경제시그널)",
-          "url": "https://www.economicsignal.co.kr/news/articleView.html?idxno=1252"
-        }
-      ],
-      "metrics": {
-        "news_24h": 0,
-        "naver_month": 110
-      },
-      "why": "사장님 글감 · 구글 뉴스 24시간 기사 0건, 네이버 월간 검색 110회",
-      "mine": true,
-      "request": "주말 알바",
-      "used_at": "2026-12-23T00:02+09:00"
-    },
-    {
-      "title": "기촉법 뜻, 4년 연장안에 필리버스터까지 간 이유: 기업구조조정촉진법 쉽게",
-      "keyword": "기업구조조정촉진법 필리버스터",
-      "search_query": "기촉법 뜻",
+      "title": "삼권분립 뜻, 대학생 8500명이 국회로 행진한 이유와 탄핵이 사법부 압박인지 논란",
+      "keyword": "대학생 국회 행진",
+      "search_query": "삼권분립 뜻",
       "search_alts": [
-        "기업구조조정촉진법 내용",
-        "기촉법 연장 일몰"
+        "사법부 독립 뜻",
+        "탄핵소추 규탄 집회"
       ],
       "trend_keyword": "",
-      "facts": "기업구조조정촉진법 4년 연장안이 국회에 상정되자 국민의힘이 필리버스터에 들어갔어요. 이번이 22대 국회에서 39번째 필리버스터라고 보도됐어요.",
-      "sides": "연장 추진 측: 기업 구조조정 틀이 끊기지 않게 연장이 필요하다(근거는 본문 확인 필요) / 국민의힘: 조희대 탄핵 이후 국회 운영에 항의하며 필리버스터 돌입(보도 기준)",
-      "question": "법안 내용과 상관없어 보이는 필리버스터, 사장님은 정당한 수단으로 보세요?",
+      "facts": "대학생 등 5천여 명이 신촌에서 서강대교를 건너 국회로 행진했고, 국회 앞 본집회에는 8500명이 모였다고 보도됐어요. 32개 대학 총학생회가 시국선언을 했고, 집회는 별다른 충돌 없이 끝났어요.",
+      "sides": "집회 측: 국회가 의석수를 앞세워 사법부를 압박하지 말라 / 여당 측: 집회 참석은 자제하면서 대화를 기다리겠다는 입장. 탄핵은 국회 권한이라는 입장과 사법부 독립 훼손이라는 입장을 함께 정리해야 함",
+      "question": "대법원장 탄핵을 '헌법이 준 국회 권한 행사'로 보시나요, '사법부 압박'으로 보시나요? 집회에 대한 생각도 함께 알려 주세요.",
       "metrics": {
-        "news_24h": 99,
-        "news_6h": 0,
-        "news_capped": false,
+        "news_24h": 100,
+        "news_6h": 100,
+        "news_capped": true,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 10,
-        "search_query": "기촉법 뜻",
-        "search_naver_month": 15,
-        "in_google_suggest": false
+        "naver_month": 150,
+        "search_query": "삼권분립 뜻",
+        "search_naver_month": 80870,
+        "in_google_suggest": true
       },
       "google_suggest": [
-        "기촉법",
-        "기촉법 일몰",
-        "기촉법이란",
-        "기촉법 워크아웃",
-        "기촉법 시행령",
-        "기촉법 연장"
+        "삼권분립",
+        "삼권분립 뜻",
+        "삼권분립 붕괴",
+        "삼권분립 영어로",
+        "삼권분립 견제",
+        "삼권분립 헌법",
+        "삼권분립 견제 수단",
+        "삼권분립 검찰"
       ],
       "links": [
         {
-          "title": "기업구조조정촉진법 본회의 상정‥국힘 필리버스터 돌입 - MBC 뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%EA%B5%AC%EC%A1%B0%EC%A1%B0%EC%A0%95%EC%B4%89%EC%A7%84%EB%B2%95%20%EB%B3%B8%ED%9A%8C%EC%9D%98%20%EC%83%81%EC%A0%95%E2%80%A5%EA%B5%AD%ED%9E%98%20%ED%95%84%EB%A6%AC%EB%B2%84%EC%8A%A4%ED%84%B0%20%EB%8F%8C%EC%9E%85"
+          "title": "'탄핵규탄' 대학생 등 5천여명, 애국가 부르며 국회로 행진(종합) - 연합뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%27%ED%83%84%ED%95%B5%EA%B7%9C%ED%83%84%27%20%EB%8C%80%ED%95%99%EC%83%9D%20%EB%93%B1%205%EC%B2%9C%EC%97%AC%EB%AA%85%2C%20%EC%95%A0%EA%B5%AD%EA%B0%80%20%EB%B6%80%EB%A5%B4%EB%A9%B0%20%EA%B5%AD%ED%9A%8C%EB%A1%9C%20%ED%96%89%EC%A7%84%28%EC%A2%85%ED%95%A9%29"
         },
         {
-          "title": "기업구조조정촉진법 4년 연장안 국회 상정...국민의힘 필리버스터 돌입 - M이코노미뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B8%B0%EC%97%85%EA%B5%AC%EC%A1%B0%EC%A1%B0%EC%A0%95%EC%B4%89%EC%A7%84%EB%B2%95%204%EB%85%84%20%EC%97%B0%EC%9E%A5%EC%95%88%20%EA%B5%AD%ED%9A%8C%20%EC%83%81%EC%A0%95...%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98%20%ED%95%84%EB%A6%AC%EB%B2%84%EC%8A%A4%ED%84%B0%20%EB%8F%8C%EC%9E%85"
+          "title": "“민주주의는 그런 게 아닙니다”…대학생 5000명, 국회로 행진 - 중앙일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EB%AF%BC%EC%A3%BC%EC%A3%BC%EC%9D%98%EB%8A%94%20%EA%B7%B8%EB%9F%B0%20%EA%B2%8C%20%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4%E2%80%9D%E2%80%A6%EB%8C%80%ED%95%99%EC%83%9D%205000%EB%AA%85%2C%20%EA%B5%AD%ED%9A%8C%EB%A1%9C%20%ED%96%89%EC%A7%84"
         },
         {
-          "title": "[포토] ‘기업구조조정 촉진법’ 필리버스터하는 정점식 원내대표 - 천지일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%5B%ED%8F%AC%ED%86%A0%5D%20%E2%80%98%EA%B8%B0%EC%97%85%EA%B5%AC%EC%A1%B0%EC%A1%B0%EC%A0%95%20%EC%B4%89%EC%A7%84%EB%B2%95%E2%80%99%20%ED%95%84%EB%A6%AC%EB%B2%84%EC%8A%A4%ED%84%B0%ED%95%98%EB%8A%94%20%EC%A0%95%EC%A0%90%EC%8B%9D%20%EC%9B%90%EB%82%B4%EB%8C%80%ED%91%9C"
+          "title": "대학생 첫 총궐기…‘신촌→국회’ 행진 - KBS 뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%ED%95%99%EC%83%9D%20%EC%B2%AB%20%EC%B4%9D%EA%B6%90%EA%B8%B0%E2%80%A6%E2%80%98%EC%8B%A0%EC%B4%8C%E2%86%92%EA%B5%AD%ED%9A%8C%E2%80%99%20%ED%96%89%EC%A7%84"
         }
       ],
-      "why": "검색어 '기촉법 뜻' 네이버 월 15회 · 구글 뉴스 24시간 기사 99건",
-      "score": 99.3
+      "why": "검색어 '삼권분립 뜻' 네이버 월 80,870회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 100건)",
+      "score": 610.0
     },
     {
-      "title": "새벽배송 규제 어디까지? 정부 '연속 야간근무 제한' 추진, 국민의힘은 '생계 뒷전'",
-      "keyword": "새벽배송 야간근무 제한",
-      "search_query": "새벽배송 규제",
+      "title": "공공기관 지방이전 대상 뜻, 2차 발표에 수도권 350곳이 걸리고 경남은 '홀대'라는 이유",
+      "keyword": "2차 공공기관 지방이전",
+      "search_query": "한국은행 세종 이전",
       "search_alts": [
-        "연속 야간근무 제한",
-        "새벽배송 금지 논란"
+        "공공기관 2차 이전 절차",
+        "한국은행 세종 이전"
       ],
-      "trend_keyword": "새벽배송",
-      "facts": "정부가 연속 야간근무를 제한하는 방안을 추진하고 있어요. 국민의힘은 '국민 생계 뒷전'이라고 비판했고, 한 신문 사설은 '기사도 소비자도 싫다는 규제'라고 썼어요. 구글 트렌드에서 새벽배송이 검색 500+로 올랐어요.",
-      "sides": "정부 측: 야간 노동자 건강 보호를 위해 연속 야간근무 제한이 필요하다 / 반대 측: 기사 수입과 소비자 이용이 줄 수 있다",
-      "question": "새벽배송 규제, 노동자 건강과 소비자 편의 중 어디에 무게를 두세요?",
+      "trend_keyword": "지방이전",
+      "facts": "정부가 수도권 소재 350곳을 대상으로 2차 공공기관 지방이전을 발표했어요. 한국은행 등 27개 기관의 세종 이전이 포함됐다고 보도됐고, 경남은 6곳뿐이라며 박완수 경남지사가 재검토를 요구했어요.",
+      "sides": "정부·이전 환영 측: 균형발전을 위해 수도권 기관을 옮겨야 한다 / 반발 측: 지역별 배분이 불균형하고 이전보다 안착이 성패를 가른다",
+      "question": "공공기관 지방이전이 지역을 살리는 방법이라고 보시나요, 아니면 효과가 제한적이라고 보시나요?",
       "metrics": {
-        "news_24h": 21,
-        "news_6h": 0,
-        "news_capped": false,
+        "news_24h": 100,
+        "news_6h": 100,
+        "news_capped": true,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "새벽배송 규제",
+        "naver_spike": 1.6,
+        "naver_spike_last": "2026-12-22",
+        "search_query": "한국은행 세종 이전",
         "search_naver_month": 10,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "새벽배송",
-        "새벽배송 금지",
-        "새벽배송 시간",
-        "새벽배송 업체",
-        "새벽배송 쇼핑몰",
-        "새벽배송 쿠팡",
-        "새벽배송 규제",
-        "새벽배송 알바"
+        "한국은행",
+        "한국은행 지방이전",
+        "한국은행 이전",
+        "한국은행 기준금리",
+        "한국은행 세종",
+        "한국은행법",
+        "한국은행 세종 이전",
+        "한국은행 직원수"
       ],
       "links": [
         {
-          "title": "우재준 국회의원, 새벽배송 야간근무 횟수 제한 재검토 요구 - 프레시안",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B0%EC%9E%AC%EC%A4%80%20%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90%2C%20%EC%83%88%EB%B2%BD%EB%B0%B0%EC%86%A1%20%EC%95%BC%EA%B0%84%EA%B7%BC%EB%AC%B4%20%ED%9A%9F%EC%88%98%20%EC%A0%9C%ED%95%9C%20%EC%9E%AC%EA%B2%80%ED%86%A0%20%EC%9A%94%EA%B5%AC"
+          "title": "2차 공공기관 이전 결과에 충북 중부권 '웃고' 북부권 '반발' - 연합뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=2%EC%B0%A8%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%9D%B4%EC%A0%84%20%EA%B2%B0%EA%B3%BC%EC%97%90%20%EC%B6%A9%EB%B6%81%20%EC%A4%91%EB%B6%80%EA%B6%8C%20%27%EC%9B%83%EA%B3%A0%27%20%EB%B6%81%EB%B6%80%EA%B6%8C%20%27%EB%B0%98%EB%B0%9C%27"
         },
         {
-          "title": "새벽배송 규제 “검토 안 했다”는 국토부 장관…법 통과 후 책임은 누가 - 물류신문",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%83%88%EB%B2%BD%EB%B0%B0%EC%86%A1%20%EA%B7%9C%EC%A0%9C%20%E2%80%9C%EA%B2%80%ED%86%A0%20%EC%95%88%20%ED%96%88%EB%8B%A4%E2%80%9D%EB%8A%94%20%EA%B5%AD%ED%86%A0%EB%B6%80%20%EC%9E%A5%EA%B4%80%E2%80%A6%EB%B2%95%20%ED%86%B5%EA%B3%BC%20%ED%9B%84%20%EC%B1%85%EC%9E%84%EC%9D%80%20%EB%88%84%EA%B0%80"
+          "title": "한은 세종 이전, 농협중앙회 전북行 ... 공공기관 174곳 지방 간다 - 조선일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%9D%80%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84%2C%20%EB%86%8D%ED%98%91%EC%A4%91%EC%95%99%ED%9A%8C%20%EC%A0%84%EB%B6%81%E8%A1%8C%20...%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20174%EA%B3%B3%20%EC%A7%80%EB%B0%A9%20%EA%B0%84%EB%8B%A4"
         },
         {
-          "title": "우재준 의원, “새벽배송 월 12회 제한 재검토해야” - 일간투데이",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9A%B0%EC%9E%AC%EC%A4%80%20%EC%9D%98%EC%9B%90%2C%20%E2%80%9C%EC%83%88%EB%B2%BD%EB%B0%B0%EC%86%A1%20%EC%9B%94%2012%ED%9A%8C%20%EC%A0%9C%ED%95%9C%20%EC%9E%AC%EA%B2%80%ED%86%A0%ED%95%B4%EC%95%BC%E2%80%9D"
+          "title": "제2차 공공기관 지방 이전에 ‘천당과 지옥 오간’ 국토부 누리집 - 국제신문",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C2%EC%B0%A8%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%EC%97%90%20%E2%80%98%EC%B2%9C%EB%8B%B9%EA%B3%BC%20%EC%A7%80%EC%98%A5%20%EC%98%A4%EA%B0%84%E2%80%99%20%EA%B5%AD%ED%86%A0%EB%B6%80%20%EB%88%84%EB%A6%AC%EC%A7%91"
         }
       ],
-      "why": "검색어 '새벽배송 규제' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 21건",
-      "score": 81.2
+      "why": "검색어 '한국은행 세종 이전' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 100건) · 네이버 검색 최근 2일 1.6배 (데이터랩, 12-22까지)",
+      "score": 226.2
     },
     {
-      "title": "공공기관 이전 특별법 뜻, 연내 처리 놓고 여야 신경전: 행정수도특별법은 무산 논란",
-      "keyword": "공공기관 이전 특별법",
-      "search_query": "공공기관 2차 이전",
+      "title": "권한쟁의심판 뜻, 헌재가 '청구인 적격 없다'며 각하한 이유",
+      "keyword": "권한쟁의심판 각하",
+      "search_query": "각하 뜻",
       "search_alts": [
-        "공공기관 2차 이전",
-        "행정수도특별법 뜻"
+        "각하 뜻",
+        "청구인 적격 뜻"
       ],
       "trend_keyword": "",
-      "facts": "조국혁신당이 공공기관 이전 특별법을 올해 안에 끝내자고 촉구했어요. 한 매체는 행정수도특별법이 연내 무산 위기라며 국회를 비판했어요. 충남에서는 보령·당진·태안 주민 1천여 명이 국회에서 발전공기업 통합본사 유치를 요구했어요.",
-      "sides": "조속 처리 측: 국회부터 이전 의지를 보이고 올해 안에 끝내야 한다 / 신중 측: 지역별 배분과 이전 기준 합의가 먼저다(헤드라인 근거 부족, 본문 확인 필요)",
-      "question": "공공기관 이전, 속도가 먼저일까요 기준 합의가 먼저일까요?",
+      "facts": "헌법재판소가 대통령의 '대법관 재제청 요구'와 관련한 권한쟁의심판을 '청구인 적격이 없다'며 각하했다고 보도됐어요. 각하는 내용을 따지기 전에 요건이 안 맞아 돌려보내는 결정이에요.",
+      "sides": "각하 결정을 받아들이는 쪽: 청구할 자격이 없는 사건은 판단 대상이 아니다 / 아쉬워하는 쪽: 국가기관 사이 다툼을 풀 길이 막혔다. 양측 입장은 보도 확인 후 정리",
+      "question": "국가기관끼리 다툼이 생겼을 때 헌재가 어디까지 판단해야 한다고 보시나요?",
       "metrics": {
-        "news_24h": 0,
-        "news_6h": 0,
-        "news_capped": false,
+        "news_24h": 100,
+        "news_6h": 18,
+        "news_capped": true,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "공공기관 2차 이전",
+        "search_query": "각하 뜻",
         "search_naver_month": 10,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "공공기관",
-        "공공기관 지방이전",
-        "공공기관 이전",
-        "공공기관 지방이전 찌라시",
-        "공공기관 2차 이전",
-        "공공기관 2차 지방이전 대상 리스트",
-        "공공기관 이전 발표",
-        "공공기관 채용"
+        "각하 뜻",
+        "각하",
+        "각하 기각 차이",
+        "각하 의 뜻",
+        "각하와 기각의 차이",
+        "각하 기각",
+        "각하 정치 를 대국적 으로",
+        "각하 하야 하십시오"
       ],
-      "links": [],
-      "why": "검색어 '공공기관 2차 이전' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 0건",
-      "score": 60.2
+      "links": [
+        {
+          "title": "헌재, 국힘이 낸 ‘대통령 재제청 요구 무효’ 권한쟁의 각하 - 조선일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%ED%97%8C%EC%9E%AC%2C%20%EA%B5%AD%ED%9E%98%EC%9D%B4%20%EB%82%B8%20%E2%80%98%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%9E%AC%EC%A0%9C%EC%B2%AD%20%EC%9A%94%EA%B5%AC%20%EB%AC%B4%ED%9A%A8%E2%80%99%20%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%20%EA%B0%81%ED%95%98"
+        },
+        {
+          "title": "헌재, ’재제청 요구 무효’ 국힘 권한쟁의 각하 - 연합뉴스TV",
+          "url": "https://search.naver.com/search.naver?where=news&query=%ED%97%8C%EC%9E%AC%2C%20%E2%80%99%EC%9E%AC%EC%A0%9C%EC%B2%AD%20%EC%9A%94%EA%B5%AC%20%EB%AC%B4%ED%9A%A8%E2%80%99%20%EA%B5%AD%ED%9E%98%20%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%20%EA%B0%81%ED%95%98"
+        },
+        {
+          "title": "헌재, '李대통령의 재제청 요구 무효' 국민의힘 권한쟁의 각하 - 연합뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%ED%97%8C%EC%9E%AC%2C%20%27%EF%A7%A1%EB%8C%80%ED%86%B5%EB%A0%B9%EC%9D%98%20%EC%9E%AC%EC%A0%9C%EC%B2%AD%20%EC%9A%94%EA%B5%AC%20%EB%AC%B4%ED%9A%A8%27%20%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98%20%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%20%EA%B0%81%ED%95%98"
+        }
+      ],
+      "why": "검색어 '각하 뜻' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 18건)",
+      "score": 169.2
     }
   ],
-  "updated": "2026-12-22T23:49+09:00",
+  "updated": "2026-12-23T23:28+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 132695,
-        "output_tokens": 4466,
-        "web_searches": 6,
+        "input_tokens": 13568,
+        "output_tokens": 4965,
+        "web_searches": 0,
         "calls": 1,
-        "usd": 0.3701
+        "usd": 0.0768
       }
     },
     "images": {},
-    "usd": 0.3701,
-    "claude_usd": 0.3118,
+    "usd": 0.0768,
+    "claude_usd": 0.0768,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.3701,
-    "total_krw": 520,
+    "total_usd": 0.0768,
+    "total_krw": 110,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
