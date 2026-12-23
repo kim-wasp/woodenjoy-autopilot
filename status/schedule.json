@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-23T12:32+09:00",
+  "updated": "2026-12-23T12:56+09:00",
   "items": [
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-11-28-issue-1006",
-      "title": "⚡ DL이앤씨 설계실 직원 금요일 밤 호출 보도, 밤 10시 상사 호출 투표",
-      "platform": "threads",
-      "at": "2026-11-28T12:12:29+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
@@ -1804,15 +1794,6 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-23-issue-0701",
-      "title": "⚡ 신주쿠 횡단보도 떼춤 민폐 논란, 초록불에 췄으면 괜찮을까",
-      "platform": "threads",
-      "at": "2026-12-23T12:32+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-23-issue-1044",
       "title": "⚡ 시어머니 홈캠 접속 차단 사연, 며느리 vs 남편·시어머니",
       "platform": "threads",
@@ -1827,6 +1808,16 @@
       "title": "⚡ 조희대 탄핵 가결 뒤 여당에서 철회론, 가결과 파면은 다르다",
       "platform": "threads",
       "at": "2026-12-23T12:32:52+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-23-issue-0701",
+      "title": "⚡ 신주쿠 횡단보도 떼춤 민폐 논란, 초록불에 췄으면 괜찮을까",
+      "platform": "threads",
+      "at": "2026-12-23T12:56:06+09:00",
       "state": "done",
       "url": null
     },
@@ -1882,6 +1873,15 @@
       "title": "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요",
       "platform": "instagram",
       "at": "2026-12-24T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "forsmartlife",
+      "site_name": "건강 (forsmartlife.com)",
+      "dir": "content/forsmartlife/2026-12-23-flu-symptoms-vs-cold-when-to-see-doctor-48-hours",
+      "title": "독감증상, 열 내렸다 다시 오르면 따로 봐야 하는 이유",
+      "platform": "blog",
+      "at": "2026-12-25T07:00+09:00",
       "state": "planned"
     },
     {
