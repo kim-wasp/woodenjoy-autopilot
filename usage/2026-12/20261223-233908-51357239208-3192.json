@@ -1,0 +1,90 @@
+{
+"workflow": "스튜디오 글 만들기",
+"event": "workflow_dispatch",
+"run_id": "51357239208",
+"argv": [
+"engine/generate.py",
+"sisibibi",
+"--topic",
+"삼권분립 뜻, 대학생 8500명이 국회로 행진한 이유와 탄핵이 사법부 압박인지 논란"
+],
+"entries": [
+{
+"t": "2026-12-23T23:38:28+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "글 쓰기(본문·SNS)",
+"where": "generate.generate",
+"model": "claude-sonnet-5-5",
+"input": 8,
+"cache_write": 102802,
+"cache_read": 104093,
+"output": 31335,
+"web_searches": 6,
+"sec": 238.1,
+"usd": 0.65119
+},
+{
+"t": "2026-12-23T23:38:43+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "_ask",
+"where": "judge._ask",
+"model": "claude-haiku-5-5",
+"input": 3764,
+"cache_write": 0,
+"cache_read": 0,
+"output": 2948,
+"web_searches": 0,
+"sec": 14.8,
+"usd": 0.00185
+},
+{
+"t": "2026-12-23T23:38:50+09:00",
+"kind": "image",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 만들기",
+"where": "imagegen.generate",
+"model": "gemini-3.1-flash-image",
+"provider": "gemini",
+"count": 1,
+"usd": 0.067,
+"krw": 94
+},
+{
+"t": "2026-12-23T23:38:51+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "사진 방향 검수",
+"where": "imagegen.orientation",
+"model": "claude-sonnet-5-5",
+"input": 481,
+"cache_write": 0,
+"cache_read": 0,
+"output": 87,
+"web_searches": 0,
+"sec": 1.5,
+"usd": 0.00183
+},
+{
+"t": "2026-12-23T23:39:08+09:00",
+"kind": "claude",
+"site": "sisibibi",
+"task": "글 만들기",
+"purpose": "AI 티 다듬기",
+"where": "generate.humanize",
+"model": "claude-sonnet-5-5",
+"input": 14469,
+"cache_write": 0,
+"cache_read": 0,
+"output": 1317,
+"web_searches": 0,
+"sec": 10.5,
+"usd": 0.04211
+}
+]
+}
