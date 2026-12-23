@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 시어머니 홈캠 접속 차단 사연, 며느리 vs 남편·시어머니",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -54,5 +54,12 @@
       "스레드3": "A"
     }
   },
-  "approved_at": "2026-12-23T12:30+09:00"
+  "approved_at": "2026-12-23T12:30+09:00",
+  "published": {
+    "threads": [
+      "18138303313750444",
+      "18017815979766304"
+    ],
+    "threads_at": "2026-12-23T12:32:05+09:00"
+  }
 }
