@@ -1,0 +1,284 @@
+{
+  "id": "woodenjoy/2026-12-23-home-electric-screwdriver-3-6v-vs-12v",
+  "site": "woodenjoy",
+  "title": "가정용 전동드라이버 3.6V vs 12V, 5Nm는 선반에서 멈춰요",
+  "status": "ready",
+  "created_at": "2026-12-23T20:14+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "가정용 전동드라이버",
+    "sub": [
+      "가정용 전동드릴",
+      "전동드라이버 토크 조절",
+      "충전드릴",
+      "무선임팩드릴"
+    ]
+  },
+  "brief": {
+    "reader": "조립가구·선반·커튼봉 때문에 집에 둘 전동드라이버를 처음 사려는 사람, 또는 3.6V로 나사가 끝까지 안 들어가 당황한 사람",
+    "question": "가정용 전동드라이버는 3.6V면 되나, 12V 충전드릴을 사야 하나?",
+    "answer": "조립가구·경첩 조정 위주면 3.6V(최대 5Nm)로 되고, 나무 선반·커튼봉·구멍 뚫기까지 하면 12V(최대 30Nm)가 맞고, 콘크리트 벽은 둘 다 아니고 해머드릴이에요.",
+    "out_of_scope": "모델별 가격 순위, 콘크리트 타공 방법(별도 글), 18V 이상 공구",
+    "next_action": "할 일 목록에 '선반·구멍·콘크리트'가 있는지 적어 보고 상세페이지에서 최대 토크(Nm)와 토크 조절 표기를 확인하기"
+  },
+  "why_this_topic": "메인 키워드 후보 '가정용전동드라이버' 월 검색 530회, 최근 2주 검색 +20%(데이터랩). 이번 글 종류가 '공구 사용법'이고, 연관 검색어 '무선임팩드릴'도 7일 전 710회에서 월 1,150회(+62%)로 올랐어요. 최근 드릴 글은 해머드릴·임팩드릴·드릴비트를 다뤘고, 나사 조이는 소형 전동드라이버 3.6V vs 12V 비교는 아직 안 썼어요.",
+  "reader_research": {
+    "questions": [
+      "전동드라이버 3.6V로 이케아 가구 조립 되나요?",
+      "가정용 전동드라이버랑 전동드릴 뭐 사야 해요? 커튼봉도 달고 싶은데",
+      "전동드라이버 앞에 숫자 링은 속도예요? 몇에 두고 써요?"
+    ],
+    "reviews": [
+      "싼 전동드라이버로 가구 조립하다 토크가 약해 끝까지 안 들어가서 손으로 마무리했다 (브런치 '가정용 전동드릴 추천' 글)",
+      "토크 조절 없는 소형 드라이버로 PC 조립하다 나사 머리가 뭉개졌다 (쿨엔조이 팁 게시판)"
+    ],
+    "issue": "없음 (계절 뉴스 없음. 연관 검색어 '무선임팩드릴' 최근 7일 +62% 상승 정도)"
+  },
+  "title_candidates": [
+    {
+      "title": "가정용 전동드라이버 3.6V vs 12V, 5Nm는 선반에서 멈춰요",
+      "pattern": "비교",
+      "score": 9
+    },
+    {
+      "title": "가정용 전동드라이버 샀는데 선반 나사가 반만? 5Nm 한계",
+      "pattern": "짜증 장면",
+      "score": 8
+    },
+    {
+      "title": "가정용 전동드라이버, 숫자 링 10에 두면 나사 머리 갈려요",
+      "pattern": "실수·손해",
+      "score": 7
+    },
+    {
+      "title": "가정용 전동드라이버 vs 충전드릴, 30Nm 필요한 집은 따로 있어요",
+      "pattern": "대상·상황",
+      "score": 8
+    },
+    {
+      "title": "가정용 전동드라이버, V보다 토크 조절 없는 게 더 손해",
+      "pattern": "반전",
+      "score": 7
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "가정용 전동드라이버 3.6V vs 12V, 5Nm는 선반에서 멈춰요",
+      "before_score": 9,
+      "best": "가정용 전동드라이버 3.6V vs 12V, 5Nm는 선반에서 멈춰요",
+      "best_score": 9,
+      "scores": [
+        {
+          "title": "가정용 전동드라이버 3.6V vs 12V, 5Nm는 선반에서 멈춰요",
+          "score": 9
+        },
+        {
+          "title": "가정용 전동드라이버 샀는데 선반 나사가 반만? 5Nm 한계",
+          "score": 9
+        },
+        {
+          "title": "가정용 전동드라이버, 숫자 링 10에 두면 나사 머리 갈려요",
+          "score": 6
+        },
+        {
+          "title": "가정용 전동드라이버 vs 충전드릴, 30Nm 필요한 집은 따로 있어요",
+          "score": 7
+        },
+        {
+          "title": "가정용 전동드라이버, V보다 토크 조절 없는 게 더 손해",
+          "score": 5
+        }
+      ]
+    },
+    "hook": {
+      "before": "3.6V로 선반 나사 박다 멈춘 사람 손",
+      "before_score": 8,
+      "best": "3.6V로 선반 나사 박다 멈춘 사람 손",
+      "best_score": 8
+    }
+  },
+  "experiment": {
+    "title": "A vs B 비교"
+  },
+  "title_research": "상위 제목은 대부분 'TOP7 가정용 전동드라이버 추천'처럼 순위·모델 나열이고 V·Nm 숫자로 어디까지 되는지는 안 다뤄요 / 우리는 3.6V(5Nm)와 12V(30Nm)를 제조사 숫자로 비교하고, 선반 나사에서 멈추는 장면부터 보여 줘요",
+  "meta_description": "보쉬 표기로 3.6V는 최대 5Nm, 12V는 30Nm. 나사 지름 5mm·7mm 한계와 숫자 링(토크) 몇에서 시작하는지, 콘크리트는 왜 둘 다 아닌지까지 표 하나로 비교했어요.",
+  "hero_prompt": "Casual smartphone photo inside a Korean apartment: a wooden wall shelf bracket with one wood screw only half driven in, head sticking out, and a small pen-style 3.6V cordless screwdriver lying on the floor below next to a few loose screws. Slightly tilted framing, mixed warm and daylight indoor lighting, light dust and a cardboard furniture box at the edge of the frame. Center of image relatively plain wall area. Realistic, not staged, no text, no people, no showroom look, no HDR, no heavy background blur.",
+  "thumb_text": "5Nm로 선반 나사\n반쯤 박고 멈춤",
+  "category": "",
+  "kind": "tool",
+  "summary": [],
+  "conclusion": "",
+  "term_def": "",
+  "poll_statement": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "PRO Bosch GO 충전 스크류 드라이버 (보쉬 공식, 최대 토크 5/2.5Nm, 3.6V, 1/4인치 육각, 7가지 토크 설정)",
+      "url": "https://www.bosch-pt.co.kr/kr/ko/products/bosch-go-gen3-06019H2240"
+    },
+    {
+      "title": "소형전동드라이버 사용 설명서와 데이터 시트 (Bosch GO 최대 나사 직경 5mm)",
+      "url": "https://rainygenius.com/compact-driver-manual-download/"
+    },
+    {
+      "title": "보쉬 BOSCH GO3 다나와 가격비교 (무게 320g, 최대토크 5Nm)",
+      "url": "https://prod.danawa.com/info/?pcode=67849619"
+    },
+    {
+      "title": "PRO GSR 12V-15 Cordless Drill/Driver (보쉬 공식, 15/30Nm, 척 10mm, 0.95kg, 나무 19mm·철 10mm·나사 7mm)",
+      "url": "https://www.bosch-professional.com/middle-east/en/products/gsr-12v-15-0601868101"
+    },
+    {
+      "title": "Bosch Professional GSR 12V-15 (Galaxus, 토크 단계 20+1)",
+      "url": "https://www.galaxus.ch/en/s4/product/bosch-professional-gsr-12v-15-drill-driver-drills-cordless-screwdriver-24084298"
+    },
+    {
+      "title": "전동드릴 숫자 링은 회전속도 조절부가 아니다 (비건뉴스)",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=388135"
+    },
+    {
+      "title": "충전드릴 완벽 사용 가이드 (철물박사, 드릴 모드에선 토크 조절 작동 안 함)",
+      "url": "https://chulmul84.cafe24.com/article/%EA%B6%81%EA%B8%88%ED%95%B4%EC%9A%94-%EC%B2%A0%EB%AC%BC%EB%B0%95%EC%82%AC/1002/8340/"
+    },
+    {
+      "title": "가정용 전동드릴 추천 BEST 5 리뷰&비교 (브런치, 손으로 마무리 후기·임팩 토크 조절 없음)",
+      "url": "https://brunch.co.kr/@best5/28"
+    },
+    {
+      "title": "전동 드릴을 구매하려고 하는데 복잡하네요 (클리앙, 3.6V 이케아 육각 나사)",
+      "url": "https://www.clien.net/service/board/kin/15224846"
+    },
+    {
+      "title": "컴퓨터 조립용 전동드라이버 선택시 주의점 (쿨엔조이, 나사머리 뭉개짐)",
+      "url": "https://coolenjoy.net/bbs/37/153811"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "비교형",
+    "ending": "링크",
+    "cover_hooks": [
+      "전동드라이버 3.6V냐 12V냐",
+      "5Nm로 선반 달다 손으로 마무리",
+      "선반 나사 반만 박혔다면 드라이버 탓"
+    ],
+    "caption": "선반 나사가 반쯤 박히고 위잉 소리만 난다면 공구 힘을 보세요.\n\n보쉬 표기로 3.6V GO 3는 최대 5Nm, 12V GSR 12V-15는 30Nm예요.\n조립가구·경첩 조정은 3.6V로 되고, 나무 선반·커튼봉·구멍 뚫기는 12V 쪽이에요.\n콘크리트 벽은 둘 다 아니고 해머드릴이에요.\n\n최대 나사 지름·무게·토크 단계까지 7줄 비교표, 숫자 링을 몇에서 시작하는지 6단계 순서는 블로그 글에 있어요. 프로필 링크에서 열어 보세요.\n\n집수리 노트 #29\n#셀프인테리어 #전동드라이버 #충전드릴 #가구조립",
+    "cards_note": ""
+  },
+  "threads": {
+    "style": "퀴즈",
+    "hooks": [
+      "3.6V로 선반 나사 박다 멈춘 사람 손 (9점)",
+      "새로 산 전동드라이버, 선반 나사에서 위잉만 (8점)",
+      "3.6V vs 12V, 커튼봉엔 뭐 들래? (7점)"
+    ],
+    "posts": [
+      "3.6V로 선반 나사 박다 멈춘 사람 손\n반쯤 들어가고 위잉 소리만 나서 결국 손드라이버로 돌렸다는 후기 진짜 많더라.\n그럼 문제. 보쉬 3.6V 전동드라이버 최대 힘은 몇 Nm일까?\n① 5  ② 15  ③ 30\n너는 몇 번 찍었어? 집에 있는 건 몇 V야?",
+      "정답 ① 5Nm야 (보쉬 GO 3 표기, 무른 재료는 2.5Nm)\n12V 충전드릴 GSR 12V-15는 30Nm이라 차이가 커.\n1. 조립가구·경첩 조정은 3.6V로 충분해\n2. 나무 선반·커튼봉·구멍 뚫기는 12V\n3. 콘크리트 벽은 둘 다 아니고 해머드릴이야\n숫자 링은 낮은 숫자부터 올려야 나사 머리 안 뭉개져",
+      "무게·나사 지름까지 넣은 비교표는 블로그에 있어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "coupang_wish": [
+    {
+      "name": "3.6V 충전 전동드라이버 (토크 조절형)",
+      "search": "전동드라이버 3.6V 토크조절",
+      "why": "조립가구·경첩 조정·커버 나사 위주로 쓸 집",
+      "after": "준비물은 둘 중 하나만 고르면 돼요."
+    },
+    {
+      "name": "12V 충전드릴 드라이버",
+      "search": "충전 드릴드라이버 12V 토크조절",
+      "why": "나무 선반·커튼봉을 달고 나무·철판에 구멍도 뚫을 집",
+      "after": "준비물은 둘 중 하나만 고르면 돼요."
+    }
+  ],
+  "factcheck": {
+    "checked": 6,
+    "missing": [],
+    "at": "2026-12-23T20:14+09:00"
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 글자 수 3413자 (기준 1,200~2,800자)",
+      "카드: 6장: 줄 수 다름(3줄, 의도 2줄): \"6줄 비교표·숫자 링 4단계는 블로그\""
+    ],
+    "at": "2026-12-23T20:14+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-23T20:12+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 4010자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-23T20:13+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3594자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-23T20:13+09:00",
+      "kind": "카드: 캡션·글 불일치: 캡션은 'N줄 비교표'와 'N단계 순서'가 블로그에 있다고 하는데, 글의 비교표는 N줄이고 숫자 링 순서는 N단계예요.",
+      "text": "카드: 캡션·글 불일치: 캡션은 '7줄 비교표'와 '6단계 순서'가 블로그에 있다고 하는데, 글의 비교표는 6줄이고 숫자 링 순서는 4단계예요."
+    },
+    {
+      "at": "2026-12-23T20:14+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자)",
+      "text": "블로그: 글자 수 3413자 (기준 1,200~2,800자)"
+    },
+    {
+      "at": "2026-12-23T20:14+09:00",
+      "kind": "카드: N장: 줄 수 다름(N줄, 의도 N줄): \"N줄 비교표·숫자 링 N단계는 블로그\"",
+      "text": "카드: 6장: 줄 수 다름(3줄, 의도 2줄): \"6줄 비교표·숫자 링 4단계는 블로그\""
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 20122,
+        "output_tokens": 10651,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.0073
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 233622,
+        "output_tokens": 32736,
+        "web_searches": 5,
+        "calls": 3,
+        "usd": 1.6392
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 22139,
+        "output_tokens": 3231,
+        "web_searches": 0,
+        "calls": 3,
+        "usd": 0.0766
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 1.7901,
+    "claude_usd": 1.3721,
+    "google_usd": 0.067,
+    "other_usd": 0,
+    "google_krw": 94,
+    "total_usd": 1.7901,
+    "total_krw": 2510,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
