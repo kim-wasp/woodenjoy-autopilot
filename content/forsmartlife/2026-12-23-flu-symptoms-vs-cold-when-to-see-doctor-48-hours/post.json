@@ -2,7 +2,7 @@
   "id": "forsmartlife/2026-12-23-flu-symptoms-vs-cold-when-to-see-doctor-48-hours",
   "site": "forsmartlife",
   "title": "독감증상, 열 내렸다 다시 오르면 따로 봐야 하는 이유",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-23T00:52+09:00",
   "requested_topic": "독감증상 감기와 헷갈릴 때 구분하는 법과 병원 갈 시기\n카테고리: 계절 건강\n이 글이 답할 질문: 독감과 감기의 증상은 어떻게 다르고, 고열이나 호흡곤란이 있으면 언제 바로 진료를 받아야 하나?\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 224,500회, 12월 시기 주제, 네이버 검색 최근 2주 +7%(데이터랩)",
   "keywords": {
@@ -191,7 +191,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {}
@@ -239,7 +239,7 @@
     "usd": 1.0029,
     "claude_usd": 0.7012,
     "google_usd": 0.201,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 281,
     "total_usd": 1.0029,
     "total_krw": 1400,
