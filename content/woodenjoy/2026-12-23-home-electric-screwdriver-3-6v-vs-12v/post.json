@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-23-home-electric-screwdriver-3-6v-vs-12v",
   "site": "woodenjoy",
   "title": "가정용 전동드라이버 3.6V vs 12V, 5Nm는 선반에서 멈춰요",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-23T20:14+09:00",
   "requested_topic": "",
   "keywords": {
@@ -275,7 +275,7 @@
     "usd": 1.7901,
     "claude_usd": 1.3721,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 1.7901,
     "total_krw": 2510,
