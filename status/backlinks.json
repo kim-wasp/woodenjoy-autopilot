@@ -17,6 +17,21 @@
       "approved_at": "2026-12-10 17:11",
       "note": "2026-12-10 20:55 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지",
       "done_at": "2026-12-11T23:35:00+09:00"
+    },
+    {
+      "id": "2026-12-09-drain-odor-water-first-trap-size__2026-12-20-laundry-room-mold-removal-citric-acid-gel",
+      "site": "woodenjoy",
+      "from_dir": "content/woodenjoy/2026-12-09-drain-odor-water-first-trap-size",
+      "from_title": "하수구 악취 제거, 세정제 부어도 또 냄새? 물 1리터부터 부어 보세요",
+      "from_url": "https://blog.naver.com/cafe_peanut/224512191278",
+      "from_post_id": "post_d4983a460c2416ac",
+      "buy_dir": "content/woodenjoy/2026-12-20-laundry-room-mold-removal-citric-acid-gel",
+      "buy_title": "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요",
+      "buy_url": "https://blog.naver.com/cafe_peanut/224527589423",
+      "line": "뭘 사야 할지 고민되면 여기 비교해 뒀어요 👉 [세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요](https://blog.naver.com/cafe_peanut/224527589423)",
+      "match": 1,
+      "status": "승인",
+      "created": "2026-12-23T16:56+09:00"
     }
   ]
 }

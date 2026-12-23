@@ -72,14 +72,6 @@
      "read": true,
      "briefing": true,
      "cited": false
-    },
-    {
-     "day": 30,
-     "at": "2026-12-02T09:23+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -518,14 +510,6 @@
      "read": true,
      "briefing": true,
      "cited": false
-    },
-    {
-     "day": 14,
-     "at": "2026-12-02T09:23+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -558,14 +542,6 @@
      "read": true,
      "briefing": true,
      "cited": false
-    },
-    {
-     "day": 7,
-     "at": "2026-12-02T09:23+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -622,14 +598,6 @@
      "read": true,
      "briefing": true,
      "cited": false
-    },
-    {
-     "day": 14,
-     "at": "2026-12-02T09:23+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -670,14 +638,6 @@
      "read": true,
      "briefing": true,
      "cited": false
-    },
-    {
-     "day": 7,
-     "at": "2026-12-02T09:23+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -995,16 +955,7 @@
    "title": "실리콘 쏘는법, 초산·비초산·수성 잘못 고르면 다시 뜯어요",
    "keyword": "실리콘 쏘는법",
    "site": "woodenjoy",
-   "checks": [
-    {
-     "day": 14,
-     "at": "2026-12-02T09:23+09:00",
-     "rank": 85,
-     "area": "블로그 검색",
-     "method": "api",
-     "read": true
-    }
-   ]
+   "checks": []
   },
   "https://blog.naver.com/cafe_peanut/224483099714": {
    "title": "벽구멍 메우기, 퍼티 한 번에 두껍게 바르면 갈라져요… 1mm씩 2번",
@@ -1037,16 +988,7 @@
    "title": "모헤어 문풍지 붙였더니 창문 뻑뻑? 털이 틈보다 길면 그래요",
    "keyword": "모헤어문풍지",
    "site": "woodenjoy",
-   "checks": [
-    {
-     "day": 7,
-     "at": "2026-12-02T09:23+09:00",
-     "rank": 75,
-     "area": "블로그 검색",
-     "method": "api",
-     "read": true
-    }
-   ]
+   "checks": []
   },
   "https://blog.naver.com/cafe_peanut/224492549368": {
    "title": "도어락 건전지 교체했는데 또 삐삐? 충전지 1.2V면 그래요",
@@ -1321,6 +1263,5 @@
    ]
   }
  },
- "updated": "2026-12-23T02:15+09:00",
- "last_error": "uplika 확장이 켜진 브라우저가 없어서 다음 시간에 다시 시도"
+ "updated": "2026-12-23T16:51+09:00"
 }

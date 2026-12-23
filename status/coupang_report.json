@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22",
- "period": "2026-11-22 ~ 2026-12-21",
+ "updated": "2026-12-23",
+ "period": "2026-11-23 ~ 2026-12-22",
  "total_30d": {
-  "click": 29,
-  "order": 6,
+  "click": 30,
+  "order": 7,
   "cancel": 0,
-  "commission": 6207.0,
-  "gmv": 206710.0
+  "commission": 6777.0,
+  "gmv": 225680.0
  },
  "daily": [
   {
@@ -128,6 +128,14 @@
    "cancel": 0,
    "commission": 1560.0,
    "gmv": 51960.0
+  },
+  {
+   "date": "20261222",
+   "click": 1,
+   "order": 1,
+   "cancel": 0,
+   "commission": 570.0,
+   "gmv": 18970.0
   }
  ],
  "orders": [
@@ -228,6 +236,13 @@
    "qty": 2,
    "commission": 524.0,
    "ours": false
+  },
+  {
+   "date": "20261222",
+   "product": "8개입 전기 해머 드릴 비트 세트, 콘크리트, 석재, 벽돌용 카바이드 팁 메이슨리 드릴 비트 6/8/10/1",
+   "qty": 1,
+   "commission": 570.0,
+   "ours": false
   }
  ],
  "by_post": {
@@ -236,18 +251,8 @@
    "orders": 0,
    "commission": 0
   },
-  "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요": {
-   "clicks": 3,
-   "orders": 0,
-   "commission": 0
-  },
-  "아침마다 현관문 결로 줄줄? 습기보다 문틀 틈부터 보세요": {
-   "clicks": 1,
-   "orders": 0,
-   "commission": 0
-  },
   "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터": {
-   "clicks": 1,
+   "clicks": 5,
    "orders": 0,
    "commission": 0
   },
@@ -256,7 +261,7 @@
    "orders": 0,
    "commission": 0
   },
-  "세면대 실리콘 다시 쐈는데 또 갈라져요? 세면대부터 흔들어 보세요": {
+  "욕실 실리콘 곰팡이, 젤 두 번 발라도 회색이면 돈 버리는 중": {
    "clicks": 2,
    "orders": 0,
    "commission": 0
@@ -287,7 +292,7 @@
    "commission": 0
   },
   "해머드릴 임팩드릴 차이, 임팩드릴 샀는데 알고 보니 드라이버?": {
-   "clicks": 8,
+   "clicks": 9,
    "orders": 0,
    "commission": 0
   },
