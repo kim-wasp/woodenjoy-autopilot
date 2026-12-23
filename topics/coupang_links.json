@@ -715,6 +715,32 @@
       "picked": "물먹는뽀송 매일매일이 뽀송한 옷장용 옷걸이형 제습제 본품, 400g, 12개",
       "price": 15400,
       "rocket": true
+    },
+    {
+      "key": "3-6v",
+      "name": "3.6V 충전 전동드라이버 (토크 조절형)",
+      "search": "전동드라이버 3.6V 토크조절",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8531249221&itemId=20226089155&vendorItemId=85083200533&traceid=V0-153-b2432608ad8454ff&requestid=20261223201214954069205273&token=31850C%7CMIXED&pt=0&slot=6",
+      "status": "API 자동 (12/23) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-23-home-electric-screwdriver-3-6v-vs-12v",
+      "after": "준비물은 둘 중 하나만 고르면 돼요.",
+      "site": "woodenjoy",
+      "picked": "하이브로 USB 충전식 전동드라이버 H500 토크조절 신형 레드 블랙 색상랜덤",
+      "price": 47500,
+      "rocket": false
+    },
+    {
+      "key": "12v",
+      "name": "12V 충전드릴 드라이버",
+      "search": "충전 드릴드라이버 12V 토크조절",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8776364848&itemId=25532978656&vendorItemId=92524657640&traceid=V0-153-7ff99ea44c0c303f&requestid=20261223201215453301330834&token=31850C%7CGM&pt=0&slot=1",
+      "status": "API 자동 (12/23) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-23-home-electric-screwdriver-3-6v-vs-12v",
+      "after": "준비물은 둘 중 하나만 고르면 돼요.",
+      "site": "woodenjoy",
+      "picked": "WORX 충전드릴 드라이버 베어툴 12V BL WU129.9",
+      "price": 49000,
+      "rocket": true
     }
   ]
 }
