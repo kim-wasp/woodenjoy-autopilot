@@ -76,9 +76,12 @@ if(!h||!w){o.textContent='키와 몸무게를 넣어 주세요.';return}var b=w/
 var t='BMI '+b.toFixed(1)+' : '+g+'.';if(wc){var lim=sx==='m'?90:85;t+=' 허리둘레 '+wc+'cm는 '+(wc>=lim?'복부비만 기준('+lim+'cm 이상)에 해당해요.':'복부비만 기준('+lim+'cm) 아래예요.')}
 o.textContent=t}
 function wnFlu(){var a=parseInt(document.getElementById('age').value),m=parseInt(document.getElementById('mo').value),p=document.getElementById('pg').value==='y',o=document.getElementById('fluOut');
-if(isNaN(a)){o.textContent='만 나이를 넣어 주세요.';return}var r=[];if(a>=65)r.push('65세 이상');if((a>=1&&a<=14)||(a===0&&m>=6))r.push('생후 6개월~14세 어린이');if(a===0&&!(m>=6))r.push('생후 6개월 전에는 접종하지 않아요');if(p)r.push('임신부');
+if(isNaN(a)){o.textContent='만 나이를 넣어 주세요.';return}var r=[];if(a>=65)r.push('65세 이상');var kid=(a>=1?(a<=14):(a===0?(m>=6):false)),baby=(a===0?!(m>=6):false);if(kid)r.push('생후 6개월~14세 어린이');if(baby)r.push('생후 6개월 전에는 접종하지 않아요');if(p)r.push('임신부');
 var ok=r.filter(function(x){return x.indexOf('전에는')<0});o.textContent=ok.length?'국가예방접종 대상이에요 ('+ok.join(', ')+'). 지정 의료기관에서 접종할 수 있어요.':(r.length?r.join(' '):'국가예방접종 대상은 아니에요. 고위험군이면 의료기관에 상담해 보세요.')}
 </script>"""
+    # 12/23: 워드프레스가 글 속 스크립트의 &&를 &#038;&#038;로 바꿔 계산기 2개가 모두 멈췄었어요 → 스크립트에 & 를 쓰지 않아요
+    js = c[c.find("<script>"):]
+    assert "&" not in js, "계산기 스크립트에 & 가 있으면 워드프레스가 깨뜨려요"
     content = "<!-- wp:html -->\n" + c + "\n<!-- /wp:html -->"
     upsert_page("health-calculators", "건강 계산기", content,
                 "키·몸무게·허리둘레로 대한비만학회 기준 BMI 단계를 바로 계산하고, 나이로 2026-2027절기 독감 국가예방접종 대상인지 확인해요.")

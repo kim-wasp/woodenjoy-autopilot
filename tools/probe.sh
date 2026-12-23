@@ -1,13 +1,12 @@
 #!/bin/bash
-curl -s -A "Mozilla/5.0" https://forsmartlife.com/health-calculators/ > /tmp/c.html
+# 12/23 forsmartlife 건강 계산기 고치기 (스크립트 & 제거) → 실제 페이지 다시 확인
+python3 tools/fsl_pages.py calculators
+sleep 5
+curl -s -A "Mozilla/5.0" "https://forsmartlife.com/health-calculators/?nocache=$(date +%s)" > /tmp/c.html
 python3 - <<'PY'
-import re
 h=open('/tmp/c.html').read()
-s=h[h.find('function wnBmi')-10:]; s=s[:s.find('</script>')]
-print("AMP", s.count('&#038;'), s.count('&amp;'), s.count('&&'), "P_TAGS", s.count('<p>'), s.count('</p>'), "BR", s.count('<br'))
-print("TAIL", s[-400:].replace('{','(L)').replace('}','(R)').replace("\n","⏎"))
-for i in ['h','w','sx','wc','bmiOut','age','mo','pg','fluOut']:
-    print("ID", i, len(re.findall(r'id="%s"'%i, h)))
-print("SCRIPTS", len(re.findall(r'<script', h)), "rocket" in h, "litespeed" in h.lower(), "data-cfasync" in h, "autoptimize" in h.lower(), "type=\"rocketlazyloadscript\"" in h)
-i=h.find('<script>\nfunction wnBmi'); print("OPEN", repr(h[i-80:i+20]))
+s=h[h.find('function wnBmi'):]; s=s[:s.find('</script>')]
+open('/tmp/s.js','w').write(s)
+print("AMP_LEFT", s.count('&#038;'), s.count('&'))
 PY
+node --check /tmp/s.js && echo "SCRIPT_OK"
