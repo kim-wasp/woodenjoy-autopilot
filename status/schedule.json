@@ -1,36 +1,6 @@
 {
-  "updated": "2026-12-24T18:47+09:00",
+  "updated": "2026-12-24T18:49+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-28-jaechohwan-meaning-bundang-8-sites-repeal-stalled",
-      "title": "재초환 뜻, 안 판 집에 2.2억 고지서…폐지법은 왜 2년째 멈췄나",
-      "platform": "blog",
-      "at": "2026-11-29T12:02:07+09:00",
-      "state": "done",
-      "url": "https://sisibibinote.kr/posts/jaechohwan-meaning-bundang-8-sites-repeal-stalled/"
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-29-issue-1139",
-      "title": "⚡ 철도노조 준법투쟁 첫 주말: 수도권 전철 105대 지연, 노조 요구와 코레일·국토부 입장",
-      "platform": "threads",
-      "at": "2026-11-29T12:02:42+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-28-jaechohwan-meaning-bundang-8-sites-repeal-stalled",
-      "title": "재초환 뜻, 안 판 집에 2.2억 고지서…폐지법은 왜 2년째 멈췄나",
-      "platform": "threads",
-      "at": "2026-11-29T20:02:51+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
@@ -1832,13 +1802,34 @@
       "url": null
     },
     {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-24-issue-1049",
+      "title": "⚡ 민폐존 논란: 포토존 앞 줄, 앞사람 사진 10~15분 기다려줄 수 있어?",
+      "platform": "threads",
+      "at": "2026-12-24T18:48:33+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-23-separation-of-powers-meaning-students-8500-impeach",
-      "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
+      "dir": "content/sisibibi/2026-12-24-issue-0704",
+      "title": "⚡ 필리버스터 8박9일, 일몰법 8건 본회의 24일 0시 자동 산회",
       "platform": "threads",
-      "at": "2026-12-24T19:30+09:00",
-      "state": "planned"
+      "at": "2026-12-24T18:49:13+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-24-issue-1049",
+      "title": "⚡ LH 임대주택 하자 접수, 28일부터 사진 두 장 AI 접수 시범운영",
+      "platform": "threads",
+      "at": "2026-12-24T18:49:35+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "woodenjoy",
@@ -1892,6 +1883,15 @@
       "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
       "platform": "threads",
       "at": "2026-12-25T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-23-separation-of-powers-meaning-students-8500-impeach",
+      "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
+      "platform": "threads",
+      "at": "2026-12-25T19:30+09:00",
       "state": "planned"
     },
     {

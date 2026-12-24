@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 민폐존 논란: 포토존 앞 줄, 앞사람 사진 10~15분 기다려줄 수 있어?",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -49,5 +49,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-24T18:47+09:00",
+  "published": {
+    "threads": [
+      "18001388376022862",
+      "18347727244261565"
+    ],
+    "threads_at": "2026-12-24T18:48:33+09:00"
   }
 }

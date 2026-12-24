@@ -1,7 +1,7 @@
 {
   "site": "woodenjoy",
   "title": "⚡ LH 임대주택 하자 접수, 28일부터 사진 두 장 AI 접수 시범운영",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -53,5 +53,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-24T18:47+09:00",
+  "published": {
+    "threads": [
+      "18000115746117498",
+      "18107244890558362"
+    ],
+    "threads_at": "2026-12-24T18:49:35+09:00"
   }
 }
