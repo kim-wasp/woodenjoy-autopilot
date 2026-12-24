@@ -98,6 +98,363 @@
    "slug": "flat-wart-treatment-guide",
    "title": "편평 사마귀 없애는 법 – 원인부터 병원 치료까지 정리",
    "season": "any"
+  },
+  {
+   "id": 765,
+   "date": "2026-04-26",
+   "slug": "peppermint-tea-benefits-guide",
+   "title": "페퍼민트차 효능 7가지와 올바르게 마시는 법 – 주의사항 포함",
+   "season": "any"
+  },
+  {
+   "id": 758,
+   "date": "2026-04-25",
+   "slug": "creatine-brain-muscle-guide-over-40",
+   "title": "크레아틴, 운동 안 해도 먹어야 할까? 40대 뇌·근육 활용법",
+   "season": "any"
+  },
+  {
+   "id": 749,
+   "date": "2026-04-24",
+   "slug": "cortisol-morning-routine-stress-hormone",
+   "title": "코르티솔 높으면 살 안 빠진다? 아침 루틴으로 낮추는 법",
+   "season": "any"
+  },
+  {
+   "id": 741,
+   "date": "2026-04-23",
+   "slug": "herniated-disc-vs-muscle-pain-self-check",
+   "title": "허리 디스크와 단순 근육통 구별 포인트, 병원 가야 하는 신호",
+   "season": "any"
+  },
+  {
+   "id": 695,
+   "date": "2026-04-21",
+   "slug": "spring-blues-sunlight-routine",
+   "title": "봄철 우울감, 햇볕 쬐기로 생활 리듬 잡는 법",
+   "season": "spring"
+  },
+  {
+   "id": 674,
+   "date": "2026-04-19",
+   "slug": "spring-gum-bleeding-oral-health-systemic-disease",
+   "title": "봄철 잇몸 붓고 피 나는 이유 – 구강 건강이 혈당·심장에 미치는 영향",
+   "season": "spring"
+  },
+  {
+   "id": 669,
+   "date": "2026-04-18",
+   "slug": "spring-knee-joint-pain-home-care",
+   "title": "봄철 무릎·관절 통증 심해지는 이유와 집에서 관리하는 법",
+   "season": "spring"
+  },
+  {
+   "id": 663,
+   "date": "2026-04-18",
+   "slug": "probiotics-best-time-morning-evening-guide",
+   "title": "유산균, 아침 공복 vs 저녁 식후? 최대 효과 내는 복용 시간",
+   "season": "any"
+  },
+  {
+   "id": 657,
+   "date": "2026-04-17",
+   "slug": "home-workout-no-noise-calorie-burn-routine",
+   "title": "층간소음 없는 홈트레이닝 루틴, 매트 위에서 하는 운동",
+   "season": "any"
+  },
+  {
+   "id": 639,
+   "date": "2026-04-17",
+   "slug": "vitamin-d-deficiency-sunlight-supplement-guide",
+   "title": "비타민D 결핍, 햇볕만으로 충분할까? 보충제 기준",
+   "season": "any"
+  },
+  {
+   "id": 651,
+   "date": "2026-04-16",
+   "slug": "daily-protein-intake-calculator-by-age-weight",
+   "title": "단백질 하루 얼마나 먹어야 할까? 나이·체중별 섭취량 계산법",
+   "season": "any"
+  },
+  {
+   "id": 646,
+   "date": "2026-04-15",
+   "slug": "hiking-shoes-knee-cartilage-protection-guide",
+   "title": "무릎 부담 줄이는 등산화 고르는 법",
+   "season": "any"
+  },
+  {
+   "id": 627,
+   "date": "2026-04-15",
+   "slug": "mouth-ulcer-vitamin-deficiency-care",
+   "title": "구내염이 자주 생길 때 확인할 비타민 결핍과 관리법",
+   "season": "any"
+  },
+  {
+   "id": 614,
+   "date": "2026-04-13",
+   "slug": "zone2-training-guide-beginner",
+   "title": "존2 트레이닝이란? 숨 안 차도 운동 효과 있는 이유와 시작법",
+   "season": "any"
+  },
+  {
+   "id": 602,
+   "date": "2026-04-13",
+   "slug": "blood-sugar-spike-meal-order-guide",
+   "title": "혈당 스파이크 줄이는 식사 순서, 채소 먼저 먹는 방법",
+   "season": "any"
+  },
+  {
+   "id": 586,
+   "date": "2026-04-11",
+   "slug": "slow-aging-lifestyle-habits",
+   "title": "저속노화 실천법 5가지 – 나이보다 젊게 사는 생활 습관",
+   "season": "any"
+  },
+  {
+   "id": 504,
+   "date": "2026-04-11",
+   "slug": "digital-detox-weekend-brain-rest",
+   "title": "디지털 디톡스 : 4월 주말, 스마트폰 끄고 뇌 피로 푸는법",
+   "season": "spring"
+  },
+  {
+   "id": 509,
+   "date": "2026-04-10",
+   "slug": "ibs-low-fodmap-diet-guide",
+   "title": "과민성 대장 증후군 환자를 위한 4월 '포드맵' 식단 가이드",
+   "season": "spring"
+  },
+  {
+   "id": 499,
+   "date": "2026-04-10",
+   "slug": "dry-cough-gerd-symptoms",
+   "title": "2주째 마른 기침? 감기 아닌 '역류성 식도염' 의심해야 하는 이유",
+   "season": "any"
+  },
+  {
+   "id": 494,
+   "date": "2026-04-09",
+   "slug": "morning-stiff-fingers-rheumatoid-arthritis",
+   "title": "아침에 일어나면 손가락이 뻣뻣? 류마티스 관절염 자가 진단법",
+   "season": "any"
+  },
+  {
+   "id": 489,
+   "date": "2026-04-09",
+   "slug": "eyelid-twitching-magnesium-vs-brain",
+   "title": "눈꺼풀 떨림 마그네슘 부족일까, 뇌 질환 신호일까?",
+   "season": "any"
+  },
+  {
+   "id": 474,
+   "date": "2026-04-07",
+   "slug": "morning-lemon-water-liver-detox",
+   "title": "아침 공복 '레몬물' 한 잔, 봄철 간 해독에 정말 효과 있을까?",
+   "season": "spring"
+  },
+  {
+   "id": 439,
+   "date": "2026-04-06",
+   "slug": "yellow-dust-mask-reuse-guide-2026",
+   "title": "황사 마스크 재사용, 어디까지 괜찮을까",
+   "season": "spring"
+  },
+  {
+   "id": 434,
+   "date": "2026-04-06",
+   "slug": "spring-outdoor-tick-prevention",
+   "title": "봄철 야외활동 진드기 피하는 법과 물렸을 때 대처법",
+   "season": "spring"
+  },
+  {
+   "id": 421,
+   "date": "2026-04-05",
+   "slug": "basal-metabolic-rate-boost-spring",
+   "title": "기초대사량 높이는 생활 습관, 봄철 체중 관리",
+   "season": "spring"
+  },
+  {
+   "id": 392,
+   "date": "2026-04-04",
+   "slug": "pollen-food-allergy-cross-reaction",
+   "title": "꽃가루 알레르기 환자가 피해야 할 '과일'이 따로 있다? (교차 반응)",
+   "season": "spring"
+  },
+  {
+   "id": 382,
+   "date": "2026-04-03",
+   "slug": "fine-dust-ventilation-air-purifier-tips",
+   "title": "미세먼지 심한 날 환기 기준과 공기청정기 쓰는 법",
+   "season": "spring"
+  },
+  {
+   "id": 370,
+   "date": "2026-04-03",
+   "slug": "allergy-medicine-no-drowsiness-guide-2026",
+   "title": "졸음 적은 알레르기 약 고르는 기준, 꽃가루 비염",
+   "season": "spring"
+  },
+  {
+   "id": 365,
+   "date": "2026-04-02",
+   "slug": "seasonal-shingles-immunity-warning",
+   "title": "환절기 대상포진 초기 증상 5가지와 진료 시기",
+   "season": "spring"
+  },
+  {
+   "id": 360,
+   "date": "2026-04-02",
+   "slug": "april-temperature-gap-vascular-morning-habits",
+   "title": "4월 일교차 15도, 혈관 건강 지키는 아침 기상 습관",
+   "season": "spring"
+  },
+  {
+   "id": 354,
+   "date": "2026-04-02",
+   "slug": "spring-fatigue-vs-thyroid-disease",
+   "title": "춘곤증과 갑상선 질환 구별하는 법",
+   "season": "spring"
+  },
+  {
+   "id": 277,
+   "date": "2026-04-01",
+   "slug": "spring-uv-skin-aging-routine",
+   "title": "봄철 자외선, 피부 노화 막는 관리 루틴",
+   "season": "spring"
+  },
+  {
+   "id": 269,
+   "date": "2026-03-31",
+   "slug": "spring-cold-snap-body-temperature",
+   "title": "꽃샘추위 체온 관리법, 면역력 지키는 생활 습관",
+   "season": "spring"
+  },
+  {
+   "id": 134,
+   "date": "2026-03-28",
+   "slug": "fine-dust-detox-routine",
+   "title": "미세먼지 디톡스 루틴, 코 세척과 두피 세정법",
+   "season": "spring"
+  },
+  {
+   "id": 130,
+   "date": "2026-03-27",
+   "slug": "healthy-body-fat-maintenance",
+   "title": "적정 체지방 유지 방법 7가지 – 건강하게 체지방 관리하는 법",
+   "season": "any"
+  },
+  {
+   "id": 127,
+   "date": "2026-03-26",
+   "slug": "spring-blood-pressure-care",
+   "title": "봄철 혈압 관리 방법 7가지 – 환절기 혈압이 오르는 이유",
+   "season": "spring"
+  },
+  {
+   "id": 122,
+   "date": "2026-03-21",
+   "slug": "spring-allergy-prevention",
+   "title": "봄철 알레르기 비염 눈 가려움, 약 먹기 전 실천해야 할 예방법 5가지",
+   "season": "spring"
+  },
+  {
+   "id": 119,
+   "date": "2026-03-20",
+   "slug": "dry-eye-care-routine",
+   "title": "봄철 눈 건조증 관리법, 인공눈물 제대로 넣는 법과 눈 피로 회복 습관",
+   "season": "spring"
+  },
+  {
+   "id": 110,
+   "date": "2026-03-19",
+   "slug": "seasonal-health-warning-signs",
+   "title": "환절기 건강 이상 신호 7가지 – 병원 가야 하는 기준 정리",
+   "season": "spring"
+  },
+  {
+   "id": 112,
+   "date": "2026-03-19",
+   "slug": "health-checkup-preparation",
+   "title": "봄철 건강검진 전 꼭 알아야 할 5가지 – 검사 전 준비사항 정리",
+   "season": "spring"
+  },
+  {
+   "id": 97,
+   "date": "2026-03-17",
+   "slug": "fine-dust-skin-trouble",
+   "title": "미세먼지 피부 트러블 원인 5가지 – 여드름처럼 올라오는 이유",
+   "season": "spring"
+  },
+  {
+   "id": 93,
+   "date": "2026-03-17",
+   "slug": "spring-conjunctivitis-symptoms",
+   "title": "봄철 결막염 증상과 방치하면 안 되는 이유",
+   "season": "spring"
+  },
+  {
+   "id": 78,
+   "date": "2026-03-15",
+   "slug": "sleep-immunity-relationship",
+   "title": "수면 부족이 면역력에 미치는 영향 (건강 관리 핵심)",
+   "season": "any"
+  },
+  {
+   "id": 74,
+   "date": "2026-03-14",
+   "slug": "spring-fatigue-causes",
+   "title": "봄철 피곤한 이유 5가지 – 춘곤증 원인과 건강 관리 방법",
+   "season": "spring"
+  },
+  {
+   "id": 68,
+   "date": "2026-03-14",
+   "slug": "spring-immunity-symptoms",
+   "title": "봄철 면역력 떨어질 때 나타나는 증상 7가지",
+   "season": "spring"
+  },
+  {
+   "id": 55,
+   "date": "2026-03-12",
+   "slug": "daily-water-intake",
+   "title": "하루 물 얼마나 마셔야 건강에 좋을까",
+   "season": "any"
+  },
+  {
+   "id": 47,
+   "date": "2026-03-11",
+   "slug": "sleep-quality-habits",
+   "title": "수면의 질을 높이는 간단한 생활 습관",
+   "season": "any"
+  },
+  {
+   "id": 43,
+   "date": "2026-03-10",
+   "slug": "nasal-congestion-home-care",
+   "title": "코막힘 심할 때 집에서 할 수 있는 해결 방법",
+   "season": "any"
+  },
+  {
+   "id": 41,
+   "date": "2026-03-10",
+   "slug": "seasonal-cough-care",
+   "title": "환절기 기침이 계속되는 이유와 관리 방법",
+   "season": "spring"
+  },
+  {
+   "id": 39,
+   "date": "2026-03-10",
+   "slug": "fine-dust-health-tips",
+   "title": "미세먼지 많은 날 건강하게 생활하는 방법",
+   "season": "spring"
+  },
+  {
+   "id": 27,
+   "date": "2026-03-10",
+   "slug": "seasonal-cold-prevention",
+   "title": "환절기 감기 자주 걸리는 이유와 예방 방법",
+   "season": "spring"
   }
  ],
  "keep": [
@@ -127,7 +484,7 @@
    "id": 1948,
    "slug": "cough-lasting-3-weeks-cold-vs-warning-signs",
    "title": "기침 오래 가요, 감기약 끝났는데 기침만 남을 때 신호 3가지",
-   "links_removed": 0,
+   "links_removed": 1,
    "imgs_removed": 3,
    "ai_note_removed": 1,
    "table_moved": false,
@@ -193,7 +550,7 @@
    "id": 1915,
    "slug": "fine-dust-bad-day-outing-kf80-kf94-mask",
    "title": "미세먼지 나쁨 외출에 방한 마스크? 평균 40%만 걸렀어요",
-   "links_removed": 0,
+   "links_removed": 5,
    "imgs_removed": 3,
    "ai_note_removed": 1,
    "table_moved": false,
@@ -347,7 +704,7 @@
    "id": 1022,
    "slug": "iron-supplement-coffee-timing",
    "title": "철분제 복용 중 커피, 왜 시간을 따로 두고 마셔야 할까",
-   "links_removed": 0,
+   "links_removed": 1,
    "imgs_removed": 0,
    "ai_note_removed": 1,
    "table_moved": true,
@@ -424,7 +781,7 @@
    "id": 986,
    "slug": "dongchungcho-med-interaction-check",
    "title": "동충하초 복용 전 다른 약과 함께 먹어도 되는지 확인할 점",
-   "links_removed": 3,
+   "links_removed": 5,
    "imgs_removed": 0,
    "ai_note_removed": 1,
    "table_moved": true,
@@ -446,7 +803,7 @@
    "id": 980,
    "slug": "colorectal-polyp-follow-up-conditions",
    "title": "대장용종 제거 후 다음 대장내시경 시기 정하는 기준",
-   "links_removed": 1,
+   "links_removed": 4,
    "imgs_removed": 0,
    "ai_note_removed": 1,
    "table_moved": false,
@@ -457,7 +814,7 @@
    "id": 977,
    "slug": "gout-attack-alcohol-warning-signs",
    "title": "통풍 발작 중 술 마셔도 될까? 마시기 전 위험 신호",
-   "links_removed": 3,
+   "links_removed": 5,
    "imgs_removed": 0,
    "ai_note_removed": 1,
    "table_moved": true,
@@ -468,7 +825,7 @@
    "id": 974,
    "slug": "hand-foot-mouth-daycare-return-criteria",
    "title": "수족구병 등원 시기, 물집보다 먼저 살펴볼 기준",
-   "links_removed": 1,
+   "links_removed": 2,
    "imgs_removed": 0,
    "ai_note_removed": 1,
    "table_moved": true,
@@ -479,7 +836,7 @@
    "id": 968,
    "slug": "flu-isolation-return-work",
    "title": "독감 격리 기간, 열 내렸다고 바로 출근해도 될까",
-   "links_removed": 3,
+   "links_removed": 4,
    "imgs_removed": 0,
    "ai_note_removed": 1,
    "table_moved": true,
@@ -490,7 +847,7 @@
    "id": 963,
    "slug": "october-health-management",
    "title": "10월 건강관리 체크리스트, 기온 차 큰 환절기 대비",
-   "links_removed": 3,
+   "links_removed": 7,
    "imgs_removed": 0,
    "ai_note_removed": 0,
    "table_moved": true,
@@ -512,7 +869,7 @@
  "sample": {
   "slug": "atopic-eczema-moisturize-shower",
   "before": "<div class=\"single-content wpflow-content\">\n<!-- wpflow-publication:key=wf1-e570ebf1b4e1fdd3741bfb76520d61d1;credits=1;status=publish -->\n<!-- wp:html -->\n<div class=\"sig-myth\" style=\"margin:28px 0;border:1px solid #d9e2e1;border-radius:10px;overflow:hidden;background:#f6f9f8\"><p style=\"margin:0;padding:14px 14px 10px;font-weight:700;color:#1f2a2e\">흔히 듣는 말과 공식 기준</p><table style=\"width:100%;border-collapse:collapse;margin:0;font-size:15px;line-height:1.6;background:#fff\"><thead><tr><th style=\"text-align:left;padding:8px 14px;font-size:13px;color:#5b6b70;font-weight:600;background:#fff;border:0\">흔히 듣는 말</th><th style=\"text-align:left;padding:8px 14px;font-size:13px;color:#5b6b70;font-weight:600;background:#fff;border:0\">공식 기준</th></tr></thead><tbody><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">물기는 완전히 닦은 뒤 발라야 함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">완전히 마르면 보습제가 잘 펴지지 않고 당김이 먼저 느껴질 수 있음. 톡톡 흡수 후 촉촉할 때 도포<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">뜨거운 물로 오래 씻어야 개운함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">물과 열 노출이 길수록 건조 체감 증가. 미지근한 물로 짧게 마무리하는 쪽이 권장됨<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">보습제는 무조건 연고가 최고</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">무조건 연고가 좋다는 식으로 단순하지 않음. 건조 정도, 계절, 부위에 따라 로션·크림·연고 선택<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">따가워도 참고 계속 발라야 함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">따가움이 반복되면 제품에 민감할 수 있음. 즉시 사용 중단 후 순한 제품으로 변경 또는 진료 상담 고려<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr></tbody></table><p style=\"margin:0;padding:8px 14px 12px;font-size:13px;color:#5b6b70\">확인: 2026년 11월</p></div>\n<!-- /wp:html -->\n\n<h2><span class=\"wf-point\">아토피 보습</span>은 샤워 직후에 챙기는 게 왜 중요할까요?</h2>\n<p>샤워 직후는 피부에 남아 있는 수분을 ‘잡는’ 시간이어서, 같은 보습제를 써도 체감이 달라질 수 있습니다. 아토피 피부는 건조와 자극에 더 민감해 “바를 타이밍” 자체가 관리의 일부가 됩니다.</p>\n<p>샤워를 마친 직후 몇 분 안에 보습을 시작하면, 건조로 번지기 전 피부 속·겉의 물 유지에 도움이 될 수 있습니다. 아래에서 그 이유와 실전 순서를 바로 정리해드리겠습니다.</p>\n\n<h2>샤워 직후 보습이 효과적으로 느껴지는 3가지 이유</h2>\n<p>아토피 피부는 피부장벽이 약해져서, 씻고 나면 물이 쉽게 날아가고 자극에 더 예민해질 수 있습니다. 그래서 “언제 바르느냐”가 중요해집니다.</p>\n\n<h3>1) 씻는 순간 물기가 증발하며 건조가 빨라집니다</h3>\n<p>따뜻한 물로 씻고 나면 겉의 수분이 바로 사라지기 시작합니다. 특히 물기 제거를 오래 하거나, 물기 없이 오래 방치하면 건조가 더 빨리 진행될 수 있어요.</p>\n\n<h3>2) 보습제는 ‘젖어 있는 피부’에 더 잘 펴집니다</h3>\n<p>피부가 살짝 촉촉할 때는 바를 때 밀착감이 좋아지고, 필요한 부위에 고르게 도포하기가 수월합니다. 반대로 완전히 마른 상태에서는 바르기만 해도 건조층이 금방 다시 느껴질 수 있습니다.</p>\n\n<h3>3) 마찰·온도 변화에 민감한 시기를 넘기기 어렵습니다</h3>\n<p>샤워 직후는 피부가 상대적으로 예민해진 상태가 될 수 있습니다. 이때는 옷 입히기, 수건으로 문지르기 같은 자극을 최소화하는 것이 중요합니다.</p>\n\n<div class=\"wf-tip\">\n  <p>핵심은 “샤워 직후의 촉촉함을 이용해, 문지르지 않고, 짧은 시간에 고르게 바르는 것”입니다.</p>\n</div>\n\n<h2>샤워 후 몇 분 안에, 어떻게 바르면 좋을까요?</h2>\n<p>개인차가 있지만, 많은 분들이 ‘바르는 타이밍’이 중요하다고 느끼는 구간은 샤워 후 물기 제거가 끝난 직후입니다. 아래는 바로 따라 하기 쉬운 순서입니다.</p>\n\n<div class=\"wf-keypoints\">\n  <strong>타이밍을 스스로 판단하는 기준</strong>\n  <ul>\n    <li>피부가 완전히 마르기 전에(당김이 올라오기 전) 도포를 시작합니다.</li>\n    <li>수건으로 문지르는 시간을 줄이고, “톡톡 흡수” 후 바로 바릅니다.</li>\n    <li>바른 뒤 1~2분 내에 덧마찰이 없도록 옷을 입힙니다.</li>\n  </ul>\n</div>\n\n<ol class=\"wf-steps\">\n  <li>샤워는 미지근한 물로 짧게 마무리합니다(뜨거운 물은 건조를 키울 수 있습니다).</li>\n  <li>수건으로 박박 문지르지 말고, 물기를 톡톡 흡수해 제거합니다.</li>\n  <li>피부가 아직 살짝 촉촉할 때 보습제를 바릅니다(팔·다리뿐 아니라 접히는 부위도 빠뜨리지 않습니다).</li>\n  <li>가려움이 잦거나 건조가 심한 부위는 조금 더 두껍게(단, 과하게 흘러내리진 않게) 도포합니다.</li>\n  <li>옷은 마찰이 적은 소재를 선택하고, 도포 후 바로 문지르지 않습니다.</li>\n</ol>\n\n<div class=\"wf-info\">\n  <p>피부가 지나치게 따갑거나 붉게 올라오는 ",
-  "after": "<div class=\"single-content wpflow-content\">\n<!-- wpflow-publication:key=wf1-e570ebf1b4e1fdd3741bfb76520d61d1;credits=1;status=publish -->\n<!-- wp:html -->\n<div class=\"sig-myth\" style=\"margin:28px 0;border:1px solid #d9e2e1;border-radius:10px;overflow:hidden;background:#f6f9f8\"><p style=\"margin:0;padding:14px 14px 10px;font-weight:700;color:#1f2a2e\">흔히 듣는 말과 공식 기준</p><table style=\"width:100%;border-collapse:collapse;margin:0;font-size:15px;line-height:1.6;background:#fff\"><thead><tr><th style=\"text-align:left;padding:8px 14px;font-size:13px;color:#5b6b70;font-weight:600;background:#fff;border:0\">흔히 듣는 말</th><th style=\"text-align:left;padding:8px 14px;font-size:13px;color:#5b6b70;font-weight:600;background:#fff;border:0\">공식 기준</th></tr></thead><tbody><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">물기는 완전히 닦은 뒤 발라야 함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">완전히 마르면 보습제가 잘 펴지지 않고 당김이 먼저 느껴질 수 있음. 톡톡 흡수 후 촉촉할 때 도포<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">뜨거운 물로 오래 씻어야 개운함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">물과 열 노출이 길수록 건조 체감 증가. 미지근한 물로 짧게 마무리하는 쪽이 권장됨<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">보습제는 무조건 연고가 최고</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">무조건 연고가 좋다는 식으로 단순하지 않음. 건조 정도, 계절, 부위에 따라 로션·크림·연고 선택<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">따가워도 참고 계속 발라야 함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">따가움이 반복되면 제품에 민감할 수 있음. 즉시 사용 중단 후 순한 제품으로 변경 또는 진료 상담 고려<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr></tbody></table><p style=\"margin:0;padding:8px 14px 12px;font-size:13px;color:#5b6b70\">확인: 2026년 11월</p></div>\n<!-- /wp:html -->\n\n<h2><span class=\"wf-point\">아토피 보습</span>은 샤워 직후에 챙기는 게 왜 중요할까요?</h2>\n<p>샤워 직후는 피부에 남아 있는 수분을 ‘잡는’ 시간이어서, 같은 보습제를 써도 체감이 달라질 수 있습니다. 아토피 피부는 건조와 자극에 더 민감해 “바를 타이밍” 자체가 관리의 일부가 됩니다.</p>\n<p>샤워를 마친 직후 몇 분 안에 보습을 시작하면, 건조로 번지기 전 피부 속·겉의 물 유지에 도움이 될 수 있습니다. 아래에서 그 이유와 실전 순서를 바로 정리해드리겠습니다.</p>\n\n<h2>샤워 직후 보습이 효과적으로 느껴지는 3가지 이유</h2>\n<p>아토피 피부는 피부장벽이 약해져서, 씻고 나면 물이 쉽게 날아가고 자극에 더 예민해질 수 있습니다. 그래서 “언제 바르느냐”가 중요해집니다.</p>\n\n<h3>1) 씻는 순간 물기가 증발하며 건조가 빨라집니다</h3>\n<p>따뜻한 물로 씻고 나면 겉의 수분이 바로 사라지기 시작합니다. 특히 물기 제거를 오래 하거나, 물기 없이 오래 방치하면 건조가 더 빨리 진행될 수 있어요.</p>\n\n<h3>2) 보습제는 ‘젖어 있는 피부’에 더 잘 펴집니다</h3>\n<p>피부가 살짝 촉촉할 때는 바를 때 밀착감이 좋아지고, 필요한 부위에 고르게 도포하기가 수월합니다. 반대로 완전히 마른 상태에서는 바르기만 해도 건조층이 금방 다시 느껴질 수 있습니다.</p>\n\n<h3>3) 마찰·온도 변화에 민감한 시기를 넘기기 어렵습니다</h3>\n<p>샤워 직후는 피부가 상대적으로 예민해진 상태가 될 수 있습니다. 이때는 옷 입히기, 수건으로 문지르기 같은 자극을 최소화하는 것이 중요합니다.</p>\n\n<div class=\"wf-tip\">\n  <p>핵심은 “샤워 직후의 촉촉함을 이용해, 문지르지 않고, 짧은 시간에 고르게 바르는 것”입니다.</p>\n</div>\n\n<h2>샤워 후 몇 분 안에, 어떻게 바르면 좋을까요?</h2>\n<p>개인차가 있지만, 많은 분들이 ‘바르는 타이밍’이 중요하다고 느끼는 구간은 샤워 후 물기 제거가 끝난 직후입니다. 아래는 바로 따라 하기 쉬운 순서입니다.</p>\n\n<div class=\"wf-keypoints\">\n  <strong>타이밍을 스스로 판단하는 기준</strong>\n  <ul>\n    <li>피부가 완전히 마르기 전에(당김이 올라오기 전) 도포를 시작합니다.</li>\n    <li>수건으로 문지르는 시간을 줄이고, “톡톡 흡수” 후 바로 바릅니다.</li>\n    <li>바른 뒤 1~2분 내에 덧마찰이 없도록 옷을 입힙니다.</li>\n  </ul>\n</div>\n\n<ol class=\"wf-steps\">\n  <li>샤워는 미지근한 물로 짧게 마무리합니다(뜨거운 물은 건조를 키울 수 있습니다).</li>\n  <li>수건으로 박박 문지르지 말고, 물기를 톡톡 흡수해 제거합니다.</li>\n  <li>피부가 아직 살짝 촉촉할 때 보습제를 바릅니다(팔·다리뿐 아니라 접히는 부위도 빠뜨리지 않습니다).</li>\n  <li>가려움이 잦거나 건조가 심한 부위는 조금 더 두껍게(단, 과하게 흘러내리진 않게) 도포합니다.</li>\n  <li>옷은 마찰이 적은 소재를 선택하고, 도포 후 바로 문지르지 않습니다.</li>\n</ol>\n\n<div class=\"wf-info\">\n  <p>피부가 지나치게 따갑거나 붉게 올라오는 "
+  "after": "<div class=\"single-content wpflow-content\">\n<!-- wpflow-publication:key=wf1-e570ebf1b4e1fdd3741bfb76520d61d1;credits=1;status=publish -->\n<h2><span class=\"wf-point\">아토피 보습</span>은 샤워 직후에 챙기는 게 왜 중요할까요?</h2>\n<p>샤워 직후는 피부에 남아 있는 수분을 ‘잡는’ 시간이어서, 같은 보습제를 써도 체감이 달라질 수 있습니다. 아토피 피부는 건조와 자극에 더 민감해 “바를 타이밍” 자체가 관리의 일부가 됩니다.</p>\n<p>샤워를 마친 직후 몇 분 안에 보습을 시작하면, 건조로 번지기 전 피부 속·겉의 물 유지에 도움이 될 수 있습니다. 아래에서 그 이유와 실전 순서를 바로 정리해드리겠습니다.</p>\n\n<!-- wp:html -->\n<div class=\"sig-myth\" style=\"margin:28px 0;border:1px solid #d9e2e1;border-radius:10px;overflow:hidden;background:#f6f9f8\"><p style=\"margin:0;padding:14px 14px 10px;font-weight:700;color:#1f2a2e\">흔히 듣는 말과 공식 기준</p><table style=\"width:100%;border-collapse:collapse;margin:0;font-size:15px;line-height:1.6;background:#fff\"><thead><tr><th style=\"text-align:left;padding:8px 14px;font-size:13px;color:#5b6b70;font-weight:600;background:#fff;border:0\">흔히 듣는 말</th><th style=\"text-align:left;padding:8px 14px;font-size:13px;color:#5b6b70;font-weight:600;background:#fff;border:0\">공식 기준</th></tr></thead><tbody><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">물기는 완전히 닦은 뒤 발라야 함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">완전히 마르면 보습제가 잘 펴지지 않고 당김이 먼저 느껴질 수 있음. 톡톡 흡수 후 촉촉할 때 도포<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">뜨거운 물로 오래 씻어야 개운함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">물과 열 노출이 길수록 건조 체감 증가. 미지근한 물로 짧게 마무리하는 쪽이 권장됨<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">보습제는 무조건 연고가 최고</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">무조건 연고가 좋다는 식으로 단순하지 않음. 건조 정도, 계절, 부위에 따라 로션·크림·연고 선택<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">따가워도 참고 계속 발라야 함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">따가움이 반복되면 제품에 민감할 수 있음. 즉시 사용 중단 후 순한 제품으로 변경 또는 진료 상담 고려<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr></tbody></table><p style=\"margin:0;padding:8px 14px 12px;font-size:13px;color:#5b6b70\">확인: 2026년 11월</p></div>\n<!-- /wp:html -->\n\n\n<h2>샤워 직후 보습이 효과적으로 느껴지는 3가지 이유</h2>\n<p>아토피 피부는 피부장벽이 약해져서, 씻고 나면 물이 쉽게 날아가고 자극에 더 예민해질 수 있습니다. 그래서 “언제 바르느냐”가 중요해집니다.</p>\n\n<h3>1) 씻는 순간 물기가 증발하며 건조가 빨라집니다</h3>\n<p>따뜻한 물로 씻고 나면 겉의 수분이 바로 사라지기 시작합니다. 특히 물기 제거를 오래 하거나, 물기 없이 오래 방치하면 건조가 더 빨리 진행될 수 있어요.</p>\n\n<h3>2) 보습제는 ‘젖어 있는 피부’에 더 잘 펴집니다</h3>\n<p>피부가 살짝 촉촉할 때는 바를 때 밀착감이 좋아지고, 필요한 부위에 고르게 도포하기가 수월합니다. 반대로 완전히 마른 상태에서는 바르기만 해도 건조층이 금방 다시 느껴질 수 있습니다.</p>\n\n<h3>3) 마찰·온도 변화에 민감한 시기를 넘기기 어렵습니다</h3>\n<p>샤워 직후는 피부가 상대적으로 예민해진 상태가 될 수 있습니다. 이때는 옷 입히기, 수건으로 문지르기 같은 자극을 최소화하는 것이 중요합니다.</p>\n\n<div class=\"wf-tip\">\n  <p>핵심은 “샤워 직후의 촉촉함을 이용해, 문지르지 않고, 짧은 시간에 고르게 바르는 것”입니다.</p>\n</div>\n\n<h2>샤워 후 몇 분 안에, 어떻게 바르면 좋을까요?</h2>\n<p>개인차가 있지만, 많은 분들이 ‘바르는 타이밍’이 중요하다고 느끼는 구간은 샤워 후 물기 제거가 끝난 직후입니다. 아래는 바로 따라 하기 쉬운 순서입니다.</p>\n\n<div class=\"wf-keypoints\">\n  <strong>타이밍을 스스로 판단하는 기준</strong>\n  <ul>\n    <li>피부가 완전히 마르기 전에(당김이 올라오기 전) 도포를 시작합니다.</li>\n    <li>수건으로 문지르는 시간을 줄이고, “톡톡 흡수” 후 바로 바릅니다.</li>\n    <li>바른 뒤 1~2분 내에 덧마찰이 없도록 옷을 입힙니다.</li>\n  </ul>\n</div>\n\n<ol class=\"wf-steps\">\n  <li>샤워는 미지근한 물로 짧게 마무리합니다(뜨거운 물은 건조를 키울 수 있습니다).</li>\n  <li>수건으로 박박 문지르지 말고, 물기를 톡톡 흡수해 제거합니다.</li>\n  <li>피부가 아직 살짝 촉촉할 때 보습제를 바릅니다(팔·다리뿐 아니라 접히는 부위도 빠뜨리지 않습니다).</li>\n  <li>가려움이 잦거나 건조가 심한 부위는 조금 더 두껍게(단, 과하게 흘러내리진 않게) 도포합니다.</li>\n  <li>옷은 마찰이 적은 소재를 선택하고, 도포 후 바로 문지르지 않습니다.</li>\n</ol>\n\n<div class=\"wf-info\">\n  <p>피부가 지나치게 따갑거나 붉게 올라오는"
  },
  "redirects_probe": 404,
  "pages": [
@@ -521,6 +878,7 @@
    "slug": "flu-weekly",
    "grace": 0,
    "team": 0,
+   "saved": null,
    "about_text": ""
   },
   {
@@ -528,6 +886,7 @@
    "slug": "health-calculators",
    "grace": 0,
    "team": 0,
+   "saved": null,
    "about_text": ""
   },
   {
@@ -535,6 +894,7 @@
    "slug": "medical-disclaimer",
    "grace": 1,
    "team": 0,
+   "saved": null,
    "about_text": ""
   },
   {
@@ -542,6 +902,7 @@
    "slug": "editorial-policy",
    "grace": 1,
    "team": 1,
+   "saved": null,
    "about_text": ""
   },
   {
@@ -549,6 +910,7 @@
    "slug": "%ed%99%88",
    "grace": 0,
    "team": 0,
+   "saved": null,
    "about_text": ""
   },
   {
@@ -556,6 +918,7 @@
    "slug": "about",
    "grace": 2,
    "team": 1,
+   "saved": null,
    "about_text": " WellnessNote를 찾아주셔서 감사합니다. 저는 두 딸을 키우며 직장을 병행하는 워킹맘입니다. 이 블로그를 시작하게 된 건 거창한 이유가 아니었어요. 아이들이 환절기마다 비염과 감기로 고생하는 모습을 지켜보면서, 그때마다 인터넷을 검색하면 출처도 불분명하고 서로 다른 말들이 너무 많아 무엇을 믿어야 할지 막막했어요. 16년간 두 아이를 키우며 생긴 궁금증을, 믿을 수 있는 공식 자료로 확인해 한곳에 정리하고 싶었습니다. 그게 WellnessNote의 시작이에요. 📌 이 블로그에서 다루는 것들 계절별 건강 관리 — 환절기·봄·여름·가을·겨울마다 달라지는 몸의 변화와 대응법 증상 관리 — 비염, 탈모, 불면증, 피부 건조 등 생활에서 자주 마주치는 증상 중심 건강 루틴 — 바쁜 일상에서 실제로 실천할 수 있는 식습관·생활습관 정보 근거 기반 정보 — 효과가 없는 것은 없다고 솔직하게 씁니다 📌 이 블로그의 기준 공식 출처를 기반으로 씁니다. 질병관리청, 식품의약품안전처, 국가건강정보포털 등 신뢰할 수 있는 공공기관 자료와 학술 연구를 바탕으로 내용을 작성합니다. 출처가 불분명한 정보는 다루지 않습니다. \"효과 있다\"는 말을 함부로 하지 않습니다. 공식 자료로 근거를 확인한 내용만 씁니다. 과학적으로 입증되지 않은 속설은 \"근거 부족\"이라고 명확하게 표시합니다. 바쁜 분들을 위해 씁니다. 육아와 직장을 병행하면서 느낀 건 하나예요. 아무리 좋은 정보도 실천할 수 없으면 의미가 없다는 것. 모든 정보는 일상에서 바로 써먹을 수 있는 형태로 정리합니다. 📌 글은 이렇게 만듭니다 글은 운영자가 주제를 정하고, 자료 조사와 초안 작성에는 AI 도구를 함께 씁니다. 숫자, 기준, 권고 내용은 질병관리청, 국가건강정보포털, 식품의약품안전처 같은 공식 자료와 대조해 확인하고, 운영자가 읽고 승인한 글만 'WellnessNote 편집팀' 이름으로 게시합니다. 개인 경험담이나 확인되지 않은 후기는 쓰지 않고, 글마다 참고 자료와 작성 날짜를 적습니다. 📌 건강 정보 이용 안내 본 블로그의 모든 콘텐츠는 일반적인 건강 정보 제공을 목적 으로 작성되었으며, 의학적 진단이나 치료를 대체하지 않습니다. 개인의 건강 상태에 따라 필요한 조치가 다를 수 있으니, 특정 증상이 있는 경우 반드시 전문의와 상담하시기 바랍니다. 📌 운영자 WellnessNote 운영자 는 두 딸을 키우며 직장 생활을 병행하는 워킹맘입니다. 아이들의 건강 문제를 계기로 건강 정보를 공부하기 시작했고, 질병관리청·식품의약품안전처 등 공식 출처를 확인해 일상에서 실천할 수 있는 건강 정보를 정리합니다. 궁금한 점이나 다뤄주셨으면 하는 건강 주제가 있다면 편하게 연락 주세요. 📩 이메일: gracelyun28@gmail.com "
   },
   {
@@ -563,6 +926,7 @@
    "slug": "contact",
    "grace": 0,
    "team": 0,
+   "saved": null,
    "about_text": ""
   },
   {
@@ -570,6 +934,7 @@
    "slug": "terms-of-service",
    "grace": 2,
    "team": 0,
+   "saved": null,
    "about_text": ""
   },
   {
@@ -577,6 +942,7 @@
    "slug": "privacy-policy",
    "grace": 2,
    "team": 0,
+   "saved": null,
    "about_text": ""
   }
  ]
