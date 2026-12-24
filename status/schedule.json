@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:49+09:00",
+  "updated": "2026-12-24T20:04+09:00",
   "items": [
     {
       "site": "infobay",
@@ -1832,6 +1832,16 @@
       "url": null
     },
     {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-23-separation-of-powers-meaning-students-8500-impeach",
+      "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
+      "platform": "threads",
+      "at": "2026-12-24T20:03:06+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-20-laundry-room-mold-removal-citric-acid-gel",
@@ -1883,15 +1893,6 @@
       "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
       "platform": "threads",
       "at": "2026-12-25T12:30+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-23-separation-of-powers-meaning-students-8500-impeach",
-      "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
-      "platform": "threads",
-      "at": "2026-12-25T19:30+09:00",
       "state": "planned"
     },
     {
