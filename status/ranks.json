@@ -758,14 +758,6 @@
      "read": true,
      "briefing": true,
      "cited": false
-    },
-    {
-     "day": 14,
-     "at": "2026-12-03T08:23+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -886,14 +878,6 @@
      "read": true,
      "briefing": false,
      "cited": false
-    },
-    {
-     "day": 7,
-     "at": "2026-12-03T08:23+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -994,46 +978,19 @@
    "title": "도어락 건전지 교체했는데 또 삐삐? 충전지 1.2V면 그래요",
    "keyword": "도어락 건전지 교체",
    "site": "woodenjoy",
-   "checks": [
-    {
-     "day": 7,
-     "at": "2026-12-03T08:23+09:00",
-     "rank": null,
-     "area": "블로그 검색",
-     "method": "api",
-     "read": true
-    }
-   ]
+   "checks": []
   },
   "https://sisibibinote.kr/posts/jaechohwan-meaning-bundang-8-sites-repeal-stalled/": {
    "title": "재초환 뜻, 안 판 집에 2.2억 고지서…폐지법은 왜 2년째 멈췄나",
    "keyword": "재초환 뜻",
    "site": "sisibibi",
-   "checks": [
-    {
-     "day": 3,
-     "at": "2026-12-03T08:23+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
-    }
-   ]
+   "checks": []
   },
   "https://forsmartlife.com/insomnia-symptoms-10-minute-rule-when-to-see-docto/": {
    "title": "불면증 증상, 잠 안 올 때 10분 넘게 뒤척이면 일어나세요",
    "keyword": "불면증 증상",
    "site": "forsmartlife",
-   "checks": [
-    {
-     "day": 3,
-     "at": "2026-12-03T08:23+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
-    }
-   ]
+   "checks": []
   },
   "https://blog.naver.com/cafe_peanut/224497737190": {
    "title": "벽걸이TV 거치대 석고벽에 피스만 박으면 빠져나와요, 앙카는 콘크리트까지",
@@ -1054,16 +1011,7 @@
    "title": "연말인사말 상사에게 '수고하셨습니다' 써도 될까?",
    "keyword": "연말인사말",
    "site": "infobay",
-   "checks": [
-    {
-     "day": 3,
-     "at": "2026-12-03T08:23+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
-    }
-   ]
+   "checks": []
   },
   "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/": {
    "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
@@ -1086,14 +1034,6 @@
    "site": "forsmartlife",
    "checks": [
     {
-     "day": 1,
-     "at": "2026-12-03T08:23+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
-    },
-    {
      "day": 3,
      "at": "2026-12-05T18:46+09:00",
      "rank": null,
@@ -1109,14 +1049,6 @@
    "site": "infobay",
    "checks": [
     {
-     "day": 1,
-     "at": "2026-12-03T08:23+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
-    },
-    {
      "day": 3,
      "at": "2026-12-05T18:46+09:00",
      "rank": null,
@@ -1131,14 +1063,6 @@
    "keyword": "부동산 폭탄 돌리기 뜻",
    "site": "sisibibi",
    "checks": [
-    {
-     "day": 1,
-     "at": "2026-12-03T08:23+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
-    },
     {
      "day": 3,
      "at": "2026-12-04T15:14+09:00",
@@ -1263,6 +1187,5 @@
    ]
   }
  },
- "updated": "2026-12-24T01:52+09:00",
- "last_error": "uplika 확장이 켜진 브라우저가 없어서 다음 시간에 다시 시도"
+ "updated": "2026-12-24T16:52+09:00"
 }

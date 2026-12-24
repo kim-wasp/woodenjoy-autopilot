@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-24T01:56+09:00",
+  "updated": "2026-12-24T16:58+09:00",
   "sites": {
     "sisibibi": {
       "top": [
         {
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
-          "position": 6.2,
-          "impressions": 39,
+          "position": 6.0,
+          "impressions": 40,
           "clicks": 1,
           "top_query": "당원권 정지 의미"
         },
@@ -44,12 +44,12 @@
           "top_query": "2027년 기초연금 금액"
         },
         {
-          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
-          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
-          "position": 15,
+          "url": "https://sisibibinote.kr/posts/ppp-rally-impeachment-after-special-counsel-bill/",
+          "title": "국민의힘 ‘이재명 탄핵’ 외쳤지만 필요한 건 200표…왜 거리로?",
+          "position": 5,
           "impressions": 3,
           "clicks": 0,
-          "top_query": "추경호 1심 무죄"
+          "top_query": ""
         },
         {
           "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-passed-next-/",
@@ -66,6 +66,14 @@
           "impressions": 2,
           "clicks": 0,
           "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
+          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
+          "position": 8.5,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": "추경호 1심 무죄"
         },
         {
           "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-enforced-app/",
@@ -95,14 +103,6 @@
           "url": "https://sisibibinote.kr/posts/livelihood-benefit-35-percent-2030-emergency-300k/",
           "title": "생계급여 35%? 2027년엔 32% 그대로…30만원은 선지급",
           "position": 8,
-          "impressions": 2,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
-          "url": "https://sisibibinote.kr/posts/ppp-rally-impeachment-after-special-counsel-bill/",
-          "title": "국민의힘 ‘이재명 탄핵’ 외쳤지만 필요한 건 200표…왜 거리로?",
-          "position": 7,
           "impressions": 2,
           "clicks": 0,
           "top_query": ""
@@ -147,18 +147,18 @@
           "position": 7.3
         },
         {
-          "query": "추경호 1심 무죄",
-          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 20.5
-        },
-        {
           "query": "2027년 기초연금 금액",
           "url": "https://sisibibinote.kr/posts/basic-pension-amount-2027-three-tiers-subcommittee/",
           "impressions": 1,
           "clicks": 0,
           "position": 69
+        },
+        {
+          "query": "추경호 1심 무죄",
+          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 13
         },
         {
           "query": "청문회",
@@ -234,16 +234,6 @@
           "clicks": 0,
           "ctr": 0,
           "top_query": "대법원장 탄핵 소추 뜻"
-        },
-        {
-          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
-          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
-          "dir": "content/sisibibi/2026-11-18-choo-kyung-ho-acquittal-first-trial-reasons-appeal",
-          "position": 15,
-          "impressions": 3,
-          "clicks": 0,
-          "ctr": 0,
-          "top_query": "추경호 1심 무죄"
         }
       ],
       "low_ctr": [
@@ -262,9 +252,9 @@
         "clicks": 0,
         "impressions": 28,
         "prev_clicks": 1,
-        "prev_impressions": 33,
-        "from": "2026-12-15",
-        "to": "2026-12-21"
+        "prev_impressions": 32,
+        "from": "2026-12-16",
+        "to": "2026-12-22"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
@@ -326,18 +316,18 @@
           "position": 7.3
         },
         {
-          "query": "추경호 1심 무죄",
-          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
-          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
-          "impressions": 2,
-          "position": 20.5
-        },
-        {
           "query": "2027년 기초연금 금액",
           "url": "https://sisibibinote.kr/posts/basic-pension-amount-2027-three-tiers-subcommittee/",
           "title": "기초연금 금액 2027년 4월부터 3단계…38만·35.9만·35만원",
           "impressions": 1,
           "position": 69
+        },
+        {
+          "query": "추경호 1심 무죄",
+          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
+          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
+          "impressions": 1,
+          "position": 13
         },
         {
           "query": "청문회",
@@ -405,7 +395,7 @@
       ],
       "pages": 23,
       "clicks28": 3,
-      "impressions28": 110
+      "impressions28": 111
     },
     "forsmartlife": {
       "top": [
@@ -413,9 +403,9 @@
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
           "position": 7.1,
-          "impressions": 166,
+          "impressions": 169,
           "clicks": 3,
-          "top_query": "석류씨 먹어도 되나요"
+          "top_query": "석류 씨 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
@@ -428,10 +418,18 @@
         {
           "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
           "title": "",
-          "position": 42.8,
-          "impressions": 19,
+          "position": 44.2,
+          "impressions": 18,
           "clicks": 0,
           "top_query": "운동안하고 크레아틴"
+        },
+        {
+          "url": "https://forsmartlife.com/flu-isolation-return-work/",
+          "title": "",
+          "position": 56.8,
+          "impressions": 14,
+          "clicks": 1,
+          "top_query": "독감 출근"
         },
         {
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
@@ -440,14 +438,6 @@
           "impressions": 12,
           "clicks": 0,
           "top_query": "역삼역 신경과 오른쪽 눈떨림 원인"
-        },
-        {
-          "url": "https://forsmartlife.com/flu-isolation-return-work/",
-          "title": "",
-          "position": 45.6,
-          "impressions": 10,
-          "clicks": 1,
-          "top_query": "독감 출근"
         },
         {
           "url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
@@ -474,6 +464,14 @@
           "top_query": ""
         },
         {
+          "url": "https://forsmartlife.com/contact/",
+          "title": "",
+          "position": 3.4,
+          "impressions": 5,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
           "url": "https://forsmartlife.com/dementia-prevention-bad-habits/",
           "title": "",
           "position": 9,
@@ -488,14 +486,6 @@
           "impressions": 5,
           "clicks": 0,
           "top_query": ""
-        },
-        {
-          "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
-          "title": "",
-          "position": 19.6,
-          "impressions": 5,
-          "clicks": 0,
-          "top_query": "익힌 토마토 효능"
         },
         {
           "url": "https://forsmartlife.com/about/",
@@ -514,20 +504,20 @@
           "top_query": ""
         },
         {
-          "url": "https://forsmartlife.com/contact/",
-          "title": "",
-          "position": 2,
-          "impressions": 4,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://forsmartlife.com/diabetes-symptoms-thirst-urination/",
           "title": "",
           "position": 10.5,
           "impressions": 4,
           "clicks": 0,
           "top_query": "당뇨 소변 횟수 디시"
+        },
+        {
+          "url": "https://forsmartlife.com/editorial-policy/",
+          "title": "",
+          "position": 3,
+          "impressions": 4,
+          "clicks": 0,
+          "top_query": ""
         }
       ],
       "queries": [
@@ -537,13 +527,6 @@
           "impressions": 5,
           "clicks": 0,
           "position": 64.2
-        },
-        {
-          "query": "석류씨 먹어도 되나요",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "impressions": 5,
-          "clicks": 0,
-          "position": 9.2
         },
         {
           "query": "독감 출근",
@@ -572,6 +555,13 @@
           "impressions": 3,
           "clicks": 0,
           "position": 10
+        },
+        {
+          "query": "석류씨 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 11.3
         },
         {
           "query": "운동안하고 크레아틴",
@@ -694,16 +684,6 @@
           "top_query": "수면안대 부작용"
         },
         {
-          "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
-          "title": "",
-          "dir": "",
-          "position": 19.6,
-          "impressions": 5,
-          "clicks": 0,
-          "ctr": 0,
-          "top_query": "익힌 토마토 효능"
-        },
-        {
           "url": "https://forsmartlife.com/diabetes-symptoms-thirst-urination/",
           "title": "",
           "dir": "",
@@ -712,6 +692,26 @@
           "clicks": 0,
           "ctr": 0,
           "top_query": "당뇨 소변 횟수 디시"
+        },
+        {
+          "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
+          "title": "",
+          "dir": "",
+          "position": 18.8,
+          "impressions": 4,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": "익힌 토마토 효능"
+        },
+        {
+          "url": "https://forsmartlife.com/aluyu21-hangover-use-check/",
+          "title": "",
+          "dir": "",
+          "position": 10.7,
+          "impressions": 3,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": ""
         },
         {
           "url": "https://forsmartlife.com/category/symptom-management/page/3/",
@@ -747,11 +747,11 @@
       "low_ctr": [],
       "week": {
         "clicks": 2,
-        "impressions": 112,
-        "prev_clicks": 4,
-        "prev_impressions": 81,
-        "from": "2026-12-15",
-        "to": "2026-12-21"
+        "impressions": 121,
+        "prev_clicks": 3,
+        "prev_impressions": 82,
+        "from": "2026-12-16",
+        "to": "2026-12-22"
       },
       "fix": [
         "구글 색인 안 된 글 6편 → 관리화면 검색 색인에서 요청",
@@ -760,14 +760,6 @@
       ],
       "losers": [],
       "winners": [
-        {
-          "query": "석류씨 먹어도 되나요",
-          "before": 32,
-          "after": 9.2,
-          "clicks_before": 0,
-          "clicks_after": 0,
-          "impressions": 5
-        },
         {
           "query": "석류 씨 먹어도 되나요",
           "before": 22.5,
@@ -780,6 +772,14 @@
           "query": "석류 씨앗 먹어도 되나요",
           "before": 13,
           "after": 10,
+          "clicks_before": 0,
+          "clicks_after": 0,
+          "impressions": 3
+        },
+        {
+          "query": "석류씨 먹어도 되나요",
+          "before": 14.7,
+          "after": 11.3,
           "clicks_before": 0,
           "clicks_after": 0,
           "impressions": 3
@@ -820,13 +820,6 @@
           "position": 64.2
         },
         {
-          "query": "석류씨 먹어도 되나요",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "title": "",
-          "impressions": 5,
-          "position": 9.2
-        },
-        {
           "query": "독감 출근",
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "title": "",
@@ -853,6 +846,13 @@
           "title": "",
           "impressions": 3,
           "position": 10
+        },
+        {
+          "query": "석류씨 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 3,
+          "position": 11.3
         },
         {
           "query": "운동안하고 크레아틴",
@@ -1149,13 +1149,6 @@
           "position": 40
         },
         {
-          "query": "씨앗",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "title": "",
-          "impressions": 1,
-          "position": 1
-        },
-        {
           "query": "씨없는 석류",
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
@@ -1205,9 +1198,9 @@
           "position": 41
         }
       ],
-      "pages": 59,
+      "pages": 60,
       "clicks28": 7,
-      "impressions28": 462
+      "impressions28": 472
     },
     "infobay": {
       "top": [
@@ -1236,8 +1229,8 @@
         "impressions": 3,
         "prev_clicks": 0,
         "prev_impressions": 2,
-        "from": "2026-12-15",
-        "to": "2026-12-21"
+        "from": "2026-12-16",
+        "to": "2026-12-22"
       },
       "fix": [
         "구글 색인 안 된 글 21편 → 관리화면 검색 색인에서 요청"

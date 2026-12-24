@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23",
- "period": "2026-11-23 ~ 2026-12-22",
+ "updated": "2026-12-24",
+ "period": "2026-11-24 ~ 2026-12-23",
  "total_30d": {
-  "click": 30,
-  "order": 7,
+  "click": 32,
+  "order": 8,
   "cancel": 0,
-  "commission": 6777.0,
-  "gmv": 225680.0
+  "commission": 8533.0,
+  "gmv": 284130.0
  },
  "daily": [
   {
@@ -136,6 +136,14 @@
    "cancel": 0,
    "commission": 570.0,
    "gmv": 18970.0
+  },
+  {
+   "date": "20261223",
+   "click": 2,
+   "order": 1,
+   "cancel": 0,
+   "commission": 1756.0,
+   "gmv": 58450.0
   }
  ],
  "orders": [
@@ -243,6 +251,55 @@
    "qty": 1,
    "commission": 570.0,
    "ours": false
+  },
+  {
+   "date": "20261223",
+   "product": "[로켓프레시] 국내산 어린 고수잎",
+   "qty": 1,
+   "commission": 81.0,
+   "ours": false
+  },
+  {
+   "date": "20261223",
+   "product": "롯데 칸쵸",
+   "qty": 4,
+   "commission": 138.0,
+   "ours": false
+  },
+  {
+   "date": "20261223",
+   "product": "농심 쌀새우깡",
+   "qty": 4,
+   "commission": 149.0,
+   "ours": false
+  },
+  {
+   "date": "20261223",
+   "product": "CASS 올제로 라임 0.00",
+   "qty": 1,
+   "commission": 594.0,
+   "ours": false
+  },
+  {
+   "date": "20261223",
+   "product": "오리온 포카칩 오리지널",
+   "qty": 4,
+   "commission": 155.0,
+   "ours": false
+  },
+  {
+   "date": "20261223",
+   "product": "[로켓프레시] 덴마크 하이 요구르트",
+   "qty": 1,
+   "commission": 180.0,
+   "ours": false
+  },
+  {
+   "date": "20261223",
+   "product": "리코스 나쵸칩 치즈 소스",
+   "qty": 1,
+   "commission": 203.0,
+   "ours": false
   }
  ],
  "by_post": {
@@ -252,7 +309,7 @@
    "commission": 0
   },
   "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요": {
-   "clicks": 3,
+   "clicks": 5,
    "orders": 0,
    "commission": 0
   },
@@ -302,7 +359,7 @@
    "commission": 0
   },
   "해머드릴 임팩드릴 차이, 임팩드릴 샀는데 알고 보니 드라이버?": {
-   "clicks": 9,
+   "clicks": 8,
    "orders": 0,
    "commission": 0
   },
