@@ -304,5 +304,10 @@
     "total_krw": 3080,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-22T23:43+09:00"
+  "approved_at": "2026-12-22T23:43+09:00",
+  "published": {
+    "blog": "lent-money-recovery-no-promissory-note-2026",
+    "blog_url": "https://myinfobay.com/blog/lent-money-recovery-no-promissory-note-2026",
+    "blog_at": "2026-12-25T07:02:02+09:00"
+  }
 }
