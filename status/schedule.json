@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-24T23:47+09:00",
+  "updated": "2026-12-24T23:56+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-30-issue-0727",
-      "title": "⚡ 한동훈 제명 무효 소송 예고, 조작 징계 vs 법원 가서 말해",
-      "platform": "threads",
-      "at": "2026-11-30T08:29:20+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-30-issue-1110",
-      "title": "⚡ 농지 처분 3년 유예 법안 vs 부담금 역전 논란, 11월 30일 기준 정리",
-      "platform": "threads",
-      "at": "2026-11-30T11:37:39+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
@@ -1819,6 +1799,15 @@
       "state": "planned"
     },
     {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-24-public-institution-relocation-targets-gyeongnam-6-",
+      "title": "공공기관 지방이전 대상, 대통령 말과 경남지사 말이 겹치지 않는 이유",
+      "platform": "blog",
+      "at": "2026-12-25T12:00+09:00",
+      "state": "planned"
+    },
+    {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-17-floor-noise-mat-installation-effect-2026",
@@ -1834,6 +1823,15 @@
       "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
       "platform": "threads",
       "at": "2026-12-25T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-24-public-institution-relocation-targets-gyeongnam-6-",
+      "title": "공공기관 지방이전 대상, 대통령 말과 경남지사 말이 겹치지 않는 이유",
+      "platform": "threads",
+      "at": "2026-12-25T19:30+09:00",
       "state": "planned"
     },
     {
