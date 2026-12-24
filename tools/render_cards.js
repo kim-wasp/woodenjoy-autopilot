@@ -64,7 +64,7 @@ function slideHtml(s, i, n) {
 
 
 // 자동 맞춤 (2026-11-30): 점검 실패의 절반이 '본문이 계정명 자리까지 내려옴'과 '아래 빈 공간 큼'이었어요.
-// 글을 다시 쓰게 하기 전에 간격·칸 높이를 먼저 줄이거나 넓혀서 맞춰요. 글자 크기는 건드리지 않아요(작은 글자 점검 그대로).
+// 글을 다시 쓰게 하기 전에 간격·칸 높이를 먼저 줄이거나 넓혀서 맞춰요. 그래도 넘치면 본문 글자를 36px 아래로 안 가게 조금 줄여요(12/24).
 const FIT = () => {
   const FOOT_ZONE = 130;
   document.querySelectorAll('.slide').forEach((s) => {
@@ -95,6 +95,19 @@ const FIT = () => {
           c.querySelectorAll('img,svg').forEach((m) => { m.style.maxHeight = nh + 'px'; m.style.height = 'auto'; m.style.width = 'auto'; m.style.maxWidth = '100%'; });
         }
       });
+    }
+    if (over() > 0) {
+      // 3-1) 12/24: 그래도 넘치면(계정명 자리 침범 9건+) 제목을 뺀 글자를 넘친 만큼 줄여요. 최대 12%, 36px 아래로는 안 내려가요(작은 글자 점검 그대로)
+      for (let k = 0; k < 6 && over() > 0; k++) {
+        s.querySelectorAll('*').forEach((el) => {
+          if (el.closest('.foot') || el.closest('h1') || el.closest('svg')) return;
+          if (!Array.from(el.childNodes).some((n) => n.nodeType === 3 && n.textContent.trim())) return;
+          if (!el.dataset.fs0) el.dataset.fs0 = parseFloat(getComputedStyle(el).fontSize);
+          const cur = parseFloat(getComputedStyle(el).fontSize), floor = Math.max(36, el.dataset.fs0 * 0.88);
+          if (cur > floor) el.style.fontSize = Math.max(floor, cur * 0.97) + 'px';
+        });
+      }
+      s.querySelectorAll('h1').forEach((h) => { if (over() > 0) h.style.lineHeight = '1.18'; });
     }
     // 4) 아래가 너무 비면 블록 사이에 고르게 나눠서 채워요
     if (!s.classList.contains('photo')) {

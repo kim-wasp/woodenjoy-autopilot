@@ -1539,6 +1539,9 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
     res = judge.judge(site, res)
     issues = []
     for attempt in range(3):
+        th = (res.get("threads") or {}).get("posts") if isinstance(res.get("threads"), dict) else None
+        if th and isinstance(th[0], str):
+            th[0] = checks.split_first_line(th[0])  # 12/24 첫 줄이 길면 줄만 나눠요
         make_images(site, res, d)
         post = write_post(site, res, d, topic)
         card_issues = render_cards(site, d) if needs_cards(site) else []
@@ -1593,9 +1596,14 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
         part = {k: res.get(k) for k in need}
         if "article_md" in need:
             part["meta_description"] = res.get("meta_description")
+        # 12/24: 카드, 캡션이 블로그 글과 어긋난다는 실패(체크 개수, 단계 수, 글에 없는 내용)가 10건 넘게 남았어요.
+        # 고칠 때 글을 안 보여 줘서 생긴 일 → 글은 고치지 말라는 조건으로 같이 보여 줘요
+        ref = ""
+        if "article_md" not in need and res.get("article_md") and any(x.startswith(("카드", "인스타")) for x in issues):
+            ref = "\n\n[참고: 블로그 글 원문, 고치지 말고 카드와 캡션을 이 글에 맞추기]\n" + res["article_md"][:9000]
         fix = llm.ask_json(SYSTEM, "점검에 걸린 부분만 고쳐 주세요. 사실과 후킹은 유지하세요. "
                            f"출력은 이 키들만 담은 JSON 한 덩어리: {list(part.keys())}\n\n"
-                           f"[점검 결과]\n- " + "\n- ".join(issues) + "\n\n[고칠 부분]\n" + json.dumps(part, ensure_ascii=False),
+                           f"[점검 결과]\n- " + "\n- ".join(issues) + "\n\n[고칠 부분]\n" + json.dumps(part, ensure_ascii=False) + ref,
                            model=llm_cfg.get("model"), web_search=False, mock_name=f"{site_id}_post")
         res = {**res, **{k: v for k, v in fix.items() if k in part and v}}
     if res.get("article_md") and not os.environ.get("MOCK_LLM"):
