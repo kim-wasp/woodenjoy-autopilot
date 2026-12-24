@@ -945,6 +945,7 @@ def write_post(site, res, d, topic):
     old = load_json(d / "post.json", {})
     post = {
         "id": f"{site['id']}/{d.name}", "site": site["id"], "title": res["title"], "status": "draft",
+        "rewrite_of": (re.search(r"rewrite_of: (\S+)", topic or "") or [None, None])[1] or old.get("rewrite_of"),
         "created_at": now_kst().isoformat(timespec="minutes"), "requested_topic": topic or "",
         "keywords": res.get("keywords", {}), "brief": res.get("brief", {}), "why_this_topic": res.get("why_this_topic", ""), "reader_research": res.get("reader_research") or {},
         "title_candidates": res.get("title_candidates") or old.get("title_candidates") or [], "title_judge": res.get("title_judge") or old.get("title_judge"), "experiment": site.get("_experiment") or old.get("experiment") or {}, "title_research": res.get("title_research") or old.get("title_research", ""),
@@ -1510,6 +1511,10 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
                 site["_mix_turn"] = k
                 log(f"  이번 글은 '{v.get('label', k)}' 차례")
                 break
+    if not topic and not out and not user_photos:
+        rt = rewrite_topic(site_id)  # 12/24 사장님: 지운 옛 글 주제를 지금 규칙으로 새로 써요
+        if rt:
+            topic = rt
     if not topic and not out and site.get("topic_picker") == "season_trend" and not os.environ.get("MOCK_LLM"):
         topic = pick_topic(site)
     site["_experiment"] = pick_experiment(site)
@@ -1673,8 +1678,41 @@ def next_user_topic(site_id, mark=True):
     return x
 
 
+SEASON_MONTHS = {"spring": (2, 3, 4, 5), "summer": (5, 6, 7, 8), "autumn": (8, 9, 10, 11), "winter": (11, 12, 1, 2)}
+
+
+def rewrite_topic(site_id, mark=True):
+    """12/24 사장님: forsmartlife 옛 글(3~5월, 애드센스 거절 원인)을 지우고 그 주제로 새로 써요.
+    sites/<id>/rewrite_topics.json 의 안 쓴 주제 중 지금 계절에 맞는 것(any 포함)을, 최근 글 두 편에 한 편꼴로.
+    옛 제목은 그대로 쓰지 않고 주제로만 넘겨요."""
+    f = SITES / site_id / "rewrite_topics.json"
+    cur = load_json(f, {}) or {}
+    todo = [x for x in cur.get("topics", []) if not x.get("used_at") and now_kst().month in SEASON_MONTHS.get(x.get("season"), range(1, 13))]
+    if not todo:
+        return None
+    last = [load_json(d / "post.json", {}) for d in post_dirs(site_id)][-1:]
+    if last and last[0].get("rewrite_of"):
+        return None  # 바로 앞 글이 옛 주제였으면 이번엔 평소 주제
+    x = todo[0]
+    if mark and not os.environ.get("MOCK_LLM"):
+        print(f"::used-topic::{site_id}::{x['topic']}", flush=True)
+    log(f"  지운 옛 글 주제로 새로 쓰기: {x['topic']}")
+    return (f"{x['topic']}\n(예전에 같은 주제로 쓴 글을 지웠어요. 그 제목과 구성을 따라 하지 말고, 지금 사람들이 실제로 검색하는 말로 제목을 새로 짓고 "
+            f"지금 규칙대로 처음부터 새로 쓰세요. 주제가 너무 넓으면 사람들이 가장 많이 묻는 질문 하나로 좁혀요.)\nrewrite_of: {x['old_slug']}")
+
+
 def mark_used(site_id, key):
-    """워크플로가 main 에서 부르는 것: 정기 글에 쓴 사장님 글감 표시"""
+    """워크플로가 main 에서 부르는 것: 정기 글에 쓴 사장님 글감 표시 (12/24 지운 옛 글 주제 목록도)"""
+    rf = SITES / site_id / "rewrite_topics.json"
+    if rf.exists():
+        rc = load_json(rf, {}) or {}
+        hit = False
+        for x in rc.get("topics", []):
+            if x.get("topic") == key and not x.get("used_at"):
+                x["used_at"] = now_kst().isoformat(timespec="minutes")
+                hit = True
+        if hit:
+            save_json(rf, rc)
     f = SITES / site_id / "ideas.json"
     cur = load_json(f, {}) or {}
     for x in cur.get("ideas", []):

@@ -439,3 +439,17 @@
 ## 12/23 forsmartlife 건강 계산기 2개 다 멈춤
 - 원인: 워드프레스가 페이지 속 스크립트의 && 중 하나를 &#038;&#038; 로 바꿈 → 스크립트 전체 문법 오류 → BMI, 독감 계산기 둘 다 멈춤
 - 고침: tools/fsl_pages.py 스크립트에서 & 없앰(조건식을 삼항으로), & 가 있으면 페이지 안 올리게 assert. 실제 페이지에서 & 0개, node --check 통과 확인
+
+## 2026-12-24 forsmartlife 애드센스 두 번째 거절(가치가 별로 없는 콘텐츠) 뒤 정리 (사장님 승인)
+- 원인 진단(status/audit/fsl1224): 공개 101편 중 65편이 3~5월 옛 AI 블로그식 글(이모지 틀, 정리해드릴게요, 뭉뚱그린 출처, 옛 글에 대조표 덧댄 자국). 6~9월 0편. 100편 같은 틀 + AI 사진 고지. 작성자 익명 편집팀. 4주 노출 약 350
+- 적용(tools/fsl_reset.py --apply, 결과 status/audit/fsl_reset.json): 옛 글 65편 WP 휴지통(30일 안 복구 가능), 남은 36편에서 지운 글 링크 51개 풀기, AI 사진과 대표 이미지, AI 안내 줄 빼기, 표로 시작하던 14편은 표를 두 번째 소제목 앞으로
+- 작성자: WP 표시 이름과 주소 wellnote0707 (/author/wellnote0707/). 로그인 아이디 gracelyun28 은 WP 가 못 바꿔서 그대로(site.json blog.wordpress.user). 고정 페이지 5곳의 gracelyun28 표기(메일 포함)를 wellnote0707 로
+- 새 글 규칙(site.json writing_guide 8번): 결론으로 시작, 글마다 써먹는 도구 하나, 대조표는 잘못 알려진 말이 있을 때만(signature myth_check 빈 배열 허용, 표 위치는 두 번째 소제목 앞), 먹어도 되나/하루 얼마나 같은 질문형 주제 우선, AI 사진 없음(hero provider none, photos 0, 본문 카드, 대표 이미지는 cards/01.jpg = publish hero_from_card)
+- 지운 주제 다시 쓰기: sites/forsmartlife/rewrite_topics.json (65개, season spring 31). generate.rewrite_topic 이 두 편에 한 편꼴로 계절 맞는 것을 골라 새 제목으로 씀, post.json rewrite_of, mark_used 가 used_at 표시
+- 재신청: 2027년 2월 초 (사장님 결정). 그 전까지 주 3편 유지
+
+## 2026-12-24 점검 실패 재발 막기 (사장님 요청)
+- 256편 중 62편 점검 실패 집계: 글자 수 몇 자 초과 14, 카드 계정명 자리 침범 9+, 스레드 첫 줄 길이 7, 카드가 글과 어긋남 10여 건 등
+- checks: 글자 수 3% 여유, 넘으면 줄일/늘릴 글자 수까지 알려 줌. split_first_line: 스레드 첫 줄 30자 넘으면 쉼표, 띄어쓰기에서 줄만 나눔(점검 전에, generate 루프에서도)
+- render_cards.js FIT 3-1: 그래도 넘치면 제목 뺀 글자를 최대 12% 줄임(36px 아래 금지). 예전 실패 카드 8세트 다시 그려서 넘침 0 확인
+- generate 고치기 단계: 카드, 캡션 문제일 때 블로그 글 원문을 같이 보여 줌(글은 고치지 않음)

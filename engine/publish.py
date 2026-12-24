@@ -450,6 +450,8 @@ def publish_wordpress(site, d, post, dry):
     if (d / "hero.jpg").exists():
         m = wp.media(d / "hero.jpg", post["title"])
         hero_id, urls["hero"] = m["id"], m["source_url"]
+    elif site["blog"]["wordpress"].get("hero_from_card") and (d / "cards" / "01.jpg").exists():
+        hero_id = wp.media(d / "cards" / "01.jpg", post["title"])["id"]  # 12/24 forsmartlife: AI 사진 대신 첫 카드(도표)를 대표 이미지로
     md = with_ai_note(d, post, (d / "article.md").read_text(encoding="utf-8"))
     if hero_id and not site["blog"]["wordpress"].get("hero_in_body", False):
         md = re.sub(r"^\s*\[\[hero\]\]\s*$\n?", "", md, flags=re.M)  # 대표 이미지가 글 위에 이미 보여서 본문에 또 넣지 않아요

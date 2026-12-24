@@ -18,7 +18,7 @@ TOK = {
 }
 
 SCHEMA = {
-    "myth_check": '"myth_check": [{"myth": "사람들이 실제로 하는 말(따옴표 없이, 25자 안팎)", "fact": "공식 기준·근거 한 줄(숫자 포함, 50자 안팎)", "source": "기관명 자료명(sources 에 있는 것만)"}] 2~4개. '
+    "myth_check": '"myth_check": [{"myth": "사람들이 실제로 하는 말(따옴표 없이, 25자 안팎)", "fact": "공식 기준·근거 한 줄(숫자 포함, 50자 안팎)", "source": "기관명 자료명(sources 에 있는 것만)"}] 2~4개. 12/24: 사람들이 실제로 잘못 알고 있는 말이 있는 주제일 때만 채우고, 억지로 만들 거리밖에 없으면 빈 배열 [] (모든 글에 같은 표가 붙으면 찍어 낸 사이트처럼 보여요). '
                   '이 글의 핵심 오해를 고르고, 근거는 반드시 sources 에 넣은 공식 자료에서. "본문", "이 글" 같은 말 금지',
     "verdict": '"verdict": {"issue": "이 글의 쟁점 한 줄(질문형)", "rows": [{"who": "누가(정당·기관·단체 이름)", "claim": "그쪽 주장 한 줄", "check": "확인된 사실 한 줄(근거)", '
                '"status": "사실|일부 사실|확인 중|사실 아님|의견"}] 3~5개(양쪽 진영 주장을 균형 있게, 같은 수로), "unknown": "아직 확인 안 된 것 한 줄"}. '
@@ -103,10 +103,11 @@ def block(site, res, checked=""):
 
 
 def insert(md, blk):
-    """첫 소제목(##) 바로 앞에 넣어요 (도입 문단 다음). 이미 있으면 바꿔요"""
+    """두 번째 소제목(##) 바로 앞에 넣어요 (첫 답 다음). 이미 있으면 바꿔요"""
     if not blk:
         return md
     md = re.sub(r'^<div class="sig-[^\n]*\n?', "", md, flags=re.M)
-    m = re.search(r"^## ", md, flags=re.M)
-    pos = m.start() if m else len(md)
+    hs = [x.start() for x in re.finditer(r"^## ", md, flags=re.M)]
+    # 12/24: 첫 소제목 앞에 넣으니 도입부 없는 글은 표로 시작했어요(14편) → 첫 소제목과 그 답을 먼저 읽고 표가 나오게 두 번째 소제목 앞으로
+    pos = hs[1] if len(hs) > 1 else (hs[0] if hs else len(md))
     return md[:pos].rstrip() + "\n\n" + blk.replace("\n", " ") + "\n\n" + md[pos:]
