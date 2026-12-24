@@ -1,0 +1,395 @@
+{
+ "note": "12/24 삭제한 옛 글 주제. 제목은 그대로 쓰지 말고 지금 규칙으로 새로 지어요. season 이 지금 계절과 맞거나 any 일 때만 써요",
+ "topics": [
+  {
+   "topic": "5월인데 벌써 온열질환? 열사병·열탈진 초기 증상과 즉각 대처법",
+   "season": "spring",
+   "old_slug": "heat-illness-heatstroke-symptoms-treatment",
+   "used_at": null
+  },
+  {
+   "topic": "토마토 효능 7가지, 생으로 먹을 때와 익혀 먹을 때 차이",
+   "season": "any",
+   "old_slug": "tomato-health-benefits-eating-tips",
+   "used_at": null
+  },
+  {
+   "topic": "인슐린 저항성 자가진단: 공복혈당 정상인데 살이 찌는 이유",
+   "season": "any",
+   "old_slug": "insulin-resistance-self-diagnosis-normal-fasting-glucose",
+   "used_at": null
+  },
+  {
+   "topic": "위경련 응급처치: 약 없을 때 통증 가라앉히는 자세와 차(Tea)",
+   "season": "any",
+   "old_slug": "stomach-cramp-emergency-relief-pose-tea",
+   "used_at": null
+  },
+  {
+   "topic": "마이크로플라스틱 몸 밖으로 빼는 생활 습관 6가지",
+   "season": "any",
+   "old_slug": "microplastic-detox-habits",
+   "used_at": null
+  },
+  {
+   "topic": "수면 부채와 치매 위험, 잠자는 동안 뇌 노폐물이 빠지는 원리",
+   "season": "any",
+   "old_slug": "sleep-debt-dementia-brain-glymphatic",
+   "used_at": null
+  },
+  {
+   "topic": "위고비 근손실 예방법, 체중 감량 중 근육 지키는 식사와 운동",
+   "season": "any",
+   "old_slug": "wegovy-muscle-loss-prevention",
+   "used_at": null
+  },
+  {
+   "topic": "당뇨 초기증상 7가지와 혈당 검사를 받아야 할 때",
+   "season": "any",
+   "old_slug": "diabetes-early-symptoms",
+   "used_at": null
+  },
+  {
+   "topic": "치매 예방을 위해 줄여야 할 생활 습관 3가지",
+   "season": "any",
+   "old_slug": "dementia-prevention-bad-habits",
+   "used_at": null
+  },
+  {
+   "topic": "대체 감미료, 혈당과 장에 미치는 영향과 고르는 기준",
+   "season": "any",
+   "old_slug": "sugar-substitute-sweetener-truth",
+   "used_at": null
+  },
+  {
+   "topic": "거북목 교정 10분 스트레칭 루틴, 굽은 등 펴는 순서",
+   "season": "any",
+   "old_slug": "turtle-neck-correction-routine",
+   "used_at": null
+  },
+  {
+   "topic": "대사증후군 초기 신호 5가지 – 뱃살·혈압·혈당이 함께 오르는 이유",
+   "season": "any",
+   "old_slug": "metabolic-syndrome-early-signs",
+   "used_at": null
+  },
+  {
+   "topic": "알부민 효능 7가지 – 부족하면 몸에 나타나는 증상 정리",
+   "season": "any",
+   "old_slug": "albumin-benefits-deficiency",
+   "used_at": null
+  },
+  {
+   "topic": "편평 사마귀 없애는 법 – 원인부터 병원 치료까지 정리",
+   "season": "any",
+   "old_slug": "flat-wart-treatment-guide",
+   "used_at": null
+  },
+  {
+   "topic": "페퍼민트차 효능 7가지와 올바르게 마시는 법 – 주의사항 포함",
+   "season": "any",
+   "old_slug": "peppermint-tea-benefits-guide",
+   "used_at": null
+  },
+  {
+   "topic": "크레아틴, 운동 안 해도 먹어야 할까? 40대 뇌·근육 활용법",
+   "season": "any",
+   "old_slug": "creatine-brain-muscle-guide-over-40",
+   "used_at": null
+  },
+  {
+   "topic": "코르티솔 높으면 살 안 빠진다? 아침 루틴으로 낮추는 법",
+   "season": "any",
+   "old_slug": "cortisol-morning-routine-stress-hormone",
+   "used_at": null
+  },
+  {
+   "topic": "허리 디스크와 단순 근육통 구별 포인트, 병원 가야 하는 신호",
+   "season": "any",
+   "old_slug": "herniated-disc-vs-muscle-pain-self-check",
+   "used_at": null
+  },
+  {
+   "topic": "봄철 우울감, 햇볕 쬐기로 생활 리듬 잡는 법",
+   "season": "spring",
+   "old_slug": "spring-blues-sunlight-routine",
+   "used_at": null
+  },
+  {
+   "topic": "봄철 잇몸 붓고 피 나는 이유 – 구강 건강이 혈당·심장에 미치는 영향",
+   "season": "spring",
+   "old_slug": "spring-gum-bleeding-oral-health-systemic-disease",
+   "used_at": null
+  },
+  {
+   "topic": "봄철 무릎·관절 통증 심해지는 이유와 집에서 관리하는 법",
+   "season": "spring",
+   "old_slug": "spring-knee-joint-pain-home-care",
+   "used_at": null
+  },
+  {
+   "topic": "유산균, 아침 공복 vs 저녁 식후? 최대 효과 내는 복용 시간",
+   "season": "any",
+   "old_slug": "probiotics-best-time-morning-evening-guide",
+   "used_at": null
+  },
+  {
+   "topic": "층간소음 없는 홈트레이닝 루틴, 매트 위에서 하는 운동",
+   "season": "any",
+   "old_slug": "home-workout-no-noise-calorie-burn-routine",
+   "used_at": null
+  },
+  {
+   "topic": "비타민D 결핍, 햇볕만으로 충분할까? 보충제 기준",
+   "season": "any",
+   "old_slug": "vitamin-d-deficiency-sunlight-supplement-guide",
+   "used_at": null
+  },
+  {
+   "topic": "단백질 하루 얼마나 먹어야 할까? 나이·체중별 섭취량 계산법",
+   "season": "any",
+   "old_slug": "daily-protein-intake-calculator-by-age-weight",
+   "used_at": null
+  },
+  {
+   "topic": "무릎 부담 줄이는 등산화 고르는 법",
+   "season": "any",
+   "old_slug": "hiking-shoes-knee-cartilage-protection-guide",
+   "used_at": null
+  },
+  {
+   "topic": "구내염이 자주 생길 때 확인할 비타민 결핍과 관리법",
+   "season": "any",
+   "old_slug": "mouth-ulcer-vitamin-deficiency-care",
+   "used_at": null
+  },
+  {
+   "topic": "존2 트레이닝이란? 숨 안 차도 운동 효과 있는 이유와 시작법",
+   "season": "any",
+   "old_slug": "zone2-training-guide-beginner",
+   "used_at": null
+  },
+  {
+   "topic": "혈당 스파이크 줄이는 식사 순서, 채소 먼저 먹는 방법",
+   "season": "any",
+   "old_slug": "blood-sugar-spike-meal-order-guide",
+   "used_at": null
+  },
+  {
+   "topic": "저속노화 실천법 5가지 – 나이보다 젊게 사는 생활 습관",
+   "season": "any",
+   "old_slug": "slow-aging-lifestyle-habits",
+   "used_at": null
+  },
+  {
+   "topic": "디지털 디톡스 : 4월 주말, 스마트폰 끄고 뇌 피로 푸는법",
+   "season": "spring",
+   "old_slug": "digital-detox-weekend-brain-rest",
+   "used_at": null
+  },
+  {
+   "topic": "과민성 대장 증후군 환자를 위한 4월 '포드맵' 식단 가이드",
+   "season": "spring",
+   "old_slug": "ibs-low-fodmap-diet-guide",
+   "used_at": null
+  },
+  {
+   "topic": "2주째 마른 기침? 감기 아닌 '역류성 식도염' 의심해야 하는 이유",
+   "season": "any",
+   "old_slug": "dry-cough-gerd-symptoms",
+   "used_at": null
+  },
+  {
+   "topic": "아침에 일어나면 손가락이 뻣뻣? 류마티스 관절염 자가 진단법",
+   "season": "any",
+   "old_slug": "morning-stiff-fingers-rheumatoid-arthritis",
+   "used_at": null
+  },
+  {
+   "topic": "눈꺼풀 떨림 마그네슘 부족일까, 뇌 질환 신호일까?",
+   "season": "any",
+   "old_slug": "eyelid-twitching-magnesium-vs-brain",
+   "used_at": null
+  },
+  {
+   "topic": "아침 공복 '레몬물' 한 잔, 봄철 간 해독에 정말 효과 있을까?",
+   "season": "spring",
+   "old_slug": "morning-lemon-water-liver-detox",
+   "used_at": null
+  },
+  {
+   "topic": "황사 마스크 재사용, 어디까지 괜찮을까",
+   "season": "spring",
+   "old_slug": "yellow-dust-mask-reuse-guide-2026",
+   "used_at": null
+  },
+  {
+   "topic": "봄철 야외활동 진드기 피하는 법과 물렸을 때 대처법",
+   "season": "spring",
+   "old_slug": "spring-outdoor-tick-prevention",
+   "used_at": null
+  },
+  {
+   "topic": "기초대사량 높이는 생활 습관, 봄철 체중 관리",
+   "season": "spring",
+   "old_slug": "basal-metabolic-rate-boost-spring",
+   "used_at": null
+  },
+  {
+   "topic": "꽃가루 알레르기 환자가 피해야 할 '과일'이 따로 있다? (교차 반응)",
+   "season": "spring",
+   "old_slug": "pollen-food-allergy-cross-reaction",
+   "used_at": null
+  },
+  {
+   "topic": "미세먼지 심한 날 환기 기준과 공기청정기 쓰는 법",
+   "season": "spring",
+   "old_slug": "fine-dust-ventilation-air-purifier-tips",
+   "used_at": null
+  },
+  {
+   "topic": "졸음 적은 알레르기 약 고르는 기준, 꽃가루 비염",
+   "season": "spring",
+   "old_slug": "allergy-medicine-no-drowsiness-guide-2026",
+   "used_at": null
+  },
+  {
+   "topic": "환절기 대상포진 초기 증상 5가지와 진료 시기",
+   "season": "spring",
+   "old_slug": "seasonal-shingles-immunity-warning",
+   "used_at": null
+  },
+  {
+   "topic": "4월 일교차 15도, 혈관 건강 지키는 아침 기상 습관",
+   "season": "spring",
+   "old_slug": "april-temperature-gap-vascular-morning-habits",
+   "used_at": null
+  },
+  {
+   "topic": "춘곤증과 갑상선 질환 구별하는 법",
+   "season": "spring",
+   "old_slug": "spring-fatigue-vs-thyroid-disease",
+   "used_at": null
+  },
+  {
+   "topic": "봄철 자외선, 피부 노화 막는 관리 루틴",
+   "season": "spring",
+   "old_slug": "spring-uv-skin-aging-routine",
+   "used_at": null
+  },
+  {
+   "topic": "꽃샘추위 체온 관리법, 면역력 지키는 생활 습관",
+   "season": "spring",
+   "old_slug": "spring-cold-snap-body-temperature",
+   "used_at": null
+  },
+  {
+   "topic": "미세먼지 디톡스 루틴, 코 세척과 두피 세정법",
+   "season": "spring",
+   "old_slug": "fine-dust-detox-routine",
+   "used_at": null
+  },
+  {
+   "topic": "적정 체지방 유지 방법 7가지 – 건강하게 체지방 관리하는 법",
+   "season": "any",
+   "old_slug": "healthy-body-fat-maintenance",
+   "used_at": null
+  },
+  {
+   "topic": "봄철 혈압 관리 방법 7가지 – 환절기 혈압이 오르는 이유",
+   "season": "spring",
+   "old_slug": "spring-blood-pressure-care",
+   "used_at": null
+  },
+  {
+   "topic": "봄철 알레르기 비염 눈 가려움, 약 먹기 전 실천해야 할 예방법 5가지",
+   "season": "spring",
+   "old_slug": "spring-allergy-prevention",
+   "used_at": null
+  },
+  {
+   "topic": "봄철 눈 건조증 관리법, 인공눈물 제대로 넣는 법과 눈 피로 회복 습관",
+   "season": "spring",
+   "old_slug": "dry-eye-care-routine",
+   "used_at": null
+  },
+  {
+   "topic": "환절기 건강 이상 신호 7가지 – 병원 가야 하는 기준 정리",
+   "season": "spring",
+   "old_slug": "seasonal-health-warning-signs",
+   "used_at": null
+  },
+  {
+   "topic": "봄철 건강검진 전 꼭 알아야 할 5가지 – 검사 전 준비사항 정리",
+   "season": "spring",
+   "old_slug": "health-checkup-preparation",
+   "used_at": null
+  },
+  {
+   "topic": "미세먼지 피부 트러블 원인 5가지 – 여드름처럼 올라오는 이유",
+   "season": "spring",
+   "old_slug": "fine-dust-skin-trouble",
+   "used_at": null
+  },
+  {
+   "topic": "봄철 결막염 증상과 방치하면 안 되는 이유",
+   "season": "spring",
+   "old_slug": "spring-conjunctivitis-symptoms",
+   "used_at": null
+  },
+  {
+   "topic": "수면 부족이 면역력에 미치는 영향 (건강 관리 핵심)",
+   "season": "any",
+   "old_slug": "sleep-immunity-relationship",
+   "used_at": null
+  },
+  {
+   "topic": "봄철 피곤한 이유 5가지 – 춘곤증 원인과 건강 관리 방법",
+   "season": "spring",
+   "old_slug": "spring-fatigue-causes",
+   "used_at": null
+  },
+  {
+   "topic": "봄철 면역력 떨어질 때 나타나는 증상 7가지",
+   "season": "spring",
+   "old_slug": "spring-immunity-symptoms",
+   "used_at": null
+  },
+  {
+   "topic": "하루 물 얼마나 마셔야 건강에 좋을까",
+   "season": "any",
+   "old_slug": "daily-water-intake",
+   "used_at": null
+  },
+  {
+   "topic": "수면의 질을 높이는 간단한 생활 습관",
+   "season": "any",
+   "old_slug": "sleep-quality-habits",
+   "used_at": null
+  },
+  {
+   "topic": "코막힘 심할 때 집에서 할 수 있는 해결 방법",
+   "season": "any",
+   "old_slug": "nasal-congestion-home-care",
+   "used_at": null
+  },
+  {
+   "topic": "환절기 기침이 계속되는 이유와 관리 방법",
+   "season": "spring",
+   "old_slug": "seasonal-cough-care",
+   "used_at": null
+  },
+  {
+   "topic": "미세먼지 많은 날 건강하게 생활하는 방법",
+   "season": "spring",
+   "old_slug": "fine-dust-health-tips",
+   "used_at": null
+  },
+  {
+   "topic": "환절기 감기 자주 걸리는 이유와 예방 방법",
+   "season": "spring",
+   "old_slug": "seasonal-cold-prevention",
+   "used_at": null
+  }
+ ]
+}
