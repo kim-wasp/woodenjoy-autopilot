@@ -1,0 +1,583 @@
+{
+ "apply": false,
+ "old": [
+  {
+   "id": 954,
+   "date": "2026-05-20",
+   "slug": "heat-illness-heatstroke-symptoms-treatment",
+   "title": "5월인데 벌써 온열질환? 열사병·열탈진 초기 증상과 즉각 대처법",
+   "season": "spring"
+  },
+  {
+   "id": 942,
+   "date": "2026-05-15",
+   "slug": "tomato-health-benefits-eating-tips",
+   "title": "토마토 효능 7가지, 생으로 먹을 때와 익혀 먹을 때 차이",
+   "season": "any"
+  },
+  {
+   "id": 926,
+   "date": "2026-05-11",
+   "slug": "insulin-resistance-self-diagnosis-normal-fasting-glucose",
+   "title": "인슐린 저항성 자가진단: 공복혈당 정상인데 살이 찌는 이유",
+   "season": "any"
+  },
+  {
+   "id": 916,
+   "date": "2026-05-09",
+   "slug": "stomach-cramp-emergency-relief-pose-tea",
+   "title": "위경련 응급처치: 약 없을 때 통증 가라앉히는 자세와 차(Tea)",
+   "season": "any"
+  },
+  {
+   "id": 900,
+   "date": "2026-05-08",
+   "slug": "microplastic-detox-habits",
+   "title": "마이크로플라스틱 몸 밖으로 빼는 생활 습관 6가지",
+   "season": "any"
+  },
+  {
+   "id": 896,
+   "date": "2026-05-07",
+   "slug": "sleep-debt-dementia-brain-glymphatic",
+   "title": "수면 부채와 치매 위험, 잠자는 동안 뇌 노폐물이 빠지는 원리",
+   "season": "any"
+  },
+  {
+   "id": 891,
+   "date": "2026-05-06",
+   "slug": "wegovy-muscle-loss-prevention",
+   "title": "위고비 근손실 예방법, 체중 감량 중 근육 지키는 식사와 운동",
+   "season": "any"
+  },
+  {
+   "id": 886,
+   "date": "2026-05-05",
+   "slug": "diabetes-early-symptoms",
+   "title": "당뇨 초기증상 7가지와 혈당 검사를 받아야 할 때",
+   "season": "any"
+  },
+  {
+   "id": 801,
+   "date": "2026-05-03",
+   "slug": "dementia-prevention-bad-habits",
+   "title": "치매 예방을 위해 줄여야 할 생활 습관 3가지",
+   "season": "any"
+  },
+  {
+   "id": 796,
+   "date": "2026-05-02",
+   "slug": "sugar-substitute-sweetener-truth",
+   "title": "대체 감미료, 혈당과 장에 미치는 영향과 고르는 기준",
+   "season": "any"
+  },
+  {
+   "id": 791,
+   "date": "2026-05-01",
+   "slug": "turtle-neck-correction-routine",
+   "title": "거북목 교정 10분 스트레칭 루틴, 굽은 등 펴는 순서",
+   "season": "any"
+  },
+  {
+   "id": 786,
+   "date": "2026-04-30",
+   "slug": "metabolic-syndrome-early-signs",
+   "title": "대사증후군 초기 신호 5가지 – 뱃살·혈압·혈당이 함께 오르는 이유",
+   "season": "any"
+  },
+  {
+   "id": 781,
+   "date": "2026-04-29",
+   "slug": "albumin-benefits-deficiency",
+   "title": "알부민 효능 7가지 – 부족하면 몸에 나타나는 증상 정리",
+   "season": "any"
+  },
+  {
+   "id": 776,
+   "date": "2026-04-28",
+   "slug": "flat-wart-treatment-guide",
+   "title": "편평 사마귀 없애는 법 – 원인부터 병원 치료까지 정리",
+   "season": "any"
+  }
+ ],
+ "keep": [
+  {
+   "id": 1957,
+   "slug": "frostbite-symptoms-white-fingertips-first-aid",
+   "title": "동상증상인데 감각이 없다면 난로가 오히려 화상 부르는 이유",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1954,
+   "author": 1
+  },
+  {
+   "id": 1953,
+   "slug": "constipation-symptoms-lifestyle-check-warning-sign",
+   "title": "변비 증상, 채소·물 늘렸는데 그대로인 사람이 놓친 것",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1950,
+   "author": 1
+  },
+  {
+   "id": 1948,
+   "slug": "cough-lasting-3-weeks-cold-vs-warning-signs",
+   "title": "기침 오래 가요, 감기약 끝났는데 기침만 남을 때 신호 3가지",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1945,
+   "author": 1
+  },
+  {
+   "id": 1944,
+   "slug": "hypothermia-symptoms-shivering-stops-frostbite-fir",
+   "title": "저체온증 증상, 떨림이 멈추면 나은 게 아닐 수 있어요",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1941,
+   "author": 1
+  },
+  {
+   "id": 1940,
+   "slug": "health-checkup-abnormal-findings-what-to-check",
+   "title": "건강검진 이상 소견, 걱정부터 하면 놓치는 3월 31일 기한",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1937,
+   "author": 1
+  },
+  {
+   "id": 1935,
+   "slug": "frequent-headache-lifestyle-check-painkiller-days",
+   "title": "두통 자주 와서 진통제 먹는다면 '주 2일'부터 세어 보세요",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1932,
+   "author": 1
+  },
+  {
+   "id": 1931,
+   "slug": "shingles-symptoms-flank-pain-before-rash-72-hours",
+   "title": "대상포진 증상, 옆구리 통증만 있을 때 72시간은 언제부터?",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1928,
+   "author": 1
+  },
+  {
+   "id": 1920,
+   "slug": "sleep-mask-bedroom-light-checklist-caution",
+   "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1917,
+   "author": 1
+  },
+  {
+   "id": 1915,
+   "slug": "fine-dust-bad-day-outing-kf80-kf94-mask",
+   "title": "미세먼지 나쁨 외출에 방한 마스크? 평균 40%만 걸렀어요",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1912,
+   "author": 1
+  },
+  {
+   "id": 1910,
+   "slug": "standing-up-dizziness-orthostatic-hypotension-warn",
+   "title": "일어설 때 어지럼증, 눈앞이 캄캄해지면 걷지 말고 먼저 앉으세요",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1907,
+   "author": 1
+  },
+  {
+   "id": 1906,
+   "slug": "insomnia-symptoms-10-minute-rule-when-to-see-docto",
+   "title": "불면증 증상, 잠 안 올 때 10분 넘게 뒤척이면 일어나세요",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1903,
+   "author": 1
+  },
+  {
+   "id": 1901,
+   "slug": "daebong-persimmon-sugar-portion-diabetes-stomach",
+   "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1898,
+   "author": 1
+  },
+  {
+   "id": 1897,
+   "slug": "wrist-pain-numbness-after-housework-warning-signs",
+   "title": "손목 통증·저림에 밤마다 깬다면: 집안일 뒤 병원 갈 신호 6가지",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1894,
+   "author": 1
+  },
+  {
+   "id": 1893,
+   "slug": "kimjang-back-pain-rest-posture-warning-signs",
+   "title": "김장 후 허리 통증, 내내 누워 있으면 손해: 안정은 2~3일까지",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1890,
+   "author": 1
+  },
+  {
+   "id": 1887,
+   "slug": "postmeal-bloating-indigestion-eating-habits-warnin",
+   "title": "식후 더부룩함·소화불량, 먼저 바꿀 식사 습관 5가지와 병원 갈 신호",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1884,
+   "author": 1
+  },
+  {
+   "id": 1520,
+   "slug": "norovirus-symptoms-prevention-disinfection",
+   "title": "노로바이러스 증상·예방법: 손소독제 말고 비누, 굴은 85℃에서 1분",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1523,
+   "author": 1
+  },
+  {
+   "id": 1447,
+   "slug": "flu-vaccine-november-2026-free-eligibility-timing",
+   "title": "독감예방접종 11월에 맞아도 될까? 무료 대상·시기 2026 정리",
+   "links_removed": 0,
+   "imgs_removed": 3,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1444,
+   "author": 1
+  },
+  {
+   "id": 1038,
+   "slug": "pneumococcal-vaccine-history-check",
+   "title": "폐렴구균 예방접종 이력 조회 방법과 2026년 무료접종 기준",
+   "links_removed": 0,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1037,
+   "author": 1
+  },
+  {
+   "id": 1035,
+   "slug": "atopic-eczema-moisturize-shower",
+   "title": "아토피 피부염 보습, 샤워 직후에 바르는 게 좋은 이유",
+   "links_removed": 1,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": true,
+   "featured": 1034,
+   "author": 1
+  },
+  {
+   "id": 1031,
+   "slug": "migraine-aura-before-headache-changes",
+   "title": "편두통 전조증상, 두통 오기 전 어떤 변화가 나타날까",
+   "links_removed": 0,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": true,
+   "featured": 1030,
+   "author": 1
+  },
+  {
+   "id": 1028,
+   "slug": "bone-density-metal-jewelry-prep",
+   "title": "골밀도 검사 전 금속 제거 체크리스트: 벨트·지퍼부터 조영제 검사 순서까",
+   "links_removed": 0,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1027,
+   "author": 1
+  },
+  {
+   "id": 1025,
+   "slug": "sleep-apnea-test-home-vs-clinic",
+   "title": "수면무호흡 검사, 집에서 하는 검사와 병원 검사 차이",
+   "links_removed": 2,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 1024,
+   "author": 1
+  },
+  {
+   "id": 1022,
+   "slug": "iron-supplement-coffee-timing",
+   "title": "철분제 복용 중 커피, 왜 시간을 따로 두고 마셔야 할까",
+   "links_removed": 0,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": true,
+   "featured": 1021,
+   "author": 1
+  },
+  {
+   "id": 1019,
+   "slug": "home-blood-pressure-cuff-size",
+   "title": "가정용 혈압계 살 때 커프 크기 확인해야 하는 이유",
+   "links_removed": 2,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": true,
+   "featured": 1018,
+   "author": 1
+  },
+  {
+   "id": 1016,
+   "slug": "encephalitis-caregiver-mental-change",
+   "title": "뇌염 의심 증상, 보호자가 먼저 살펴볼 의식 변화",
+   "links_removed": 4,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": true,
+   "featured": 1015,
+   "author": 1
+  },
+  {
+   "id": 1013,
+   "slug": "cervical-pain-hand-numbness-check",
+   "title": "경추 통증과 손 저림이 함께 있을 때 진료 전 확인할 점",
+   "links_removed": 3,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": true,
+   "featured": 1012,
+   "author": 1
+  },
+  {
+   "id": 1000,
+   "slug": "red-ginseng-sugar-label",
+   "title": "홍삼진액 당류 함량, 살 때 라벨에서 확인해야 하는 이유",
+   "links_removed": 1,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 999,
+   "author": 1
+  },
+  {
+   "id": 996,
+   "slug": "dementia-testing-after-memory-check",
+   "title": "치매검사 처음 받는다면 기억력 검사 뒤 이어지는 과정",
+   "links_removed": 2,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": true,
+   "featured": 995,
+   "author": 1
+  },
+  {
+   "id": 989,
+   "slug": "pomegranate-seeds-eating-guide",
+   "title": "석류 씨까지 먹어도 될까? 먹기 전 헷갈리는 부분",
+   "links_removed": 1,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": true,
+   "featured": 988,
+   "author": 1
+  },
+  {
+   "id": 986,
+   "slug": "dongchungcho-med-interaction-check",
+   "title": "동충하초 복용 전 다른 약과 함께 먹어도 되는지 확인할 점",
+   "links_removed": 3,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": true,
+   "featured": 985,
+   "author": 1
+  },
+  {
+   "id": 983,
+   "slug": "san-yang-sam-purchase-history-quality",
+   "title": "산양삼 살 때 재배 이력과 품질 표시 확인하는 법",
+   "links_removed": 1,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": true,
+   "featured": 982,
+   "author": 1
+  },
+  {
+   "id": 980,
+   "slug": "colorectal-polyp-follow-up-conditions",
+   "title": "대장용종 제거 후 다음 대장내시경 시기 정하는 기준",
+   "links_removed": 1,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": false,
+   "featured": 979,
+   "author": 1
+  },
+  {
+   "id": 977,
+   "slug": "gout-attack-alcohol-warning-signs",
+   "title": "통풍 발작 중 술 마셔도 될까? 마시기 전 위험 신호",
+   "links_removed": 3,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": true,
+   "featured": 976,
+   "author": 1
+  },
+  {
+   "id": 974,
+   "slug": "hand-foot-mouth-daycare-return-criteria",
+   "title": "수족구병 등원 시기, 물집보다 먼저 살펴볼 기준",
+   "links_removed": 1,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": true,
+   "featured": 973,
+   "author": 1
+  },
+  {
+   "id": 968,
+   "slug": "flu-isolation-return-work",
+   "title": "독감 격리 기간, 열 내렸다고 바로 출근해도 될까",
+   "links_removed": 3,
+   "imgs_removed": 0,
+   "ai_note_removed": 1,
+   "table_moved": true,
+   "featured": 967,
+   "author": 1
+  },
+  {
+   "id": 963,
+   "slug": "october-health-management",
+   "title": "10월 건강관리 체크리스트, 기온 차 큰 환절기 대비",
+   "links_removed": 3,
+   "imgs_removed": 0,
+   "ai_note_removed": 0,
+   "table_moved": true,
+   "featured": 0,
+   "author": 1
+  }
+ ],
+ "redirects": [],
+ "user": {
+  "id": 1,
+  "username": "gracelyun28",
+  "name": "WellnessNote 편집팀",
+  "slug": "gracelyun28",
+  "nickname": "WellnessNote 편집팀",
+  "first_name": "WellNote",
+  "last_name": "",
+  "description": "WellnessNote 편집팀은 운영자가 주제를 정하고 공식 자료로 확인해 승인한 글을 게시합니다. 질병관리청·국가건강정보포털·식품의약품안전처 자료를 우선하며, 개인 경험담이나 확인되지 않은 후기는 쓰지 않습니다. 진단·처방을 대신하지 않습니다."
+ },
+ "sample": {
+  "slug": "atopic-eczema-moisturize-shower",
+  "before": "<div class=\"single-content wpflow-content\">\n<!-- wpflow-publication:key=wf1-e570ebf1b4e1fdd3741bfb76520d61d1;credits=1;status=publish -->\n<!-- wp:html -->\n<div class=\"sig-myth\" style=\"margin:28px 0;border:1px solid #d9e2e1;border-radius:10px;overflow:hidden;background:#f6f9f8\"><p style=\"margin:0;padding:14px 14px 10px;font-weight:700;color:#1f2a2e\">흔히 듣는 말과 공식 기준</p><table style=\"width:100%;border-collapse:collapse;margin:0;font-size:15px;line-height:1.6;background:#fff\"><thead><tr><th style=\"text-align:left;padding:8px 14px;font-size:13px;color:#5b6b70;font-weight:600;background:#fff;border:0\">흔히 듣는 말</th><th style=\"text-align:left;padding:8px 14px;font-size:13px;color:#5b6b70;font-weight:600;background:#fff;border:0\">공식 기준</th></tr></thead><tbody><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">물기는 완전히 닦은 뒤 발라야 함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">완전히 마르면 보습제가 잘 펴지지 않고 당김이 먼저 느껴질 수 있음. 톡톡 흡수 후 촉촉할 때 도포<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">뜨거운 물로 오래 씻어야 개운함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">물과 열 노출이 길수록 건조 체감 증가. 미지근한 물로 짧게 마무리하는 쪽이 권장됨<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">보습제는 무조건 연고가 최고</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">무조건 연고가 좋다는 식으로 단순하지 않음. 건조 정도, 계절, 부위에 따라 로션·크림·연고 선택<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">따가워도 참고 계속 발라야 함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">따가움이 반복되면 제품에 민감할 수 있음. 즉시 사용 중단 후 순한 제품으로 변경 또는 진료 상담 고려<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr></tbody></table><p style=\"margin:0;padding:8px 14px 12px;font-size:13px;color:#5b6b70\">확인: 2026년 11월</p></div>\n<!-- /wp:html -->\n\n<h2><span class=\"wf-point\">아토피 보습</span>은 샤워 직후에 챙기는 게 왜 중요할까요?</h2>\n<p>샤워 직후는 피부에 남아 있는 수분을 ‘잡는’ 시간이어서, 같은 보습제를 써도 체감이 달라질 수 있습니다. 아토피 피부는 건조와 자극에 더 민감해 “바를 타이밍” 자체가 관리의 일부가 됩니다.</p>\n<p>샤워를 마친 직후 몇 분 안에 보습을 시작하면, 건조로 번지기 전 피부 속·겉의 물 유지에 도움이 될 수 있습니다. 아래에서 그 이유와 실전 순서를 바로 정리해드리겠습니다.</p>\n\n<h2>샤워 직후 보습이 효과적으로 느껴지는 3가지 이유</h2>\n<p>아토피 피부는 피부장벽이 약해져서, 씻고 나면 물이 쉽게 날아가고 자극에 더 예민해질 수 있습니다. 그래서 “언제 바르느냐”가 중요해집니다.</p>\n\n<h3>1) 씻는 순간 물기가 증발하며 건조가 빨라집니다</h3>\n<p>따뜻한 물로 씻고 나면 겉의 수분이 바로 사라지기 시작합니다. 특히 물기 제거를 오래 하거나, 물기 없이 오래 방치하면 건조가 더 빨리 진행될 수 있어요.</p>\n\n<h3>2) 보습제는 ‘젖어 있는 피부’에 더 잘 펴집니다</h3>\n<p>피부가 살짝 촉촉할 때는 바를 때 밀착감이 좋아지고, 필요한 부위에 고르게 도포하기가 수월합니다. 반대로 완전히 마른 상태에서는 바르기만 해도 건조층이 금방 다시 느껴질 수 있습니다.</p>\n\n<h3>3) 마찰·온도 변화에 민감한 시기를 넘기기 어렵습니다</h3>\n<p>샤워 직후는 피부가 상대적으로 예민해진 상태가 될 수 있습니다. 이때는 옷 입히기, 수건으로 문지르기 같은 자극을 최소화하는 것이 중요합니다.</p>\n\n<div class=\"wf-tip\">\n  <p>핵심은 “샤워 직후의 촉촉함을 이용해, 문지르지 않고, 짧은 시간에 고르게 바르는 것”입니다.</p>\n</div>\n\n<h2>샤워 후 몇 분 안에, 어떻게 바르면 좋을까요?</h2>\n<p>개인차가 있지만, 많은 분들이 ‘바르는 타이밍’이 중요하다고 느끼는 구간은 샤워 후 물기 제거가 끝난 직후입니다. 아래는 바로 따라 하기 쉬운 순서입니다.</p>\n\n<div class=\"wf-keypoints\">\n  <strong>타이밍을 스스로 판단하는 기준</strong>\n  <ul>\n    <li>피부가 완전히 마르기 전에(당김이 올라오기 전) 도포를 시작합니다.</li>\n    <li>수건으로 문지르는 시간을 줄이고, “톡톡 흡수” 후 바로 바릅니다.</li>\n    <li>바른 뒤 1~2분 내에 덧마찰이 없도록 옷을 입힙니다.</li>\n  </ul>\n</div>\n\n<ol class=\"wf-steps\">\n  <li>샤워는 미지근한 물로 짧게 마무리합니다(뜨거운 물은 건조를 키울 수 있습니다).</li>\n  <li>수건으로 박박 문지르지 말고, 물기를 톡톡 흡수해 제거합니다.</li>\n  <li>피부가 아직 살짝 촉촉할 때 보습제를 바릅니다(팔·다리뿐 아니라 접히는 부위도 빠뜨리지 않습니다).</li>\n  <li>가려움이 잦거나 건조가 심한 부위는 조금 더 두껍게(단, 과하게 흘러내리진 않게) 도포합니다.</li>\n  <li>옷은 마찰이 적은 소재를 선택하고, 도포 후 바로 문지르지 않습니다.</li>\n</ol>\n\n<div class=\"wf-info\">\n  <p>피부가 지나치게 따갑거나 붉게 올라오는 ",
+  "after": "<div class=\"single-content wpflow-content\">\n<!-- wpflow-publication:key=wf1-e570ebf1b4e1fdd3741bfb76520d61d1;credits=1;status=publish -->\n<!-- wp:html -->\n<div class=\"sig-myth\" style=\"margin:28px 0;border:1px solid #d9e2e1;border-radius:10px;overflow:hidden;background:#f6f9f8\"><p style=\"margin:0;padding:14px 14px 10px;font-weight:700;color:#1f2a2e\">흔히 듣는 말과 공식 기준</p><table style=\"width:100%;border-collapse:collapse;margin:0;font-size:15px;line-height:1.6;background:#fff\"><thead><tr><th style=\"text-align:left;padding:8px 14px;font-size:13px;color:#5b6b70;font-weight:600;background:#fff;border:0\">흔히 듣는 말</th><th style=\"text-align:left;padding:8px 14px;font-size:13px;color:#5b6b70;font-weight:600;background:#fff;border:0\">공식 기준</th></tr></thead><tbody><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">물기는 완전히 닦은 뒤 발라야 함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">완전히 마르면 보습제가 잘 펴지지 않고 당김이 먼저 느껴질 수 있음. 톡톡 흡수 후 촉촉할 때 도포<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">뜨거운 물로 오래 씻어야 개운함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">물과 열 노출이 길수록 건조 체감 증가. 미지근한 물로 짧게 마무리하는 쪽이 권장됨<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">보습제는 무조건 연고가 최고</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">무조건 연고가 좋다는 식으로 단순하지 않음. 건조 정도, 계절, 부위에 따라 로션·크림·연고 선택<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr><tr><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#9a3b2f;vertical-align:top;width:42%\">따가워도 참고 계속 발라야 함</td><td style=\"padding:12px 14px;border-top:1px solid #d9e2e1;color:#1f2a2e;vertical-align:top\">따가움이 반복되면 제품에 민감할 수 있음. 즉시 사용 중단 후 순한 제품으로 변경 또는 진료 상담 고려<span style=\"display:block;margin-top:4px;font-size:13px;color:#5b6b70\">아토피 피부염</span></td></tr></tbody></table><p style=\"margin:0;padding:8px 14px 12px;font-size:13px;color:#5b6b70\">확인: 2026년 11월</p></div>\n<!-- /wp:html -->\n\n<h2><span class=\"wf-point\">아토피 보습</span>은 샤워 직후에 챙기는 게 왜 중요할까요?</h2>\n<p>샤워 직후는 피부에 남아 있는 수분을 ‘잡는’ 시간이어서, 같은 보습제를 써도 체감이 달라질 수 있습니다. 아토피 피부는 건조와 자극에 더 민감해 “바를 타이밍” 자체가 관리의 일부가 됩니다.</p>\n<p>샤워를 마친 직후 몇 분 안에 보습을 시작하면, 건조로 번지기 전 피부 속·겉의 물 유지에 도움이 될 수 있습니다. 아래에서 그 이유와 실전 순서를 바로 정리해드리겠습니다.</p>\n\n<h2>샤워 직후 보습이 효과적으로 느껴지는 3가지 이유</h2>\n<p>아토피 피부는 피부장벽이 약해져서, 씻고 나면 물이 쉽게 날아가고 자극에 더 예민해질 수 있습니다. 그래서 “언제 바르느냐”가 중요해집니다.</p>\n\n<h3>1) 씻는 순간 물기가 증발하며 건조가 빨라집니다</h3>\n<p>따뜻한 물로 씻고 나면 겉의 수분이 바로 사라지기 시작합니다. 특히 물기 제거를 오래 하거나, 물기 없이 오래 방치하면 건조가 더 빨리 진행될 수 있어요.</p>\n\n<h3>2) 보습제는 ‘젖어 있는 피부’에 더 잘 펴집니다</h3>\n<p>피부가 살짝 촉촉할 때는 바를 때 밀착감이 좋아지고, 필요한 부위에 고르게 도포하기가 수월합니다. 반대로 완전히 마른 상태에서는 바르기만 해도 건조층이 금방 다시 느껴질 수 있습니다.</p>\n\n<h3>3) 마찰·온도 변화에 민감한 시기를 넘기기 어렵습니다</h3>\n<p>샤워 직후는 피부가 상대적으로 예민해진 상태가 될 수 있습니다. 이때는 옷 입히기, 수건으로 문지르기 같은 자극을 최소화하는 것이 중요합니다.</p>\n\n<div class=\"wf-tip\">\n  <p>핵심은 “샤워 직후의 촉촉함을 이용해, 문지르지 않고, 짧은 시간에 고르게 바르는 것”입니다.</p>\n</div>\n\n<h2>샤워 후 몇 분 안에, 어떻게 바르면 좋을까요?</h2>\n<p>개인차가 있지만, 많은 분들이 ‘바르는 타이밍’이 중요하다고 느끼는 구간은 샤워 후 물기 제거가 끝난 직후입니다. 아래는 바로 따라 하기 쉬운 순서입니다.</p>\n\n<div class=\"wf-keypoints\">\n  <strong>타이밍을 스스로 판단하는 기준</strong>\n  <ul>\n    <li>피부가 완전히 마르기 전에(당김이 올라오기 전) 도포를 시작합니다.</li>\n    <li>수건으로 문지르는 시간을 줄이고, “톡톡 흡수” 후 바로 바릅니다.</li>\n    <li>바른 뒤 1~2분 내에 덧마찰이 없도록 옷을 입힙니다.</li>\n  </ul>\n</div>\n\n<ol class=\"wf-steps\">\n  <li>샤워는 미지근한 물로 짧게 마무리합니다(뜨거운 물은 건조를 키울 수 있습니다).</li>\n  <li>수건으로 박박 문지르지 말고, 물기를 톡톡 흡수해 제거합니다.</li>\n  <li>피부가 아직 살짝 촉촉할 때 보습제를 바릅니다(팔·다리뿐 아니라 접히는 부위도 빠뜨리지 않습니다).</li>\n  <li>가려움이 잦거나 건조가 심한 부위는 조금 더 두껍게(단, 과하게 흘러내리진 않게) 도포합니다.</li>\n  <li>옷은 마찰이 적은 소재를 선택하고, 도포 후 바로 문지르지 않습니다.</li>\n</ol>\n\n<div class=\"wf-info\">\n  <p>피부가 지나치게 따갑거나 붉게 올라오는 "
+ },
+ "redirects_probe": 404,
+ "pages": [
+  {
+   "id": 1704,
+   "slug": "flu-weekly",
+   "grace": 0,
+   "team": 0,
+   "about_text": ""
+  },
+  {
+   "id": 1702,
+   "slug": "health-calculators",
+   "grace": 0,
+   "team": 0,
+   "about_text": ""
+  },
+  {
+   "id": 811,
+   "slug": "medical-disclaimer",
+   "grace": 1,
+   "team": 0,
+   "about_text": ""
+  },
+  {
+   "id": 807,
+   "slug": "editorial-policy",
+   "grace": 1,
+   "team": 1,
+   "about_text": ""
+  },
+  {
+   "id": 717,
+   "slug": "%ed%99%88",
+   "grace": 0,
+   "team": 0,
+   "about_text": ""
+  },
+  {
+   "id": 18,
+   "slug": "about",
+   "grace": 2,
+   "team": 1,
+   "about_text": " WellnessNote를 찾아주셔서 감사합니다. 저는 두 딸을 키우며 직장을 병행하는 워킹맘입니다. 이 블로그를 시작하게 된 건 거창한 이유가 아니었어요. 아이들이 환절기마다 비염과 감기로 고생하는 모습을 지켜보면서, 그때마다 인터넷을 검색하면 출처도 불분명하고 서로 다른 말들이 너무 많아 무엇을 믿어야 할지 막막했어요. 16년간 두 아이를 키우며 생긴 궁금증을, 믿을 수 있는 공식 자료로 확인해 한곳에 정리하고 싶었습니다. 그게 WellnessNote의 시작이에요. 📌 이 블로그에서 다루는 것들 계절별 건강 관리 — 환절기·봄·여름·가을·겨울마다 달라지는 몸의 변화와 대응법 증상 관리 — 비염, 탈모, 불면증, 피부 건조 등 생활에서 자주 마주치는 증상 중심 건강 루틴 — 바쁜 일상에서 실제로 실천할 수 있는 식습관·생활습관 정보 근거 기반 정보 — 효과가 없는 것은 없다고 솔직하게 씁니다 📌 이 블로그의 기준 공식 출처를 기반으로 씁니다. 질병관리청, 식품의약품안전처, 국가건강정보포털 등 신뢰할 수 있는 공공기관 자료와 학술 연구를 바탕으로 내용을 작성합니다. 출처가 불분명한 정보는 다루지 않습니다. \"효과 있다\"는 말을 함부로 하지 않습니다. 공식 자료로 근거를 확인한 내용만 씁니다. 과학적으로 입증되지 않은 속설은 \"근거 부족\"이라고 명확하게 표시합니다. 바쁜 분들을 위해 씁니다. 육아와 직장을 병행하면서 느낀 건 하나예요. 아무리 좋은 정보도 실천할 수 없으면 의미가 없다는 것. 모든 정보는 일상에서 바로 써먹을 수 있는 형태로 정리합니다. 📌 글은 이렇게 만듭니다 글은 운영자가 주제를 정하고, 자료 조사와 초안 작성에는 AI 도구를 함께 씁니다. 숫자, 기준, 권고 내용은 질병관리청, 국가건강정보포털, 식품의약품안전처 같은 공식 자료와 대조해 확인하고, 운영자가 읽고 승인한 글만 'WellnessNote 편집팀' 이름으로 게시합니다. 개인 경험담이나 확인되지 않은 후기는 쓰지 않고, 글마다 참고 자료와 작성 날짜를 적습니다. 📌 건강 정보 이용 안내 본 블로그의 모든 콘텐츠는 일반적인 건강 정보 제공을 목적 으로 작성되었으며, 의학적 진단이나 치료를 대체하지 않습니다. 개인의 건강 상태에 따라 필요한 조치가 다를 수 있으니, 특정 증상이 있는 경우 반드시 전문의와 상담하시기 바랍니다. 📌 운영자 WellnessNote 운영자 는 두 딸을 키우며 직장 생활을 병행하는 워킹맘입니다. 아이들의 건강 문제를 계기로 건강 정보를 공부하기 시작했고, 질병관리청·식품의약품안전처 등 공식 출처를 확인해 일상에서 실천할 수 있는 건강 정보를 정리합니다. 궁금한 점이나 다뤄주셨으면 하는 건강 주제가 있다면 편하게 연락 주세요. 📩 이메일: gracelyun28@gmail.com "
+  },
+  {
+   "id": 16,
+   "slug": "contact",
+   "grace": 0,
+   "team": 0,
+   "about_text": ""
+  },
+  {
+   "id": 11,
+   "slug": "terms-of-service",
+   "grace": 2,
+   "team": 0,
+   "about_text": ""
+  },
+  {
+   "id": 3,
+   "slug": "privacy-policy",
+   "grace": 2,
+   "team": 0,
+   "about_text": ""
+  }
+ ]
+}
