@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 자취방 옆방 말소리·윗집 발소리, 벽 쾅 vs 집주인 문자",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -57,5 +57,14 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-24T18:46+09:00",
+  "published": {
+    "threads": [
+      "18123445897795420",
+      "18117136163195546",
+      "17903852238397821"
+    ],
+    "threads_at": "2026-12-24T18:47:17+09:00"
   }
 }

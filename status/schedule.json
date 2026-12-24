@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-24T17:45+09:00",
+  "updated": "2026-12-24T18:47+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-11-29-issue-0755",
-      "title": "⚡ 예산안 시한 D-3, 미래대응기금 104조 쌓을까 빚부터 갚을까",
-      "platform": "threads",
-      "at": "2026-11-29T11:54:29+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
@@ -1830,6 +1820,16 @@
       "at": "2026-12-24T12:02:12+09:00",
       "state": "done",
       "url": "https://sisibibinote.kr/posts/separation-of-powers-meaning-students-8500-impeach/"
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-24-issue-1622",
+      "title": "⚡ 자취방 옆방 말소리·윗집 발소리, 벽 쾅 vs 집주인 문자",
+      "platform": "threads",
+      "at": "2026-12-24T18:47:17+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "sisibibi",
