@@ -30,9 +30,10 @@
       "buy_url": "https://blog.naver.com/cafe_peanut/224527589423",
       "line": "뭘 사야 할지 고민되면 여기 비교해 뒀어요 👉 [세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요](https://blog.naver.com/cafe_peanut/224527589423)",
       "match": 1,
-      "status": "승인",
+      "status": "완료",
       "created": "2026-12-23T16:56+09:00",
-      "note": "2026-12-23 20:59 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지"
+      "note": "2026-12-23 20:59 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지 / 2026-12-24 get_post로 원본과 sourceVersion 받아 맨 끝에 한 줄 추가, update_post 성공(태그 유지)",
+      "done_at": "2026-12-24T20:50:00+09:00"
     }
   ]
 }
