@@ -15,8 +15,10 @@ CUT = "2026-06-01"
 def all_posts():
     out, page = [], 1
     while True:
-        r = S.get(B + "/wp/v2/posts", params={"per_page": 50, "page": page, "context": "edit", "status": "publish"}, timeout=90)
-        if r.status_code != 200 or not r.json():
+        r = S.get(B + "/wp/v2/posts", params={"per_page": 20, "page": page, "context": "edit", "status": "publish"}, timeout=120)
+        if r.status_code != 200:
+            raise SystemExit(f"글 목록 {page}쪽 실패 {r.status_code} → 멈춤(일부만 읽고 지우지 않게)")
+        if not r.json():
             break
         out += r.json()
         if page >= int(r.headers.get("X-WP-TotalPages", 1)):
@@ -26,6 +28,8 @@ def all_posts():
 
 
 posts = all_posts()
+total = int(S.get(B + "/wp/v2/posts", params={"per_page": 1, "status": "publish", "context": "edit"}, timeout=60).headers.get("X-WP-Total", 0))
+assert len(posts) == total, f"읽은 글 {len(posts)} != 전체 {total}"
 old = [p for p in posts if p["date"] < CUT]
 keep = [p for p in posts if p["date"] >= CUT]
 old_slugs = {p["slug"] for p in old}
@@ -70,21 +74,21 @@ def strip_images(c):
 
 
 def table_first(c):
-    """맨 앞(텍스트 기준)이 '흔히 듣는 말과 공식 기준' 표 블록이면, 그 블록을 첫 <h2> 바로 앞으로"""
+    """글이 '흔히 듣는 말과 공식 기준' 표 블록(<!-- wp:html --> sig-myth)으로 시작하면, 그 블록을 두 번째 소제목 앞으로 옮겨요.
+    (첫 소제목과 그 답 문단을 먼저 읽고 표를 보게). 모양이 다르면 건드리지 않아요."""
     head = re.sub(r"<[^>]+>", " ", c[:1500])
     if not re.sub(r"\s+", " ", html.unescape(head)).strip().startswith("흔히 듣는 말"):
         return c, False
-    m = re.search(r'<div class="sig-[^"]*".*?</div>\s*(?=<p|<h2|<div class="(?!sig))', c, flags=re.S)
-    if not m:
-        m = re.search(r"^(.*?</table>\s*(?:</figure>)?\s*(?:<p[^>]*>\s*확인:[^<]*</p>)?\s*)", c, flags=re.S)
-    if not m:
+    m = re.search(r"<!-- wp:html -->\s*<div class=\"sig-myth\".*?<!-- /wp:html -->\s*", c, flags=re.S)
+    if not m or re.sub(r"<[^>]+>|<!--.*?-->", "", c[:m.start()], flags=re.S).strip():
         return c, False
     block = m.group(0)
     rest = c[:m.start()] + c[m.end():]
-    h = re.search(r"<h2", rest)
-    if not h:
+    hs = [x.start() for x in re.finditer(r"<h2", rest)]
+    if len(hs) < 2:
         return c, False
-    return rest[:h.start()] + block + rest[h.start():], True
+    i = hs[1]
+    return rest[:i] + block + "\n" + rest[i:], True
 
 
 for p in keep:
@@ -123,7 +127,13 @@ pages = S.get(B + "/wp/v2/pages", params={"per_page": 100, "context": "edit"}, t
 plan["pages"] = []
 for pg in pages:
     raw = pg["content"]["raw"]
-    plan["pages"].append({"id": pg["id"], "slug": pg["slug"], "grace": raw.count("gracelyun28"), "team": raw.count("편집팀"), "about_text": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", raw))[:1500] if pg["slug"] == "about" else ""})
+    new = raw.replace("gracelyun28", "wellnote0707")
+    if APPLY and new != raw:
+        r = S.post(B + f"/wp/v2/pages/{pg['id']}", json={"content": new}, timeout=60)
+        pg_saved = r.status_code
+    else:
+        pg_saved = None
+    plan["pages"].append({"id": pg["id"], "slug": pg["slug"], "grace": raw.count("gracelyun28"), "team": raw.count("편집팀"), "saved": pg_saved, "about_text": re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", raw))[:1500] if pg["slug"] == "about" else ""})
 
 if APPLY:
     for p in old:
