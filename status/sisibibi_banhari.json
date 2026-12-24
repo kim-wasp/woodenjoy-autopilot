@@ -141,6 +141,17 @@
       "followers": 48,
       "stopped": null,
       "note": "반하리 대상 없음(follow_back 비어 있고 팔로워 48명 모두 이미 팔로잉). 모집 글 댓글러 중 barim.tarot, s.sean2, blanc_b1, herrymom1, selectfactory_official 은 판매나 홍보 계정이라 건너뜀"
+    },
+    {
+      "date": "2026-12-24",
+      "comment": 1,
+      "follow": 11,
+      "like": 8,
+      "repost": 0,
+      "back": 5,
+      "followers": 54,
+      "stopped": null,
+      "note": "반하리 대상 없음(follow_back 2명 loviegom2, ysyht123 은 이미 팔로잉, 팔로워 54명 모두 이미 팔로잉). 모집 글 댓글러 중 son_glass_, south._.woong, scentman1882 는 판매 계정이라 건너뜀. hansangjun_qsr(보험 영업), rhk2506(정치 성향 강한 소개)은 팔로우 뒤에 알게 됨"
     }
   ],
   "shari": {
@@ -180,6 +191,10 @@
       "https://www.threads.com/@goldray486/post/DhStKkWEugp": {
         "at": "2026-12-23T22:43:00+09:00",
         "text": "굿밤~ 뉴스 찬반 짧게 정리하는 계정이야 스하리하고 가 반하리 부탁해"
+      },
+      "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan": {
+        "at": "2026-12-24T22:53+09:00",
+        "text": "뜻 찾아보고 바로 글 올리는 실행력 좋다ㅋㅋ 스하리 남김"
       }
     },
     "followed": {
@@ -506,22 +521,22 @@
       "7eongwoo_tax": {
         "at": "2026-12-23T23:05:00+09:00",
         "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-24T22:53+09:00"
       },
       "shinikhwan": {
         "at": "2026-12-23T23:05:00+09:00",
         "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-24T22:53+09:00"
       },
       "hahai42751": {
         "at": "2026-12-23T23:05:00+09:00",
         "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-24T22:53+09:00"
       },
       "hoghee83": {
         "at": "2026-12-23T23:05:00+09:00",
         "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-24T22:53+09:00"
       },
       "__2.23k": {
         "at": "2026-12-23T23:05:00+09:00",
@@ -536,11 +551,66 @@
       "loviegom2": {
         "at": "2026-12-23T23:05:00+09:00",
         "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-24T22:53+09:00"
       },
       "kangdaeyong514": {
         "at": "2026-12-23T23:05:00+09:00",
         "from": "https://www.threads.com/@goldray486/post/DhStKkWEugp",
+        "followed_back_at": null
+      },
+      "cofffff_0707": {
+        "at": "2026-12-24T22:53+09:00",
+        "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
+        "followed_back_at": null
+      },
+      "b_joon.k": {
+        "at": "2026-12-24T22:53+09:00",
+        "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
+        "followed_back_at": null
+      },
+      "karin.k_makingfilm": {
+        "at": "2026-12-24T22:53+09:00",
+        "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
+        "followed_back_at": null
+      },
+      "lagommy": {
+        "at": "2026-12-24T22:53+09:00",
+        "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
+        "followed_back_at": null
+      },
+      "ami_kyoung": {
+        "at": "2026-12-24T22:53+09:00",
+        "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
+        "followed_back_at": null
+      },
+      "itzy_write": {
+        "at": "2026-12-24T22:53+09:00",
+        "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
+        "followed_back_at": null
+      },
+      "rhk2506": {
+        "at": "2026-12-24T22:53+09:00",
+        "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
+        "followed_back_at": null
+      },
+      "soso.season": {
+        "at": "2026-12-24T22:53+09:00",
+        "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
+        "followed_back_at": null
+      },
+      "hansangjun_qsr": {
+        "at": "2026-12-24T22:53+09:00",
+        "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
+        "followed_back_at": null
+      },
+      "by.muksa": {
+        "at": "2026-12-24T22:53+09:00",
+        "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
+        "followed_back_at": null
+      },
+      "jhs__0604hs": {
+        "at": "2026-12-24T22:53+09:00",
+        "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
         "followed_back_at": null
       }
     },
