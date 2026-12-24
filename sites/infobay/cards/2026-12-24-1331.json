@@ -1,0 +1,217 @@
+{
+  "created": "2026-12-24T13:31+09:00",
+  "table": "cards",
+  "fields": [
+    "statement",
+    "track",
+    "category",
+    "region_scope",
+    "locale",
+    "source",
+    "correct_answer",
+    "is_event",
+    "status"
+  ],
+  "items": [
+    {
+      "row": {
+        "statement": "기프티콘 선물을 받았으면 매장 차액은 받은 사람이 내는 게 맞다",
+        "track": "NORM",
+        "category": "돈",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "2만9000원짜리 크리스마스 케이크 기프티콘을 받아 매장에 가면 2000원을 더 내야 한다. 같은 케이크라도 가맹점마다 판매가격이 다르기 때문이다.",
+      "source": {
+        "title": "카톡으로 크리스마스 케이크 선물받았는데 \"2000원 더 내세요\"…기프티콘의 '불편한 진실'",
+        "url": "https://m.news.nate.com/view/20261223n35756"
+      },
+      "why": "뚜레쥬르는 교환권에 이 내용을 안내하고 있다고 밝혔다. 그래서 '고지했으니 받은 사람 몫'이라는 쪽과, 공정위 표준약관은 추가대금 요구를 금지한다는 점을 들어 '선물인데 돈을 더 내는 건 이상하다'는 쪽이 갈립니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "치킨 기프티콘을 선물할 땐 배달비까지 얹어 보내는 게 예의다",
+        "track": "NORM",
+        "category": "돈",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "케이크는 매장별 판매가격 차이로, 치킨은 배달비 등의 명목으로 선물 받은 사람이 별도로 결제하는 상황이 생기고 있다.",
+      "source": {
+        "title": "\"케이크 선물 받고 신났는데 2000원 내라고요?\"…기프티콘 쓰려다 당황한 이유",
+        "url": "https://m.news.nate.com/view/20261221n07593"
+      },
+      "why": "받는 사람이 지갑을 열면 선물이 아니라는 쪽과, 상품 값만 챙기면 선물로 충분하다는 쪽이 갈립니다. 추가 비용을 보내는 사람이 미리 알기 어렵다는 점도 쟁점입니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "이미 먹은 음식이라도 맛이 별로면 환불을 요청해도 된다",
+        "track": "NORM",
+        "category": "돈",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "케이크 속 생딸기를 모두 먹고 빵과 크림도 상당 부분 덜어낸 고객이 식감을 문제 삼아 전액 환불을 요구했다는 사연이 전해졌다.",
+      "source": {
+        "title": "생딸기 골라 먹은 케이크 들고 와 \"퍽퍽하다\" 항의…진상 요청에 사장님 결국",
+        "url": "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230107"
+      },
+      "why": "점주는 추가 갈등을 피하려고 결국 전액 환불했다. 소비자의 환불 권리를 앞세우는 쪽과, 먹은 음식 환불은 가게만 손해라는 쪽이 갈립니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "도로에 짐이 쏟아지면 지나던 운전자도 내려서 같이 주워야 한다",
+        "track": "NORM",
+        "category": "교통상식",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "경북 안동 터미널 인근에서 사과가 도로에 쏟아졌다. 어르신 두 분이 사과를 줍는 동안 다른 차량들은 비상 깜빡이를 켠 채 기다렸다.",
+      "source": {
+        "title": "도로에 사과 '와르르'…현장 대응 두고 '갑론을박'?",
+        "url": "https://m.news.nate.com/view/20261223n03367"
+      },
+      "why": "'몇 명만 도와줘도 금방 끝나겠는데'라며 아쉬워하는 반응이 나왔다. 반대편에서는 도로 위에서 내리는 것 자체가 위험하다는 의견이 나올 수 있습니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "AI가 써준 연말 인사 문자는 성의 없는 거다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "직장인 열에 일곱은 송년회 대신 메신저나 문자로 연말 인사를 전하겠다고 했다. AI가 작성한 인사에는 절반 가까이가 성의 없이 느껴진다고 답했다.",
+      "source": {
+        "title": "\"빠지면 눈치 보여\"…'근무 중 송년회' 직장인에 묻자",
+        "url": "https://news.nate.com/view/20261223n35758"
+      },
+      "why": "마음이 담기지 않았다는 쪽과, 문구 고민을 덜어주는 도구일 뿐 보내는 마음은 같다는 쪽이 갈립니다. 받는 사람이 AI 작성 여부를 알아챌 수 있는지도 쟁점입니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "주문과 다르게 나온 음료는 다시 받으면서 사과까지 요구해도 된다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "전북 군산의 한 프랜차이즈 카페에서 추가한 펄이 빠진 음료가 나오자 손님이 잘못 나왔다고 말했다. 이 응대 과정이 알려지면서 공분을 샀다.",
+      "source": {
+        "title": "\"학생은 커봤자 사회악이 될 것\"…음료 다시 해달란 학생에 막말 퍼부은 카페 사장",
+        "url": "https://www.fnnews.com/news/202612240838120210"
+      },
+      "why": "손님은 잘못 만든 부분에 대해서는 사과해 주면 좋겠다고 했다. 다시 만들어 주면 충분하다는 쪽과, 정당한 요구라면 사과도 받아야 한다는 쪽이 갈립니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "연말 모임은 식당 대신 집에서 홈파티로 하는 게 낫다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "국가데이터처 지표로 11월 28일~12월 4일 음식·음료 서비스 카드 이용액은 작년 같은 기간보다 6.4% 줄었고, 배달음식 지출액은 8.0% 늘었다. 요기요에서는 이달 1~22일 '크리스마스 케이크' 주문이 750% 급증했다.",
+      "source": {
+        "title": "고물가에 \"송년회 특수 없어요\"...식당·주점 '조용', 홈파티 '인기'",
+        "url": "https://www.fnnews.com/news/202612241027413669"
+      },
+      "why": "응답자의 75.2%는 가볍게 모여 일찍 끝나는 연말 모임이 좋다고 답했다(엠브레인 조사). 가볍게 모이는 쪽이 낫다는 의견과, 식당·주점 자영업자 매출을 걱정하는 의견이 갈립니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "회식에선 분위기 맞춰 노래나 춤 정도는 같이 해야 한다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "일본 지자체에서 회식 후 춤을 추지 않은 직원들에게 불이익을 준 일이 직장 내 괴롭힘으로 인정됐다는 보도가 국내 커뮤니티에서도 화제가 됐다. 야마토시 조사에서 집무실 출입 제한과 인사이동 등 세 가지 행위가 직장 내 괴롭힘으로 인정됐다.",
+      "source": {
+        "title": "회식 자리에서 춤 안 췄다고 인사 불이익까지…일본 시장의 황당한 갑질",
+        "url": "https://supple.kr/community/culture/139482075"
+      },
+      "why": "친목을 다지자는 취지는 좋지만, 술이나 노래·춤처럼 앞에 나서는 걸 불편해하는 사람도 있다. 분위기를 맞추는 건 사회생활이라는 쪽과, 개인 성향까지 맞추라는 건 강요라는 쪽이 갈립니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "송년회에 빠지려면 그럴듯한 핑계를 대는 게 서로 편하다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "송년회에 대놓고 빠지기엔 눈치가 보여 핑계가 있으면 좋겠다는 응답이 절반을 넘었다.",
+      "source": {
+        "title": "\"빠지면 눈치 보여\"…'근무 중 송년회' 직장인에 묻자",
+        "url": "https://news.nate.com/view/20261223n35758"
+      },
+      "why": "회사 송년회에 '내키지 않지만 가겠다'는 응답이 41%였다. 핑계는 서로 얼굴을 지켜 주는 방법이라는 쪽과, 거짓 핑계보다 솔직하게 말하는 게 낫다는 쪽이 갈립니다.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "친한 친구끼리도 근황은 SNS로 보면 되고 연락은 뜸해도 된다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "한 유튜브 콘텐츠에서 연예인이 오랜 동료들과 연락을 거의 안 하고 근황은 SNS로 확인한다고 말한 게 댓글 224개로 화제가 됐다.",
+      "source": {
+        "title": "2026년 12월 15일 이슈 총정리 - 연예·드라마·야구·일상",
+        "url": "https://www.instiz.net/issue/2026-12-15"
+      },
+      "why": "오래된 사이일수록 굳이 연락하지 않아도 편하다는 쪽과, 연락이 끊기면 사이도 멀어진다는 쪽이 갈립니다. 연락 빈도를 정하는 건 사람마다 다릅니다.",
+      "status": "pending"
+    }
+  ]
+}
