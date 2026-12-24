@@ -6,6 +6,67 @@
         "follow",
         "like"
       ]
+    },
+    "nyumin10": {
+      "at": "2026-12-24T19:48:46+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "boky_travel": {
+      "at": "2026-12-24T19:50:11+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "weekday.islander": {
+      "at": "2026-12-24T19:52:09+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "jihoonalexjung": {
+      "at": "2026-12-24T19:53:12+09:00",
+      "did": [
+        "follow"
+      ]
+    },
+    "mentalgym.zcoach": {
+      "at": "2026-12-24T19:55:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "note.grooming": {
+      "at": "2026-12-24T19:59:41+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "kingscafe_barbershop": {
+      "at": "2026-12-24T20:01:07+09:00",
+      "did": [
+        "follow"
+      ]
+    },
+    "guil_archive": {
+      "at": "2026-12-24T20:03:13+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "goldkodari_mohyun": {
+      "at": "2026-12-24T20:04:30+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
     }
   },
   "runs": [
@@ -107,6 +168,16 @@
       "followers": 617,
       "stopped": null,
       "note": "반하리 대상 없음(명단 비어 있음, 최근 팔로워 중 맞팔로우 버튼은 honeysearchman 1명인데 쿠팡 제휴 광고 계정이라 건너뜀). 모집 글 댓글 단 사람 중 핫딜, 쿠팡 제휴, 마케팅 대행, 판매 스토어, 시공 광고 계정과 이미 팔로잉 2명 건너뜀. 반하리 명단(실행 중 10명 들어옴) 중 jclee_zip 은 이미 팔로잉이라 처리, honeysearchman 은 쿠팡 제휴 광고라 명단에서 뺌, 나머지 8명은 오늘 인원이 차서 다음 실행으로"
+    },
+    {
+      "date": "2026-12-24",
+      "comment": 1,
+      "follow": 15,
+      "like": 13,
+      "back": 3,
+      "followers": 663,
+      "stopped": null,
+      "note": "반하리 명단 41명 중 9명 맞팔. 이미 팔로잉 24명, 광고나 판매(hjoo_s_, hansangjun_qsr), 특정인 저격 글(alsjdbwusb), 없는 계정(cheatkey.zip)은 명단에서 뺌. solmare_poolvilla, hijeju_morning, pongpongman86 은 다음 실행으로. 모집 글 댓글 단 사람 중 광고(gwanggokok), 영양제 판매(8000948kys) 건너뜀. 하트는 모집 글 1개 포함"
     }
   ],
   "shari": {
@@ -158,6 +229,10 @@
       "https://www.threads.com/@kyodongilsan/post/DhSOIZlH2f0": {
         "at": "2026-12-23T20:02:22+09:00",
         "text": "555 축하해! 생활 고민 투표 올리는 계정이야ㅎㅎ 스하리 했으니 반하리 부탁해"
+      },
+      "https://www.threads.com/@daeeyeon/post/DhT4raZk_2Z": {
+        "at": "2026-12-24T20:07:00+09:00",
+        "text": "올릴 거 없는 날엔 초심 글이 딱이지ㅎㅎ 스하리 꾹 누르고 감"
       }
     },
     "followed": {
@@ -774,7 +849,7 @@
       "hyun72450": {
         "at": "2026-12-23T19:45:30+09:00",
         "from": "https://www.threads.com/@hyun72450/post/DhSXGdSGBMH",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-24T20:24:00+09:00"
       },
       "kwakju0904": {
         "at": "2026-12-23T19:46:09+09:00",
@@ -814,7 +889,7 @@
       "kyodongilsan": {
         "at": "2026-12-23T20:02:30+09:00",
         "from": "https://www.threads.com/@kyodongilsan/post/DhSOIZlH2f0",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-24T20:24:00+09:00"
       },
       "why_now_living": {
         "at": "2026-12-23T20:04:14+09:00",
@@ -864,6 +939,36 @@
       "jacobs_wt": {
         "at": "2026-12-23T20:23:23+09:00",
         "from": "https://www.threads.com/@kyodongilsan/post/DhSOIZlH2f0",
+        "followed_back_at": null
+      },
+      "daeeyeon": {
+        "at": "2026-12-24T20:07:41+09:00",
+        "from": "https://www.threads.com/@daeeyeon/post/DhT4raZk_2Z",
+        "followed_back_at": null
+      },
+      "ponyoya_4th": {
+        "at": "2026-12-24T20:10:39+09:00",
+        "from": "https://www.threads.com/@daeeyeon/post/DhT4raZk_2Z",
+        "followed_back_at": "2026-12-24T20:24:00+09:00"
+      },
+      "busan_gomgom": {
+        "at": "2026-12-24T20:12:22+09:00",
+        "from": "https://www.threads.com/@daeeyeon/post/DhT4raZk_2Z",
+        "followed_back_at": null
+      },
+      "jobdastory": {
+        "at": "2026-12-24T20:16:59+09:00",
+        "from": "https://www.threads.com/@daeeyeon/post/DhT4raZk_2Z",
+        "followed_back_at": null
+      },
+      "jjin_vely83": {
+        "at": "2026-12-24T20:18:21+09:00",
+        "from": "https://www.threads.com/@daeeyeon/post/DhT4raZk_2Z",
+        "followed_back_at": null
+      },
+      "ohslow_doan": {
+        "at": "2026-12-24T20:20:23+09:00",
+        "from": "https://www.threads.com/@daeeyeon/post/DhT4raZk_2Z",
         "followed_back_at": null
       }
     }
