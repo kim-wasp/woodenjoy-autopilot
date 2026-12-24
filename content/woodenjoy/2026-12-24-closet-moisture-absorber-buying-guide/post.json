@@ -2,7 +2,7 @@
   "id": "woodenjoy/2026-12-24-closet-moisture-absorber-buying-guide",
   "site": "woodenjoy",
   "title": "옷장 습기제거제, 다 찬 통 하나 쏟으면 가죽 가방이 굳어요",
-  "status": "draft",
+  "status": "ready",
   "created_at": "2026-12-24T20:21+09:00",
   "requested_topic": "",
   "keywords": {
@@ -302,7 +302,7 @@
     "usd": 1.9037,
     "claude_usd": 1.4532,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 1.9037,
     "total_krw": 2670,
