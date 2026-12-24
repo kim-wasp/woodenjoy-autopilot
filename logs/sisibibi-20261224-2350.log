@@ -1,0 +1,14 @@
+[정치 (시시비비노트)] 글 만들기 시작 · 주제: 공공기관 지방이전 기준, 대통령 '소재지와 무관' vs 경남지사 '원칙과 동떨어져'
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 0): 
+  출력 한도를 6000로 늘려 다시 받아요
+  채점관: 제목 바꿈 (6점 → 8점) 공공기관 지방이전 대상 174곳, 경남 6곳 '원칙 밖'이라는 근거 3가지 → 공공기관 지방이전 대상, 대통령 말과 경남지사 말이 겹치지 않는 이유
+  채점관: 스레드 첫 줄 바꿈 (5점 → 9점) 6곳 받고 도지사가 1인 시위까지 했어 → 174곳 중 우리 동네는 6곳, 이거 억울해 안 억울해?
+  대표 이미지 생성 (gemini)
+  점검에 걸림 → 고치기:
+   - 블로그: 출처에서 못 찾은 숫자 '130억 원' → 출처에 적힌 숫자로 고치거나, 그 숫자가 나온 출처를 sources 에 넣거나, 문장에서 빼기
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  비용 추정(누적): Claude $0.656 · Google AI Studio 94원
+완료: content/sisibibi/2026-12-24-public-institution-relocation-targets-gyeongnam-6- · 점검 통과
+::set-output-dir::content/sisibibi/2026-12-24-public-institution-relocation-targets-gyeongnam-6-
+이번 작업 비용(추정) [sisibibi / 글 만들기]: Claude $0.656 · Google AI Studio 94원
