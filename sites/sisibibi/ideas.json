@@ -1,68 +1,17 @@
 {
   "ideas": [
     {
-      "title": "삼권분립 뜻, 대학생 8500명이 국회로 행진한 이유와 탄핵이 사법부 압박인지 논란",
-      "keyword": "대학생 국회 행진",
-      "search_query": "삼권분립 뜻",
+      "title": "공공기관 지방이전 기준, 대통령 '소재지와 무관' vs 경남지사 '원칙과 동떨어져'",
+      "keyword": "공공기관 2차 이전",
+      "search_query": "공공기관 지방이전 대상",
       "search_alts": [
-        "사법부 독립 뜻",
-        "탄핵소추 규탄 집회"
+        "공공기관 2차 이전 뜻",
+        "공공기관 이전 기준"
       ],
       "trend_keyword": "",
-      "facts": "대학생 등 5천여 명이 신촌에서 서강대교를 건너 국회로 행진했고, 국회 앞 본집회에는 8500명이 모였다고 보도됐어요. 32개 대학 총학생회가 시국선언을 했고, 집회는 별다른 충돌 없이 끝났어요.",
-      "sides": "집회 측: 국회가 의석수를 앞세워 사법부를 압박하지 말라 / 여당 측: 집회 참석은 자제하면서 대화를 기다리겠다는 입장. 탄핵은 국회 권한이라는 입장과 사법부 독립 훼손이라는 입장을 함께 정리해야 함",
-      "question": "대법원장 탄핵을 '헌법이 준 국회 권한 행사'로 보시나요, '사법부 압박'으로 보시나요? 집회에 대한 생각도 함께 알려 주세요.",
-      "metrics": {
-        "news_24h": 100,
-        "news_6h": 100,
-        "news_capped": true,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
-        "naver_month": 150,
-        "search_query": "삼권분립 뜻",
-        "search_naver_month": 80870,
-        "in_google_suggest": true
-      },
-      "google_suggest": [
-        "삼권분립",
-        "삼권분립 뜻",
-        "삼권분립 붕괴",
-        "삼권분립 영어로",
-        "삼권분립 견제",
-        "삼권분립 헌법",
-        "삼권분립 견제 수단",
-        "삼권분립 검찰"
-      ],
-      "links": [
-        {
-          "title": "'탄핵규탄' 대학생 등 5천여명, 애국가 부르며 국회로 행진(종합) - 연합뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%27%ED%83%84%ED%95%B5%EA%B7%9C%ED%83%84%27%20%EB%8C%80%ED%95%99%EC%83%9D%20%EB%93%B1%205%EC%B2%9C%EC%97%AC%EB%AA%85%2C%20%EC%95%A0%EA%B5%AD%EA%B0%80%20%EB%B6%80%EB%A5%B4%EB%A9%B0%20%EA%B5%AD%ED%9A%8C%EB%A1%9C%20%ED%96%89%EC%A7%84%28%EC%A2%85%ED%95%A9%29"
-        },
-        {
-          "title": "“민주주의는 그런 게 아닙니다”…대학생 5000명, 국회로 행진 - 중앙일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%9C%EB%AF%BC%EC%A3%BC%EC%A3%BC%EC%9D%98%EB%8A%94%20%EA%B7%B8%EB%9F%B0%20%EA%B2%8C%20%EC%95%84%EB%8B%99%EB%8B%88%EB%8B%A4%E2%80%9D%E2%80%A6%EB%8C%80%ED%95%99%EC%83%9D%205000%EB%AA%85%2C%20%EA%B5%AD%ED%9A%8C%EB%A1%9C%20%ED%96%89%EC%A7%84"
-        },
-        {
-          "title": "대학생 첫 총궐기…‘신촌→국회’ 행진 - KBS 뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%ED%95%99%EC%83%9D%20%EC%B2%AB%20%EC%B4%9D%EA%B6%90%EA%B8%B0%E2%80%A6%E2%80%98%EC%8B%A0%EC%B4%8C%E2%86%92%EA%B5%AD%ED%9A%8C%E2%80%99%20%ED%96%89%EC%A7%84"
-        }
-      ],
-      "why": "검색어 '삼권분립 뜻' 네이버 월 80,870회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 100건)",
-      "score": 610.0
-    },
-    {
-      "title": "공공기관 지방이전 대상 뜻, 2차 발표에 수도권 350곳이 걸리고 경남은 '홀대'라는 이유",
-      "keyword": "2차 공공기관 지방이전",
-      "search_query": "한국은행 세종 이전",
-      "search_alts": [
-        "공공기관 2차 이전 절차",
-        "한국은행 세종 이전"
-      ],
-      "trend_keyword": "지방이전",
-      "facts": "정부가 수도권 소재 350곳을 대상으로 2차 공공기관 지방이전을 발표했어요. 한국은행 등 27개 기관의 세종 이전이 포함됐다고 보도됐고, 경남은 6곳뿐이라며 박완수 경남지사가 재검토를 요구했어요.",
-      "sides": "정부·이전 환영 측: 균형발전을 위해 수도권 기관을 옮겨야 한다 / 반발 측: 지역별 배분이 불균형하고 이전보다 안착이 성패를 가른다",
-      "question": "공공기관 지방이전이 지역을 살리는 방법이라고 보시나요, 아니면 효과가 제한적이라고 보시나요?",
+      "facts": "이재명 대통령은 공공기관의 업무 독립성은 소재지로 결정되지 않는다며 균형발전에 동참해 달라고 했어요. 박완수 경남지사는 공공기관 2차 이전이 국가균형발전 원칙과 동떨어졌다며 청와대 앞에서 1인 시위를 했어요.",
+      "sides": "정부 측: 지방 이전은 국토 균형발전의 핵심 정책이고 독립성과 무관하다 / 이견 측: 이전 대상과 지역 배분이 균형발전 원칙에 맞지 않거나 독립성 훼손 우려가 있다",
+      "question": "공공기관 이전, 지역 균형발전과 기관 독립성·효율 중 사장님은 무엇을 먼저 보세요?",
       "metrics": {
         "news_24h": 100,
         "news_6h": 100,
@@ -71,111 +20,162 @@
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "naver_spike": 1.6,
-        "naver_spike_last": "2026-12-22",
-        "search_query": "한국은행 세종 이전",
-        "search_naver_month": 10,
-        "in_google_suggest": true
+        "naver_spike": 14.0,
+        "naver_spike_last": "2026-12-23",
+        "search_query": "공공기관 지방이전 대상",
+        "search_naver_month": 350,
+        "in_google_suggest": false
       },
       "google_suggest": [
-        "한국은행",
-        "한국은행 지방이전",
-        "한국은행 이전",
-        "한국은행 기준금리",
-        "한국은행 세종",
-        "한국은행법",
-        "한국은행 세종 이전",
-        "한국은행 직원수"
+        "공공기관",
+        "공공기관 지방이전",
+        "공공기관 이전",
+        "공공기관 2차 이전",
+        "공공기관 지방이전 발표",
+        "공공기관 이전 발표",
+        "공공기관 지방이전 리스트",
+        "공공기관운영위원회"
       ],
       "links": [
         {
-          "title": "2차 공공기관 이전 결과에 충북 중부권 '웃고' 북부권 '반발' - 연합뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=2%EC%B0%A8%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%9D%B4%EC%A0%84%20%EA%B2%B0%EA%B3%BC%EC%97%90%20%EC%B6%A9%EB%B6%81%20%EC%A4%91%EB%B6%80%EA%B6%8C%20%27%EC%9B%83%EA%B3%A0%27%20%EB%B6%81%EB%B6%80%EA%B6%8C%20%27%EB%B0%98%EB%B0%9C%27"
+          "title": "윤재옥 \"2차이전 대상 중 49곳은 비공공기관…이전 취소해야\" - 연합뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A4%EC%9E%AC%EC%98%A5%20%222%EC%B0%A8%EC%9D%B4%EC%A0%84%20%EB%8C%80%EC%83%81%20%EC%A4%91%2049%EA%B3%B3%EC%9D%80%20%EB%B9%84%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%E2%80%A6%EC%9D%B4%EC%A0%84%20%EC%B7%A8%EC%86%8C%ED%95%B4%EC%95%BC%22"
         },
         {
-          "title": "한은 세종 이전, 농협중앙회 전북行 ... 공공기관 174곳 지방 간다 - 조선일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%ED%95%9C%EC%9D%80%20%EC%84%B8%EC%A2%85%20%EC%9D%B4%EC%A0%84%2C%20%EB%86%8D%ED%98%91%EC%A4%91%EC%95%99%ED%9A%8C%20%EC%A0%84%EB%B6%81%E8%A1%8C%20...%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20174%EA%B3%B3%20%EC%A7%80%EB%B0%A9%20%EA%B0%84%EB%8B%A4"
+          "title": "[생생뉴스] 공공기관 2차 이전 계획 발표…평가와 과제는? - KBS 뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%83%9D%EC%83%9D%EB%89%B4%EC%8A%A4%5D%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%202%EC%B0%A8%20%EC%9D%B4%EC%A0%84%20%EA%B3%84%ED%9A%8D%20%EB%B0%9C%ED%91%9C%E2%80%A6%ED%8F%89%EA%B0%80%EC%99%80%20%EA%B3%BC%EC%A0%9C%EB%8A%94%3F"
         },
         {
-          "title": "제2차 공공기관 지방 이전에 ‘천당과 지옥 오간’ 국토부 누리집 - 국제신문",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A0%9C2%EC%B0%A8%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%20%EC%9D%B4%EC%A0%84%EC%97%90%20%E2%80%98%EC%B2%9C%EB%8B%B9%EA%B3%BC%20%EC%A7%80%EC%98%A5%20%EC%98%A4%EA%B0%84%E2%80%99%20%EA%B5%AD%ED%86%A0%EB%B6%80%20%EB%88%84%EB%A6%AC%EC%A7%91"
+          "title": "\"174곳 지방행\" 2차 공공기관 지방이전의 전격 결단, 그 뿌리에는 '이 제도'가 있었다 - 고향사랑기부제 위기브",
+          "url": "https://search.naver.com/search.naver?where=news&query=%22174%EA%B3%B3%20%EC%A7%80%EB%B0%A9%ED%96%89%22%202%EC%B0%A8%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%EC%9D%98%20%EC%A0%84%EA%B2%A9%20%EA%B2%B0%EB%8B%A8%2C%20%EA%B7%B8%20%EB%BF%8C%EB%A6%AC%EC%97%90%EB%8A%94%20%27%EC%9D%B4%20%EC%A0%9C%EB%8F%84%27%EA%B0%80%20%EC%9E%88%EC%97%88%EB%8B%A4"
         }
       ],
-      "why": "검색어 '한국은행 세종 이전' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 100건) · 네이버 검색 최근 2일 1.6배 (데이터랩, 12-22까지)",
-      "score": 226.2
+      "why": "검색어 '공공기관 지방이전 대상' 네이버 월 350회 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 100건) · 네이버 검색 최근 2일 14.0배 (데이터랩, 12-23까지)",
+      "score": 207.0
     },
     {
-      "title": "권한쟁의심판 뜻, 헌재가 '청구인 적격 없다'며 각하한 이유",
-      "keyword": "권한쟁의심판 각하",
-      "search_query": "각하 뜻",
+      "title": "기피신청 뜻, 조희대 측 '보류'·국회 측 '사실상 포기'라는데 재판관 기피는 뭘까",
+      "keyword": "조희대 기피신청",
+      "search_query": "재판관 기피신청 뜻",
       "search_alts": [
-        "각하 뜻",
-        "청구인 적격 뜻"
+        "탄핵심판 증인 신청",
+        "헌법재판소 탄핵심판 절차"
       ],
       "trend_keyword": "",
-      "facts": "헌법재판소가 대통령의 '대법관 재제청 요구'와 관련한 권한쟁의심판을 '청구인 적격이 없다'며 각하했다고 보도됐어요. 각하는 내용을 따지기 전에 요건이 안 맞아 돌려보내는 결정이에요.",
-      "sides": "각하 결정을 받아들이는 쪽: 청구할 자격이 없는 사건은 판단 대상이 아니다 / 아쉬워하는 쪽: 국가기관 사이 다툼을 풀 길이 막혔다. 양측 입장은 보도 확인 후 정리",
-      "question": "국가기관끼리 다툼이 생겼을 때 헌재가 어디까지 판단해야 한다고 보시나요?",
+      "facts": "조희대 대법원장 탄핵심판에서 국회 측이 증인 32명을 신청했고, 판사 26명이 포함됐다는 보도가 나왔어요. 조희대 측은 '기피신청 보류'라고 밝혔고, 국회 소추단은 '애초에 무리, 사실상 포기'라고 봤어요(보도마다 표현이 달라 원문 확인 필요).",
+      "sides": "국회 측: 소추 사유를 입증하려면 증인이 필요하다 / 조희대 측: 증인 규모 자체가 소추권 남용의 증거이고 목적이 판결 불복이다",
+      "question": "탄핵심판에서 증인을 이렇게 많이 부르는 것, 사장님은 입증에 필요한 일이라고 보세요, 시간 끌기나 압박으로 보세요?",
       "metrics": {
         "news_24h": 100,
-        "news_6h": 18,
+        "news_6h": 15,
         "news_capped": true,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 10,
-        "search_query": "각하 뜻",
+        "naver_month": 170,
+        "search_query": "재판관 기피신청 뜻",
         "search_naver_month": 10,
-        "in_google_suggest": true
+        "in_google_suggest": false
       },
       "google_suggest": [
-        "각하 뜻",
-        "각하",
-        "각하 기각 차이",
-        "각하 의 뜻",
-        "각하와 기각의 차이",
-        "각하 기각",
-        "각하 정치 를 대국적 으로",
-        "각하 하야 하십시오"
+        "재판관 기피 신청",
+        "재판관",
+        "재판관 기피 신청 이란",
+        "재판관 기피 신청 보류",
+        "재판관 영어로",
+        "재판관 판사 차이",
+        "재판관 뜻",
+        "재판관 임기"
       ],
       "links": [
         {
-          "title": "헌재, 국힘이 낸 ‘대통령 재제청 요구 무효’ 권한쟁의 각하 - 조선일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%ED%97%8C%EC%9E%AC%2C%20%EA%B5%AD%ED%9E%98%EC%9D%B4%20%EB%82%B8%20%E2%80%98%EB%8C%80%ED%86%B5%EB%A0%B9%20%EC%9E%AC%EC%A0%9C%EC%B2%AD%20%EC%9A%94%EA%B5%AC%20%EB%AC%B4%ED%9A%A8%E2%80%99%20%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%20%EA%B0%81%ED%95%98"
+          "title": "\"헌법재판관들 믿는다\"…조희대 측, 기피 신청 ‘보류’ - JTBC",
+          "url": "https://search.naver.com/search.naver?where=news&query=%22%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EA%B4%80%EB%93%A4%20%EB%AF%BF%EB%8A%94%EB%8B%A4%22%E2%80%A6%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EC%B8%A1%2C%20%EA%B8%B0%ED%94%BC%20%EC%8B%A0%EC%B2%AD%20%E2%80%98%EB%B3%B4%EB%A5%98%E2%80%99"
         },
         {
-          "title": "헌재, ’재제청 요구 무효’ 국힘 권한쟁의 각하 - 연합뉴스TV",
-          "url": "https://search.naver.com/search.naver?where=news&query=%ED%97%8C%EC%9E%AC%2C%20%E2%80%99%EC%9E%AC%EC%A0%9C%EC%B2%AD%20%EC%9A%94%EA%B5%AC%20%EB%AC%B4%ED%9A%A8%E2%80%99%20%EA%B5%AD%ED%9E%98%20%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%20%EA%B0%81%ED%95%98"
+          "title": "조희대 측, 재판관 기피 신청 보류…다음 주 첫 준비기일 - 연합뉴스TV",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EC%B8%A1%2C%20%EC%9E%AC%ED%8C%90%EA%B4%80%20%EA%B8%B0%ED%94%BC%20%EC%8B%A0%EC%B2%AD%20%EB%B3%B4%EB%A5%98%E2%80%A6%EB%8B%A4%EC%9D%8C%20%EC%A3%BC%20%EC%B2%AB%20%EC%A4%80%EB%B9%84%EA%B8%B0%EC%9D%BC"
         },
         {
-          "title": "헌재, '李대통령의 재제청 요구 무효' 국민의힘 권한쟁의 각하 - 연합뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%ED%97%8C%EC%9E%AC%2C%20%27%EF%A7%A1%EB%8C%80%ED%86%B5%EB%A0%B9%EC%9D%98%20%EC%9E%AC%EC%A0%9C%EC%B2%AD%20%EC%9A%94%EA%B5%AC%20%EB%AC%B4%ED%9A%A8%27%20%EA%B5%AD%EB%AF%BC%EC%9D%98%ED%9E%98%20%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%20%EA%B0%81%ED%95%98"
+          "title": "조희대 측, 재판관 기피 신청 보류…“효력정지 가처분 추후 결정” - KBS 뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EC%B8%A1%2C%20%EC%9E%AC%ED%8C%90%EA%B4%80%20%EA%B8%B0%ED%94%BC%20%EC%8B%A0%EC%B2%AD%20%EB%B3%B4%EB%A5%98%E2%80%A6%E2%80%9C%ED%9A%A8%EB%A0%A5%EC%A0%95%EC%A7%80%20%EA%B0%80%EC%B2%98%EB%B6%84%20%EC%B6%94%ED%9B%84%20%EA%B2%B0%EC%A0%95%E2%80%9D"
         }
       ],
-      "why": "검색어 '각하 뜻' 네이버 월 10회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 18건)",
-      "score": 169.2
+      "why": "검색어 '재판관 기피신청 뜻' 네이버 월 10회 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 15건)",
+      "score": 107.7
+    },
+    {
+      "title": "특검 수사기간 뜻, 선관위 특검이 '최대 180일'로 늘려 달라는 이유",
+      "keyword": "선관위 특검 수사기간",
+      "search_query": "특검법 뜻",
+      "search_alts": [
+        "특검법 뜻",
+        "특검 수사기간 연장 방법"
+      ],
+      "trend_keyword": "특검",
+      "facts": "선관위 특검이 국회에 특검법을 고쳐 수사 기간을 최대 180일로 늘려 달라고 요청했다는 보도가 나왔어요. 특검 수사 기간은 법에 정해져 있어서 특검이 마음대로 늘릴 수 없고, 법을 고치거나 법에 있는 연장 절차를 써야 해요(현행 기간·연장 조건은 법령 확인 필요).",
+      "sides": "연장 찬성 측: 수사 대상이 넓어 시간이 더 필요하다 / 신중한 측: 기간 제한은 수사 장기화와 정치 쟁점화를 막는 장치다",
+      "question": "특검 수사 기간은 법으로 못 박아 두는 게 좋을까요, 상황에 따라 늘릴 수 있어야 할까요?",
+      "metrics": {
+        "news_24h": 42,
+        "news_6h": 0,
+        "news_capped": false,
+        "trend": "",
+        "trend_traffic": 0,
+        "trend_label": "",
+        "naver_month": 15,
+        "search_query": "특검법 뜻",
+        "search_naver_month": 35,
+        "in_google_suggest": true
+      },
+      "google_suggest": [
+        "특검법",
+        "특검법 뜻",
+        "특검법 통과",
+        "특검법 공소취소 조항",
+        "특검법 재가 뜻",
+        "특검법이란",
+        "특검법 클리앙",
+        "특검법 더쿠"
+      ],
+      "links": [
+        {
+          "title": "선관위 특검, 수사기간 180일로 연장 요청… 국회에 특검법 개정 건의 - 법률신문",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%A0%EA%B4%80%EC%9C%84%20%ED%8A%B9%EA%B2%80%2C%20%EC%88%98%EC%82%AC%EA%B8%B0%EA%B0%84%20180%EC%9D%BC%EB%A1%9C%20%EC%97%B0%EC%9E%A5%20%EC%9A%94%EC%B2%AD%E2%80%A6%20%EA%B5%AD%ED%9A%8C%EC%97%90%20%ED%8A%B9%EA%B2%80%EB%B2%95%20%EA%B0%9C%EC%A0%95%20%EA%B1%B4%EC%9D%98"
+        },
+        {
+          "title": "선관위 특검, 국회에 특검법 개정 요청…\"수사기간 180일로\" - 연합뉴스TV",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%A0%EA%B4%80%EC%9C%84%20%ED%8A%B9%EA%B2%80%2C%20%EA%B5%AD%ED%9A%8C%EC%97%90%20%ED%8A%B9%EA%B2%80%EB%B2%95%20%EA%B0%9C%EC%A0%95%20%EC%9A%94%EC%B2%AD%E2%80%A6%22%EC%88%98%EC%82%AC%EA%B8%B0%EA%B0%84%20180%EC%9D%BC%EB%A1%9C%22"
+        },
+        {
+          "title": "선관위 특검, 국회에 수사 기간 ‘최대 180일’ 연장 요청 - 조선일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%A0%EA%B4%80%EC%9C%84%20%ED%8A%B9%EA%B2%80%2C%20%EA%B5%AD%ED%9A%8C%EC%97%90%20%EC%88%98%EC%82%AC%20%EA%B8%B0%EA%B0%84%20%E2%80%98%EC%B5%9C%EB%8C%80%20180%EC%9D%BC%E2%80%99%20%EC%97%B0%EC%9E%A5%20%EC%9A%94%EC%B2%AD"
+        }
+      ],
+      "why": "검색어 '특검법 뜻' 네이버 월 35회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 42건",
+      "score": 102.7
     }
   ],
-  "updated": "2026-12-23T23:28+09:00",
+  "updated": "2026-12-24T23:18+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 13568,
-        "output_tokens": 4965,
+        "input_tokens": 27148,
+        "output_tokens": 10718,
         "web_searches": 0,
-        "calls": 1,
-        "usd": 0.0768
+        "calls": 2,
+        "usd": 0.1615
       }
     },
     "images": {},
-    "usd": 0.0768,
-    "claude_usd": 0.0768,
+    "usd": 0.1615,
+    "claude_usd": 0.1615,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.0768,
-    "total_krw": 110,
+    "total_usd": 0.1615,
+    "total_krw": 230,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
