@@ -149,13 +149,13 @@ table.r{width:100%;border-collapse:collapse}table.r th{font-size:14px;text-align
 #gate form{display:grid;grid-template-columns:minmax(0,1fr);width:min(400px,100%);gap:14px;background:none;padding:0;margin:0}#gate .btn{justify-self:stretch}#gerr{color:var(--red);min-height:1.5em}
 </style>
 <div id="gate"><form id="gf"><h1>경영 현황판</h1><p id="gmsg">연결하는 중입니다.</p>
-<label id="gc" hidden>설정 코드<input id="g-code" autocomplete="off" autocapitalize="off"></label>
+<label id="gc" hidden>설정 코드<input id="g-code" inputmode="numeric" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></label>
 <label id="gp" hidden>암호<input id="g-pass" type="password" minlength="8" maxlength="72" required autocomplete="current-password"></label>
 <label id="gp2" hidden>암호 한 번 더<input id="g-pass2" type="password" autocomplete="new-password"></label>
 <button class="btn" id="gb" hidden>열기</button><p id="gerr" role="alert"></p></form></div>
 <script>
 {
-const U='https://atwyiyxgviygpybqzqlv.supabase.co/rest/v1/rpc/',K='sb_publishable_PzhocfI8E3RHQkIoWS6kwA_c_FG-CCQ',V='15cc6dee2d',$=i=>document.getElementById(i);
+const U='https://atwyiyxgviygpybqzqlv.supabase.co/rest/v1/rpc/',K='sb_publishable_PzhocfI8E3RHQkIoWS6kwA_c_FG-CCQ',V='e42fb6c8fe',$=i=>document.getElementById(i);
 let tok='',rev=-1,docs=null,mode='login',good=0,go;const subs=[],feeds=[],ready=new Promise(r=>go=r);
 try{tok=localStorage.getItem('board-token')||''}catch(e){}
 const keep=t=>{tok=t;try{t?localStorage.setItem('board-token',t):localStorage.removeItem('board-token')}catch(e){}};
