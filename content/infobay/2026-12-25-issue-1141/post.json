@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 포차 메뉴판 '여탕·남탕' 문구 논란, 재미냐 선 넘었냐",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -57,5 +57,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-25T23:12+09:00",
+  "published": {
+    "threads": [
+      "17963973666311982",
+      "18192601513424686"
+    ],
+    "threads_at": "2026-12-25T23:12:44+09:00"
   }
 }
