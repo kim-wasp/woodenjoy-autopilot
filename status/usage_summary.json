@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:32+09:00",
+ "updated": "2026-12-25T10:48+09:00",
  "ledger_start": "2026-11-23T20:09:58+09:00",
  "usd_krw": 1400,
  "note": "Claude 는 달러(크레딧에서 빠지는 단위), Google AI Studio 는 원화로 따로 보여 줘요. 비용은 engine/prices.json 단가로 계산한 추정치예요. 실제 청구액은 Claude Console(사용량·비용)과 Google AI Studio(결제) 기준. 2026-11-23 20:09 이전은 글마다 남긴 합계만 있어서 용도별 세부가 없어요.",
@@ -1182,16 +1182,16 @@
   },
   "2026-12": {
    "total": {
-    "usd": 119.4276,
-    "claude_usd": 112.2586,
+    "usd": 119.5068,
+    "claude_usd": 112.3378,
     "google_usd": 7.169,
     "other_usd": 0,
-    "input": 6392748,
+    "input": 6405858,
     "cache_write": 13648384,
     "cache_read": 16426575,
-    "output": 4953949,
+    "output": 4957019,
     "web_searches": 890,
-    "calls": 1541,
+    "calls": 1543,
     "images": 98,
     "google_krw": 10037
    },
@@ -1239,16 +1239,16 @@
      "google_krw": 2064
     },
     "공통": {
-     "usd": 19.401,
-     "claude_usd": 19.401,
+     "usd": 19.4802,
+     "claude_usd": 19.4802,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 1300242,
+     "input": 1313352,
      "cache_write": 1884525,
      "cache_read": 2824689,
-     "output": 804120,
+     "output": 807190,
      "web_searches": 157,
-     "calls": 265,
+     "calls": 267,
      "images": 0,
      "google_krw": 0
     },
@@ -1311,16 +1311,16 @@
      "google_krw": 0
     },
     "threads_extra": {
-     "usd": 7.4212,
-     "claude_usd": 7.4212,
+     "usd": 7.5004,
+     "claude_usd": 7.5004,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 1022763,
+     "input": 1035873,
      "cache_write": 79939,
      "cache_read": 90433,
-     "output": 201107,
+     "output": 204177,
      "web_searches": 7,
-     "calls": 130,
+     "calls": 132,
      "images": 0,
      "google_krw": 0
     },
@@ -1523,16 +1523,16 @@
      "google_krw": 10037
     },
     "make": {
-     "usd": 5.0282,
-     "claude_usd": 5.0282,
+     "usd": 5.1065,
+     "claude_usd": 5.1065,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 692597,
+     "input": 704714,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 112892,
+     "output": 114383,
      "web_searches": 0,
-     "calls": 65,
+     "calls": 66,
      "images": 0,
      "google_krw": 0
     },
@@ -1705,16 +1705,16 @@
      "google_krw": 0
     },
     "_ask": {
-     "usd": 0.1569,
-     "claude_usd": 0.1569,
+     "usd": 0.1577,
+     "claude_usd": 0.1577,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 280505,
+     "input": 281498,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 257589,
+     "output": 259168,
      "web_searches": 0,
-     "calls": 105,
+     "calls": 106,
      "images": 0,
      "google_krw": 0
     },
@@ -1805,16 +1805,16 @@
      "google_krw": 0
     },
     "claude-opus-5-5": {
-     "usd": 38.5835,
-     "claude_usd": 38.5835,
+     "usd": 38.6618,
+     "claude_usd": 38.6618,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 1217047,
+     "input": 1229164,
      "cache_write": 2486416,
      "cache_read": 4185846,
-     "output": 913945,
+     "output": 915436,
      "web_searches": 133,
-     "calls": 155,
+     "calls": 156,
      "images": 0,
      "google_krw": 0
     },
@@ -1847,16 +1847,16 @@
      "google_krw": 1688
     },
     "claude-haiku-5-5": {
-     "usd": 0.7895,
-     "claude_usd": 0.7895,
+     "usd": 0.7904,
+     "claude_usd": 0.7904,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 2822776,
+     "input": 2823769,
      "cache_write": 0,
      "cache_read": 0,
-     "output": 1014347,
+     "output": 1015926,
      "web_searches": 0,
-     "calls": 826,
+     "calls": 827,
      "images": 0,
      "google_krw": 0
     }
@@ -1947,16 +1947,16 @@
      "google_krw": 0
     },
     "공통 / threads_extra": {
-     "usd": 7.4212,
-     "claude_usd": 7.4212,
+     "usd": 7.5004,
+     "claude_usd": 7.5004,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 1022763,
+     "input": 1035873,
      "cache_write": 79939,
      "cache_read": 90433,
-     "output": 201107,
+     "output": 204177,
      "web_searches": 7,
-     "calls": 130,
+     "calls": 132,
      "images": 0,
      "google_krw": 0
     },
@@ -2481,16 +2481,16 @@
      "google_krw": 375
     },
     "2026-12-25": {
-     "usd": 1.7727,
-     "claude_usd": 1.7727,
+     "usd": 1.8518,
+     "claude_usd": 1.8518,
      "google_usd": 0,
      "other_usd": 0,
-     "input": 60101,
+     "input": 73211,
      "cache_write": 165666,
      "cache_read": 219065,
-     "output": 110649,
+     "output": 113719,
      "web_searches": 12,
-     "calls": 8,
+     "calls": 10,
      "images": 0,
      "google_krw": 0
     }
@@ -2498,6 +2498,20 @@
   }
  },
  "recent_runs": [
+  {
+   "file": "20261225-090808-51653628959-5888.json",
+   "workflow": "스레드 댓글 답글",
+   "event": "schedule",
+   "t": "2026-12-25T09:07:35+09:00",
+   "task": "threads_extra",
+   "site": "공통",
+   "calls": 2,
+   "images": 0,
+   "usd": 0.0792,
+   "claude_usd": 0.0792,
+   "google_krw": 0,
+   "other_usd": 0
+  },
   {
    "file": "20261225-013246-51623361815-2971.json",
    "workflow": "스튜디오 글 만들기",
@@ -5281,20 +5295,6 @@
    "images": 0,
    "usd": 0.0006,
    "claude_usd": 0.0006,
-   "google_krw": 0,
-   "other_usd": 0
-  },
-  {
-   "file": "20261218-070339-50101986585-5972.json",
-   "workflow": "스레드 댓글 답글",
-   "event": "schedule",
-   "t": "2026-12-18T07:03:16+09:00",
-   "task": "threads_reply",
-   "site": "공통",
-   "calls": 1,
-   "images": 0,
-   "usd": 0.0075,
-   "claude_usd": 0.0075,
    "google_krw": 0,
    "other_usd": 0
   }
