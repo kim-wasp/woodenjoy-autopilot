@@ -1,181 +1,172 @@
 {
   "ideas": [
     {
-      "title": "공공기관 지방이전 기준, 대통령 '소재지와 무관' vs 경남지사 '원칙과 동떨어져'",
-      "keyword": "공공기관 2차 이전",
-      "search_query": "공공기관 지방이전 대상",
+      "title": "비트코인 세금 2029년으로 유예, 가상자산 과세 언제부터? 결손금 3년 이월공제란",
+      "keyword": "가상자산 과세 유예",
+      "search_query": "가상자산 과세 유예",
       "search_alts": [
-        "공공기관 2차 이전 뜻",
-        "공공기관 이전 기준"
+        "비트코인 세금 언제부터",
+        "가상자산 결손금 이월공제"
       ],
       "trend_keyword": "",
-      "facts": "이재명 대통령은 공공기관의 업무 독립성은 소재지로 결정되지 않는다며 균형발전에 동참해 달라고 했어요. 박완수 경남지사는 공공기관 2차 이전이 국가균형발전 원칙과 동떨어졌다며 청와대 앞에서 1인 시위를 했어요.",
-      "sides": "정부 측: 지방 이전은 국토 균형발전의 핵심 정책이고 독립성과 무관하다 / 이견 측: 이전 대상과 지역 배분이 균형발전 원칙에 맞지 않거나 독립성 훼손 우려가 있다",
-      "question": "공공기관 이전, 지역 균형발전과 기관 독립성·효율 중 사장님은 무엇을 먼저 보세요?",
+      "facts": "가상자산(비트코인 등) 수익에 세금을 매기는 시기가 2년 늦춰져 2029년으로 확정됐다는 보도가 있어요. 결손금(손실)을 3년간 넘겨 공제하는 내용도 같이 나왔는데, 국회 통과 내용은 법안 원문으로 확인해야 해요.",
+      "sides": "유예 찬성 측: 과세 준비와 시장 안정에 시간이 더 필요하다 / 반대 측: 이익을 낸 사람에게 세금을 늦게 걷는 건 형평에 맞지 않다",
+      "question": "가상자산 과세를 또 미룬 결정, 어떻게 보세요?",
       "metrics": {
-        "news_24h": 100,
-        "news_6h": 100,
-        "news_capped": true,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
-        "naver_month": 10,
-        "naver_spike": 14.0,
-        "naver_spike_last": "2026-12-23",
-        "search_query": "공공기관 지방이전 대상",
-        "search_naver_month": 350,
-        "in_google_suggest": false
-      },
-      "google_suggest": [
-        "공공기관",
-        "공공기관 지방이전",
-        "공공기관 이전",
-        "공공기관 2차 이전",
-        "공공기관 지방이전 발표",
-        "공공기관 이전 발표",
-        "공공기관 지방이전 리스트",
-        "공공기관운영위원회"
-      ],
-      "links": [
-        {
-          "title": "윤재옥 \"2차이전 대상 중 49곳은 비공공기관…이전 취소해야\" - 연합뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%9C%A4%EC%9E%AC%EC%98%A5%20%222%EC%B0%A8%EC%9D%B4%EC%A0%84%20%EB%8C%80%EC%83%81%20%EC%A4%91%2049%EA%B3%B3%EC%9D%80%20%EB%B9%84%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%E2%80%A6%EC%9D%B4%EC%A0%84%20%EC%B7%A8%EC%86%8C%ED%95%B4%EC%95%BC%22"
-        },
-        {
-          "title": "[생생뉴스] 공공기관 2차 이전 계획 발표…평가와 과제는? - KBS 뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%5B%EC%83%9D%EC%83%9D%EB%89%B4%EC%8A%A4%5D%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%202%EC%B0%A8%20%EC%9D%B4%EC%A0%84%20%EA%B3%84%ED%9A%8D%20%EB%B0%9C%ED%91%9C%E2%80%A6%ED%8F%89%EA%B0%80%EC%99%80%20%EA%B3%BC%EC%A0%9C%EB%8A%94%3F"
-        },
-        {
-          "title": "\"174곳 지방행\" 2차 공공기관 지방이전의 전격 결단, 그 뿌리에는 '이 제도'가 있었다 - 고향사랑기부제 위기브",
-          "url": "https://search.naver.com/search.naver?where=news&query=%22174%EA%B3%B3%20%EC%A7%80%EB%B0%A9%ED%96%89%22%202%EC%B0%A8%20%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%EC%9D%98%20%EC%A0%84%EA%B2%A9%20%EA%B2%B0%EB%8B%A8%2C%20%EA%B7%B8%20%EB%BF%8C%EB%A6%AC%EC%97%90%EB%8A%94%20%27%EC%9D%B4%20%EC%A0%9C%EB%8F%84%27%EA%B0%80%20%EC%9E%88%EC%97%88%EB%8B%A4"
-        }
-      ],
-      "why": "검색어 '공공기관 지방이전 대상' 네이버 월 350회 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 100건) · 네이버 검색 최근 2일 14.0배 (데이터랩, 12-23까지)",
-      "score": 207.0
-    },
-    {
-      "title": "기피신청 뜻, 조희대 측 '보류'·국회 측 '사실상 포기'라는데 재판관 기피는 뭘까",
-      "keyword": "조희대 기피신청",
-      "search_query": "재판관 기피신청 뜻",
-      "search_alts": [
-        "탄핵심판 증인 신청",
-        "헌법재판소 탄핵심판 절차"
-      ],
-      "trend_keyword": "",
-      "facts": "조희대 대법원장 탄핵심판에서 국회 측이 증인 32명을 신청했고, 판사 26명이 포함됐다는 보도가 나왔어요. 조희대 측은 '기피신청 보류'라고 밝혔고, 국회 소추단은 '애초에 무리, 사실상 포기'라고 봤어요(보도마다 표현이 달라 원문 확인 필요).",
-      "sides": "국회 측: 소추 사유를 입증하려면 증인이 필요하다 / 조희대 측: 증인 규모 자체가 소추권 남용의 증거이고 목적이 판결 불복이다",
-      "question": "탄핵심판에서 증인을 이렇게 많이 부르는 것, 사장님은 입증에 필요한 일이라고 보세요, 시간 끌기나 압박으로 보세요?",
-      "metrics": {
-        "news_24h": 100,
-        "news_6h": 15,
-        "news_capped": true,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
-        "naver_month": 170,
-        "search_query": "재판관 기피신청 뜻",
-        "search_naver_month": 10,
-        "in_google_suggest": false
-      },
-      "google_suggest": [
-        "재판관 기피 신청",
-        "재판관",
-        "재판관 기피 신청 이란",
-        "재판관 기피 신청 보류",
-        "재판관 영어로",
-        "재판관 판사 차이",
-        "재판관 뜻",
-        "재판관 임기"
-      ],
-      "links": [
-        {
-          "title": "\"헌법재판관들 믿는다\"…조희대 측, 기피 신청 ‘보류’ - JTBC",
-          "url": "https://search.naver.com/search.naver?where=news&query=%22%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EA%B4%80%EB%93%A4%20%EB%AF%BF%EB%8A%94%EB%8B%A4%22%E2%80%A6%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EC%B8%A1%2C%20%EA%B8%B0%ED%94%BC%20%EC%8B%A0%EC%B2%AD%20%E2%80%98%EB%B3%B4%EB%A5%98%E2%80%99"
-        },
-        {
-          "title": "조희대 측, 재판관 기피 신청 보류…다음 주 첫 준비기일 - 연합뉴스TV",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EC%B8%A1%2C%20%EC%9E%AC%ED%8C%90%EA%B4%80%20%EA%B8%B0%ED%94%BC%20%EC%8B%A0%EC%B2%AD%20%EB%B3%B4%EB%A5%98%E2%80%A6%EB%8B%A4%EC%9D%8C%20%EC%A3%BC%20%EC%B2%AB%20%EC%A4%80%EB%B9%84%EA%B8%B0%EC%9D%BC"
-        },
-        {
-          "title": "조희대 측, 재판관 기피 신청 보류…“효력정지 가처분 추후 결정” - KBS 뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EC%B8%A1%2C%20%EC%9E%AC%ED%8C%90%EA%B4%80%20%EA%B8%B0%ED%94%BC%20%EC%8B%A0%EC%B2%AD%20%EB%B3%B4%EB%A5%98%E2%80%A6%E2%80%9C%ED%9A%A8%EB%A0%A5%EC%A0%95%EC%A7%80%20%EA%B0%80%EC%B2%98%EB%B6%84%20%EC%B6%94%ED%9B%84%20%EA%B2%B0%EC%A0%95%E2%80%9D"
-        }
-      ],
-      "why": "검색어 '재판관 기피신청 뜻' 네이버 월 10회 · 구글 뉴스 24시간 기사 100+건 (최근 6시간 15건)",
-      "score": 107.7
-    },
-    {
-      "title": "특검 수사기간 뜻, 선관위 특검이 '최대 180일'로 늘려 달라는 이유",
-      "keyword": "선관위 특검 수사기간",
-      "search_query": "특검법 뜻",
-      "search_alts": [
-        "특검법 뜻",
-        "특검 수사기간 연장 방법"
-      ],
-      "trend_keyword": "특검",
-      "facts": "선관위 특검이 국회에 특검법을 고쳐 수사 기간을 최대 180일로 늘려 달라고 요청했다는 보도가 나왔어요. 특검 수사 기간은 법에 정해져 있어서 특검이 마음대로 늘릴 수 없고, 법을 고치거나 법에 있는 연장 절차를 써야 해요(현행 기간·연장 조건은 법령 확인 필요).",
-      "sides": "연장 찬성 측: 수사 대상이 넓어 시간이 더 필요하다 / 신중한 측: 기간 제한은 수사 장기화와 정치 쟁점화를 막는 장치다",
-      "question": "특검 수사 기간은 법으로 못 박아 두는 게 좋을까요, 상황에 따라 늘릴 수 있어야 할까요?",
-      "metrics": {
-        "news_24h": 42,
+        "news_24h": 5,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
-        "naver_month": 15,
-        "search_query": "특검법 뜻",
-        "search_naver_month": 35,
+        "naver_month": 2700,
+        "naver_spike": 0.3,
+        "naver_spike_last": "2026-12-24",
+        "search_query": "가상자산 과세 유예",
+        "search_naver_month": 2700,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "특검법",
-        "특검법 뜻",
-        "특검법 통과",
-        "특검법 공소취소 조항",
-        "특검법 재가 뜻",
-        "특검법이란",
-        "특검법 클리앙",
-        "특검법 더쿠"
+        "가상자산",
+        "가상자산 과세",
+        "가상자산 과세 유예",
+        "가상자산 뜻",
+        "가상자산사업자 뜻",
+        "가상자산사업자",
+        "가상자산 과세 폐지",
+        "가상자산 유예"
       ],
       "links": [
         {
-          "title": "선관위 특검, 수사기간 180일로 연장 요청… 국회에 특검법 개정 건의 - 법률신문",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%A0%EA%B4%80%EC%9C%84%20%ED%8A%B9%EA%B2%80%2C%20%EC%88%98%EC%82%AC%EA%B8%B0%EA%B0%84%20180%EC%9D%BC%EB%A1%9C%20%EC%97%B0%EC%9E%A5%20%EC%9A%94%EC%B2%AD%E2%80%A6%20%EA%B5%AD%ED%9A%8C%EC%97%90%20%ED%8A%B9%EA%B2%80%EB%B2%95%20%EA%B0%9C%EC%A0%95%20%EA%B1%B4%EC%9D%98"
+          "title": "비트코인 세금 2029년으로 2년 유예 확정: 국회 통과 내용과 결손금 3년 이월공제 총정리 - 고향사랑기부제 위기브",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%20%EC%84%B8%EA%B8%88%202029%EB%85%84%EC%9C%BC%EB%A1%9C%202%EB%85%84%20%EC%9C%A0%EC%98%88%20%ED%99%95%EC%A0%95%3A%20%EA%B5%AD%ED%9A%8C%20%ED%86%B5%EA%B3%BC%20%EB%82%B4%EC%9A%A9%EA%B3%BC%20%EA%B2%B0%EC%86%90%EA%B8%88%203%EB%85%84%20%EC%9D%B4%EC%9B%94%EA%B3%B5%EC%A0%9C%20%EC%B4%9D%EC%A0%95%EB%A6%AC"
         },
         {
-          "title": "선관위 특검, 국회에 특검법 개정 요청…\"수사기간 180일로\" - 연합뉴스TV",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%A0%EA%B4%80%EC%9C%84%20%ED%8A%B9%EA%B2%80%2C%20%EA%B5%AD%ED%9A%8C%EC%97%90%20%ED%8A%B9%EA%B2%80%EB%B2%95%20%EA%B0%9C%EC%A0%95%20%EC%9A%94%EC%B2%AD%E2%80%A6%22%EC%88%98%EC%82%AC%EA%B8%B0%EA%B0%84%20180%EC%9D%BC%EB%A1%9C%22"
+          "title": "'반토막' 비트코인, 세금 안붙는 지금 손절해야 할까요? - 블루밍비트",
+          "url": "https://search.naver.com/search.naver?where=news&query=%27%EB%B0%98%ED%86%A0%EB%A7%89%27%20%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%2C%20%EC%84%B8%EA%B8%88%20%EC%95%88%EB%B6%99%EB%8A%94%20%EC%A7%80%EA%B8%88%20%EC%86%90%EC%A0%88%ED%95%B4%EC%95%BC%20%ED%95%A0%EA%B9%8C%EC%9A%94%3F"
         },
         {
-          "title": "선관위 특검, 국회에 수사 기간 ‘최대 180일’ 연장 요청 - 조선일보",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%84%A0%EA%B4%80%EC%9C%84%20%ED%8A%B9%EA%B2%80%2C%20%EA%B5%AD%ED%9A%8C%EC%97%90%20%EC%88%98%EC%82%AC%20%EA%B8%B0%EA%B0%84%20%E2%80%98%EC%B5%9C%EB%8C%80%20180%EC%9D%BC%E2%80%99%20%EC%97%B0%EC%9E%A5%20%EC%9A%94%EC%B2%AD"
+          "title": "영국, 납세정보 미제출 시 비트코인 거래·출금 제한 가능성 - 블록미디어",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%EA%B5%AD%2C%20%EB%82%A9%EC%84%B8%EC%A0%95%EB%B3%B4%20%EB%AF%B8%EC%A0%9C%EC%B6%9C%20%EC%8B%9C%20%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%20%EA%B1%B0%EB%9E%98%C2%B7%EC%B6%9C%EA%B8%88%20%EC%A0%9C%ED%95%9C%20%EA%B0%80%EB%8A%A5%EC%84%B1"
         }
       ],
-      "why": "검색어 '특검법 뜻' 네이버 월 35회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 42건",
-      "score": 102.7
+      "why": "검색어 '가상자산 과세 유예' 네이버 월 2,700회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 5건 · 네이버 검색 최근 2일 0.3배 (데이터랩, 12-24까지)",
+      "score": 248.0
+    },
+    {
+      "title": "공소취소 뜻과 조건, 검사가 기소를 되돌릴 수 있을까: 여야가 낸 맞불 법안",
+      "keyword": "공소취소 차단법",
+      "search_query": "공소취소 뜻",
+      "search_alts": [
+        "공소취소 조건",
+        "공소취소 하면 재판 어떻게 되나"
+      ],
+      "trend_keyword": "",
+      "facts": "민주당이 '검사 단죄법'을 내자 국민의힘이 '공소취소 차단법'으로 맞불을 놓았다는 보도가 나왔어요. 공소취소가 무엇이고 현재 법에서 어떤 경우에 가능한지, 두 법안이 어떻게 다른지는 의안정보시스템과 법령으로 확인해야 해요.",
+      "sides": "민주당 측: 검사의 잘못된 수사·기소에는 책임을 물어야 한다 / 국민의힘 측: 정치적 이유로 기소를 거둬들이는 길을 막아야 한다",
+      "question": "검사의 기소를 되돌리는 공소취소, 어디까지 허용해야 한다고 보세요?",
+      "metrics": {
+        "news_24h": 1,
+        "news_6h": 0,
+        "news_capped": false,
+        "trend": "",
+        "trend_traffic": 0,
+        "trend_label": "",
+        "naver_month": 10,
+        "search_query": "공소취소 뜻",
+        "search_naver_month": 1860,
+        "in_google_suggest": true
+      },
+      "google_suggest": [
+        "공소취소",
+        "공소취소 뜻",
+        "공소취소 특검",
+        "공소취소 특검법",
+        "공소취소 이재명",
+        "공소취소법",
+        "공소취소란",
+        "공소취소 더쿠"
+      ],
+      "links": [
+        {
+          "title": "민주 ‘검사 단죄법’에 국힘 ‘공소취소 차단법’ 맞불 - JTBC",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%BC%EC%A3%BC%20%E2%80%98%EA%B2%80%EC%82%AC%20%EB%8B%A8%EC%A3%84%EB%B2%95%E2%80%99%EC%97%90%20%EA%B5%AD%ED%9E%98%20%E2%80%98%EA%B3%B5%EC%86%8C%EC%B7%A8%EC%86%8C%20%EC%B0%A8%EB%8B%A8%EB%B2%95%E2%80%99%20%EB%A7%9E%EB%B6%88"
+        }
+      ],
+      "why": "검색어 '공소취소 뜻' 네이버 월 1,860회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 1건",
+      "score": 185.0
+    },
+    {
+      "title": "변론준비기일 뜻, 조희대 탄핵심판 29일 첫 일정: 집중심리 요청과 '각하' 요구는 무슨 말?",
+      "keyword": "조희대 탄핵심판 변론준비기일",
+      "search_query": "변론준비기일 뜻",
+      "search_alts": [
+        "탄핵심판 각하 뜻",
+        "탄핵심판 집중심리 뜻"
+      ],
+      "trend_keyword": "",
+      "facts": "조희대 대법원장 탄핵심판 첫 변론준비기일이 29일로 잡혔어요. 국회 탄핵소추단은 헌법재판소에 주 2~3회 집중심리를 요청하겠다고 했고, 조희대 측은 본안 심리 전에 각하(사건을 심리 없이 끝내는 것)를 요구하고 있어요.",
+      "sides": "국회 측: 시간 끌기라는 비판이 있으니 빨리 집중해서 심리해야 한다 / 조희대 측: 국회의 증인 32명 신청이 소추권 남용의 증거이고 본안 전에 각하해야 한다",
+      "question": "탄핵심판을 빨리 끝내자는 요구와 신중하게 하자는 요구, 어느 쪽 논리가 더 설득력 있다고 보세요?",
+      "metrics": {
+        "news_24h": 33,
+        "news_6h": 0,
+        "news_capped": false,
+        "trend": "",
+        "trend_traffic": 0,
+        "trend_label": "",
+        "naver_month": 10,
+        "search_query": "변론준비기일 뜻",
+        "search_naver_month": 200,
+        "in_google_suggest": true
+      },
+      "google_suggest": [
+        "변론준비기일",
+        "변론준비기일 변론기일 차이",
+        "변론준비기일 뜻",
+        "변론준비기일 불출석",
+        "변론준비기일 변론기일",
+        "행정소송 변론준비기일",
+        "민사 변론준비기일"
+      ],
+      "links": [
+        {
+          "title": "'조희대 탄핵심판' 첫 변론준비기일 D-4...양측 \"빠른 절차\" - YTN",
+          "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%8B%AC%ED%8C%90%27%20%EC%B2%AB%20%EB%B3%80%EB%A1%A0%EC%A4%80%EB%B9%84%EA%B8%B0%EC%9D%BC%20D-4...%EC%96%91%EC%B8%A1%20%22%EB%B9%A0%EB%A5%B8%20%EC%A0%88%EC%B0%A8%22"
+        },
+        {
+          "title": "\"주 2~3회 집중심리\" vs \"증인 채택도 전인데?\"‥본격 심리 앞두고 공방 - MBC 뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%A3%BC%202~3%ED%9A%8C%20%EC%A7%91%EC%A4%91%EC%8B%AC%EB%A6%AC%22%20vs%20%22%EC%A6%9D%EC%9D%B8%20%EC%B1%84%ED%83%9D%EB%8F%84%20%EC%A0%84%EC%9D%B8%EB%8D%B0%3F%22%E2%80%A5%EB%B3%B8%EA%B2%A9%20%EC%8B%AC%EB%A6%AC%20%EC%95%9E%EB%91%90%EA%B3%A0%20%EA%B3%B5%EB%B0%A9"
+        },
+        {
+          "title": "대법원장 탄핵심판 변론준비기일 나흘 앞으로 - 연합뉴스",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%EC%8B%AC%ED%8C%90%20%EB%B3%80%EB%A1%A0%EC%A4%80%EB%B9%84%EA%B8%B0%EC%9D%BC%20%EB%82%98%ED%9D%98%20%EC%95%9E%EC%9C%BC%EB%A1%9C"
+        }
+      ],
+      "why": "검색어 '변론준비기일 뜻' 네이버 월 200회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 33건",
+      "score": 106.33333333333333
     }
   ],
-  "updated": "2026-12-24T23:18+09:00",
+  "updated": "2026-12-25T23:15+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 27148,
-        "output_tokens": 10718,
+        "input_tokens": 28806,
+        "output_tokens": 9526,
         "web_searches": 0,
         "calls": 2,
-        "usd": 0.1615
+        "usd": 0.1529
       }
     },
     "images": {},
-    "usd": 0.1615,
-    "claude_usd": 0.1615,
+    "usd": 0.1529,
+    "claude_usd": 0.1529,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.1615,
-    "total_krw": 230,
+    "total_usd": 0.1529,
+    "total_krw": 210,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
