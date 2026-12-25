@@ -1,0 +1,109 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>:root{--bg:#EDF4F1;--pine:#2F6B57;--deep:#1F4F3F;--ink:#1D2421;--muted:#5D6863;--amber:#FBF3E4;--amber2:#F6E2BF;--amberInk:#9A6416;--line:#CFDDD6;--white:#FFFFFF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888;margin:0;font-family:"Noto Sans CJK KR","Noto Sans KR",sans-serif;color:var(--ink)}
+.slide{width:1080px;height:1350px;background:var(--bg);position:relative;overflow:hidden;padding:80px 70px 0 70px;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;font-size:36px;color:var(--muted);font-weight:500;height:52px}
+.title{margin-top:44px;font-size:92px;line-height:1.22;font-weight:900;color:var(--deep);letter-spacing:-2px}
+.sub{margin-top:28px;font-size:48px;line-height:1.4;font-weight:500;color:var(--ink);letter-spacing:-1px}
+.card{margin-top:48px;background:var(--white);border-radius:40px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.foot{position:absolute;left:0;right:0;bottom:56px;text-align:center;font-size:38px;font-weight:700;color:var(--pine)}
+svg text{font-family:"Noto Sans CJK KR",sans-serif}
+.badge{margin-top:36px;align-self:flex-start;background:var(--amber2);color:var(--amberInk);font-size:44px;font-weight:700;border-radius:999px;padding:14px 34px}
+.hl{color:var(--pine)}
+/* product name slide */
+.pname{margin-top:48px;background:var(--white);border-radius:40px;padding:44px 40px}
+.pname .ex{font-size:38px;color:var(--muted);font-weight:500}
+.chips{margin-top:20px;display:flex;flex-wrap:nowrap;gap:12px;align-items:center}
+.chip{font-size:42px;font-weight:800;border-radius:18px;padding:8px 16px;line-height:1.3}
+.c0{background:#E3ECE8;color:var(--ink)}
+.c1{background:#DCEFE6;color:var(--deep)}
+.c2{background:var(--amber2);color:#7A4E0F}
+.c3{background:#E6E0F3;color:#4A3B7A}
+.c4{background:#F9E2DE;color:#8A3329}
+.legend{margin-top:32px;display:flex;flex-direction:column;gap:18px}
+.row{display:flex;gap:24px;align-items:center;background:var(--white);border-radius:28px;padding:14px 26px}
+.row .chip{font-size:42px;min-width:250px;text-align:center}
+.row .d{font-size:44px;font-weight:600;line-height:1.35}
+/* steps */
+.steps{margin-top:40px;display:flex;flex-direction:column;gap:18px}
+.step{display:flex;gap:32px;align-items:center;background:var(--white);border-radius:32px;padding:24px 34px}
+.num{flex:0 0 96px;height:96px;border-radius:50%;background:var(--pine);color:#fff;font-size:56px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.step .d{font-size:50px;font-weight:700;line-height:1.35}
+.step .s{font-size:38px;font-weight:500;color:var(--muted);margin-top:6px;line-height:1.35}
+.tip{margin-top:26px;background:var(--amber);border:3px solid var(--amber2);border-radius:28px;padding:28px 36px;font-size:42px;font-weight:600;line-height:1.4;color:#5B3D0E}
+/* grid */
+.grid{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cell{background:var(--white);border-radius:32px;height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.cell .l{font-size:50px;font-weight:800;color:var(--deep)}
+.slide{margin-bottom:40px}
+.title.big{font-size:104px}
+
+/* 사진 배경 카드 */
+.slide.photo .top,.slide.photo .title,.slide.photo .sub,.slide.photo .foot,.slide.photo .hl{color:#fff}
+.slide.photo .hl{color:var(--amber2)}
+.slide.photo .title,.slide.photo .sub{text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.slide.photo .badge{margin-top:auto;margin-bottom:170px}
+:root{--bg:#F7F1E6;--pine:#C2552E;--deep:#3B2A1E;--amber:#FFF6E6;--amber2:#F3D7A6;--amberInk:#8A4B14;--line:#E6D8C3}.slide:not(.photo){background-image:linear-gradient(#0000 31px,#3b2a1e10 32px),linear-gradient(90deg,#0000 31px,#3b2a1e10 32px);background-size:32px 32px}.num{border-radius:22px}</style></head><body><section class="slide" id="s1">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>1 / 8</span></div>
+  <h1 class="title big" data-lines="2">토마토 익혀 먹는데<br><span class="hl">기름</span>은 뺐나요?</h1>
+  <p class="sub" data-lines="2">볶는 순서 4단계<br>불 끄는 기준까지</p>
+  <div class="steps"><div class="step"><div class="num">1</div><div><p class="d">붉게 익은 토마토 고르기</p><p class="s">붉을수록 라이코펜이 많아요</p></div></div><div class="step"><div class="num">2</div><div><p class="d">올리브유 먼저 데우기</p><p class="s">토마토는 그다음에 넣어요</p></div></div><div class="step"><div class="num">3</div><div><p class="d">저어 가며 볶기</p><p class="s">껍질이 말리고 즙이 배어 나와요</p></div></div><div class="step"><div class="num">4</div><div><p class="d">껍질이 쭈글쭈글하면 불 끄기</p><p class="s">팬의 붉은 즙까지 같이 먹어요</p></div></div></div>
+  
+  <div class="foot"></div>
+</section>
+<section class="slide" id="s2">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>2 / 8</span></div>
+  <h1 class="title" data-lines="2">기름 유무에<br><span class="hl">차이</span>가 났어요</h1>
+  <p class="sub" data-lines="2">건강한 성인 23명, 5일<br>2005년 연구 한 건이에요</p>
+  <div class="steps"><div class="step"><div class="num">1</div><div><p class="d">기름 넣으면 +82%</p><p class="s">핏속 트랜스 라이코펜</p></div></div><div class="step"><div class="num">2</div><div><p class="d">기름 없으면 변화 없음</p><p class="s">익힌 토마토 470g 기준</p></div></div></div>
+  <div class="badge">연구 결과</div>
+  <div class="foot"></div>
+</section>
+<section class="slide" id="s3">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>3 / 8</span></div>
+  <h1 class="title" data-lines="2">전부 <span class="hl">4단계</span>,<br>시간 말고 눈으로</h1>
+  <p class="sub" data-lines="1">신호가 보이면 다음 단계</p>
+  <div class="grid"><div class="cell"><span class="l">토마토 고르기</span></div><div class="cell"><span class="l">기름 데우기</span></div><div class="cell"><span class="l">저어 볶기</span></div><div class="cell"><span class="l">불 끄기</span></div></div>
+  <div class="badge">전체 순서</div>
+  <div class="foot"></div>
+</section>
+<section class="slide" id="s4">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>4 / 8</span></div>
+  <h1 class="title" data-lines="2">1단계<br><span class="hl">붉게</span> 익은 걸로</h1>
+  <p class="sub" data-lines="1">붉을수록 라이코펜이 많아요</p>
+  <div class="pname"><p class="ex">토마토 고르는 표시</p><div class="chips"><span class="chip c0">붉은 토마토</span><span class="chip c1">꼭지의 노란 별</span><span class="chip c2">파란 토마토</span></div></div><div class="legend"><div class="row"><span class="chip c0">붉은 토마토</span><span class="d">라이코펜이 많아요</span></div><div class="row"><span class="chip c1">꼭지의 노란 별</span><span class="d">잘 익었다는 표시</span></div><div class="row"><span class="chip c2">파란 토마토</span><span class="d">라이코펜이 적어요</span></div></div>
+  <div class="badge">1단계</div>
+  <div class="foot"></div>
+</section>
+<section class="slide" id="s5">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>5 / 8</span></div>
+  <h1 class="title" data-lines="2">2단계<br>기름 먼저 <span class="hl">데우기</span></h1>
+  <p class="sub" data-lines="1">토마토는 그다음에 넣어요</p>
+  <div class="steps"><div class="step"><div class="num">1</div><div><p class="d">올리브유 두르기</p><p class="s">많이 넣을 필요 없어요</p></div></div><div class="step"><div class="num">2</div><div><p class="d">중불로 데우기</p><p class="s">연한 불에서 시작해요</p></div></div></div>
+  <div class="badge">2단계</div>
+  <div class="foot"></div>
+</section>
+<section class="slide" id="s6">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>6 / 8</span></div>
+  <h1 class="title" data-lines="2">3단계<br>넣고 <span class="hl">볶기</span></h1>
+  <p class="sub" data-lines="2">이 두 신호가 보일 때까지<br>주걱으로 저어 주세요</p>
+  <div class="steps"><div class="step"><div class="num">1</div><div><p class="d">즙이 배어 나와요</p><p class="s">주걱으로 저으며 지켜봐요</p></div></div><div class="step"><div class="num">2</div><div><p class="d">껍질이 말려 올라가요</p><p class="s">아직 불은 끄지 않아요</p></div></div></div>
+  <div class="badge">3단계</div>
+  <div class="foot"></div>
+</section>
+<section class="slide" id="s7">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>7 / 8</span></div>
+  <h1 class="title" data-lines="2">4단계<br><span class="hl">불 끄고</span> 즙까지</h1>
+  <p class="sub" data-lines="1">오래 볶으면 죽이 돼요</p>
+  <div class="pname"><p class="ex">불 끄는 때와 마무리</p><div class="chips"><span class="chip c0">물기 날아감</span><span class="chip c1">껍질 쭈글쭈글</span><span class="chip c2">팬의 붉은 즙</span></div></div><div class="legend"><div class="row"><span class="chip c0">물기 날아감</span><span class="d">살짝만 날리기</span></div><div class="row"><span class="chip c1">껍질 쭈글쭈글</span><span class="d">여기서 불 끄기</span></div><div class="row"><span class="chip c2">팬의 붉은 즙</span><span class="d">덜어 내지 말기</span></div></div>
+  <div class="badge">4단계</div>
+  <div class="foot"></div>
+</section>
+<section class="slide" id="s8">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>8 / 8</span></div>
+  <h1 class="title" data-lines="2">생으로만 드시는<br><span class="hl">부모님</span>께</h1>
+  <p class="sub" data-lines="2">해당되면 의료진과 먼저 상의해요<br>저장해 부모님께 보내고, 환산표는 블로그에서</p>
+  <div class="steps"><div class="step"><div class="num">1</div><div><p class="d">콩팥 기능이 떨어졌다면</p><p class="s">토마토는 고칼륨 식품이에요</p></div></div><div class="step"><div class="num">2</div><div><p class="d">혈압약을 먹고 있다면</p><p class="s">농진청도 의료진 상담을 안내했어요</p></div></div><div class="step"><div class="num">3</div><div><p class="d">위가 약하다면</p><p class="s">공복 생토마토는 피해요</p></div></div></div>
+  
+  <div class="foot"></div>
+</section></body></html>
