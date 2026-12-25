@@ -1,0 +1,1 @@
+{"name": "경영 현황판", "short_name": "현황판", "start_url": "/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#141414", "icons": [{"src": "/icon.png", "sizes": "512x512", "type": "image/png"}]}
