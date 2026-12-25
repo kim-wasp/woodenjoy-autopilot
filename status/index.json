@@ -971,7 +971,7 @@
       "site": "infobay",
       "title": "축의금 얼마? 평균 11만7천원인데 제일 많이 낸 금액은 5만원",
       "at": "2026-10-31T20:59:50+09:00",
-      "age": 54,
+      "age": 55,
       "google": {
         "ok": false,
         "state": "크롤링됨 - 현재 색인이 생성되지 않음",
@@ -1643,7 +1643,7 @@
     }
   ],
   "blog_missing": [],
-  "updated": "2026-12-25T17:08+09:00",
+  "updated": "2026-12-26T01:51+09:00",
   "google_on": true,
   "sitemap_missing": {},
   "ads_mismatch": {}

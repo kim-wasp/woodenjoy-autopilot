@@ -222,14 +222,6 @@
      "read": true,
      "briefing": true,
      "cited": false
-    },
-    {
-     "day": 30,
-     "at": "2026-12-04T23:05+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -1060,5 +1052,6 @@
    ]
   }
  },
- "updated": "2026-12-25T17:06+09:00"
+ "updated": "2026-12-26T01:51+09:00",
+ "last_error": "uplika 확장이 켜진 브라우저가 없어서 다음 시간에 다시 시도"
 }
