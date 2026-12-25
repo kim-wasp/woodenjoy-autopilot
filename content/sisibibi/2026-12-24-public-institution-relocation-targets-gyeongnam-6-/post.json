@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-24-public-institution-relocation-targets-gyeongnam-6-",
   "site": "sisibibi",
   "title": "공공기관 지방이전 대상, 대통령 말과 경남지사 말이 겹치지 않는 이유",
-  "status": "ready",
+  "status": "published",
   "rewrite_of": null,
   "created_at": "2026-12-24T23:50+09:00",
   "requested_topic": "공공기관 지방이전 기준, 대통령 '소재지와 무관' vs 경남지사 '원칙과 동떨어져'",
@@ -332,7 +332,13 @@
   "published": {
     "blog": "posts/2026-12-25-public-institution-relocation-targets-gyeongnam-6-",
     "blog_url": "https://sisibibinote.kr/posts/public-institution-relocation-targets-gyeongnam-6-/",
-    "blog_at": "2026-12-25T12:02:15+09:00"
+    "blog_at": "2026-12-25T12:02:15+09:00",
+    "threads": [
+      "18348956899302279",
+      "18137881432765905",
+      "18127565054066497"
+    ],
+    "threads_at": "2026-12-25T20:02:55+09:00"
   },
   "poll_id": "SBB-30"
 }
