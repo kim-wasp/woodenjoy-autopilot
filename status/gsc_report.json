@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:52+09:00",
+  "updated": "2026-12-25T17:12+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -7,7 +7,7 @@
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
           "position": 6.0,
-          "impressions": 40,
+          "impressions": 41,
           "clicks": 1,
           "top_query": "당원권 정지 의미"
         },
@@ -68,22 +68,6 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
-          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
-          "position": 8.5,
-          "impressions": 2,
-          "clicks": 0,
-          "top_query": "추경호 1심 무죄"
-        },
-        {
-          "url": "https://sisibibinote.kr/posts/fabricated-indictment-special-counsel-enforced-app/",
-          "title": "조작기소 특검법 시행, 국힘이 추천 안 해도 특검은 나온다…마감 11월 30일",
-          "position": 19,
-          "impressions": 2,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://sisibibinote.kr/posts/impeachment-meaning-cho-hee-dae-169-votes-constitu/",
           "title": "탄핵소추 뜻, 169표 가결돼도 파면은 아직: 헌재 6명 찬성 필요",
           "position": 29.5,
@@ -108,6 +92,14 @@
           "top_query": ""
         },
         {
+          "url": "https://sisibibinote.kr/posts/national-assembly-salary-2027-allowance-3-9-percen/",
+          "title": "국회의원 연봉 1억6540만 원, 3.9% 인상은 수당만이고 확정도 아직",
+          "position": 42,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": "국회의원 월급 인상"
+        },
+        {
           "url": "https://sisibibinote.kr/",
           "title": "",
           "position": 51,
@@ -119,6 +111,14 @@
           "url": "https://sisibibinote.kr/posts/cho-hee-dae-impeachment-party-line-why-now/",
           "title": "조희대 탄핵 왜 지금? 한덕수 판결, 뺐다가 같은 날 ‘검토’",
           "position": 10,
+          "impressions": 1,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
+          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
+          "position": 4,
           "impressions": 1,
           "clicks": 0,
           "top_query": ""
@@ -147,18 +147,18 @@
           "position": 7.3
         },
         {
+          "query": "국회의원 월급 인상",
+          "url": "https://sisibibinote.kr/posts/national-assembly-salary-2027-allowance-3-9-percen/",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 42
+        },
+        {
           "query": "2027년 기초연금 금액",
           "url": "https://sisibibinote.kr/posts/basic-pension-amount-2027-three-tiers-subcommittee/",
           "impressions": 1,
           "clicks": 0,
           "position": 69
-        },
-        {
-          "query": "추경호 1심 무죄",
-          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 13
         },
         {
           "query": "청문회",
@@ -201,13 +201,6 @@
           "impressions": 1,
           "clicks": 0,
           "position": 51
-        },
-        {
-          "query": "국회의원 월급 인상",
-          "url": "https://sisibibinote.kr/posts/national-assembly-salary-2027-allowance-3-9-percen/",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 54
         },
         {
           "query": "당원권 정지란",
@@ -250,14 +243,14 @@
       ],
       "week": {
         "clicks": 0,
-        "impressions": 28,
-        "prev_clicks": 1,
-        "prev_impressions": 32,
-        "from": "2026-12-16",
-        "to": "2026-12-22"
+        "impressions": 29,
+        "prev_clicks": 0,
+        "prev_impressions": 25,
+        "from": "2026-12-17",
+        "to": "2026-12-23"
       },
       "fix": [
-        "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
+        "구글 색인 안 된 글 2편 → 관리화면 검색 색인에서 요청",
         "'인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일' 노출 16회인데 클릭 0회 → 제목을 '' 찾는 사람에 맞게",
         "'탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지' 19.5위 (검색어 '대법원장 탄핵 소추 뜻') → 본문 보강하면 1페이지 가능"
       ],
@@ -289,6 +282,12 @@
           "position": 1,
           "impressions": 21,
           "clicks": 0
+        },
+        {
+          "query": "추경호 1심 무죄",
+          "position": 22.3,
+          "impressions": 3,
+          "clicks": 0
         }
       ],
       "decay": [],
@@ -316,18 +315,18 @@
           "position": 7.3
         },
         {
+          "query": "국회의원 월급 인상",
+          "url": "https://sisibibinote.kr/posts/national-assembly-salary-2027-allowance-3-9-percen/",
+          "title": "국회의원 연봉 1억6540만 원, 3.9% 인상은 수당만이고 확정도 아직",
+          "impressions": 2,
+          "position": 42
+        },
+        {
           "query": "2027년 기초연금 금액",
           "url": "https://sisibibinote.kr/posts/basic-pension-amount-2027-three-tiers-subcommittee/",
           "title": "기초연금 금액 2027년 4월부터 3단계…38만·35.9만·35만원",
           "impressions": 1,
           "position": 69
-        },
-        {
-          "query": "추경호 1심 무죄",
-          "url": "https://sisibibinote.kr/posts/choo-kyung-ho-acquittal-first-trial-reasons-appeal/",
-          "title": "추경호 1심 무죄 이유 3가지, 구형 20년인데 왜? 특검 항소로 2심 간다",
-          "impressions": 1,
-          "position": 13
         },
         {
           "query": "청문회",
@@ -372,13 +371,6 @@
           "position": 51
         },
         {
-          "query": "국회의원 월급 인상",
-          "url": "https://sisibibinote.kr/posts/national-assembly-salary-2027-allowance-3-9-percen/",
-          "title": "국회의원 연봉 1억6540만 원, 3.9% 인상은 수당만이고 확정도 아직",
-          "impressions": 1,
-          "position": 54
-        },
-        {
           "query": "당원권 정지란",
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
@@ -402,32 +394,32 @@
         {
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
-          "position": 7.1,
-          "impressions": 169,
+          "position": 7.0,
+          "impressions": 172,
           "clicks": 3,
-          "top_query": "석류 씨 먹어도 되나요"
+          "top_query": "석류씨앗 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
           "position": 10.6,
-          "impressions": 117,
+          "impressions": 118,
           "clicks": 3,
           "top_query": "대봉감 하루 섭취량"
         },
         {
           "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
           "title": "",
-          "position": 44.2,
-          "impressions": 18,
+          "position": 44.4,
+          "impressions": 16,
           "clicks": 0,
           "top_query": "운동안하고 크레아틴"
         },
         {
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "title": "",
-          "position": 56.8,
-          "impressions": 14,
+          "position": 58.8,
+          "impressions": 13,
           "clicks": 1,
           "top_query": "독감 출근"
         },
@@ -446,6 +438,14 @@
           "impressions": 9,
           "clicks": 0,
           "top_query": "수면안대 부작용"
+        },
+        {
+          "url": "https://forsmartlife.com/about/",
+          "title": "",
+          "position": 5,
+          "impressions": 6,
+          "clicks": 1,
+          "top_query": ""
         },
         {
           "url": "https://forsmartlife.com/category/health-routine/",
@@ -488,14 +488,6 @@
           "top_query": ""
         },
         {
-          "url": "https://forsmartlife.com/about/",
-          "title": "",
-          "position": 1.5,
-          "impressions": 4,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://forsmartlife.com/biumhwan-med-interaction-check/",
           "title": "",
           "position": 3.2,
@@ -529,25 +521,25 @@
           "position": 64.2
         },
         {
-          "query": "독감 출근",
-          "url": "https://forsmartlife.com/flu-isolation-return-work/",
-          "impressions": 4,
-          "clicks": 1,
-          "position": 66
-        },
-        {
-          "query": "석류 씨 먹어도 되나요",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "impressions": 4,
-          "clicks": 0,
-          "position": 13.5
-        },
-        {
           "query": "석류씨앗 먹어도 되나요",
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "impressions": 4,
           "clicks": 0,
           "position": 15.5
+        },
+        {
+          "query": "독감 출근",
+          "url": "https://forsmartlife.com/flu-isolation-return-work/",
+          "impressions": 3,
+          "clicks": 1,
+          "position": 78
+        },
+        {
+          "query": "석류 씨 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 13.3
         },
         {
           "query": "석류 씨앗 먹어도 되나요",
@@ -578,13 +570,6 @@
           "position": 9.5
         },
         {
-          "query": "식도염 기침",
-          "url": "https://forsmartlife.com/dry-cough-gerd-symptoms/",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 60
-        },
-        {
           "query": "눈밑 떨림 마그네슘",
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
           "impressions": 2,
@@ -611,13 +596,6 @@
           "impressions": 1,
           "clicks": 0,
           "position": 51
-        },
-        {
-          "query": "크레아틴 뇌",
-          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 60
         },
         {
           "query": "크레아틴 매일",
@@ -660,6 +638,20 @@
           "impressions": 1,
           "clicks": 0,
           "position": 54
+        },
+        {
+          "query": "크레아틴 유산소",
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 52
+        },
+        {
+          "query": "당뇨",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 3
         }
       ],
       "page2": [
@@ -668,9 +660,9 @@
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
           "dir": "content/forsmartlife/2026-11-25-daebong-persimmon-sugar-portion-diabetes-stomach",
           "position": 10.6,
-          "impressions": 117,
+          "impressions": 118,
           "clicks": 3,
-          "ctr": 2.6,
+          "ctr": 2.5,
           "top_query": "대봉감 하루 섭취량"
         },
         {
@@ -746,12 +738,12 @@
       ],
       "low_ctr": [],
       "week": {
-        "clicks": 2,
-        "impressions": 121,
-        "prev_clicks": 3,
-        "prev_impressions": 82,
-        "from": "2026-12-16",
-        "to": "2026-12-22"
+        "clicks": 3,
+        "impressions": 118,
+        "prev_clicks": 1,
+        "prev_impressions": 91,
+        "from": "2026-12-17",
+        "to": "2026-12-23"
       },
       "fix": [
         "구글 색인 안 된 글 5편 → 관리화면 검색 색인에서 요청",
@@ -762,11 +754,11 @@
       "winners": [
         {
           "query": "석류 씨 먹어도 되나요",
-          "before": 22.5,
-          "after": 13.5,
+          "before": 19.7,
+          "after": 13.3,
           "clicks_before": 0,
           "clicks_after": 0,
-          "impressions": 4
+          "impressions": 3
         },
         {
           "query": "석류 씨앗 먹어도 되나요",
@@ -807,7 +799,7 @@
           "dir": "",
           "clicks_before": 5,
           "clicks_after": 3,
-          "position": 7.1
+          "position": 7.0
         }
       ],
       "cannibal": [],
@@ -820,25 +812,25 @@
           "position": 64.2
         },
         {
-          "query": "독감 출근",
-          "url": "https://forsmartlife.com/flu-isolation-return-work/",
-          "title": "",
-          "impressions": 4,
-          "position": 66
-        },
-        {
-          "query": "석류 씨 먹어도 되나요",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "title": "",
-          "impressions": 4,
-          "position": 13.5
-        },
-        {
           "query": "석류씨앗 먹어도 되나요",
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
           "impressions": 4,
           "position": 15.5
+        },
+        {
+          "query": "독감 출근",
+          "url": "https://forsmartlife.com/flu-isolation-return-work/",
+          "title": "",
+          "impressions": 3,
+          "position": 78
+        },
+        {
+          "query": "석류 씨 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 3,
+          "position": 13.3
         },
         {
           "query": "석류 씨앗 먹어도 되나요",
@@ -869,13 +861,6 @@
           "position": 9.5
         },
         {
-          "query": "식도염 기침",
-          "url": "https://forsmartlife.com/dry-cough-gerd-symptoms/",
-          "title": "",
-          "impressions": 2,
-          "position": 60
-        },
-        {
           "query": "눈밑 떨림 마그네슘",
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
           "title": "",
@@ -902,13 +887,6 @@
           "title": "",
           "impressions": 1,
           "position": 51
-        },
-        {
-          "query": "크레아틴 뇌",
-          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
-          "title": "",
-          "impressions": 1,
-          "position": 60
         },
         {
           "query": "크레아틴 매일",
@@ -1093,6 +1071,13 @@
           "position": 8
         },
         {
+          "query": "식도염 기침",
+          "url": "https://forsmartlife.com/dry-cough-gerd-symptoms/",
+          "title": "",
+          "impressions": 1,
+          "position": 57
+        },
+        {
           "query": "눈 떨림 마그네슘 음식",
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
           "title": "",
@@ -1112,13 +1097,6 @@
           "title": "",
           "impressions": 1,
           "position": 63
-        },
-        {
-          "query": "꽃가루 알레르기 대처법",
-          "url": "https://forsmartlife.com/pollen-allergy-symptoms-care/",
-          "title": "",
-          "impressions": 1,
-          "position": 6
         },
         {
           "query": "석류 씨앗",
@@ -1184,13 +1162,6 @@
           "position": 57
         },
         {
-          "query": "춘곤증 뜻",
-          "url": "https://forsmartlife.com/spring-fatigue-causes/",
-          "title": "",
-          "impressions": 1,
-          "position": 48
-        },
-        {
           "query": "익힌 토마토 효능",
           "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
           "title": "",
@@ -1198,9 +1169,9 @@
           "position": 41
         }
       ],
-      "pages": 60,
-      "clicks28": 7,
-      "impressions28": 472
+      "pages": 61,
+      "clicks28": 8,
+      "impressions28": 474
     },
     "infobay": {
       "top": [
@@ -1226,14 +1197,14 @@
       "low_ctr": [],
       "week": {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 2,
         "prev_clicks": 0,
-        "prev_impressions": 2,
-        "from": "2026-12-16",
-        "to": "2026-12-22"
+        "prev_impressions": 3,
+        "from": "2026-12-17",
+        "to": "2026-12-23"
       },
       "fix": [
-        "구글 색인 안 된 글 21편 → 관리화면 검색 색인에서 요청"
+        "구글 색인 안 된 글 22편 → 관리화면 검색 색인에서 요청"
       ],
       "losers": [],
       "winners": [],

@@ -97,14 +97,6 @@
      "read": true,
      "briefing": true,
      "cited": false
-    },
-    {
-     "day": 30,
-     "at": "2026-12-04T11:32+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -558,14 +550,6 @@
      "read": true,
      "briefing": true,
      "cited": false
-    },
-    {
-     "day": 7,
-     "at": "2026-12-04T11:32+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -614,14 +598,6 @@
      "read": true,
      "briefing": true,
      "cited": false
-    },
-    {
-     "day": 14,
-     "at": "2026-12-04T11:32+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -654,14 +630,6 @@
      "read": true,
      "briefing": false,
      "cited": false
-    },
-    {
-     "day": 7,
-     "at": "2026-12-04T11:32+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -790,14 +758,6 @@
      "read": true,
      "briefing": false,
      "cited": false
-    },
-    {
-     "day": 14,
-     "at": "2026-12-04T15:14+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
     }
    ]
   },
@@ -893,16 +853,7 @@
    "title": "청해부대 파병, 대통령 혼자 못 보낸다…오만 남방 2배·395명",
    "keyword": "청해부대 파병",
    "site": "sisibibi",
-   "checks": [
-    {
-     "day": 7,
-     "at": "2026-12-04T15:14+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
-    }
-   ]
+   "checks": []
   },
   "https://sisibibinote.kr/posts/equal-pay-equal-work-law-labor-business-oppose/": {
    "title": "동일노동 동일임금, 월급 194만원 차이인데 노사 둘 다 난색인 이유",
@@ -1019,16 +970,7 @@
    "title": "부동산 폭탄 돌리기 뜻, 집값 급락 땐 정부가 산다? 매입 기준은 미정",
    "keyword": "부동산 폭탄 돌리기 뜻",
    "site": "sisibibi",
-   "checks": [
-    {
-     "day": 3,
-     "at": "2026-12-04T15:14+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
-    }
-   ]
+   "checks": []
   },
   "https://sisibibinote.kr/posts/party-approval-gallup-realmeter-gap-yoo-si-min-maj/": {
    "title": "정당 지지율, 갤럽 민주 7%p·리얼미터 국힘 10.8%p…국힘 압승 맞나",
@@ -1049,31 +991,13 @@
    "title": "현관문 패킹 새로 끼워도 바람 새는 집, 양쪽 문틈 폭부터 확인",
    "keyword": "현관문패킹",
    "site": "woodenjoy",
-   "checks": [
-    {
-     "day": 1,
-     "at": "2026-12-04T11:32+09:00",
-     "rank": null,
-     "area": "블로그 검색",
-     "method": "api",
-     "read": true
-    }
-   ]
+   "checks": []
   },
   "https://sisibibinote.kr/posts/retirement-age-65-bill-labor-talks-fail-national-a/": {
    "title": "정년 연장 법안, 68년생은 재고용 1년·73년생부터 65세",
    "keyword": "정년 연장 법안",
    "site": "sisibibi",
-   "checks": [
-    {
-     "day": 1,
-     "at": "2026-12-04T15:14+09:00",
-     "rank": null,
-     "area": "웹문서 검색",
-     "method": "api",
-     "read": true
-    }
-   ]
+   "checks": []
   },
   "https://blog.naver.com/cafe_peanut/224503544410": {
    "title": "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터",
@@ -1136,6 +1060,5 @@
    ]
   }
  },
- "updated": "2026-12-25T01:51+09:00",
- "last_error": "uplika 확장이 켜진 브라우저가 없어서 다음 시간에 다시 시도"
+ "updated": "2026-12-25T17:06+09:00"
 }
