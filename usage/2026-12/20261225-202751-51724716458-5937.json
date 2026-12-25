@@ -1,0 +1,42 @@
+{
+"workflow": "스레드 댓글 답글",
+"event": "workflow_dispatch",
+"run_id": "51724716458",
+"argv": [
+"engine/threads_reply.py"
+],
+"entries": [
+{
+"t": "2026-12-25T20:27:17+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "threads_reply",
+"purpose": "write_replies",
+"where": "threads_reply.write_replies",
+"model": "claude-sonnet-5-5",
+"input": 1044,
+"cache_write": 0,
+"cache_read": 0,
+"output": 395,
+"web_searches": 0,
+"sec": 4.0,
+"usd": 0.00604
+},
+{
+"t": "2026-12-25T20:27:38+09:00",
+"kind": "claude",
+"site": "공통",
+"task": "threads_reply",
+"purpose": "write_replies",
+"where": "threads_reply.write_replies",
+"model": "claude-sonnet-5-5",
+"input": 1053,
+"cache_write": 0,
+"cache_read": 0,
+"output": 591,
+"web_searches": 0,
+"sec": 5.3,
+"usd": 0.00802
+}
+]
+}
