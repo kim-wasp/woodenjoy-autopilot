@@ -294,7 +294,15 @@ def google_suggest(query):
         return []
 
 
-def search_demand(candidates):
+def winnable(volume, cap=None):
+    """12/25 큰 검색어일수록 앞에 오던 문제 고침: 신뢰도가 낮은 새 사이트는 월 수만 회 검색어를 이길 수 없어요.
+    cap(이길 만한 월 검색 수)까지는 많을수록 좋고, 넘으면 넘은 만큼 다시 낮춰요. 예: cap 3000 이면 2,000 → 2,000 / 56,400 → 160 / 222,900 → 40
+    근거: 구글에서 클릭이 난 글은 월 50~2,000회 검색어(석류 씨, 대봉감, 당원권 정지 뜻), 월 4,700회 넘는 증상 글과 제도 글은 클릭 0"""
+    v = volume or 0
+    return v if not cap or v <= cap else cap * cap / v
+
+
+def search_demand(candidates, cap=None):
     """설명형 검색어 후보들 중 사람들이 실제로 치는 것 고르기.
     점수 = 네이버 월간 검색 수 + 구글 자동완성에 그대로(또는 거의 그대로) 나오면 가산. 반환: (고른 검색어, 네이버 검색 수, 자동완성 목록)"""
     best, seen = None, {}
@@ -313,7 +321,7 @@ def search_demand(candidates):
         in_sug = any(norm(c) == norm(x) or norm(x).startswith(norm(c)) for x in sug)
         nv = naver_volume(c) or 0
         g = growth.get(c)
-        score = (nv + (500 if in_sug else 0)) * (1 + max(-0.5, min(1.0, (g or 0) / 100)))
+        score = (winnable(nv, cap) + (500 if in_sug and (not cap or nv <= cap) else 0)) * (1 + max(-0.5, min(1.0, (g or 0) / 100)))
         if best is None or score > best[3]:
             best = (c, nv, sug, score, in_sug)
     if not best:

@@ -137,5 +137,7 @@
     "운동"
   ],
   "signature": "myth_check",
-  "title_edge": "sharp"
+  "title_edge": "sharp",
+  "keyword_cap": 3000,
+  "keyword_cap_note": "2026-12-25: 월 3,000회 넘는 검색어는 뒤로. 11/13 이후 새 글 18편 중 구글 클릭은 대봉감 글 하나(3회), 옛 석류 씨 글 3회. 증상 글은 색인돼도 클릭 0. 1/22 에 결과 확인"
 }

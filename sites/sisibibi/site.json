@@ -162,5 +162,7 @@
   },
   "poll": true,
   "_poll_note": "2026-12-20 사장님: 글마다 독자 찬반 투표(커먼센스 Supabase 카드 SBB-n), 스레드 링크는 #vote, 결과는 다음 글에 인용",
-  "title_edge": "sharp"
+  "title_edge": "sharp",
+  "keyword_cap": 3000,
+  "keyword_cap_note": "2026-12-25: 큰 검색어(종부세 기준 56,400회, 삼권분립 뜻 130,140회)는 뒤로, 3,000회 이하 뜻, 절차 검색어를 앞으로. 1/22 에 결과 확인"
 }

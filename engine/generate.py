@@ -511,7 +511,7 @@ def record_check_failures(site_id, issues):
     _CHECK_HIST.extend({"at": now, "kind": _issue_kind(i), "text": i[:200]} for i in issues)
 
 
-def topic_balance_block(site_id, n=12):
+def topic_balance_block(site_id, n=12, regular=False):
     """12/14 사장님: 인포베이 글이 관혼상제(축의금, 장례, 결혼식)로만 쏠림 → 최근 글 갈래를 세서 많이 쓴 갈래는 막고 안 쓴 갈래를 권해요.
     설정: site.json topic_categories {갈래: [제목에 나오는 말들]}, topic_caps {갈래: 최근 4편 중 최대 편수}. LLM 안 써요."""
     site = load_site(site_id)
@@ -520,6 +520,8 @@ def topic_balance_block(site_id, n=12):
         return ""
     import issue
     titles = issue.recent_titles(site_id, n)
+    if regular:  # 12/25 정기 글은 정기 글끼리 세요 (속보가 하루 2편씩 끼어서 정기 글 쏠림을 못 잡았음)
+        titles = [t for t in issue.recent_titles(site_id, n * 5) if not t.startswith("⚡")][-n:]
     def cat_of(t):
         for c, words in cats.items():
             if any(w in t for w in words):
@@ -681,7 +683,7 @@ def build_prompt(site, topic, notes, view=None):
             p.append("[이번 글 종류]\n" + site["topic_mix"][site["_mix_turn"]]["guide"])
         if site.get("keyword_gate"):
             p.append(keyword_pool_block(keyword_pool(site)))
-        tb = topic_balance_block(site["id"])
+        tb = topic_balance_block(site["id"], regular=True)
         if tb:
             p.append(tb)
         p.append("[주제 고르기]\n사이트 주제 안에서, 지금 시기에 검색이 많고 최근 글과 겹치지 않는 주제를 웹 검색으로 확인해 하나 고르세요. "
@@ -1223,7 +1225,9 @@ def season_candidates(site, n=8):
         "[승인 대기 중인 글 주제]\n" + "\n".join(pending_topics(site["id"]) or ["(없음)"]),
         f"이 블로그에 쓸 주제 후보 {n}개를 골라 주세요. 지금 시기에 사람들이 실제로 검색할 만한 것, 최근 제목과 겹치지 않는 것. "
         f"카테고리는 {' / '.join(cats)} 중 하나이고 셋이 고르게 섞이게 해요. 계절 건강만 몰리지 않게 건강 루틴·증상 관리도 2개 이상. "
-        "keyword 는 네이버에서 사람들이 실제로 치는 검색어(띄어쓰기 없이 2~12자, 예: 독감예방접종, 수면부족증상). "
+        + (f"중요: 병 이름 증상(독감증상, 변비증상)처럼 큰 검색어는 병원과 큰 사이트가 차지해서 우리 글이 안 보여요. 지금까지 구글에서 클릭이 난 글은 '석류씨앗 먹어도 되나요', '대봉감 하루 섭취량'처럼 음식이나 생활 습관을 묻는 좁은 질문이에요. "
+         f"후보 {n}개 중 {n - 2}개 이상은 '먹어도 되나요, 하루 몇 개, 언제, 매일 해도 되나요' 같은 질문 하나에 답하는 주제로, 월 검색 {site['keyword_cap']:,}회 이하일 만한 말로 골라요. " if site.get("keyword_cap") else "")
+        + "keyword 는 네이버에서 사람들이 실제로 치는 검색어(띄어쓰기 없이 " + ("2~16자, 예: 석류씨먹어도되나요, 대봉감하루섭취량" if site.get("keyword_cap") else "2~12자, 예: 독감예방접종, 수면부족증상") + "). "
         'JSON: {"ideas": [{"title": "제목안(핵심 키워드 앞쪽, 과장 없이 사실만)", "keyword": "네이버 검색어", "category": "카테고리", '
         '"trend_keyword": "관련 있는 구글 트렌드 검색어(없으면 빈 문자열)", "angle": "이 글이 답할 질문 한 줄"}]}'])
     res = llm.ask_json(SYSTEM, prompt, model="claude-haiku-5-5", web_search=False, max_tokens=3000, mock_name=f"{site['id']}_ideas")
@@ -1243,7 +1247,9 @@ def season_candidates(site, n=8):
         x["metrics"]["naver_trend_2w"] = g
         if g is not None:
             x["why"] += f", 네이버 검색 최근 2주 {dl.label(g)}(데이터랩)"
-        x["score"] = ((nv or 0) + (t["traffic"] if t else 0)) * (1 + max(-0.5, min(1.0, (g or 0) / 100)))
+        cap = site.get("keyword_cap")
+        base = trends.winnable(nv, cap) + ((t["traffic"] if t else 0) if not cap else 0)  # cap 이 있으면 급상승 숫자로 큰 검색어가 앞서지 않게
+        x["score"] = base * (1 + max(-0.5, min(1.0, (g or 0) / 100)))
         out.append(x)
     out.sort(key=lambda x: x["score"], reverse=True)
     return out
@@ -1794,6 +1800,7 @@ def ideas(site_id, topic=None):
             "한쪽 진영만 쓰는 이름은 피하거나 두 이름을 같이 써요. "
             "중요(2026-11-24 서치 콘솔 진단): 뉴스 제목 같은 글은 구글에서 언론사 기사에 밀려 노출이 거의 없어요(3개월 노출 55회). "
             "그래서 이슈마다 이 소식을 보고 사람들이 구글에 직접 치는 '설명형 검색어'를 함께 주세요. 기사 제목이 아니라 궁금한 것을 묻는 말이에요. "
+            + (f"낱말 하나짜리 큰 검색어(예: 삼권분립 뜻, 종부세 기준)는 큰 사이트가 다 차지해서 우리 글이 안 보여요. 1순위와 다른 후보 모두 월 {site['keyword_cap']:,}회 이하일 만한 좁은 말(특정 절차, 특정 경우의 뜻, 기한, 금액)로 주세요. " if site.get("keyword_cap") else "") +
             "예: 생계급여 35% 발표 → '생계급여 조건', '생계급여 금액' / 정년 연장 논의 → '65세 정년 연장', '정년 연장 언제부터' / 특검법 통과 → '특검법 뜻', '특검법 내용'. "
             "2~4단어, 날짜·연도·인물 비방 없이, 사람들이 이 이슈와 상관없이도 꾸준히 찾는 말일수록 좋아요. "
             'JSON: {"ideas": [{"title": "후킹 있는 제목안(사실만, 설명형 검색어로 시작)", "keyword": "네이버 뉴스 검색어(2~3단어, 이 이슈 기사만 걸리게)", '
@@ -1819,7 +1826,7 @@ def ideas(site_id, topic=None):
             if sp:
                 x["metrics"].update({"naver_spike": sp["x"], "naver_spike_last": sp["last"]})
             # 설명형 검색어: 사람들이 실제로 치는 말인지 (네이버 월간 검색 수 + 구글 자동완성)
-            sq, sq_nv, sug, in_sug = trends.search_demand([x.get("search_query", "")] + list(x.get("search_alts") or []))
+            sq, sq_nv, sug, in_sug = trends.search_demand([x.get("search_query", "")] + list(x.get("search_alts") or []), site.get("keyword_cap"))
             if sq:
                 x["search_query"], x["google_suggest"] = sq, sug[:8]
                 x["metrics"].update({"search_query": sq, "search_naver_month": sq_nv, "in_google_suggest": in_sug})
@@ -1828,7 +1835,11 @@ def ideas(site_id, topic=None):
                 f"{trends.source_name()} 24시간 기사 {n}{'+' if n >= 100 else ''}건" + (f" (최근 6시간 {n6}건)" if n >= 100 else "") + (f", 구글 검색 급증 '{t['keyword']}' {t['traffic_label']}" if t else "") + \
                 (f" · 네이버 검색 최근 2일 {sp['x']}배 (데이터랩, {sp['last'][5:]}까지)" if sp else "")
             # 순위: 화제성(기사 수)만으로 고르면 검색에 안 걸려요 → 꾸준히 찾는 검색어가 있는 이슈를 앞으로
-            demand = min(sq_nv or 0, 20000) / 50 + (60 if in_sug else 0) if sq else 0
+            cap = site.get("keyword_cap")
+            if cap:  # 12/25 이길 만한 크기의 검색어가 있는 이슈를 앞으로 (큰 검색어는 가산 없음)
+                demand = trends.winnable(sq_nv, cap) / cap * 200 + (60 if in_sug and (sq_nv or 0) <= cap else 0) if sq else 0
+            else:
+                demand = min(sq_nv or 0, 20000) / 50 + (60 if in_sug else 0) if sq else 0
             x["score"] = min(n, 100) + n6 / 2 + (t["traffic"] / 200 if t else 0) + demand + (min(sp["x"], 5) * 10 if sp else 0)
             ranked.append(x)
         ranked.sort(key=lambda x: x["score"], reverse=True)
