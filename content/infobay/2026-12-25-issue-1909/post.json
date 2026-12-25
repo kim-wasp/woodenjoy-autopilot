@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 크리스마스 식당 예약 3년 새 2배, 20만원 이상·3만원 미만이 늘었어요",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -54,5 +54,12 @@
       "스레드3": "A"
     }
   },
-  "approved_at": "2026-12-25T23:12+09:00"
+  "approved_at": "2026-12-25T23:12+09:00",
+  "published": {
+    "threads": [
+      "18394310419232825",
+      "18124744741960322"
+    ],
+    "threads_at": "2026-12-25T23:14:12+09:00"
+  }
 }
