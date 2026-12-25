@@ -37,6 +37,90 @@
         "follow",
         "like"
       ]
+    },
+    "jamtang.zip": {
+      "at": "2026-12-25T23:26+09:00",
+      "did": [
+        "like",
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@jamtang.zip/post/DhCq1ewFgCA"
+    },
+    "by.muksa": {
+      "at": "2026-12-25T23:26+09:00",
+      "did": [
+        "like",
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@by.muksa/post/DhVJvDyEwq0"
+    },
+    "itzy_write": {
+      "at": "2026-12-25T23:26+09:00",
+      "did": [
+        "like",
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@itzy_write/post/DhVfLMWo9Uq"
+    },
+    "gold_taxkum": {
+      "at": "2026-12-25T23:26+09:00",
+      "did": [
+        "like",
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@gold_taxkum/post/DhWb1pUH8m1"
+    },
+    "jclee_zip": {
+      "at": "2026-12-25T23:26+09:00",
+      "did": [
+        "like",
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@jclee_zip/post/DhSteCBE7-9"
+    },
+    "kidsnote.pick": {
+      "at": "2026-12-25T23:26+09:00",
+      "did": [
+        "like",
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@kidsnote.pick/post/DhU8oBEGPBL"
+    },
+    "zaramfood_chakhan_toktok": {
+      "at": "2026-12-25T23:26+09:00",
+      "did": [
+        "like"
+      ]
+    },
+    "shinikhwan": {
+      "at": "2026-12-25T23:26+09:00",
+      "did": [
+        "like"
+      ]
+    },
+    "ysyht123": {
+      "at": "2026-12-25T23:26+09:00",
+      "did": [
+        "like"
+      ]
+    },
+    "gremlin_devil": {
+      "at": "2026-12-25T23:26+09:00",
+      "did": [
+        "like"
+      ]
+    },
+    "life_ten_": {
+      "at": "2026-12-25T23:26+09:00",
+      "did": [
+        "like"
+      ]
+    },
+    "gift_mung_": {
+      "at": "2026-12-25T23:26+09:00",
+      "did": [
+        "like"
+      ]
     }
   },
   "runs": [
@@ -152,6 +236,17 @@
       "followers": 54,
       "stopped": null,
       "note": "반하리 대상 없음(follow_back 2명 loviegom2, ysyht123 은 이미 팔로잉, 팔로워 54명 모두 이미 팔로잉). 모집 글 댓글러 중 son_glass_, south._.woong, scentman1882 는 판매 계정이라 건너뜀. hansangjun_qsr(보험 영업), rhk2506(정치 성향 강한 소개)은 팔로우 뒤에 알게 됨"
+    },
+    {
+      "date": "2026-12-25",
+      "comment": 1,
+      "follow": 6,
+      "like": 17,
+      "repost": 6,
+      "back": 12,
+      "followers": 61,
+      "stopped": null,
+      "note": "반하리는 최근 모집 글 2개(12/24, 12/21)의 하트, 리포스트를 돌려줌. 리포스트 6개, zaramfood_chakhan_toktok, gift_mung_ 은 판매 글뿐이라 하트만. wooplus2013 은 하트를 줬지만 정치 혐오 표현 글뿐이라 건너뜀. 모집 글 댓글러 중 sook_o3_o, bada_bom888, lee_byeongjoon, namhaeajossi_, mijak3444, black_priest95, hshk8808, daliy.choices, gimjiyeon3467, nowpicker, dr_dentrey 는 판매, 제휴, 광고 계정이라 건너뛰어 팔로우가 6명에 그침. 팔로워 목록에 맞팔로우 버튼 없음"
     }
   ],
   "shari": {
@@ -195,6 +290,10 @@
       "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan": {
         "at": "2026-12-24T22:53+09:00",
         "text": "뜻 찾아보고 바로 글 올리는 실행력 좋다ㅋㅋ 스하리 남김"
+      },
+      "https://www.threads.com/@skycolormilky/post/DhXThgto4ss": {
+        "at": "2026-12-25T23:02+09:00",
+        "text": "스하링~ 바람 찬 날 감기 조심해🧣"
       }
     },
     "followed": {
@@ -586,7 +685,7 @@
       "itzy_write": {
         "at": "2026-12-24T22:53+09:00",
         "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-25"
       },
       "rhk2506": {
         "at": "2026-12-24T22:53+09:00",
@@ -601,16 +700,46 @@
       "hansangjun_qsr": {
         "at": "2026-12-24T22:53+09:00",
         "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-25"
       },
       "by.muksa": {
         "at": "2026-12-24T22:53+09:00",
         "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-25"
       },
       "jhs__0604hs": {
         "at": "2026-12-24T22:53+09:00",
         "from": "https://www.threads.com/@cofffff_0707/post/DhVGGFimUan",
+        "followed_back_at": "2026-12-25"
+      },
+      "skycolormilky": {
+        "at": "2026-12-25T23:26+09:00",
+        "from": "모집 글 글쓴이",
+        "followed_back_at": null
+      },
+      "neorangbolago_": {
+        "at": "2026-12-25T23:26+09:00",
+        "from": "skycolormilky 모집 글",
+        "followed_back_at": null
+      },
+      "seojinwoo.record": {
+        "at": "2026-12-25T23:26+09:00",
+        "from": "skycolormilky 모집 글",
+        "followed_back_at": null
+      },
+      "gxtwoy": {
+        "at": "2026-12-25T23:26+09:00",
+        "from": "skycolormilky 모집 글",
+        "followed_back_at": null
+      },
+      "morris_coke": {
+        "at": "2026-12-25T23:26+09:00",
+        "from": "skycolormilky 모집 글",
+        "followed_back_at": null
+      },
+      "night.soju119": {
+        "at": "2026-12-25T23:26+09:00",
+        "from": "skycolormilky 모집 글",
         "followed_back_at": null
       }
     },
