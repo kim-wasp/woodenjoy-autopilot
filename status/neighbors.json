@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T20:50:00+09:00",
+  "updated": "2026-12-26T20:55:00+09:00",
   "candidates": [
     {
       "blog": "kirkepick",
@@ -4724,6 +4724,194 @@
       "added": "2026-12-25T20:50:00+09:00",
       "at": "2026-12-25T20:50:00+09:00",
       "result": "pending"
+    },
+    {
+      "blog": "young24572",
+      "name": "준건맘의 육아.나들이 기록",
+      "url": "https://blog.naver.com/young24572",
+      "lastPostDate": "2026-12-26",
+      "posts": [
+        {
+          "title": "30년 이상 구축 아파트 문고리 셀프 교체 후기 (사각봉 안 빠질 때 꿀....",
+          "url": "https://blog.naver.com/young24572/224531683336"
+        }
+      ],
+      "why": "구축 아파트 문고리를 직접 교체한 육아 가족 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-26T20:55:00+09:00",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "cyatom",
+      "name": "아톰 책갈피 [ 항상 감사하는 맘 ]",
+      "url": "https://blog.naver.com/cyatom",
+      "lastPostDate": "2026-12-26",
+      "posts": [
+        {
+          "title": "샤워 수전(DD-101S) 전환밸브 고장 셀프 수리.",
+          "url": "https://blog.naver.com/cyatom/224531619325"
+        }
+      ],
+      "why": "샤워 수전 전환밸브를 직접 고친 개인 생활 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-26T20:55:00+09:00",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "applyhacks",
+      "name": "수리수리뚝딱",
+      "url": "https://blog.naver.com/applyhacks",
+      "lastPostDate": "2026-12-26",
+      "posts": [
+        {
+          "title": "LG 건조기 고장 셀프 해결 | 롤러 교체",
+          "url": "https://blog.naver.com/applyhacks/224531469047"
+        }
+      ],
+      "why": "건조기 롤러를 셀프로 교체한 생활 수리 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-26T20:55:00+09:00",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "rok602",
+      "name": "근이의 H Life",
+      "url": "https://blog.naver.com/rok602",
+      "lastPostDate": "2026-12-26",
+      "posts": [
+        {
+          "title": "현관문 도어클로저 교체하기! 문이 쾅 닫히거나 제대로 닫히지 않는....",
+          "url": "https://blog.naver.com/rok602/224531605648"
+        }
+      ],
+      "why": "현관문 도어클로저를 직접 교체한 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "거절됨",
+      "added": "2026-12-26T20:55:00+09:00",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "naver_follow_blocked"
+    },
+    {
+      "blog": "2051426",
+      "name": "숨쉬는 행복",
+      "url": "https://blog.naver.com/2051426",
+      "lastPostDate": "2026-12-26",
+      "posts": [
+        {
+          "title": "헌집 직접살때...",
+          "url": "https://blog.naver.com/2051426/224531668515"
+        }
+      ],
+      "why": "헌집을 직접 고쳐 사는 이야기를 쓰는 개인 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-26T20:55:00+09:00",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "lovely_rangyee",
+      "name": "엣티제의 일상 life of ESTJ",
+      "url": "https://blog.naver.com/lovely_rangyee",
+      "lastPostDate": "2026-12-26",
+      "posts": [
+        {
+          "title": "살림 꿀팁 #3 수건 쉰내, 빨아도 나는 냄새 잡는 법",
+          "url": "https://blog.naver.com/lovely_rangyee/224531726517"
+        },
+        {
+          "title": "살림 꿀팁 #2 냉장고 냄새, 베이킹소다 하나로 잡는 법",
+          "url": "https://blog.naver.com/lovely_rangyee/224531718002"
+        },
+        {
+          "title": "살림 꿀팁 #1 옷장 냄새, 방향제보다 먼저 해야 할 3가지",
+          "url": "https://blog.naver.com/lovely_rangyee/224531711678"
+        }
+      ],
+      "why": "살림 꿀팁을 연재하는 개인 일상 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-26T20:55:00+09:00",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "s_l_n",
+      "name": "이안·이은네 신나는 육아",
+      "url": "https://blog.naver.com/s_l_n",
+      "lastPostDate": "2026-12-26",
+      "posts": [
+        {
+          "title": "인싱크레이터 음식물처리기 4년 사용 후기, 내돈내산 솔직한 장단점",
+          "url": "https://blog.naver.com/s_l_n/224525080037"
+        }
+      ],
+      "why": "음식물처리기 4년 사용기를 쓴 육아 가족 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-26T20:55:00+09:00",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "labelle0421",
+      "name": "삼남매 엄마의 소소한 살림기록",
+      "url": "https://blog.naver.com/labelle0421",
+      "lastPostDate": "2026-12-26",
+      "posts": [
+        {
+          "title": "2026년 귀속 연말정산, 다자녀·육아 집이 꼭 챙길 체크리스트 (달라....",
+          "url": "https://blog.naver.com/labelle0421/224531518314"
+        }
+      ],
+      "why": "삼남매 엄마의 살림 기록 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-26T20:55:00+09:00",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "reter03",
+      "name": "오늘의 식탁, 우리의 하루",
+      "url": "https://blog.naver.com/reter03",
+      "lastPostDate": "2026-12-26",
+      "posts": [
+        {
+          "title": "코어스코리아 셀프 창문 단열시트 후기, 뽁뽁이 대신 붙인 투명한 ....",
+          "url": "https://blog.naver.com/reter03/224531728918"
+        }
+      ],
+      "why": "창문 단열시트를 직접 붙인 살림 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-26T20:55:00+09:00",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "chloe7513",
+      "name": "세나와 클로이의 하루",
+      "url": "https://blog.naver.com/chloe7513",
+      "lastPostDate": "2026-12-26",
+      "posts": [
+        {
+          "title": "아파트아이 아파트케어 현관문 수리 후기, 도어클로저 교체",
+          "url": "https://blog.naver.com/chloe7513/224530798459"
+        }
+      ],
+      "why": "현관문 도어클로저 교체 후기를 쓴 일상 블로그",
+      "message": "안녕하세요, 원목가구 전문 우드엔조이예요. 셀프 집수리, 목공, 생활 수리 팁을 꾸준히 올리고 있어요. 서로이웃으로 자주 소통해요!",
+      "status": "신청함",
+      "added": "2026-12-26T20:55:00+09:00",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
     }
   ],
   "history": [
@@ -6285,6 +6473,66 @@
       "blog": "today_haji",
       "name": "오늘도 하지네",
       "at": "2026-12-25T20:50:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "young24572",
+      "name": "준건맘의 육아.나들이 기록",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "cyatom",
+      "name": "아톰 책갈피 [ 항상 감사하는 맘 ]",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "applyhacks",
+      "name": "수리수리뚝딱",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "rok602",
+      "name": "근이의 H Life",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "naver_follow_blocked"
+    },
+    {
+      "blog": "2051426",
+      "name": "숨쉬는 행복",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "lovely_rangyee",
+      "name": "엣티제의 일상 life of ESTJ",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "s_l_n",
+      "name": "이안·이은네 신나는 육아",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "labelle0421",
+      "name": "삼남매 엄마의 소소한 살림기록",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "reter03",
+      "name": "오늘의 식탁, 우리의 하루",
+      "at": "2026-12-26T20:55:00+09:00",
+      "result": "pending"
+    },
+    {
+      "blog": "chloe7513",
+      "name": "세나와 클로이의 하루",
+      "at": "2026-12-26T20:55:00+09:00",
       "result": "pending"
     }
   ]
