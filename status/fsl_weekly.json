@@ -74,10 +74,15 @@
    "period": "12.06~12.12",
    "value": 48.6,
    "source": "https://www.widedaily.com/news/articleView.html?idxno=306655"
+  },
+  "2026-W51": {
+   "period": "12.13~12.19",
+   "value": 41.5,
+   "source": "https://m.news.nate.com/view/20261226n05200"
   }
  },
  "threshold": 12.9,
  "season": "2026-2027",
  "threshold_source": "http://www.knongnews.com/news/articleView.html?idxno=24995",
- "updated": "2026-12-19T15:07+09:00"
+ "updated": "2026-12-26T16:12+09:00"
 }
