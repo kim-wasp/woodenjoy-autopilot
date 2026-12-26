@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-26-business-promotion-expense-meaning-usage-standard-",
   "site": "sisibibi",
   "title": "업무추진비 뜻 사용 기준, 대법원이 인정한 건 인원 기재, 30배는 기준 연도 변수",
-  "status": "draft",
+  "status": "ready",
   "rewrite_of": null,
   "created_at": "2026-12-26T23:34+09:00",
   "requested_topic": "업무추진비 뜻, 소추단이 말한 '30배 급증'과 '참석자 부풀리기' 의혹 어디까지 확인됐나",
@@ -273,7 +273,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 9.0,
+      "score": 9,
       "left": [
         "번역투: '을 통해'",
         "번역투: '에 대해'"
@@ -321,7 +321,7 @@
     "usd": 1.0217,
     "claude_usd": 0.7043,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 1.0217,
     "total_krw": 1430,
