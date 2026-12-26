@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-26T11:11+09:00",
+  "updated": "2026-12-26T11:12+09:00",
   "items": [
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-01-issue-0701",
-      "title": "⚡ 노후아파트 시론 속 층간소음, 윗집 발소리 시간대별 기준과 대응 순서",
-      "platform": "threads",
-      "at": "2026-12-01T08:04:26+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1824,6 +1814,16 @@
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-26-issue-0701",
+      "title": "⚡ 코인 세금 2029년으로 4번째 유예, 손실 3년 이월 vs 해외주식 형평성",
+      "platform": "threads",
+      "at": "2026-12-26T11:12:46+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
       "dir": "content/sisibibi/2026-12-26-crypto-tax-deferral-2029-loss-carryforward-3-years",
       "title": "가상자산 과세 유예, 2028년까지 본 손실은 3년 공제 못 받는 이유",
       "platform": "blog",
@@ -1836,7 +1836,7 @@
       "dir": "content/sisibibi/2026-12-26-crypto-tax-deferral-2029-loss-carryforward-3-years",
       "title": "가상자산 과세 유예, 2028년까지 본 손실은 3년 공제 못 받는 이유",
       "platform": "threads",
-      "at": "2026-12-26T19:30+09:00",
+      "at": "2026-12-27T19:30+09:00",
       "state": "planned"
     },
     {

@@ -1,7 +1,7 @@
 {
   "site": "sisibibi",
   "title": "⚡ 코인 세금 2029년으로 4번째 유예, 손실 3년 이월 vs 해외주식 형평성",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -57,5 +57,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-26T11:11+09:00",
+  "published": {
+    "threads": [
+      "18015945773814507",
+      "18032346896863953"
+    ],
+    "threads_at": "2026-12-26T11:12:46+09:00"
   }
 }
