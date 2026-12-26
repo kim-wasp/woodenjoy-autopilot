@@ -146,6 +146,62 @@
       "did": [
         "follow"
       ]
+    },
+    "trendaibot": {
+      "at": "2026-12-26T19:45:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "y.danielle98": {
+      "at": "2026-12-26T19:47:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "d_hun_2": {
+      "at": "2026-12-26T19:50:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "dokdotuna_geumjeong": {
+      "at": "2026-12-26T19:52:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "smart_save_pick": {
+      "at": "2026-12-26T19:54:00+09:00",
+      "did": [
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@smart_save_pick/post/DhZLv7RI5DA"
+    },
+    "mongle318": {
+      "at": "2026-12-26T20:58:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "bio_by.e": {
+      "at": "2026-12-26T21:00:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "navigator.mike.lee": {
+      "at": "2026-12-26T21:02:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
     }
   },
   "runs": [
@@ -268,6 +324,17 @@
       "followers": 668,
       "stopped": null,
       "note": "반하리 명단 4명(hijeju_morning, pongpongman86, solmare_poolvilla, serentica_archive) 모두 이미 팔로잉, 최근 팔로워 100명도 모두 이미 팔로잉. 리포스트 돌려주기 5명(pickedstrawberry, weekday.islander, dallas_choi_life, son_glass_, 4panel_stock), 판매나 홍보 글뿐인 hgflowerring, gr.kimchi, 365fun_official 은 하트만, 하트 준 bad_boy_mnl 하트. 우리 모집 글 리포스트 묶음(gr.kimchi 외 50명 등)은 화면에서 명단을 펼칠 수 없어 개별 확인 못 함. alsjdbwusb 는 이전 결정대로 건너뜀. 모집 글 댓글 단 사람 중 판매, 부동산, 쿠팡 제휴, 정책자금 홍보 계정(luckygayung, happytree0920, dum_mandu, socalnest4365, dakzip_, hotcurator, saramara.pick, the.salimpick)과 이미 팔로잉(taeyoung.park2, mood.sunny) 건너뜀"
+    },
+    {
+      "date": "2026-12-26",
+      "comment": 1,
+      "follow": 19,
+      "like": 17,
+      "repost": 1,
+      "back": 9,
+      "followers": 697,
+      "stopped": null,
+      "note": "반하리 명단 16명 중 3명 맞팔(trendaibot, y.danielle98, d_hun_2), 11명 이미 팔로잉, 핫딜 계정 half.awake.mm 은 명단에서 뺌. 활동과 팔로워 목록에서 맞팔 4명(dokdotuna_geumjeong, mongle318, bio_by.e, navigator.mike.lee). 리포스트 돌려주기 smart_save_pick 1명(제휴 글 말고 주말 인사 글), dokdotuna_geumjeong 은 가게 홍보 글뿐이라 하트만. 모집 글 리포스트 묶음(외 14명)은 명단을 펼칠 수 없어 개별 확인 못 함. 모집 글 댓글 단 사람 중 쿠팡 제휴(euntto9022), 판매 성격(jangm_unsun), 이미 팔로잉(everhappy7733, today.browse) 건너뜀, ara._bb 는 프로필이 열리지 않아 건너뜀"
     }
   ],
   "shari": {
@@ -327,6 +394,10 @@
       "https://www.threads.com/@ddaesan/post/DhWVZxNAZwi": {
         "at": "2026-12-25T20:00:51+09:00",
         "text": "스하링 놓고 가~🎁"
+      },
+      "https://www.threads.com/@math_analyst2027/post/DhaB0yFEp8v": {
+        "at": "2026-12-26T20:09:00+09:00",
+        "text": "마지막 100명이 제일 길게 느껴지지ㅎㅎ 스하리 하나 보탤게"
       }
     },
     "followed": {
@@ -1058,7 +1129,7 @@
       "jjin_vely83": {
         "at": "2026-12-24T20:18:21+09:00",
         "from": "https://www.threads.com/@daeeyeon/post/DhT4raZk_2Z",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T21:05:00+09:00"
       },
       "ohslow_doan": {
         "at": "2026-12-24T20:20:23+09:00",
@@ -1078,7 +1149,7 @@
       "everhappy7733": {
         "at": "2026-12-25T20:02:43+09:00",
         "from": "https://www.threads.com/@ddaesan/post/DhWVZxNAZwi",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T21:05:00+09:00"
       },
       "eun_jin6676": {
         "at": "2026-12-25T20:04:19+09:00",
@@ -1088,12 +1159,12 @@
       "seongjin.shin.7": {
         "at": "2026-12-25T20:06:39+09:00",
         "from": "https://www.threads.com/@ddaesan/post/DhWVZxNAZwi",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T21:05:00+09:00"
       },
       "daily_jeolmi": {
         "at": "2026-12-25T20:12:35+09:00",
         "from": "https://www.threads.com/@ddaesan/post/DhWVZxNAZwi",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T21:05:00+09:00"
       },
       "jij78892": {
         "at": "2026-12-25T20:13:50+09:00",
@@ -1113,7 +1184,7 @@
       "miyachan827_": {
         "at": "2026-12-25T20:22:57+09:00",
         "from": "https://www.threads.com/@ddaesan/post/DhWVZxNAZwi",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T21:05:00+09:00"
       },
       "suan.daily": {
         "at": "2026-12-25T20:24:05+09:00",
@@ -1123,6 +1194,66 @@
       "reich.1702": {
         "at": "2026-12-25T20:25:31+09:00",
         "from": "https://www.threads.com/@ddaesan/post/DhWVZxNAZwi",
+        "followed_back_at": "2026-12-26T21:05:00+09:00"
+      },
+      "math_analyst2027": {
+        "at": "2026-12-26T20:10:00+09:00",
+        "from": "https://www.threads.com/@math_analyst2027/post/DhaB0yFEp8v",
+        "followed_back_at": "2026-12-26T21:05:00+09:00"
+      },
+      "cbnkss": {
+        "at": "2026-12-26T20:13:00+09:00",
+        "from": "https://www.threads.com/@math_analyst2027/post/DhaB0yFEp8v",
+        "followed_back_at": null
+      },
+      "bboongs___": {
+        "at": "2026-12-26T20:15:00+09:00",
+        "from": "https://www.threads.com/@math_analyst2027/post/DhaB0yFEp8v",
+        "followed_back_at": "2026-12-26T21:05:00+09:00"
+      },
+      "hongdev_": {
+        "at": "2026-12-26T20:17:00+09:00",
+        "from": "https://www.threads.com/@math_analyst2027/post/DhaB0yFEp8v",
+        "followed_back_at": null
+      },
+      "maple_sugar2": {
+        "at": "2026-12-26T20:27:00+09:00",
+        "from": "https://www.threads.com/@math_analyst2027/post/DhaB0yFEp8v",
+        "followed_back_at": null
+      },
+      "yanghwiwon": {
+        "at": "2026-12-26T20:29:00+09:00",
+        "from": "https://www.threads.com/@math_analyst2027/post/DhaB0yFEp8v",
+        "followed_back_at": null
+      },
+      "useful.today.kr": {
+        "at": "2026-12-26T20:33:00+09:00",
+        "from": "https://www.threads.com/@math_analyst2027/post/DhaB0yFEp8v",
+        "followed_back_at": null
+      },
+      "buywhyme": {
+        "at": "2026-12-26T20:35:00+09:00",
+        "from": "https://www.threads.com/@math_analyst2027/post/DhaB0yFEp8v",
+        "followed_back_at": null
+      },
+      "ingyemyeonok_": {
+        "at": "2026-12-26T20:38:00+09:00",
+        "from": "https://www.threads.com/@math_analyst2027/post/DhaB0yFEp8v",
+        "followed_back_at": null
+      },
+      "stayondo_kr": {
+        "at": "2026-12-26T20:40:00+09:00",
+        "from": "https://www.threads.com/@math_analyst2027/post/DhaB0yFEp8v",
+        "followed_back_at": "2026-12-26T21:05:00+09:00"
+      },
+      "yun.___.n": {
+        "at": "2026-12-26T20:50:00+09:00",
+        "from": "https://www.threads.com/@math_analyst2027/post/DhaB0yFEp8v",
+        "followed_back_at": null
+      },
+      "hi.beambeam": {
+        "at": "2026-12-26T20:52:00+09:00",
+        "from": "https://www.threads.com/@math_analyst2027/post/DhaB0yFEp8v",
         "followed_back_at": null
       }
     }
