@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-26-crypto-tax-deferral-2029-loss-carryforward-3-years",
   "site": "sisibibi",
   "title": "가상자산 과세 유예, 2028년까지 본 손실은 3년 공제 못 받는 이유",
-  "status": "draft",
+  "status": "ready",
   "rewrite_of": null,
   "created_at": "2026-12-26T00:20+09:00",
   "requested_topic": "비트코인 세금 2029년으로 유예, 가상자산 과세 언제부터? 결손금 3년 이월공제란",
@@ -270,7 +270,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -315,7 +315,7 @@
     "usd": 0.9241,
     "claude_usd": 0.7137,
     "google_usd": 0.067,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 94,
     "total_usd": 0.9241,
     "total_krw": 1290,
