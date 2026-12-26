@@ -1,172 +1,181 @@
 {
   "ideas": [
     {
-      "title": "비트코인 세금 2029년으로 유예, 가상자산 과세 언제부터? 결손금 3년 이월공제란",
-      "keyword": "가상자산 과세 유예",
-      "search_query": "가상자산 과세 유예",
+      "title": "탄핵심판과 형사재판은 뭐가 다를까요? 특검 불기소인데 탄핵심판은 계속되는 이유",
+      "keyword": "조희대 특검 불기소",
+      "search_query": "불기소 처분 뜻",
       "search_alts": [
-        "비트코인 세금 언제부터",
-        "가상자산 결손금 이월공제"
+        "탄핵심판 형사재판 차이",
+        "불기소 처분 뜻"
       ],
-      "trend_keyword": "",
-      "facts": "가상자산(비트코인 등) 수익에 세금을 매기는 시기가 2년 늦춰져 2029년으로 확정됐다는 보도가 있어요. 결손금(손실)을 3년간 넘겨 공제하는 내용도 같이 나왔는데, 국회 통과 내용은 법안 원문으로 확인해야 해요.",
-      "sides": "유예 찬성 측: 과세 준비와 시장 안정에 시간이 더 필요하다 / 반대 측: 이익을 낸 사람에게 세금을 늦게 걷는 건 형평에 맞지 않다",
-      "question": "가상자산 과세를 또 미룬 결정, 어떻게 보세요?",
+      "trend_keyword": "특검",
+      "facts": "조희대 대법원장 측은 특검이 불기소했다는 점을 내세우고 있어요. 국회 측은 본인 조사도 안 했다고 반박해요. 헌법학자들 사이에서도 '부작위(해야 할 일을 안 한 것)만 했나'를 두고 의견이 갈려요.",
+      "sides": "대법원장 측: 특검이 기소하지 않았으니 위법 판단 근거가 약함 / 국회 측: 본인 조사 자체가 없었고 탄핵심판은 형사재판과 따로 보는 절차임",
+      "question": "형사 쪽에서 불기소가 나왔다면 탄핵 사유도 약해진다고 보세요, 둘은 별개라고 보세요?",
       "metrics": {
-        "news_24h": 5,
-        "news_6h": 0,
-        "news_capped": false,
-        "trend": "",
-        "trend_traffic": 0,
-        "trend_label": "",
-        "naver_month": 2700,
-        "naver_spike": 0.3,
-        "naver_spike_last": "2026-12-24",
-        "search_query": "가상자산 과세 유예",
-        "search_naver_month": 2700,
-        "in_google_suggest": true
-      },
-      "google_suggest": [
-        "가상자산",
-        "가상자산 과세",
-        "가상자산 과세 유예",
-        "가상자산 뜻",
-        "가상자산사업자 뜻",
-        "가상자산사업자",
-        "가상자산 과세 폐지",
-        "가상자산 유예"
-      ],
-      "links": [
-        {
-          "title": "비트코인 세금 2029년으로 2년 유예 확정: 국회 통과 내용과 결손금 3년 이월공제 총정리 - 고향사랑기부제 위기브",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%20%EC%84%B8%EA%B8%88%202029%EB%85%84%EC%9C%BC%EB%A1%9C%202%EB%85%84%20%EC%9C%A0%EC%98%88%20%ED%99%95%EC%A0%95%3A%20%EA%B5%AD%ED%9A%8C%20%ED%86%B5%EA%B3%BC%20%EB%82%B4%EC%9A%A9%EA%B3%BC%20%EA%B2%B0%EC%86%90%EA%B8%88%203%EB%85%84%20%EC%9D%B4%EC%9B%94%EA%B3%B5%EC%A0%9C%20%EC%B4%9D%EC%A0%95%EB%A6%AC"
-        },
-        {
-          "title": "'반토막' 비트코인, 세금 안붙는 지금 손절해야 할까요? - 블루밍비트",
-          "url": "https://search.naver.com/search.naver?where=news&query=%27%EB%B0%98%ED%86%A0%EB%A7%89%27%20%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%2C%20%EC%84%B8%EA%B8%88%20%EC%95%88%EB%B6%99%EB%8A%94%20%EC%A7%80%EA%B8%88%20%EC%86%90%EC%A0%88%ED%95%B4%EC%95%BC%20%ED%95%A0%EA%B9%8C%EC%9A%94%3F"
-        },
-        {
-          "title": "영국, 납세정보 미제출 시 비트코인 거래·출금 제한 가능성 - 블록미디어",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EC%98%81%EA%B5%AD%2C%20%EB%82%A9%EC%84%B8%EC%A0%95%EB%B3%B4%20%EB%AF%B8%EC%A0%9C%EC%B6%9C%20%EC%8B%9C%20%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%20%EA%B1%B0%EB%9E%98%C2%B7%EC%B6%9C%EA%B8%88%20%EC%A0%9C%ED%95%9C%20%EA%B0%80%EB%8A%A5%EC%84%B1"
-        }
-      ],
-      "why": "검색어 '가상자산 과세 유예' 네이버 월 2,700회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 5건 · 네이버 검색 최근 2일 0.3배 (데이터랩, 12-24까지)",
-      "score": 248.0
-    },
-    {
-      "title": "공소취소 뜻과 조건, 검사가 기소를 되돌릴 수 있을까: 여야가 낸 맞불 법안",
-      "keyword": "공소취소 차단법",
-      "search_query": "공소취소 뜻",
-      "search_alts": [
-        "공소취소 조건",
-        "공소취소 하면 재판 어떻게 되나"
-      ],
-      "trend_keyword": "",
-      "facts": "민주당이 '검사 단죄법'을 내자 국민의힘이 '공소취소 차단법'으로 맞불을 놓았다는 보도가 나왔어요. 공소취소가 무엇이고 현재 법에서 어떤 경우에 가능한지, 두 법안이 어떻게 다른지는 의안정보시스템과 법령으로 확인해야 해요.",
-      "sides": "민주당 측: 검사의 잘못된 수사·기소에는 책임을 물어야 한다 / 국민의힘 측: 정치적 이유로 기소를 거둬들이는 길을 막아야 한다",
-      "question": "검사의 기소를 되돌리는 공소취소, 어디까지 허용해야 한다고 보세요?",
-      "metrics": {
-        "news_24h": 1,
+        "news_24h": 9,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "공소취소 뜻",
-        "search_naver_month": 1860,
+        "search_query": "불기소 처분 뜻",
+        "search_naver_month": 780,
         "in_google_suggest": true
       },
       "google_suggest": [
-        "공소취소",
-        "공소취소 뜻",
-        "공소취소 특검",
-        "공소취소 특검법",
-        "공소취소 이재명",
-        "공소취소법",
-        "공소취소란",
-        "공소취소 더쿠"
+        "불기소",
+        "불기소 뜻",
+        "불기소처분",
+        "불기소처분 뜻",
+        "불기소이유 고지청구",
+        "불기소 기소유예 차이",
+        "불기소처분 종류",
+        "불기소 항고"
       ],
       "links": [
         {
-          "title": "민주 ‘검사 단죄법’에 국힘 ‘공소취소 차단법’ 맞불 - JTBC",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EB%AF%BC%EC%A3%BC%20%E2%80%98%EA%B2%80%EC%82%AC%20%EB%8B%A8%EC%A3%84%EB%B2%95%E2%80%99%EC%97%90%20%EA%B5%AD%ED%9E%98%20%E2%80%98%EA%B3%B5%EC%86%8C%EC%B7%A8%EC%86%8C%20%EC%B0%A8%EB%8B%A8%EB%B2%95%E2%80%99%20%EB%A7%9E%EB%B6%88"
+          "title": "‘특검 불기소’ 내세운 조희대…국회 측 \"본인 조사도 안 했다\" - JTBC",
+          "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%98%ED%8A%B9%EA%B2%80%20%EB%B6%88%EA%B8%B0%EC%86%8C%E2%80%99%20%EB%82%B4%EC%84%B8%EC%9A%B4%20%EC%A1%B0%ED%9D%AC%EB%8C%80%E2%80%A6%EA%B5%AD%ED%9A%8C%20%EC%B8%A1%20%22%EB%B3%B8%EC%9D%B8%20%EC%A1%B0%EC%82%AC%EB%8F%84%20%EC%95%88%20%ED%96%88%EB%8B%A4%22"
+        },
+        {
+          "title": "‘1년에 10억’ 비위 의혹 겨냥한 소추단…\"파면 사유 충분\" - JTBC",
+          "url": "https://search.naver.com/search.naver?where=news&query=%E2%80%981%EB%85%84%EC%97%90%2010%EC%96%B5%E2%80%99%20%EB%B9%84%EC%9C%84%20%EC%9D%98%ED%98%B9%20%EA%B2%A8%EB%83%A5%ED%95%9C%20%EC%86%8C%EC%B6%94%EB%8B%A8%E2%80%A6%22%ED%8C%8C%EB%A9%B4%20%EC%82%AC%EC%9C%A0%20%EC%B6%A9%EB%B6%84%22"
+        },
+        {
+          "title": "박주민 \"조희대 탄핵 각하·기각될 일 없다…내란 당시 5시간 침묵\" - JTBC",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EB%B0%95%EC%A3%BC%EB%AF%BC%20%22%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%20%EA%B0%81%ED%95%98%C2%B7%EA%B8%B0%EA%B0%81%EB%90%A0%20%EC%9D%BC%20%EC%97%86%EB%8B%A4%E2%80%A6%EB%82%B4%EB%9E%80%20%EB%8B%B9%EC%8B%9C%205%EC%8B%9C%EA%B0%84%20%EC%B9%A8%EB%AC%B5%22"
         }
       ],
-      "why": "검색어 '공소취소 뜻' 네이버 월 1,860회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 1건",
-      "score": 185.0
+      "why": "검색어 '불기소 처분 뜻' 네이버 월 780회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 9건",
+      "score": 121.0
     },
     {
-      "title": "변론준비기일 뜻, 조희대 탄핵심판 29일 첫 일정: 집중심리 요청과 '각하' 요구는 무슨 말?",
-      "keyword": "조희대 탄핵심판 변론준비기일",
-      "search_query": "변론준비기일 뜻",
+      "title": "탄핵심판 사실조회 뜻, 소추단이 헌재에 24건 신청한 이유와 이다음 절차",
+      "keyword": "조희대 탄핵 사실조회",
+      "search_query": "탄핵심판 사실조회 뜻",
       "search_alts": [
-        "탄핵심판 각하 뜻",
-        "탄핵심판 집중심리 뜻"
+        "헌법재판소 사실조회 절차",
+        "탄핵심판 증인신문 절차"
       ],
       "trend_keyword": "",
-      "facts": "조희대 대법원장 탄핵심판 첫 변론준비기일이 29일로 잡혔어요. 국회 탄핵소추단은 헌법재판소에 주 2~3회 집중심리를 요청하겠다고 했고, 조희대 측은 본안 심리 전에 각하(사건을 심리 없이 끝내는 것)를 요구하고 있어요.",
-      "sides": "국회 측: 시간 끌기라는 비판이 있으니 빨리 집중해서 심리해야 한다 / 조희대 측: 국회의 증인 32명 신청이 소추권 남용의 증거이고 본안 전에 각하해야 한다",
-      "question": "탄핵심판을 빨리 끝내자는 요구와 신중하게 하자는 요구, 어느 쪽 논리가 더 설득력 있다고 보세요?",
+      "facts": "국회 탄핵소추단이 업무추진비와 격려금 관련 자료를 달라며 헌법재판소에 사실조회 등 24건을 신청했어요. 대법관 증인신문을 두고 소추단은 '불가피하다', 반대 쪽은 '사법권 침해'라고 맞서고 있어요.",
+      "sides": "소추단: 위법성을 입증하려면 자료 확인과 증인신문이 꼭 필요함 / 대법원장 측: 사법권을 침해하는 요구이고 소추권 남용임",
+      "question": "탄핵심판에서 대법관을 증인으로 부르는 것, 사장님은 필요하다고 보세요, 지나치다고 보세요?",
       "metrics": {
-        "news_24h": 33,
+        "news_24h": 46,
         "news_6h": 0,
         "news_capped": false,
         "trend": "",
         "trend_traffic": 0,
         "trend_label": "",
         "naver_month": 10,
-        "search_query": "변론준비기일 뜻",
-        "search_naver_month": 200,
-        "in_google_suggest": true
+        "search_query": "탄핵심판 사실조회 뜻",
+        "search_naver_month": 10,
+        "in_google_suggest": false
       },
       "google_suggest": [
-        "변론준비기일",
-        "변론준비기일 변론기일 차이",
-        "변론준비기일 뜻",
-        "변론준비기일 불출석",
-        "변론준비기일 변론기일",
-        "행정소송 변론준비기일",
-        "민사 변론준비기일"
+        "탄핵심판",
+        "탄핵심판권",
+        "탄핵심판 대상",
+        "탄핵심판 사례",
+        "탄핵심판 기간",
+        "탄핵심판 대리인",
+        "탄핵심판 정족수",
+        "탄핵심판 헌재"
       ],
       "links": [
         {
-          "title": "'조희대 탄핵심판' 첫 변론준비기일 D-4...양측 \"빠른 절차\" - YTN",
-          "url": "https://search.naver.com/search.naver?where=news&query=%27%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%8B%AC%ED%8C%90%27%20%EC%B2%AB%20%EB%B3%80%EB%A1%A0%EC%A4%80%EB%B9%84%EA%B8%B0%EC%9D%BC%20D-4...%EC%96%91%EC%B8%A1%20%22%EB%B9%A0%EB%A5%B8%20%EC%A0%88%EC%B0%A8%22"
+          "title": "조희대 탄핵소추단, 대학생 직접 찾아간다…헌재엔 사실조회 등 24건 신청 - 경향신문",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%EB%8B%A8%2C%20%EB%8C%80%ED%95%99%EC%83%9D%20%EC%A7%81%EC%A0%91%20%EC%B0%BE%EC%95%84%EA%B0%84%EB%8B%A4%E2%80%A6%ED%97%8C%EC%9E%AC%EC%97%94%20%EC%82%AC%EC%8B%A4%EC%A1%B0%ED%9A%8C%20%EB%93%B1%2024%EA%B1%B4%20%EC%8B%A0%EC%B2%AD"
         },
         {
-          "title": "\"주 2~3회 집중심리\" vs \"증인 채택도 전인데?\"‥본격 심리 앞두고 공방 - MBC 뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%22%EC%A3%BC%202~3%ED%9A%8C%20%EC%A7%91%EC%A4%91%EC%8B%AC%EB%A6%AC%22%20vs%20%22%EC%A6%9D%EC%9D%B8%20%EC%B1%84%ED%83%9D%EB%8F%84%20%EC%A0%84%EC%9D%B8%EB%8D%B0%3F%22%E2%80%A5%EB%B3%B8%EA%B2%A9%20%EC%8B%AC%EB%A6%AC%20%EC%95%9E%EB%91%90%EA%B3%A0%20%EA%B3%B5%EB%B0%A9"
+          "title": "국회 탄핵소추단 \"조희대 업무추진비 30배 증가\"…헌재에 사실조회 등 24건 신청 - JTBC",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%9A%8C%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%EB%8B%A8%20%22%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EC%97%85%EB%AC%B4%EC%B6%94%EC%A7%84%EB%B9%84%2030%EB%B0%B0%20%EC%A6%9D%EA%B0%80%22%E2%80%A6%ED%97%8C%EC%9E%AC%EC%97%90%20%EC%82%AC%EC%8B%A4%EC%A1%B0%ED%9A%8C%20%EB%93%B1%2024%EA%B1%B4%20%EC%8B%A0%EC%B2%AD"
         },
         {
-          "title": "대법원장 탄핵심판 변론준비기일 나흘 앞으로 - 연합뉴스",
-          "url": "https://search.naver.com/search.naver?where=news&query=%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%ED%83%84%ED%95%B5%EC%8B%AC%ED%8C%90%20%EB%B3%80%EB%A1%A0%EC%A4%80%EB%B9%84%EA%B8%B0%EC%9D%BC%20%EB%82%98%ED%9D%98%20%EC%95%9E%EC%9C%BC%EB%A1%9C"
+          "title": "조희대 탄핵소추단, 증거 확보 위해 헌재에 사실조회 등 24건 신청 - 서울경제",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%EB%8B%A8%2C%20%EC%A6%9D%EA%B1%B0%20%ED%99%95%EB%B3%B4%20%EC%9C%84%ED%95%B4%20%ED%97%8C%EC%9E%AC%EC%97%90%20%EC%82%AC%EC%8B%A4%EC%A1%B0%ED%9A%8C%20%EB%93%B1%2024%EA%B1%B4%20%EC%8B%A0%EC%B2%AD"
         }
       ],
-      "why": "검색어 '변론준비기일 뜻' 네이버 월 200회, 구글 자동완성에 있음 · 구글 뉴스 24시간 기사 33건",
-      "score": 106.33333333333333
+      "why": "검색어 '탄핵심판 사실조회 뜻' 네이버 월 10회 · 구글 뉴스 24시간 기사 46건",
+      "score": 46.666666666666664
+    },
+    {
+      "title": "업무추진비 뜻, 소추단이 말한 '30배 급증'과 '참석자 부풀리기' 의혹 어디까지 확인됐나",
+      "keyword": "조희대 업무추진비",
+      "search_query": "업무추진비 뜻 사용 기준",
+      "search_alts": [
+        "업추비 참석자 부풀리기",
+        "업무추진비 공개 의무"
+      ],
+      "trend_keyword": "",
+      "facts": "국회 탄핵소추단은 취임 후 업무추진비가 30배 늘었다고 주장해요. 고가 식대를 낮추려고 참석자 수를 부풀렸다는 의혹도 제기했어요. 이 내용은 소추단 주장이고, 헌재에 사실조회를 신청한 단계예요.",
+      "sides": "소추단: 업무추진비와 격려금 사용이 위법하다는 자료가 충분함 / 대법원장 측: 확인된 위법이 아니며 심판 과정에서 다툴 사안임",
+      "question": "업무추진비 사용 내역은 어디까지 공개돼야 한다고 보세요?",
+      "metrics": {
+        "news_24h": 27,
+        "news_6h": 0,
+        "news_capped": false,
+        "trend": "",
+        "trend_traffic": 0,
+        "trend_label": "",
+        "naver_month": 10,
+        "naver_spike": 1.8,
+        "naver_spike_last": "2026-12-25",
+        "search_query": "업무추진비 뜻 사용 기준",
+        "search_naver_month": 10,
+        "in_google_suggest": false
+      },
+      "google_suggest": [
+        "업무추진비",
+        "업무추진비 집행기준",
+        "업무추진비 1인당 한도",
+        "업무추진비 맛집",
+        "업무추진비 뜻",
+        "업무추진비 집행에 관한 규칙",
+        "업무추진비 집행기준 해설",
+        "업무추진비 공개"
+      ],
+      "links": [
+        {
+          "title": "국회 탄핵소추단 \"조희대 업무추진비 30배 증가\"…헌재에 사실조회 등 24건 신청 - JTBC",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%9A%8C%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%EB%8B%A8%20%22%EC%A1%B0%ED%9D%AC%EB%8C%80%20%EC%97%85%EB%AC%B4%EC%B6%94%EC%A7%84%EB%B9%84%2030%EB%B0%B0%20%EC%A6%9D%EA%B0%80%22%E2%80%A6%ED%97%8C%EC%9E%AC%EC%97%90%20%EC%82%AC%EC%8B%A4%EC%A1%B0%ED%9A%8C%20%EB%93%B1%2024%EA%B1%B4%20%EC%8B%A0%EC%B2%AD"
+        },
+        {
+          "title": "국회 조희대 탄핵소추단 “업무추진비 30배 급증”…헌재에 자료 24건 요청 - 경기일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EA%B5%AD%ED%9A%8C%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%EB%8B%A8%20%E2%80%9C%EC%97%85%EB%AC%B4%EC%B6%94%EC%A7%84%EB%B9%84%2030%EB%B0%B0%20%EA%B8%89%EC%A6%9D%E2%80%9D%E2%80%A6%ED%97%8C%EC%9E%AC%EC%97%90%20%EC%9E%90%EB%A3%8C%2024%EA%B1%B4%20%EC%9A%94%EC%B2%AD"
+        },
+        {
+          "title": "조희대 탄핵소추단, 헌재에 업무추진비 관련 의혹 규명 자료 24건 신청 - 전남일보|진일보",
+          "url": "https://search.naver.com/search.naver?where=news&query=%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%86%8C%EC%B6%94%EB%8B%A8%2C%20%ED%97%8C%EC%9E%AC%EC%97%90%20%EC%97%85%EB%AC%B4%EC%B6%94%EC%A7%84%EB%B9%84%20%EA%B4%80%EB%A0%A8%20%EC%9D%98%ED%98%B9%20%EA%B7%9C%EB%AA%85%20%EC%9E%90%EB%A3%8C%2024%EA%B1%B4%20%EC%8B%A0%EC%B2%AD"
+        }
+      ],
+      "why": "검색어 '업무추진비 뜻 사용 기준' 네이버 월 10회 · 구글 뉴스 24시간 기사 27건 · 네이버 검색 최근 2일 1.8배 (데이터랩, 12-25까지)",
+      "score": 45.66666666666667
     }
   ],
-  "updated": "2026-12-25T23:15+09:00",
+  "updated": "2026-12-26T21:36+09:00",
   "basis": "설명형 검색어의 검색 수요(네이버 월간 검색 수, 구글 자동완성) + 구글 뉴스 최근 24시간 기사 수 + 네이버 데이터랩 최근 2일 검색 급증 + 구글 트렌드",
   "cost": {
     "claude": {
       "claude-sonnet-5-5": {
-        "input_tokens": 28806,
-        "output_tokens": 9526,
+        "input_tokens": 14093,
+        "output_tokens": 4908,
         "web_searches": 0,
-        "calls": 2,
-        "usd": 0.1529
+        "calls": 1,
+        "usd": 0.0773
       }
     },
     "images": {},
-    "usd": 0.1529,
-    "claude_usd": 0.1529,
+    "usd": 0.0773,
+    "claude_usd": 0.0773,
     "google_usd": 0.0,
     "other_usd": 0.0,
     "google_krw": 0,
-    "total_usd": 0.1529,
-    "total_krw": 210,
+    "total_usd": 0.0773,
+    "total_krw": 110,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   }
 }
