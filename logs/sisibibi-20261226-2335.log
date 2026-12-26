@@ -1,0 +1,11 @@
+[정치 (시시비비노트)] 글 만들기 시작 · 주제: 업무추진비 뜻, 소추단이 말한 '30배 급증'과 '참석자 부풀리기' 의혹 어디까지 확인됐나
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 614): {"titles": [{"i": 0, "score": 6, "why": "'뜻 사용 기준'은 검색어와 어긋나고, 답은 본문과 맞지만 감정 자극이 약하다."}, {"i": 1, "score": 7, "why": "44만 6,000원과 15명이라는 구체 숫자가 있고 답을 다 주지 않는다. '점심'은 본문에 없는 내용이다."}, {"i": 2, "score": 7, "why": "459만원과 1억3652만원으로 호기심을 주지만, 본문은 30배를 소추단 주장이고 기준 연도에 따라 달라진다고 한다."}, {"i": 3, "score": 5,
+  출력 한도를 6000로 늘려 다시 받아요
+  채점관: 제목 7점, 그대로
+  대표 이미지 생성 (gemini)
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  비용 추정(누적): Claude $0.704 · Google AI Studio 94원
+완료: content/sisibibi/2026-12-26-business-promotion-expense-meaning-usage-standard- · 점검 통과
+::set-output-dir::content/sisibibi/2026-12-26-business-promotion-expense-meaning-usage-standard-
+이번 작업 비용(추정) [sisibibi / 글 만들기]: Claude $0.704 · Google AI Studio 94원
