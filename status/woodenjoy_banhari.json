@@ -85,9 +85,10 @@
       ]
     },
     "junhovation": {
-      "at": "2026-12-23T22:14:00+09:00",
+      "at": "2026-12-26T22:15+09:00",
       "did": [
-        "follow"
+        "follow",
+        "like"
       ]
     },
     "moonbada_lab": {
@@ -199,6 +200,108 @@
         "follow",
         "like"
       ]
+    },
+    "jtrue111": {
+      "did": [
+        "like",
+        "repost"
+      ],
+      "at": "2026-12-26T21:57+09:00",
+      "repost_url": "https://www.threads.com/@jtrue111/post/DhXO9NBDyZQ"
+    },
+    "sik.tamjung": {
+      "did": [
+        "like",
+        "repost"
+      ],
+      "at": "2026-12-26T21:59+09:00",
+      "repost_url": "https://www.threads.com/@sik.tamjung/post/DhaUQqkkso0"
+    },
+    "aprosheet": {
+      "did": [
+        "like",
+        "repost"
+      ],
+      "at": "2026-12-26T22:01+09:00",
+      "repost_url": "https://www.threads.com/@aprosheet/post/DhUnmpikqMp"
+    },
+    "moseori_tile": {
+      "did": [
+        "like"
+      ],
+      "at": "2026-12-26T22:02+09:00"
+    },
+    "florist_dohye": {
+      "did": [
+        "like"
+      ],
+      "at": "2026-12-26T22:03+09:00"
+    },
+    "y.danielle98": {
+      "did": [
+        "like"
+      ],
+      "at": "2026-12-26T22:04+09:00"
+    },
+    "pyb6438": {
+      "did": [
+        "like"
+      ],
+      "at": "2026-12-26T22:05+09:00"
+    },
+    "azit.on": {
+      "did": [
+        "like"
+      ],
+      "at": "2026-12-26T22:10+09:00"
+    },
+    "daesungvictory": {
+      "did": [
+        "like"
+      ],
+      "at": "2026-12-26T22:11+09:00"
+    },
+    "tilerescue0": {
+      "did": [
+        "like"
+      ],
+      "at": "2026-12-26T22:12+09:00"
+    },
+    "coolvguy": {
+      "did": [
+        "like"
+      ],
+      "at": "2026-12-26T22:13+09:00"
+    },
+    "yk__wood": {
+      "did": [
+        "like"
+      ],
+      "at": "2026-12-26T22:14+09:00"
+    },
+    "lulluralra315": {
+      "did": [
+        "like"
+      ],
+      "at": "2026-12-26T22:20+09:00"
+    },
+    "famousrestaurant7": {
+      "did": [
+        "like"
+      ],
+      "at": "2026-12-26T22:21+09:00"
+    },
+    "earendel.furniture": {
+      "did": [
+        "like"
+      ],
+      "at": "2026-12-26T22:22+09:00"
+    },
+    "kej2219800": {
+      "did": [
+        "like"
+      ],
+      "at": "2026-12-26T22:23+09:00"
     }
   },
   "runs": [
@@ -327,6 +430,17 @@
       "followers": 253,
       "stopped": null,
       "note": "리포스트 돌려준 사람: ezvia.official, mandu_ju, weekday.islander, happy._.bbu_muk, hello._.woody, came_l9414, bitna_you7. 최근 글이 쿠팡 제휴나 판매 글뿐이라 하트만: dkk21084(빌딩 매매), gaepyeontem_shop, limati.studio, hyeonnnna0, theduckgames_doltan(게임 홍보). ezvia.official 은 처음에 테이블오더 견적 링크 글을 리포스트했다가 바로 취소하고 링크 없는 인구 통계 글로 바꿈. bad_boy_mnl(해외 음원 홍보, 우리 글 대량 리포스트)은 스팸으로 보고 건너뜀. 반하리 명단 7명 중 dadaroyy 맞팔, 5명은 이미 팔로잉, muulle_aesthetic 은 피부관리실 홍보라 건너뛰고 명단에서만 정리. 지난 7일 하트 준 사람 중 florist_dohye, y.danielle98, pyb6438, azit.on, daesungvictory, tilerescue0, coolvguy, yk__wood, junhovation, lulluralra315, famousrestaurant7, earendel.furniture, kej2219800 는 하트를 아직 못 돌려줌(다음에 먼저). 모집 글 댓글 단 사람 중 홍보, 판매, 쿠팡 파트너스 계정(cleanhajoo, dunchi7222, salrim.abi, hahai42751, fomo.food_, mk_apro, flex_daejeon__, janggamjaa, dotoribori_)은 건너뜀. omnuk_tem 글은 글쓴이가 생활용품 판매 계정이라 하트를 취소하고 댓글 없이 넘어감(yunjun__luv 는 그 글에서 팔로우)"
+    },
+    {
+      "date": "2026-12-26",
+      "comment": 1,
+      "follow": 10,
+      "like": 23,
+      "repost": 3,
+      "back": 12,
+      "followers": 258,
+      "stopped": null,
+      "note": "반하리: 우리 글 리포스트하고 하트 준 jtrue111, sik.tamjung, aprosheet 에 리포스트와 하트, moseori_tile 은 타일 시공 업체 글뿐이라 하트만. 어제 못 돌려준 하트 13명 모두 돌려줌. 반하리 명단 6명은 모두 이미 팔로잉이라 명단에서만 정리, 새 팔로워 중 맞팔 안 한 사람은 예전에 건너뛴 홍보 계정 4명뿐. cuetation_daegu(소개팅 업체), otlab.official, muulle_aesthetic 은 홍보라 건너뜀. 모집 글 댓글 단 사람 중 홍보, 판매, 쿠팡 파트너스 계정(buywhyme, colorhouse99, yujin.96, oni_find, wmdd_busan_jin, whitebeauty_bello_kimhyun, s2fam.shopping222, ziphone.seodong, annemare2026)은 건너뜀, b_allabout_kingkong, designerljs, jobdastory, son_glass__, instead_lab 은 이미 팔로잉. 남은 대상이 없어 팔로우 10명에서 마침"
     }
   ],
   "shari": {
@@ -382,6 +496,10 @@
       "https://www.threads.com/@theduckgames_doltan/post/DhX0R4pGCjL": {
         "at": "2026-12-25T22:37:00+09:00",
         "text": "스하리 쏙🚀"
+      },
+      "https://www.threads.com/@quni1004/post/DhZZq4lGblw": {
+        "at": "2026-12-26T22:27+09:00",
+        "text": "셀프 수리 얘기 올리는 계정이야~ 스하리 꾹 누르고 가, 반하리 기다릴게🔨"
       }
     },
     "followed": {
@@ -613,7 +731,7 @@
       "icheon_todam": {
         "at": "2026-12-19T22:13:00+09:00",
         "from": "https://www.threads.com/@hello._.woody/post/DhH5tQAkvks",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T22:53+09:00"
       },
       "kej2219800": {
         "at": "2026-12-20T21:56:00+09:00",
@@ -698,12 +816,12 @@
       "toppark.unni": {
         "at": "2026-12-22T22:25:00+09:00",
         "from": "https://www.threads.com/@lulluralra315/post/DhO_ewTI_i_",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T22:53+09:00"
       },
       "mr.zzozzo": {
         "at": "2026-12-22T22:25:00+09:00",
         "from": "https://www.threads.com/@lulluralra315/post/DhO_ewTI_i_",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T22:53+09:00"
       },
       "baebaene_": {
         "at": "2026-12-22T22:25:00+09:00",
@@ -748,7 +866,7 @@
       "small.but.good": {
         "at": "2026-12-23T22:14:00+09:00",
         "from": "https://www.threads.com/@yk__wood/post/DhSfSf-n22e",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T22:53+09:00"
       },
       "son_glass_": {
         "at": "2026-12-23T22:14:00+09:00",
@@ -758,17 +876,17 @@
       "moahoya": {
         "at": "2026-12-23T22:14:00+09:00",
         "from": "https://www.threads.com/@yk__wood/post/DhSfSf-n22e",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T22:53+09:00"
       },
       "arenaroute": {
         "at": "2026-12-23T22:14:00+09:00",
         "from": "https://www.threads.com/@yk__wood/post/DhSfSf-n22e",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T22:53+09:00"
       },
       "booknaeyo": {
         "at": "2026-12-23T22:14:00+09:00",
         "from": "https://www.threads.com/@yk__wood/post/DhSfSf-n22e",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T22:53+09:00"
       },
       "jobdastory": {
         "at": "2026-12-23T22:14:00+09:00",
@@ -788,7 +906,7 @@
       "drea.by.joyce": {
         "at": "2026-12-23T22:14:00+09:00",
         "from": "https://www.threads.com/@yk__wood/post/DhSfSf-n22e",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T22:53+09:00"
       },
       "miixx_97": {
         "at": "2026-12-23T22:14:00+09:00",
@@ -803,7 +921,7 @@
       "florist_dohye": {
         "at": "2026-12-24T22:06:00+09:00",
         "from": "https://www.threads.com/@mandu_ju/post/DhVMHD-DHND",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T22:53+09:00"
       },
       "daliy.choices": {
         "at": "2026-12-24T22:08:00+09:00",
@@ -818,7 +936,7 @@
       "go_jangnan404": {
         "at": "2026-12-24T22:15:00+09:00",
         "from": "https://www.threads.com/@dkk21084/post/DhVI7kjGc4u",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T22:53+09:00"
       },
       "0726_kkk": {
         "at": "2026-12-24T22:17:00+09:00",
@@ -878,7 +996,7 @@
       "jtrue111": {
         "at": "2026-12-25T22:39:00+09:00",
         "from": "https://www.threads.com/@theduckgames_doltan/post/DhX0R4pGCjL",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T22:53+09:00"
       },
       "_lively.days_": {
         "at": "2026-12-25T22:40:00+09:00",
@@ -893,7 +1011,7 @@
       "qqmask.89": {
         "at": "2026-12-25T22:46:00+09:00",
         "from": "https://www.threads.com/@theduckgames_doltan/post/DhX0R4pGCjL",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T22:53+09:00"
       },
       "jian_by": {
         "at": "2026-12-25T22:47:00+09:00",
@@ -903,6 +1021,56 @@
       "yunjun__luv": {
         "at": "2026-12-25T22:48:00+09:00",
         "from": "https://www.threads.com/@omnuk_tem/post/DhXwmPYD06v",
+        "followed_back_at": null
+      },
+      "quni1004": {
+        "at": "2026-12-26T22:28+09:00",
+        "from": "https://www.threads.com/@quni1004/post/DhZZq4lGblw",
+        "followed_back_at": null
+      },
+      "kstriker123": {
+        "at": "2026-12-26T22:31+09:00",
+        "from": "https://www.threads.com/@quni1004/post/DhZZq4lGblw",
+        "followed_back_at": null
+      },
+      "wheneverigo2": {
+        "at": "2026-12-26T22:32+09:00",
+        "from": "https://www.threads.com/@quni1004/post/DhZZq4lGblw",
+        "followed_back_at": null
+      },
+      "llama.5860221": {
+        "at": "2026-12-26T22:33+09:00",
+        "from": "https://www.threads.com/@quni1004/post/DhZZq4lGblw",
+        "followed_back_at": null
+      },
+      "song_young_jin_s2": {
+        "at": "2026-12-26T22:40+09:00",
+        "from": "https://www.threads.com/@quni1004/post/DhZZq4lGblw",
+        "followed_back_at": null
+      },
+      "assesin2000": {
+        "at": "2026-12-26T22:41+09:00",
+        "from": "https://www.threads.com/@quni1004/post/DhZZq4lGblw",
+        "followed_back_at": null
+      },
+      "charliek8205": {
+        "at": "2026-12-26T22:43+09:00",
+        "from": "https://www.threads.com/@quni1004/post/DhZZq4lGblw",
+        "followed_back_at": null
+      },
+      "wonhee7365": {
+        "at": "2026-12-26T22:44+09:00",
+        "from": "https://www.threads.com/@quni1004/post/DhZZq4lGblw",
+        "followed_back_at": null
+      },
+      "jojowenara": {
+        "at": "2026-12-26T22:45+09:00",
+        "from": "https://www.threads.com/@quni1004/post/DhZZq4lGblw",
+        "followed_back_at": null
+      },
+      "dailypicklab.07": {
+        "at": "2026-12-26T22:51+09:00",
+        "from": "https://www.threads.com/@quni1004/post/DhZZq4lGblw",
         "followed_back_at": null
       }
     }
