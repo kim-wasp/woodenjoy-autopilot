@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 국책은행 공채 2.8만 명 몰림, '신의 직장'은 연봉 vs 안정성",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -53,5 +53,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-26T17:37+09:00",
+  "published": {
+    "threads": [
+      "18008717607032516",
+      "18143027938651234"
+    ],
+    "threads_at": "2026-12-26T17:38:09+09:00"
   }
 }
