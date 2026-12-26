@@ -121,6 +121,14 @@
       "did": [
         "like"
       ]
+    },
+    "loviegom2": {
+      "at": "2026-12-26T22:54+09:00",
+      "did": [
+        "like",
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@loviegom2/post/DhW1PPLE5qm"
     }
   },
   "runs": [
@@ -247,6 +255,17 @@
       "followers": 61,
       "stopped": null,
       "note": "반하리는 최근 모집 글 2개(12/24, 12/21)의 하트, 리포스트를 돌려줌. 리포스트 6개, zaramfood_chakhan_toktok, gift_mung_ 은 판매 글뿐이라 하트만. wooplus2013 은 하트를 줬지만 정치 혐오 표현 글뿐이라 건너뜀. 모집 글 댓글러 중 sook_o3_o, bada_bom888, lee_byeongjoon, namhaeajossi_, mijak3444, black_priest95, hshk8808, daliy.choices, gimjiyeon3467, nowpicker, dr_dentrey 는 판매, 제휴, 광고 계정이라 건너뛰어 팔로우가 6명에 그침. 팔로워 목록에 맞팔로우 버튼 없음"
+    },
+    {
+      "date": "2026-12-26",
+      "comment": 1,
+      "follow": 10,
+      "like": 9,
+      "repost": 1,
+      "back": 4,
+      "followers": 65,
+      "stopped": null,
+      "note": "반하리 loviegom2(하트+리포스트 받음) 하트, 리포스트 돌려줌. venice_dreamer 는 하트를 줬지만 글이 하나도 없어 돌려주지 못함. by.muksa 는 12/25 이미 돌려줌. 팔로워 63명 모두 이미 팔로잉. 모집 글 댓글러 중 the_luxkelly(명품 매입), jangm_unsun(제품 판매 링크), pilates._.min(세차 업체), kdisla(코인) 는 건너뜀. 스하리 검색 1위권 wealth_m.jason 글은 재테크 코칭 계정, junohara62 글은 로또라 고르지 않음"
     }
   ],
   "shari": {
@@ -294,6 +313,10 @@
       "https://www.threads.com/@skycolormilky/post/DhXThgto4ss": {
         "at": "2026-12-25T23:02+09:00",
         "text": "스하링~ 바람 찬 날 감기 조심해🧣"
+      },
+      "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ": {
+        "at": "2026-12-26T22:54+09:00",
+        "text": "자기 전에 목표 넘긴 거 축하해ㅋㅋ 스하리🌙"
       }
     },
     "followed": {
@@ -735,11 +758,61 @@
       "morris_coke": {
         "at": "2026-12-25T23:26+09:00",
         "from": "skycolormilky 모집 글",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-26T22:54+09:00"
       },
       "night.soju119": {
         "at": "2026-12-25T23:26+09:00",
         "from": "skycolormilky 모집 글",
+        "followed_back_at": "2026-12-26T22:54+09:00"
+      },
+      "leejongjagija": {
+        "at": "2026-12-26T22:54+09:00",
+        "from": "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ",
+        "followed_back_at": "2026-12-26T22:54+09:00"
+      },
+      "hye_jin_kwak": {
+        "at": "2026-12-26T22:54+09:00",
+        "from": "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ",
+        "followed_back_at": null
+      },
+      "warter0929": {
+        "at": "2026-12-26T22:54+09:00",
+        "from": "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ",
+        "followed_back_at": null
+      },
+      "coolvguy": {
+        "at": "2026-12-26T22:54+09:00",
+        "from": "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ",
+        "followed_back_at": null
+      },
+      "nyangjipsa5": {
+        "at": "2026-12-26T22:54+09:00",
+        "from": "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ",
+        "followed_back_at": null
+      },
+      "jeju.uh_heung2ne": {
+        "at": "2026-12-26T22:54+09:00",
+        "from": "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ",
+        "followed_back_at": null
+      },
+      "donggri.home": {
+        "at": "2026-12-26T22:54+09:00",
+        "from": "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ",
+        "followed_back_at": null
+      },
+      "ju2t_for_me": {
+        "at": "2026-12-26T22:54+09:00",
+        "from": "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ",
+        "followed_back_at": "2026-12-26T22:54+09:00"
+      },
+      "hyopaling83": {
+        "at": "2026-12-26T22:54+09:00",
+        "from": "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ",
+        "followed_back_at": null
+      },
+      "dear_tweety": {
+        "at": "2026-12-26T22:54+09:00",
+        "from": "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ",
         "followed_back_at": null
       }
     },
