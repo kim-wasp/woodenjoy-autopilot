@@ -1,0 +1,25 @@
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 0): 
+  출력 한도를 6000로 늘려 다시 받아요
+  주제 자동 선택: 노로바이러스 손소독제로 막을 수 있나? 손 씻기가 먼저인 이유 (네이버 월간 검색 15회, 12월 시기 주제) · 다른 후보: 초미세먼지 심한 날 환기는 언제 하나: 외출 전에 확인할 순서 | 실내습도 몇 퍼센트가 좋을까? 가습기 켜기 전에 확인할 기준 | 넘어진 뒤 병원 언제 가나: 머리를 부딪혔다면 바로 확인할 신호
+  이번 글 실험: {'threads': '숫자 하나로 놀라게'}
+[건강 (forsmartlife.com)] 글 만들기 시작 · 주제: 노로바이러스 손소독제로 막을 수 있나? 손 씻기가 먼저인 이유
+카테고리: 계절 건강
+이 글이 답할 질문: 알코올 손소독제만으로 노로바이러스를 막을 수 있는지, 손 씻기와 무엇이 다른지
+고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 15회, 12월 시기 주제
+  JSON 형식 오류 (stop=max_tokens, 글자수 0): 
+  출력 한도를 64000로 늘려 다시 받아요
+  채점관: 제목 7점, 그대로
+  카드 점검 실패:
+  - 1장: 아래 빈 공간 큼 (428px)
+  - 6장: 아래 빈 공간 큼 (584px)
+  점검에 걸림 → 고치기:
+   - 카드: 1장: 아래 빈 공간 큼 (428px)
+   - 카드: 6장: 아래 빈 공간 큼 (584px)
+   - 블로그: 출처에서 못 찾은 숫자 '289명' → 출처에 적힌 숫자로 고치거나, 그 숫자가 나온 출처를 sources 에 넣거나, 문장에서 빼기
+  카드 6장 점검 통과 → content/forsmartlife/2026-12-28-norovirus-hand-sanitizer-vs-soap-handwashing/cards
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  비용 추정(누적): Claude $1.335 · Google AI Studio 0원
+완료: content/forsmartlife/2026-12-28-norovirus-hand-sanitizer-vs-soap-handwashing · 점검 통과
+::set-output-dir::content/forsmartlife/2026-12-28-norovirus-hand-sanitizer-vs-soap-handwashing
+이번 작업 비용(추정) [forsmartlife / 글 만들기]: Claude $1.335 · Google AI Studio 0원
