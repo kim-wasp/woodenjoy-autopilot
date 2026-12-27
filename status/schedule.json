@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T06:25+09:00",
+  "updated": "2026-12-28T07:01+09:00",
   "items": [
     {
       "site": "sisibibi",
@@ -1842,22 +1842,14 @@
       "url": null
     },
     {
-      "site": "forsmartlife",
-      "site_name": "건강 (forsmartlife.com)",
-      "dir": "content/forsmartlife/2026-12-25-tomato-cooked-vs-raw-lycopene-olive-oil-portion",
-      "title": "토마토 익혀 먹기, 기름 빼면 라이코펜 수치는 제자리였어요",
-      "platform": "blog",
-      "at": "2026-12-28T07:00+09:00",
-      "state": "planned"
-    },
-    {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-24-baby-mat-recommend-floor-noise-kca-test-2026",
       "title": "아기매트 추천, 값은 2배 넘게 달라도 뛰는 소리는 4~5dB만 줄어요",
       "platform": "blog",
-      "at": "2026-12-28T07:00+09:00",
-      "state": "planned"
+      "at": "2026-12-28T07:01:53+09:00",
+      "state": "done",
+      "url": "https://myinfobay.com/blog/baby-mat-recommend-floor-noise-kca-test-2026"
     },
     {
       "site": "woodenjoy",
@@ -1929,6 +1921,15 @@
       "title": "가정용 전동드라이버 3.6V vs 12V, 5Nm는 선반에서 멈춰요",
       "platform": "instagram",
       "at": "2026-12-29T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "forsmartlife",
+      "site_name": "건강 (forsmartlife.com)",
+      "dir": "content/forsmartlife/2026-12-25-tomato-cooked-vs-raw-lycopene-olive-oil-portion",
+      "title": "토마토 익혀 먹기, 기름 빼면 라이코펜 수치는 제자리였어요",
+      "platform": "blog",
+      "at": "2026-12-30T07:00+09:00",
       "state": "planned"
     },
     {
