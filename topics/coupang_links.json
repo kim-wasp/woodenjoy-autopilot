@@ -754,6 +754,32 @@
       "picked": "소다스쿨 반복사용 변색 실리카겔 제습제 나도물먹어 선물세트 부직포파우치 + 제습제 10p",
       "price": 10900.0,
       "rocket": true
+    },
+    {
+      "key": "12v-2",
+      "name": "12V 충전 임팩드라이버 세트 (배터리·충전기 포함)",
+      "search": "12V 충전 임팩드라이버 세트 배터리 포함",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9428157388&itemId=28028866219&vendorItemId=92219942505&traceid=V0-153-247f561ed03628d4&clickBeacon=2fb506a0-01e8-11f2-90a9-abb8c9c5903d%7E3&requestid=20261227202514558014826706&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (12/27) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-27-impact-driver-bare-tool-12v-18v-buying-guide",
+      "after": "세트인지 베어툴인지는 상품명 끝과 구성품 칸에서 먼저 확인하세요.",
+      "site": "woodenjoy",
+      "picked": "계양 해머드릴 12V MAX 햄머 전동 드릴 드라이버 무선 충전 세트 DM12L-30I, 1개",
+      "price": 119000,
+      "rocket": true
+    },
+    {
+      "key": "18v",
+      "name": "18V 충전 임팩드라이버 세트 (배터리·충전기 포함)",
+      "search": "18V 충전 임팩드라이버 브러쉬리스 세트",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9678795937&itemId=28941719311&vendorItemId=95455244663&traceid=V0-153-7ad4d1f0bcb07e9f&clickBeacon=300e7140-01e8-11f2-8632-aaefb51d4729%7E3&requestid=20261227202515139178993238&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (12/27) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-27-impact-driver-bare-tool-12v-18v-buying-guide",
+      "after": "세트인지 베어툴인지는 상품명 끝과 구성품 칸에서 먼저 확인하세요.",
+      "site": "woodenjoy",
+      "picked": "보쉬 18V 충전 임팩 드라이버/렌치 GDX 18V-200 호환 6.0Ah 배터리 1개 세트, 1세트",
+      "price": 196210,
+      "rocket": false
     }
   ]
 }
