@@ -47,9 +47,10 @@
       "buy_url": "https://blog.naver.com/cafe_peanut/224526089555",
       "line": "뭘 사야 할지 고민되면 여기 비교해 뒀어요 👉 [벽지 곰팡이 방지제, 닦자마자 뿌리면 3천원도 아까운 이유](https://blog.naver.com/cafe_peanut/224526089555)",
       "match": 2,
-      "status": "승인",
+      "status": "완료",
       "created": "2026-12-26T16:55+09:00",
-      "note": "2026-12-26 20:58 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지"
+      "note": "2026-12-26 20:58 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지 / 2026-12-27 get_post로 원본과 sourceVersion 받아 본문 마지막 문단 뒤에 한 줄 추가, update_post 성공(태그 유지)",
+      "done_at": "2026-12-27T20:51:00+09:00"
     },
     {
       "id": "2026-12-21-built-in-closet-mold-back-wall__2026-12-20-laundry-room-mold-removal-citric-acid-gel",
@@ -63,9 +64,10 @@
       "buy_url": "https://blog.naver.com/cafe_peanut/224527589423",
       "line": "뭘 사야 할지 고민되면 여기 비교해 뒀어요 👉 [세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요](https://blog.naver.com/cafe_peanut/224527589423)",
       "match": 2,
-      "status": "승인",
+      "status": "완료",
       "created": "2026-12-26T16:55+09:00",
-      "note": "2026-12-26 20:58 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지"
+      "note": "2026-12-26 20:58 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지 / 2026-12-27 get_post로 원본과 sourceVersion 받아 본문 마지막 문단 뒤에 한 줄 추가, update_post 성공(태그 유지)",
+      "done_at": "2026-12-27T20:51:00+09:00"
     }
   ]
 }
