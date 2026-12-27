@@ -1,0 +1,234 @@
+{
+  "id": "forsmartlife/2026-12-28-norovirus-hand-sanitizer-vs-soap-handwashing",
+  "site": "forsmartlife",
+  "title": "노로바이러스 손소독제 바르고 끝? 질병청 기준은 비누 30초",
+  "status": "draft",
+  "rewrite_of": null,
+  "created_at": "2026-12-28T01:40+09:00",
+  "requested_topic": "노로바이러스 손소독제로 막을 수 있나? 손 씻기가 먼저인 이유\n카테고리: 계절 건강\n이 글이 답할 질문: 알코올 손소독제만으로 노로바이러스를 막을 수 있는지, 손 씻기와 무엇이 다른지\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 15회, 12월 시기 주제",
+  "keywords": {
+    "main": "노로바이러스 손소독제",
+    "sub": [
+      "노로바이러스 손씻기",
+      "노로바이러스 예방",
+      "손소독제 노로바이러스 효과",
+      "노로바이러스 비누 30초"
+    ]
+  },
+  "brief": {
+    "reader": "겨울철 외출이 잦고 손소독제를 습관처럼 쓰는 30~60대. 가족 중에 구토·설사 환자가 생길까 걱정하는 사람",
+    "question": "알코올 손소독제만으로 노로바이러스를 막을 수 있는지, 비누 손 씻기와 무엇이 다른지",
+    "answer": "손소독제는 노로바이러스 손 씻기를 대신하지 못하고, 질병관리청은 흐르는 물에 비누로 30초 이상 씻으라고 안내해요.",
+    "out_of_scope": "노로바이러스 치료법, 약 복용, 영유아 수액 처치, 다른 감염병의 손소독제 효과",
+    "next_action": "오늘 세면대에서 비누 거품을 내고 30초를 재 보기, 증상 멎은 시각 적어 두기"
+  },
+  "why_this_topic": "네이버 월간 검색 15회, 12월 시기 주제. 질병관리청 집계를 전한 보도에서 노로바이러스 환자가 44주차 이후 7주 연속 늘어 51주차 289명이에요. 최근 글은 증상·48시간 쉬기 중심이라, 이번에는 손소독제 vs 손 씻기 질문 하나에 답해요.",
+  "reader_research": {
+    "questions": [
+      "손소독제만 써도 노로바이러스 예방이 되나요? (TILNOTE 질문 항목)",
+      "손 소독제로 손을 닦으면 안 되나요? (9jadu 자주 묻는 질문 항목)",
+      "노로바이러스 손 씻기는 20초인가요 30초인가요? (질병관리청 30초와 CDC 20초가 달라서 생기는 질문)"
+    ],
+    "reviews": [
+      "손소독제를 자주 쓰면 감염병을 충분히 막는다고 믿었다가, 지금은 화장실과 식사 전에 비누로 씻는다는 인터뷰가 있어요 (라이프타임뉴스). 실패한 점: 소독제만 믿은 습관이에요.",
+      "치료제가 없다니 무섭고, 소독제는 효과가 크지 않다니 비누로 잘 씻겠다는 독자 반응이 있어요 (서플 커뮤니티). 잘 된 점: 비누 손 씻기로 습관을 바꾸려는 흐름이에요."
+    ],
+    "issue": "질병관리청 집계를 전한 보도로 노로바이러스 환자가 44주차 이후 7주 연속 늘어 51주차에 289명이었어요(2026년 12월 보도)."
+  },
+  "title_candidates": [
+    {
+      "title": "노로바이러스 손소독제 바르고 끝? 질병청 기준은 비누 30초",
+      "pattern": "실수·손해",
+      "score": 8
+    },
+    {
+      "title": "노로바이러스 손소독제, 화장실 뒤에 쓰면 대신이 안 돼요",
+      "pattern": "짜증 장면",
+      "score": 7
+    },
+    {
+      "title": "노로바이러스 손소독제 vs 비누, 질병청 30초 CDC 20초",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "노로바이러스 환자 7주 연속 증가, 손소독제만 쓰던 습관은",
+      "pattern": "숫자·기준",
+      "score": 6
+    },
+    {
+      "title": "노로바이러스 손소독제, 비누 손 씻기를 못 이기는 이유",
+      "pattern": "반전",
+      "score": 5
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "노로바이러스 손소독제 바르고 끝? 질병청 기준은 비누 30초",
+      "before_score": 7,
+      "best": "노로바이러스 손소독제, 화장실 뒤에 쓰면 대신이 안 돼요",
+      "best_score": 8,
+      "scores": [
+        {
+          "title": "노로바이러스 손소독제 바르고 끝? 질병청 기준은 비누 30초",
+          "score": 7
+        },
+        {
+          "title": "노로바이러스 손소독제, 화장실 뒤에 쓰면 대신이 안 돼요",
+          "score": 8
+        },
+        {
+          "title": "노로바이러스 손소독제 vs 비누, 질병청 30초 CDC 20초",
+          "score": 6
+        },
+        {
+          "title": "노로바이러스 환자 7주 연속 증가, 손소독제만 쓰던 습관은",
+          "score": 8
+        },
+        {
+          "title": "노로바이러스 손소독제, 비누 손 씻기를 못 이기는 이유",
+          "score": 8
+        }
+      ]
+    }
+  },
+  "experiment": {
+    "threads": "숫자 하나로 놀라게"
+  },
+  "title_research": "상위 글들은 '손소독제보다 비누 30초'라는 결론만 반복해요. 이 글은 질병청 30초와 CDC 20초의 차이, 상황별 선택표, 증상이 멎은 뒤 48시간 날짜표로 다르게 가요.",
+  "meta_description": "노로바이러스는 손소독제로 잘 안 잡혀요. 질병청 30초와 CDC 20초 기준, 상황별 비누·소독제 선택표, 증상이 멎은 뒤 48시간 날짜표까지 담았어요.",
+  "hero_prompt": "A clean white bathroom sink with a bar of soap and water running from the tap, a small hand sanitizer pump bottle placed to the side, soft morning window light, no people, no text",
+  "thumb_text": "",
+  "category": "계절 건강",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "term_def": "",
+  "poll_statement": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "질병관리청 보도참고자료(노로바이러스 감염증 예방·관리 수칙)",
+      "url": "https://www.kdca.go.kr/bbs/kdca/42/240806/download.do"
+    },
+    {
+      "title": "정책브리핑 노로바이러스, 이렇게 옮고 이렇게 막아요",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976359"
+    },
+    {
+      "title": "정책브리핑 국가건강정보포털 노로바이러스 예방관리법",
+      "url": "https://www.korea.kr/news/healthView.do?newsId=148938368"
+    },
+    {
+      "title": "CDC How to Prevent Norovirus",
+      "url": "https://www.cdc.gov/norovirus/prevention/index.html"
+    },
+    {
+      "title": "CDC Yellow Book Norovirus",
+      "url": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/norovirus.html"
+    },
+    {
+      "title": "CDC Preventing Norovirus When Camping, Hiking, or Outdoors",
+      "url": "https://www.cdc.gov/norovirus/prevention/outdoor-camping.html"
+    },
+    {
+      "title": "노로바이러스 환자 7주 연속 증가 (질병관리청 집계 보도)",
+      "url": "https://news.jkn.co.kr/post/1198380"
+    },
+    {
+      "title": "겨울철 노로바이러스 주의…손은 비누로, 굴은 익혀서 (쿠키뉴스)",
+      "url": "https://www.kukinews.com/article/view/kuk202612150071"
+    }
+  ],
+  "platforms": [
+    "blog"
+  ],
+  "blog_platform": "wordpress",
+  "instagram": null,
+  "threads": null,
+  "revision": 1,
+  "signature": {
+    "myth_check": [
+      {
+        "myth": "손소독제 자주 바르면 노로바이러스 걱정 없어요",
+        "fact": "질병관리청은 손 소독제보다 비누로 30초 이상 씻으라고 안내해요",
+        "source": "질병관리청 보도참고자료"
+      },
+      {
+        "myth": "구토가 멎으면 바로 출근·등교해도 돼요",
+        "fact": "증상이 사라진 뒤에도 최소 48시간은 집에서 쉬라고 안내해요",
+        "source": "정책브리핑 노로바이러스, 이렇게 옮고 이렇게 막아요"
+      },
+      {
+        "myth": "손만 잘 씻으면 노로바이러스는 끝이에요",
+        "fact": "어패류는 중심온도 85℃ 이상에서 1분 이상 익히고 물은 끓여 마셔요",
+        "source": "질병관리청 보도참고자료"
+      }
+    ]
+  },
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 10.0,
+      "left": []
+    },
+    "sns": {}
+  },
+  "factcheck": {
+    "checked": 4,
+    "missing": [],
+    "at": "2026-12-28T01:41+09:00"
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-28T01:41+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-28T01:40+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 1장: 아래 빈 공간 큼 (428px)"
+    },
+    {
+      "at": "2026-12-28T01:40+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 6장: 아래 빈 공간 큼 (584px)"
+    },
+    {
+      "at": "2026-12-28T01:40+09:00",
+      "kind": "블로그: 출처에서 못 찾은 숫자 'N명' → 출처에 적힌 숫자로 고치거나, 그 숫자가 나온 출처를 sources 에 넣거나, 문장에서 빼기",
+      "text": "블로그: 출처에서 못 찾은 숫자 '289명' → 출처에 적힌 숫자로 고치거나, 그 숫자가 나온 출처를 sources 에 넣거나, 문장에서 빼기"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 15912,
+        "output_tokens": 11297,
+        "web_searches": 0,
+        "calls": 3,
+        "usd": 0.0072
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 388915,
+        "output_tokens": 73509,
+        "web_searches": 11,
+        "calls": 5,
+        "usd": 1.6229
+      }
+    },
+    "images": {},
+    "usd": 1.6302,
+    "claude_usd": 1.3346,
+    "google_usd": 0.0,
+    "other_usd": 0.0,
+    "google_krw": 0,
+    "total_usd": 1.6302,
+    "total_krw": 2280,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}

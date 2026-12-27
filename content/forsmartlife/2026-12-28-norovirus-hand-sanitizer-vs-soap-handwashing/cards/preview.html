@@ -1,0 +1,93 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><style>:root{--bg:#EDF4F1;--pine:#2F6B57;--deep:#1F4F3F;--ink:#1D2421;--muted:#5D6863;--amber:#FBF3E4;--amber2:#F6E2BF;--amberInk:#9A6416;--line:#CFDDD6;--white:#FFFFFF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888;margin:0;font-family:"Noto Sans CJK KR","Noto Sans KR",sans-serif;color:var(--ink)}
+.slide{width:1080px;height:1350px;background:var(--bg);position:relative;overflow:hidden;padding:80px 70px 0 70px;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;font-size:36px;color:var(--muted);font-weight:500;height:52px}
+.title{margin-top:44px;font-size:92px;line-height:1.22;font-weight:900;color:var(--deep);letter-spacing:-2px}
+.sub{margin-top:28px;font-size:48px;line-height:1.4;font-weight:500;color:var(--ink);letter-spacing:-1px}
+.card{margin-top:48px;background:var(--white);border-radius:40px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.foot{position:absolute;left:0;right:0;bottom:56px;text-align:center;font-size:38px;font-weight:700;color:var(--pine)}
+svg text{font-family:"Noto Sans CJK KR",sans-serif}
+.badge{margin-top:36px;align-self:flex-start;background:var(--amber2);color:var(--amberInk);font-size:44px;font-weight:700;border-radius:999px;padding:14px 34px}
+.hl{color:var(--pine)}
+/* product name slide */
+.pname{margin-top:48px;background:var(--white);border-radius:40px;padding:44px 40px}
+.pname .ex{font-size:38px;color:var(--muted);font-weight:500}
+.chips{margin-top:20px;display:flex;flex-wrap:nowrap;gap:12px;align-items:center}
+.chip{font-size:42px;font-weight:800;border-radius:18px;padding:8px 16px;line-height:1.3}
+.c0{background:#E3ECE8;color:var(--ink)}
+.c1{background:#DCEFE6;color:var(--deep)}
+.c2{background:var(--amber2);color:#7A4E0F}
+.c3{background:#E6E0F3;color:#4A3B7A}
+.c4{background:#F9E2DE;color:#8A3329}
+.legend{margin-top:32px;display:flex;flex-direction:column;gap:18px}
+.row{display:flex;gap:24px;align-items:center;background:var(--white);border-radius:28px;padding:14px 26px}
+.row .chip{font-size:42px;min-width:250px;text-align:center}
+.row .d{font-size:44px;font-weight:600;line-height:1.35}
+/* steps */
+.steps{margin-top:40px;display:flex;flex-direction:column;gap:18px}
+.step{display:flex;gap:32px;align-items:center;background:var(--white);border-radius:32px;padding:24px 34px}
+.num{flex:0 0 96px;height:96px;border-radius:50%;background:var(--pine);color:#fff;font-size:56px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.step .d{font-size:50px;font-weight:700;line-height:1.35}
+.step .s{font-size:38px;font-weight:500;color:var(--muted);margin-top:6px;line-height:1.35}
+.tip{margin-top:26px;background:var(--amber);border:3px solid var(--amber2);border-radius:28px;padding:28px 36px;font-size:42px;font-weight:600;line-height:1.4;color:#5B3D0E}
+/* grid */
+.grid{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cell{background:var(--white);border-radius:32px;height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.cell .l{font-size:50px;font-weight:800;color:var(--deep)}
+.slide{margin-bottom:40px}
+.title.big{font-size:104px}
+
+/* 사진 배경 카드 */
+.slide.photo .top,.slide.photo .title,.slide.photo .sub,.slide.photo .foot,.slide.photo .hl{color:#fff}
+.slide.photo .hl{color:var(--amber2)}
+.slide.photo .title,.slide.photo .sub{text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.slide.photo .badge{margin-top:auto;margin-bottom:170px}
+:root{--bg:#EAF0F8;--pine:#2B5BA8;--deep:#14284A;--amber:#FFF8DD;--amber2:#FFE08A;--amberInk:#7A5A00;--line:#C9D6EA}.slide:not(.photo):before{content:"";position:absolute;left:0;right:0;top:0;height:18px;background:var(--pine)}.title{letter-spacing:-3px}</style></head><body><section class="slide" id="s1">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>1 / 6</span></div>
+  <h1 class="title big" data-lines="3">손소독제만<br>바르고 끝?<br><span class="hl">이거 해당되면</span></h1>
+  <p class="sub" data-lines="1">노로바이러스엔 비누 30초부터</p>
+  <div class="grid"><div class="cell"><span class="l">비누 30초 이상</span></div><div class="cell"><span class="l">굴은 85℃ 1분</span></div><div class="cell"><span class="l">물은 끓여서</span></div><div class="cell"><span class="l">멎은 뒤 48시간</span></div></div>
+  
+  <div class="foot"></div>
+</section>
+<section class="slide" id="s2">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>2 / 6</span></div>
+  <h1 class="title" data-lines="2"><span class="hl">손소독제만</span><br>쓴 곳 체크</h1>
+  <p class="sub" data-lines="1">해당 칸 개수를 세 보세요</p>
+  <div class="steps"><div class="step"><div class="num">1</div><div><p class="d">화장실·기저귀 뒤</p><p class="s">소독제만 바르고 나왔어요</p></div></div><div class="step"><div class="num">2</div><div><p class="d">식사·요리 전</p><p class="s">소독제만 바르고 손댔어요</p></div></div><div class="step"><div class="num">3</div><div><p class="d">약 먹기·먹이기 전</p><p class="s">소독제만 바르고 챙겼어요</p></div></div></div>
+  <div class="badge">체크</div>
+  <div class="foot"></div>
+</section>
+<section class="slide" id="s3">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>3 / 6</span></div>
+  <h1 class="title" data-lines="2">숫자 <span class="hl">세 개</span>만<br>기억해요</h1>
+  <p class="sub" data-lines="1">질병청과 CDC 초가 달라요</p>
+  <div class="pname"><p class="ex">손 씻기·익히기 기준</p><div class="chips"><span class="chip c0">30초 이상</span><span class="chip c1">20초 이상</span><span class="chip c2">85℃ 1분 이상</span></div></div><div class="legend"><div class="row"><span class="chip c0">30초 이상</span><span class="d">질병청 비누 손 씻기</span></div><div class="row"><span class="chip c1">20초 이상</span><span class="d">CDC 비누 손 씻기</span></div><div class="row"><span class="chip c2">85℃ 1분 이상</span><span class="d">굴 등 어패류 익힘</span></div></div>
+  <div class="badge">기준</div>
+  <div class="foot"></div>
+</section>
+<section class="slide" id="s4">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>4 / 6</span></div>
+  <h1 class="title" data-lines="2">개수별로<br><span class="hl">할 일</span>은?</h1>
+  <p class="sub" data-lines="1">손 씻기 먼저, 소독제는 보조</p>
+  <div class="steps"><div class="step"><div class="num">1</div><div><p class="d">0개: 지금 습관 그대로</p><p class="s">비누 30초를 유지해요</p></div></div><div class="step"><div class="num">2</div><div><p class="d">1~2개: 그 상황만 교체</p><p class="s">그 자리엔 비누로 씻기</p></div></div><div class="step"><div class="num">3</div><div><p class="d">3개: 세면대가 먼저</p><p class="s">소독제는 보조로만 써요</p></div></div></div>
+  <div class="badge">결과</div>
+  <div class="foot"></div>
+</section>
+<section class="slide" id="s5">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>5 / 6</span></div>
+  <h1 class="title" data-lines="2">이 신호면<br><span class="hl">진료</span> 받기</h1>
+  <p class="sub" data-lines="1">탈수를 의심해요</p>
+  <div class="grid"><div class="cell"><span class="l">소변이 줄어요</span></div><div class="cell"><span class="l">물을 못 마셔요</span></div><div class="cell"><span class="l">입이 말라요</span></div><div class="cell"><span class="l">기운이 없어요</span></div></div>
+  <div class="badge">병원</div>
+  <div class="foot"></div>
+</section>
+<section class="slide" id="s6">
+  <div class="top"><span>건강 (forsmartlife.com)</span><span>6 / 6</span></div>
+  <h1 class="title" data-lines="2">연말 모임 전<br><span class="hl">꺼내 볼</span> 체크</h1>
+  <p class="sub" data-lines="1">저장해 뒀다가 모임 전에 꺼내요</p>
+  <div class="steps"><div class="step"><div class="num">1</div><div><p class="d">세면대부터 들르기</p><p class="s">비누로 30초 이상 씻어요</p></div></div><div class="step"><div class="num">2</div><div><p class="d">굴은 중심까지 익히기</p><p class="s">85℃ 이상에서 1분 이상</p></div></div><div class="step"><div class="num">3</div><div><p class="d">증상이 멎은 뒤에도 쉬기</p><p class="s">최소 48시간은 집에서</p></div></div></div>
+  <div class="badge">저장</div>
+  <div class="foot"></div>
+</section></body></html>
