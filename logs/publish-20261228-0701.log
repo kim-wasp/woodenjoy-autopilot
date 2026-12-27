@@ -1,0 +1,31 @@
+[건강 (forsmartlife.com)] 토마토 익혀 먹기, 기름 빼면 라이코펜 수치는 제자리였어요 → blog
+Traceback (most recent call last):
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/publish.py", line 961, in <module>
+    publish(sys.argv[1], sys.argv[2], "--dry-run" in sys.argv)
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/publish.py", line 890, in publish
+    res = publish_wordpress(site, d, post, dry)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/publish.py", line 459, in publish_wordpress
+    urls[key] = wp.media(f, alt)["source_url"]
+                ^^^^^^^^^^^^^^^^
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/publish.py", line 430, in media
+    m = self.req("POST", "/media", data=f.read_bytes() if not self.dry else b"",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/woodenjoy-autopilot/woodenjoy-autopilot/engine/publish.py", line 426, in req
+    raise RuntimeError(f"워드프레스 오류 {r.status_code} {path}: {r.text[:300]}")
+RuntimeError: 워드프레스 오류 503 /media: <!DOCTYPE html>
+<html dir='ltr'>
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+			<title>유지 보수</title>
+	<style>
+		html {
+			background: #f1f1f1;
+		}
+		body {
+			background: #fff;
+			border: 1px so
+[상식 (커먼센스 · 블로그 + infobay_kr)] 아기매트 추천, 값은 2배 넘게 달라도 뛰는 소리는 4~5dB만 줄어요 → blog
+  IndexNow 알림 1건: 200
+완료: {'blog': 'baby-mat-recommend-floor-noise-kca-test-2026', 'blog_url': 'https://myinfobay.com/blog/baby-mat-recommend-floor-noise-kca-test-2026'}
