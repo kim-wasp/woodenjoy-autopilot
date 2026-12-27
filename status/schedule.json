@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:01+09:00",
+  "updated": "2026-12-28T07:38+09:00",
   "items": [
     {
       "site": "sisibibi",
@@ -1852,6 +1852,16 @@
       "url": "https://myinfobay.com/blog/baby-mat-recommend-floor-noise-kca-test-2026"
     },
     {
+      "site": "forsmartlife",
+      "site_name": "건강 (forsmartlife.com)",
+      "dir": "content/forsmartlife/2026-12-25-tomato-cooked-vs-raw-lycopene-olive-oil-portion",
+      "title": "토마토 익혀 먹기, 기름 빼면 라이코펜 수치는 제자리였어요",
+      "platform": "blog",
+      "at": "2026-12-28T07:38:02+09:00",
+      "state": "done",
+      "url": "https://forsmartlife.com/tomato-cooked-vs-raw-lycopene-olive-oil-portion/"
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-23-home-electric-screwdriver-3-6v-vs-12v",
@@ -1921,15 +1931,6 @@
       "title": "가정용 전동드라이버 3.6V vs 12V, 5Nm는 선반에서 멈춰요",
       "platform": "instagram",
       "at": "2026-12-29T21:00+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "forsmartlife",
-      "site_name": "건강 (forsmartlife.com)",
-      "dir": "content/forsmartlife/2026-12-25-tomato-cooked-vs-raw-lycopene-olive-oil-portion",
-      "title": "토마토 익혀 먹기, 기름 빼면 라이코펜 수치는 제자리였어요",
-      "platform": "blog",
-      "at": "2026-12-30T07:00+09:00",
       "state": "planned"
     },
     {
