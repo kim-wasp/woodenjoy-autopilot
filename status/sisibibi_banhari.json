@@ -129,6 +129,28 @@
         "repost"
       ],
       "repost_url": "https://www.threads.com/@loviegom2/post/DhW1PPLE5qm"
+    },
+    "hyopaling83": {
+      "at": "2026-12-27T23:05+09:00",
+      "did": [
+        "like",
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@hyopaling83/post/Dhc5fZ_IzvZ"
+    },
+    "leejongjagija": {
+      "at": "2026-12-27T23:05+09:00",
+      "did": [
+        "like",
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@leejongjagija/post/DhaWcC6GMsL"
+    },
+    "ju2t_for_me": {
+      "at": "2026-12-27T23:05+09:00",
+      "did": [
+        "like"
+      ]
     }
   },
   "runs": [
@@ -266,6 +288,17 @@
       "followers": 65,
       "stopped": null,
       "note": "반하리 loviegom2(하트+리포스트 받음) 하트, 리포스트 돌려줌. venice_dreamer 는 하트를 줬지만 글이 하나도 없어 돌려주지 못함. by.muksa 는 12/25 이미 돌려줌. 팔로워 63명 모두 이미 팔로잉. 모집 글 댓글러 중 the_luxkelly(명품 매입), jangm_unsun(제품 판매 링크), pilates._.min(세차 업체), kdisla(코인) 는 건너뜀. 스하리 검색 1위권 wealth_m.jason 글은 재테크 코칭 계정, junohara62 글은 로또라 고르지 않음"
+    },
+    {
+      "date": "2026-12-27",
+      "comment": 1,
+      "follow": 10,
+      "like": 11,
+      "repost": 2,
+      "back": 1,
+      "followers": 66,
+      "stopped": null,
+      "note": "반하리 hyopaling83, leejongjagija(하트+리포스트 받음) 하트와 리포스트, ju2t_for_me(하트) 하트 돌려줌. 셋 다 이미 팔로잉, 팔로워 66명 모두 이미 팔로잉. 모집 글 댓글러 중 kimkang_re(중개사), edu._.papa(보험), happyjungri251120(정리 업체), tkfkd10024(점집), basicmovement89(운동센터), steve_lee_0066(한의원), elby.diary(아동복 마켓), cloudykim11, zipdoridori(제휴 링크)는 건너뜀"
     }
   ],
   "shari": {
@@ -317,6 +350,10 @@
       "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ": {
         "at": "2026-12-26T22:54+09:00",
         "text": "자기 전에 목표 넘긴 거 축하해ㅋㅋ 스하리🌙"
+      },
+      "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1": {
+        "at": "2026-12-27T23:05+09:00",
+        "text": "스하리 왔다감⛄"
       }
     },
     "followed": {
@@ -808,11 +845,61 @@
       "hyopaling83": {
         "at": "2026-12-26T22:54+09:00",
         "from": "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-27T23:05+09:00"
       },
       "dear_tweety": {
         "at": "2026-12-26T22:54+09:00",
         "from": "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ",
+        "followed_back_at": null
+      },
+      "guess.howmuch_": {
+        "at": "2026-12-27T23:05+09:00",
+        "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
+        "followed_back_at": null
+      },
+      "weekday.islander": {
+        "at": "2026-12-27T23:05+09:00",
+        "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
+        "followed_back_at": null
+      },
+      "lovely.eun.29": {
+        "at": "2026-12-27T23:05+09:00",
+        "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
+        "followed_back_at": null
+      },
+      "maple_sugar2": {
+        "at": "2026-12-27T23:05+09:00",
+        "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
+        "followed_back_at": null
+      },
+      "plmnkjh": {
+        "at": "2026-12-27T23:05+09:00",
+        "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
+        "followed_back_at": null
+      },
+      "chahy1237": {
+        "at": "2026-12-27T23:05+09:00",
+        "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
+        "followed_back_at": null
+      },
+      "little_cosmos2": {
+        "at": "2026-12-27T23:05+09:00",
+        "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
+        "followed_back_at": null
+      },
+      "momnuri_zzorddagu": {
+        "at": "2026-12-27T23:05+09:00",
+        "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
+        "followed_back_at": null
+      },
+      "gvx320": {
+        "at": "2026-12-27T23:05+09:00",
+        "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
+        "followed_back_at": null
+      },
+      "elinelf_gabriella": {
+        "at": "2026-12-27T23:05+09:00",
+        "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
         "followed_back_at": null
       }
     },
