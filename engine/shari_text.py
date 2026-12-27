@@ -5,7 +5,9 @@
 - 주제 태그 '스하리 1000명 프로젝트' 같은 걸 달아서 모집 글끼리 모이는 곳에 노출돼요
 - 글쓴이가 댓글마다 짧게 답해요(고마워, 반하리 달려갈게, 자주 보자). 말투와 이모지가 매번 조금씩 달라요
 
-Claude 를 쓰지 않아요. 같은 문구는 다시 쓰지 않고, 최근 것과 첫 줄도 겹치지 않게 골라요.
+12/27 사장님: 맨날 하던 얘기 또 하지 말고 새로운 얘기를 해 봐 → fresh_post() 가 매번 새 소재로 Claude 에게 짧게 쓰게 해요.
+소재는 그날 날짜와 계절, 그 계정의 실제 최근 글 주제, 팔로워 숫자, 갈리는 질문 중 최근 3번과 다른 종류를 골라요.
+지난 모집 글과 소재, 첫 줄, 말버릇이 겹치면 다시 쓰고, 그래도 안 되면 아래 조각 조합(post_text)으로 대신해요.
 """
 import hashlib
 import random
@@ -13,16 +15,12 @@ import random
 # 계정 성격별 첫 줄(훅). 마지막에 물음이나 감탄이 오게
 HOOKS = {
     "woodenjoy": [
-        "오늘 문짝 경첩 하나 갈았는데 손목이 나갔어",
         "집 고치는 얘기 좋아하는 사람 모여 봐",
         "셀프 인테리어 하는 친구 찾는 중",
         "주말마다 공구 들고 사는 사람 손",
         "실리콘 쏘다가 바닥까지 칠한 사람 나만 아니지?",
         "원목 가구 만드는 사람이야, 나무 냄새 좋아하는 사람 있어?",
-        "전구 하나 갈려다 등 기구 통째로 바꾼 썰 있음",
         "살림하다 고장 난 거 혼자 고쳐 본 사람?",
-        "타일 줄눈 새로 하니까 욕실이 새집 같아",
-        "오늘도 드릴 소리로 하루 시작",
         "벽에 못 하나 박는 것도 일이더라",
         "집 고치다 막히면 같이 머리 맞대자",
     ],
@@ -166,3 +164,82 @@ def reply_text(sid, seed, avoid):
         if text not in avoid:
             return text
     return text
+
+
+# ───────── 12/27 새 소재로 매번 새로 쓰기 ─────────
+import json as _json
+import re as _re
+
+KINDS = {
+    "season": "오늘 날짜, 요일, 계절, 연말연시 같은 지금 이 순간에서 출발하는 한 줄 (예: 연말, 한파, 월요일 밤, 새해 계획)",
+    "topic": "이 계정이 최근 실제로 올린 글 주제 하나를 골라, 그 주제를 겪는 사람이 공감할 질문이나 한 장면으로 (글 요약 금지, 링크 금지)",
+    "milestone": "지금 팔로워 숫자(실제 숫자)를 솔직하게 말하고 다음 목표를 같이 채우자는 말",
+    "versus": "이 계정 분야에서 사람들이 실제로 갈리는 A vs B 질문 하나를 던지고 댓글로 골라 달라는 말",
+}
+PERSONA = {
+    "woodenjoy": "원목 가구 제작과 셀프 집수리 정보를 올리는 우드엔조이 계정. 공구, 수리, 인테리어, 살림 고장 얘기",
+    "infobay": "회사, 결혼식, 축의금, 층간소음 같은 일상 상식과 갈리는 생활 고민을 올리는 인포베이 계정",
+    "sisibibi": "판결, 법안, 정책 같은 시사 쟁점을 찬반으로 짧게 정리하는 시시비비 계정. 한쪽 편을 들지 않음",
+}
+STALE = ["모여", "손 들어", "찾는 중", "자주 올릴게", "오래 보자", "편하게 놀러 와", "같이 달리자", "소통하자", "모으는 중", "정리하는 중"]
+
+
+def _grams(t):
+    t = _re.sub(r"[\s\W]+", "", t or "")
+    return {t[i:i + 3] for i in range(len(t) - 2)}
+
+
+def too_similar(text, history, limit=0.32):
+    """지난 모집 글과 글자 조각(3글자)이 limit 넘게 겹치거나, 첫 줄 앞 6글자가 같으면 True"""
+    g = _grams(text)
+    first = (text.split("\n")[0] or "")[:6]
+    for h in history:
+        hg = _grams(h)
+        if g and hg and len(g & hg) / len(g | hg) > limit:
+            return True
+        if first and h.split("\n")[0][:6] == first:
+            return True
+    return False
+
+
+def pick_kind(sid, date, recent_kinds):
+    r = _rng("shari-kind", sid, date)
+    ks = [k for k in KINDS if k not in recent_kinds[-3:]] or list(KINDS)
+    return r.choice(ks)
+
+
+def fresh_post(sid, date, history, recent_kinds, followers=None, titles=(), model=None):
+    """새 모집 글 하나와 소재 종류를 돌려줘요. 실패하면 (None, kind)."""
+    import llm  # 늦게 불러요(조각 조합만 쓸 때는 필요 없게)
+    kind = pick_kind(sid, date, recent_kinds)
+    if kind == "milestone" and not followers:
+        kind = "season"
+    base = "\n".join([
+        f"[계정] {PERSONA.get(sid, sid)}",
+        f"[오늘] {date} ({'월화수목금토일'[__import__('datetime').date.fromisoformat(date).weekday()]}요일)",
+        f"[이번 소재 종류] {KINDS[kind]}",
+        f"[지금 팔로워] {followers}명" if followers else "",
+        "[이 계정 최근 실제 글 주제]\n" + "\n".join(titles[:6]) if titles else "",
+        "[지난 모집 글 — 소재, 첫 줄, 말버릇 모두 겹치지 않게]\n" + "\n---\n".join(history[-30:]),
+        "[쓰는 법]",
+        "- 스레드 스하리 모집 글. 친근한 반말, 2~3줄, 120자 이내. 이모지는 0~1개",
+        "- 첫 줄이 이번 소재 종류로 새로 시작해야 해요. 지난 글의 소재(공구 들고 사는 사람, 갈리는 상식, 뉴스 열받은 거 등)를 다시 쓰지 않아요",
+        "- 어딘가에 스하리와 반하리가 자연스럽게 들어가요 (예: 스하리 남기면 반하리 갈게). 문장은 매번 새로",
+        "- 없는 경험을 지어내지 않아요: 오늘 뭘 고쳤다, 어디 다녀왔다 같은 1인칭 사건 금지. 질문, 관찰, 실제 숫자로만",
+        "- 이런 말버릇은 쓰지 않아요: " + ", ".join(STALE),
+        "- 해시태그, 링크 없음. 시시비비는 특정 정당이나 인물 편을 들지 않아요",
+        '출력 JSON: {"text": "모집 글 전체(줄바꿈은 \\n)"}',
+    ])
+    for attempt in range(3):
+        try:
+            res = llm.ask_json("너는 이 스레드 계정을 운영하는 사람이야. JSON만 출력해.", base + (f"\n\n[다시 쓰기 {attempt}] 지난 글과 너무 비슷했어요. 소재와 첫 줄을 완전히 바꿔요." if attempt else ""),
+                               model=model, web_search=False, max_tokens=600, mock_name="shari_fresh")
+        except Exception as e:  # noqa: BLE001
+            print(f"  모집 글 새로 쓰기 실패: {e}", flush=True)
+            return None, kind
+        t = (res.get("text") or "").strip().replace("\\n", "\n")
+        ok = t and "스하리" in t and "반하리" in t and len(t) <= 160 and "http" not in t and "#" not in t \
+            and not any(w in t for w in STALE) and not too_similar(t, history)
+        if ok:
+            return t, kind
+    return None, kind

@@ -10,6 +10,7 @@
 사용: python3 engine/threads_shari.py due [--dry-run]
       python3 engine/threads_shari.py content-ok <사이트>   내용 글이 있으면 ok, 없으면 rest
 """
+import os
 import sys
 from pathlib import Path
 
@@ -88,7 +89,20 @@ def due(dry=False):
             continue
         # 12/14: 고정 4문구 돌려쓰기 → 조각 조합, 한 번 쓴 문구는 다시 안 써요. 예전 고정 문구도 피해요
         used = shari_text.OLD_TEXTS.get(sid, []) + [h.get("text") for h in rec["history"] if h.get("text")]
-        text = shari_text.post_text(sid, today, used, used[-5:])
+        # 12/27 사장님: 맨날 하던 얘기 말고 새 얘기 → 매번 새 소재(날짜, 최근 글 주제, 팔로워 숫자, 갈리는 질문)로 새로 써요
+        titles = []
+        for d in reversed(post_dirs(sid)[-15:]):
+            pj = load_json(d / "post.json", {}) or {}
+            if (pj.get("published") or {}) and pj.get("title"):
+                titles.append(pj.get("poll_statement") or pj["title"])
+        kind = None
+        text = None
+        if not dry and not os.environ.get("MOCK_LLM"):
+            text, kind = shari_text.fresh_post(sid, today, used, [h.get("kind") for h in rec["history"] if h.get("kind")], n, titles,
+                                               (site.get("llm") or {}).get("model"))
+        if not text:
+            text = shari_text.post_text(sid, today, used, used[-5:])
+            kind = "pieces"
         tag = shari_text.topic_tag(sid, today)
         if not text:
             log(f"[{sid}] 새 문구를 못 만들어 건너뜀")
@@ -98,7 +112,7 @@ def due(dry=False):
             continue
         try:
             pid = _publish(tok, text, tag=tag)
-            rec["history"].append({"date": today, "id": pid, "followers": n, "text": text, "tag": tag})
+            rec["history"].append({"date": today, "id": pid, "followers": n, "text": text, "tag": tag, "kind": kind})
             log(f"[{sid}] 스하리 글 올림 {pid} (팔로워 {n})")
         except Exception as e:  # noqa: BLE001
             log(f"[{sid}] 스하리 글 실패: {e}")
