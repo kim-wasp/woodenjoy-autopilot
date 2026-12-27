@@ -302,6 +302,36 @@
         "like"
       ],
       "at": "2026-12-26T22:23+09:00"
+    },
+    "jamjam_st_": {
+      "at": "2026-12-27T21:58+09:00",
+      "did": [
+        "like",
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@jamjam_st_/post/DhbepfSjxdX"
+    },
+    "jclee_zip": {
+      "at": "2026-12-27T22:00+09:00",
+      "did": [
+        "like",
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@jclee_zip/post/DhacxMEjxCd"
+    },
+    "naejibclean": {
+      "at": "2026-12-27T22:01+09:00",
+      "did": [
+        "like",
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@naejibclean/post/Dhc0e_fMsHe"
+    },
+    "landingk_official_": {
+      "at": "2026-12-27T22:03+09:00",
+      "did": [
+        "like"
+      ]
     }
   },
   "runs": [
@@ -441,6 +471,17 @@
       "followers": 258,
       "stopped": null,
       "note": "반하리: 우리 글 리포스트하고 하트 준 jtrue111, sik.tamjung, aprosheet 에 리포스트와 하트, moseori_tile 은 타일 시공 업체 글뿐이라 하트만. 어제 못 돌려준 하트 13명 모두 돌려줌. 반하리 명단 6명은 모두 이미 팔로잉이라 명단에서만 정리, 새 팔로워 중 맞팔 안 한 사람은 예전에 건너뛴 홍보 계정 4명뿐. cuetation_daegu(소개팅 업체), otlab.official, muulle_aesthetic 은 홍보라 건너뜀. 모집 글 댓글 단 사람 중 홍보, 판매, 쿠팡 파트너스 계정(buywhyme, colorhouse99, yujin.96, oni_find, wmdd_busan_jin, whitebeauty_bello_kimhyun, s2fam.shopping222, ziphone.seodong, annemare2026)은 건너뜀, b_allabout_kingkong, designerljs, jobdastory, son_glass__, instead_lab 은 이미 팔로잉. 남은 대상이 없어 팔로우 10명에서 마침"
+    },
+    {
+      "date": "2026-12-27",
+      "comment": 2,
+      "follow": 13,
+      "like": 15,
+      "repost": 3,
+      "back": 4,
+      "followers": 266,
+      "stopped": null,
+      "note": "반하리: 우리 모집 글에 하트와 리포스트 준 jamjam_st_, jclee_zip, naejibclean 에 하트와 리포스트(쿠팡 광고, 업체 홍보 글은 피해서 일상 글로), landingk_official_ 는 하트만. 반하리 명단 5명은 모두 이미 팔로잉이라 명단에서만 정리(marshmallowfirst 는 쇼핑 링크, otlab.official 은 홍보 계정이라 돌려주지 않음). 새 팔로워 중 맞팔 안 한 사람은 예전에 건너뛴 홍보 계정 3명뿐. 모집 글 댓글 단 사람 중 판매, 쿠팡 파트너스, 가게, 점집 계정(morning_apple11, homecook.tip, bageungyeong3764, joytongton, tkfkd10024, jin2susan, omgfood0510, goodjj__, jjuni__91, love_kkisun, nandaomaeha, appapyo_note, __just.going, k_aoc, ohabole.zip, gr.kimchi, ggultong_2)은 건너뜀, life_ten_, jamtang.zip 은 이미 팔로잉. 첫 모집 글 댓글 단 사람이 대부분 업체라 두 번째 글에 참여"
     }
   ],
   "shari": {
@@ -500,6 +541,14 @@
       "https://www.threads.com/@quni1004/post/DhZZq4lGblw": {
         "at": "2026-12-26T22:27+09:00",
         "text": "셀프 수리 얘기 올리는 계정이야~ 스하리 꾹 누르고 가, 반하리 기다릴게🔨"
+      },
+      "https://www.threads.com/@farmlogkr/post/Dhc6KuymFjS": {
+        "at": "2026-12-27T22:06+09:00",
+        "text": "눈 치울 일 두 배인데 누워서 웃는 여유 좋다ㅎㅎ 2000 앞두고 스하리 꾹⛄"
+      },
+      "https://www.threads.com/@legokim82/post/Dhc3I5DmI_y": {
+        "at": "2026-12-27T22:17+09:00",
+        "text": "스하리 떡동🎧"
       }
     },
     "followed": {
@@ -981,7 +1030,7 @@
       "rain71268": {
         "at": "2026-12-25T22:29:00+09:00",
         "from": "https://www.threads.com/@bitna_you7/post/DhXjEQFGKjh",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-27T22:32+09:00"
       },
       "humancatlab": {
         "at": "2026-12-25T22:30:00+09:00",
@@ -1056,7 +1105,7 @@
       "charliek8205": {
         "at": "2026-12-26T22:43+09:00",
         "from": "https://www.threads.com/@quni1004/post/DhZZq4lGblw",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-27T22:32+09:00"
       },
       "wonhee7365": {
         "at": "2026-12-26T22:44+09:00",
@@ -1071,6 +1120,71 @@
       "dailypicklab.07": {
         "at": "2026-12-26T22:51+09:00",
         "from": "https://www.threads.com/@quni1004/post/DhZZq4lGblw",
+        "followed_back_at": "2026-12-27T22:32+09:00"
+      },
+      "farmlogkr": {
+        "at": "2026-12-27T22:08+09:00",
+        "from": "https://www.threads.com/@farmlogkr/post/Dhc6KuymFjS",
+        "followed_back_at": "2026-12-27T22:32+09:00"
+      },
+      "dongkong__22": {
+        "at": "2026-12-27T22:08+09:00",
+        "from": "https://www.threads.com/@farmlogkr/post/Dhc6KuymFjS",
+        "followed_back_at": null
+      },
+      "legokim82": {
+        "at": "2026-12-27T22:20+09:00",
+        "from": "https://www.threads.com/@legokim82/post/Dhc3I5DmI_y",
+        "followed_back_at": "2026-12-27T22:32+09:00"
+      },
+      "__euni.verse": {
+        "at": "2026-12-27T22:20+09:00",
+        "from": "https://www.threads.com/@legokim82/post/Dhc3I5DmI_y",
+        "followed_back_at": null
+      },
+      "runner_mitty": {
+        "at": "2026-12-27T22:20+09:00",
+        "from": "https://www.threads.com/@legokim82/post/Dhc3I5DmI_y",
+        "followed_back_at": null
+      },
+      "youngjun9207": {
+        "at": "2026-12-27T22:20+09:00",
+        "from": "https://www.threads.com/@legokim82/post/Dhc3I5DmI_y",
+        "followed_back_at": null
+      },
+      "seongyeon.y": {
+        "at": "2026-12-27T22:20+09:00",
+        "from": "https://www.threads.com/@legokim82/post/Dhc3I5DmI_y",
+        "followed_back_at": null
+      },
+      "sprdd2503": {
+        "at": "2026-12-27T22:20+09:00",
+        "from": "https://www.threads.com/@legokim82/post/Dhc3I5DmI_y",
+        "followed_back_at": "2026-12-27T22:32+09:00"
+      },
+      "kimkang_re": {
+        "at": "2026-12-27T22:20+09:00",
+        "from": "https://www.threads.com/@legokim82/post/Dhc3I5DmI_y",
+        "followed_back_at": null
+      },
+      "haaama_00": {
+        "at": "2026-12-27T22:20+09:00",
+        "from": "https://www.threads.com/@legokim82/post/Dhc3I5DmI_y",
+        "followed_back_at": null
+      },
+      "jiniee_log": {
+        "at": "2026-12-27T22:20+09:00",
+        "from": "https://www.threads.com/@legokim82/post/Dhc3I5DmI_y",
+        "followed_back_at": null
+      },
+      "maple_sugar2": {
+        "at": "2026-12-27T22:20+09:00",
+        "from": "https://www.threads.com/@legokim82/post/Dhc3I5DmI_y",
+        "followed_back_at": null
+      },
+      "jhs__0604hs": {
+        "at": "2026-12-27T22:20+09:00",
+        "from": "https://www.threads.com/@legokim82/post/Dhc3I5DmI_y",
         "followed_back_at": null
       }
     }
