@@ -327,5 +327,11 @@
     "total_krw": 1430,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-27T00:12+09:00"
+  "approved_at": "2026-12-27T00:12+09:00",
+  "published": {
+    "blog": "posts/2026-12-27-business-promotion-expense-meaning-usage-standard-",
+    "blog_url": "https://sisibibinote.kr/posts/business-promotion-expense-meaning-usage-standard-/",
+    "blog_at": "2026-12-27T12:02:13+09:00"
+  },
+  "poll_id": "SBB-32"
 }
