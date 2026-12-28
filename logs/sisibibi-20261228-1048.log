@@ -1,0 +1,11 @@
+[정치 (시시비비노트)] 글 만들기 시작 · 주제: 일몰법 뜻, 시한 지나면 어떻게 될까요? 29일 올해 마지막 본회의 앞두고 처리 '안갯속'
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 178): {"titles": [{"i": 0, "score": 8, "why": "검색어 '일몰법 뜻'이 앞에 있고 '필리버스터·연내 2건'이 본문 근거와 맞지만, '넘기면?'은 답을 열어 두기만 해서 간극이 약하다."}, {"i": 1, "score": 7, "why": "'12월 31일', '청년 3%'가 구체적이지만 '비
+  출력 한도를 6000로 늘려 다시 받아요
+  채점관: 제목 8점, 그대로
+  대표 이미지 생성 (gemini)
+  AI 티 다듬기 완료 (바뀐 비율 0%)
+  비용 추정(누적): Claude $0.653 · Google AI Studio 94원
+완료: content/sisibibi/2026-12-28-sunset-law-meaning-8-bills-filibuster-year-end-ple · 점검 통과
+::set-output-dir::content/sisibibi/2026-12-28-sunset-law-meaning-8-bills-filibuster-year-end-ple
+이번 작업 비용(추정) [sisibibi / 글 만들기]: Claude $0.653 · Google AI Studio 94원
