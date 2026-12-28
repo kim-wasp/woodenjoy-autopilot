@@ -2,7 +2,7 @@
   "id": "sisibibi/2026-12-28-sunset-law-meaning-8-bills-filibuster-year-end-ple",
   "site": "sisibibi",
   "title": "일몰법 뜻, 필리버스터 땐 연내 처리 많아야 2건…넘기면?",
-  "status": "ready",
+  "status": "published",
   "rewrite_of": null,
   "created_at": "2026-12-28T10:48+09:00",
   "requested_topic": "일몰법 뜻, 시한 지나면 어떻게 될까요? 29일 올해 마지막 본회의 앞두고 처리 '안갯속'",
@@ -300,7 +300,13 @@
   "published": {
     "blog": "posts/2026-12-28-sunset-law-meaning-8-bills-filibuster-year-end-ple",
     "blog_url": "https://sisibibinote.kr/posts/sunset-law-meaning-8-bills-filibuster-year-end-ple/",
-    "blog_at": "2026-12-28T12:02:46+09:00"
+    "blog_at": "2026-12-28T12:02:46+09:00",
+    "threads": [
+      "18057097760821449",
+      "18040471958912908",
+      "18166805755508124"
+    ],
+    "threads_at": "2026-12-28T20:03:45+09:00"
   },
   "poll_id": "SBB-33"
 }
