@@ -780,6 +780,39 @@
       "picked": "보쉬 18V 충전 임팩 드라이버/렌치 GDX 18V-200 호환 6.0Ah 배터리 1개 세트, 1세트",
       "price": 196210,
       "rocket": false
+    },
+    {
+      "key": "post-26",
+      "name": "실크벽지 얼룩제거제 (중성)",
+      "search": "벽지 얼룩제거제 실크벽지 중성",
+      "url": "",
+      "status": "맞는 상품 없음 (12/28) 직접 넣어 주세요",
+      "post_dir": "content/woodenjoy/2026-12-28-wallpaper-stain-remover-silk-vs-paper",
+      "after": "세 가지 중 우리 집 얼룩에 맞는 것 하나만 고르면 돼요.",
+      "site": "woodenjoy"
+    },
+    {
+      "key": "post-27",
+      "name": "멜라민폼 매직블럭",
+      "search": "매직블럭 멜라민폼 스펀지",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=7662196848&itemId=16460691533&vendorItemId=94775209671&traceid=V0-153-11b1f7f04c1f9317&requestid=20261228201134476148400537&token=31850C%7CMIXED&pt=0&slot=3",
+      "status": "API 자동 (12/28) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-28-wallpaper-stain-remover-silk-vs-paper",
+      "after": "세 가지 중 우리 집 얼룩에 맞는 것 하나만 고르면 돼요.",
+      "site": "woodenjoy",
+      "picked": "독일 매직블럭 10매입 NO 찌든때 물만으로 싹싹 매직스펀지 독일 매직블럭 세제없이 물로만",
+      "price": 4320,
+      "rocket": true
+    },
+    {
+      "key": "post-28",
+      "name": "실크벽지 부분 보수 스티커",
+      "search": "실크벽지 부분 보수 스티커 화이트",
+      "url": "",
+      "status": "맞는 상품 없음 (12/28) 직접 넣어 주세요",
+      "post_dir": "content/woodenjoy/2026-12-28-wallpaper-stain-remover-silk-vs-paper",
+      "after": "세 가지 중 우리 집 얼룩에 맞는 것 하나만 고르면 돼요.",
+      "site": "woodenjoy"
     }
   ]
 }
