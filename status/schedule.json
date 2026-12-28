@@ -1,26 +1,6 @@
 {
-  "updated": "2026-12-28T10:41+09:00",
+  "updated": "2026-12-28T10:51+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-02-party-approval-gallup-realmeter-gap-yoo-si-min-maj",
-      "title": "정당 지지율, 갤럽 민주 7%p·리얼미터 국힘 10.8%p…국힘 압승 맞나",
-      "platform": "threads",
-      "at": "2026-12-02T20:02:50+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-01-wedding-guest-blouse-white-etiquette-2026",
-      "title": "하객블라우스 흰색 괜찮을까? 민폐 1위는 흰 원피스 25.5%",
-      "platform": "instagram",
-      "at": "2026-12-02T21:02:59+09:00",
-      "state": "done",
-      "url": null
-    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1802,6 +1782,15 @@
       "url": null
     },
     {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-28-sunset-law-meaning-8-bills-filibuster-year-end-ple",
+      "title": "일몰법 뜻, 필리버스터 땐 연내 처리 많아야 2건…넘기면?",
+      "platform": "blog",
+      "at": "2026-12-28T12:00+09:00",
+      "state": "planned"
+    },
+    {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-24-baby-mat-recommend-floor-noise-kca-test-2026",
@@ -1835,6 +1824,15 @@
       "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
       "platform": "threads",
       "at": "2026-12-29T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "sisibibi",
+      "site_name": "정치 (시시비비노트)",
+      "dir": "content/sisibibi/2026-12-28-sunset-law-meaning-8-bills-filibuster-year-end-ple",
+      "title": "일몰법 뜻, 필리버스터 땐 연내 처리 많아야 2건…넘기면?",
+      "platform": "threads",
+      "at": "2026-12-29T19:30+09:00",
       "state": "planned"
     },
     {
