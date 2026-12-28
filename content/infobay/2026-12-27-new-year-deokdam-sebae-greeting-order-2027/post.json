@@ -2,7 +2,7 @@
   "id": "infobay/2026-12-27-new-year-deokdam-sebae-greeting-order-2027",
   "site": "infobay",
   "title": "새해덕담 '건강하세요', 어른께 하면 결례? 국어원 안내도 갈려요",
-  "status": "draft",
+  "status": "ready",
   "rewrite_of": null,
   "created_at": "2026-12-27T20:19+09:00",
   "requested_topic": "",
@@ -201,7 +201,7 @@
   "korean_check": {
     "blog": {
       "grade": "A",
-      "score": 10.0,
+      "score": 10,
       "left": []
     },
     "sns": {
@@ -269,7 +269,7 @@
     "usd": 2.1678,
     "claude_usd": 1.6515,
     "google_usd": 0.134,
-    "other_usd": 0.0,
+    "other_usd": 0,
     "google_krw": 188,
     "total_usd": 2.1678,
     "total_krw": 3030,
