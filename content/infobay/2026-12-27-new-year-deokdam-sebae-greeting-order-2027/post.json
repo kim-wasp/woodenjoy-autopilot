@@ -1,0 +1,278 @@
+{
+  "id": "infobay/2026-12-27-new-year-deokdam-sebae-greeting-order-2027",
+  "site": "infobay",
+  "title": "새해덕담 '건강하세요', 어른께 하면 결례? 국어원 안내도 갈려요",
+  "status": "ready",
+  "rewrite_of": null,
+  "created_at": "2026-12-27T20:19+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "새해덕담",
+    "sub": [
+      "신년인사말",
+      "새해인사말문구",
+      "신년인사"
+    ]
+  },
+  "brief": {
+    "reader": "설날을 앞두고 세배 순서와 어른께 할 새해 인사말이 헷갈리는 20~40대",
+    "question": "세배할 때 인사말은 언제 하고, 어른께는 어떤 말을 써야 하나요?",
+    "answer": "절할 때는 말 없이 절만 하고, 말 인사는 어른 덕담 뒤에 '새해 복 많이 받으십시오'로 해요.",
+    "out_of_scope": "카톡용 복붙 문구 모음, 새해카드·이미지 다운로드, 세뱃돈 금액, 직장 상사 연말 인사",
+    "next_action": "설 전에 어른께 보낼 신년 인사 문자 한 줄을 메모에 미리 써 두기"
+  },
+  "why_this_topic": "메인 키워드 '새해덕담' 월 검색 730회. 같은 목록의 새해카드·새해이미지(+316%·+332%)는 이미지 다운로드가 중심이라 사실 근거를 달기 어렵고, 한해마무리인사말(+248%)은 최근 글 '연말인사말 상사 수고하셨습니다'와 겹쳐서 뺐어요. 최근 11편에 한 번도 안 쓴 가족·명절 갈래이고 이웃·주거는 피했어요. 2027년 설날이 2월 7일 일요일(연휴 2월 6~9일)이라 인사 검색이 늘 시기예요.",
+  "reader_research": {
+    "questions": [
+      "웃어른께 '새해 복 많이 받으세요'라고 해도 되나요? (국립국어원 온라인가나다에 실제로 올라온 질문)",
+      "세배할 때 인사말을 같이 해야 하나요, 절만 하면 되나요?",
+      "어른께 '건강하세요'라고 하면 실례인가요?"
+    ],
+    "reviews": [
+      "덕담이 독이 된 쪽: 결혼 3년 차 직장인이 시댁·친정 양쪽에서 매년 '아기는 언제 가질래'를 듣는다며 설이 두렵다고 했어요(전성기닷컴 매거진 기사 속 사례).",
+      "듣고 싶은 말 쪽: 지난해 추석 취준생 설문에서 가장 듣고 싶은 말 1위는 '취업 준비로 고생이 많아'(22%)였어요(머니투데이)."
+    ],
+    "issue": "2027년 설날은 2월 7일 일요일이고 연휴는 2월 6일(토)~9일(화) 4일이에요. 연말 송년 자리에서 새해 인사를 미리 건네야 하나 헷갈릴 때이기도 해요."
+  },
+  "title_candidates": [
+    {
+      "title": "새해덕담, 절하며 '복 많이 받으십시오' 먼저 하면 예법 어긋나요",
+      "pattern": "실수·손해",
+      "score": 9
+    },
+    {
+      "title": "새해덕담 결혼 얘기, 국어원 예시에도 있는데 미혼 36%는 2위 잔소리",
+      "pattern": "반전",
+      "score": 7
+    },
+    {
+      "title": "새해덕담 '건강하세요', 어른께 하면 결례? 국어원 안내도 갈려요",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "새해덕담 잔소리 1위, 추석 설문선 취업 43.7%였어요",
+      "pattern": "숫자·기준",
+      "score": 7
+    },
+    {
+      "title": "새해덕담 세배 인사, 어른보다 먼저 말하면 순서 실수예요",
+      "pattern": "결론 먼저",
+      "score": 6
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "새해덕담, 절하며 '복 많이 받으십시오' 먼저 하면 예법 어긋나요",
+      "before_score": 7,
+      "best": "새해덕담 '건강하세요', 어른께 하면 결례? 국어원 안내도 갈려요",
+      "best_score": 9,
+      "scores": [
+        {
+          "title": "새해덕담, 절하며 '복 많이 받으십시오' 먼저 하면 예법 어긋나요",
+          "score": 7
+        },
+        {
+          "title": "새해덕담 결혼 얘기, 국어원 예시에도 있는데 미혼 36%는 2위 잔소리",
+          "score": 8
+        },
+        {
+          "title": "새해덕담 '건강하세요', 어른께 하면 결례? 국어원 안내도 갈려요",
+          "score": 9
+        },
+        {
+          "title": "새해덕담 잔소리 1위, 추석 설문선 취업 43.7%였어요",
+          "score": 7
+        },
+        {
+          "title": "새해덕담 세배 인사, 어른보다 먼저 말하면 순서 실수예요",
+          "score": 7
+        }
+      ],
+      "changed": true
+    },
+    "hook": {
+      "before": "세배하다 말부터 튀어나온 사람 나만 있어?",
+      "before_score": 7,
+      "best": "덕담 한마디에 밥상 분위기 얼어붙은 적 있어?",
+      "best_score": 8
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 글은 복붙용 문구 30~50가지 모음이 대부분이에요 / 우리는 문구 대신 국어원이 설명한 세배 순서, 어른께 쓰는 말의 기준, 덕담이 잔소리가 되는 설문 숫자까지 갈 거예요.",
+  "meta_description": "세배할 때 인사말은 어른 덕담을 들은 뒤에 해요. 어른께 받으십시오·받으세요, 건강 인사 주의점, 추석 설문 잔소리 순위(취업 43.7%)까지 표로 정리했어요.",
+  "hero_prompt": "Candid smartphone snapshot of a Korean family living room on Seollal morning, a young adult in casual clothes kneeling to bow to two elders seated on the floor cushions, shot from behind at a slight angle, slightly off-center framing, mixed window light and ceiling light, ordinary clutter like a low table with fruit and a tissue box, faces not in close-up, not a stock photo, no glossy CGI look, no text",
+  "thumb_text": "",
+  "category": "가정/가족",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "term_def": "",
+  "poll_statement": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "설 인사 문자를 휴대폰으로 쓰고 있는 20~30대 뒷모습",
+      "prompt": "Candid smartphone snapshot of a young Korean adult in a hallway or living room typing a short New Year message on a phone, taken casually from over the shoulder, slightly off-center framing, mixed real lighting from a window and a ceiling lamp, ordinary clutter like a tissue box and a gift set bag, face not visible, not a stock photo, no glossy CGI look, no text"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "국립국어원 언어 예절, 세배는 말없이 드리고 덕담을 기다려야",
+      "url": "https://www.korean.go.kr/nkview/news/91/news6_2.htm"
+    },
+    {
+      "title": "국립국어원 온라인가나다, 복 많이 받으십시오와 복 많이 받으세요의 높임 차이",
+      "url": "https://korean.go.kr/front/onlineQna/onlineQnaView.do?mn_id=&pageIndex=1&qna_seq=327495&searchCondition=&searchKeyword="
+    },
+    {
+      "title": "충청투데이, 새해인사도 바르게 알고 나누세요",
+      "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=594606"
+    },
+    {
+      "title": "KOCW 언어 예절 강의 자료, 송년 인사와 새해 인사",
+      "url": "http://contents2.kocw.or.kr/KOCW/data/document/2020/seowon/choiyungon0805/13.pdf"
+    },
+    {
+      "title": "이투데이, 새해인사 당신이 꼭 알아야 할 예절",
+      "url": "https://www.etoday.co.kr/news/view/1262329"
+    },
+    {
+      "title": "한국경제, 진화하는 우리말 건강하세요 행복하세요",
+      "url": "https://sgsg.hankyung.com/article/2009101439771"
+    },
+    {
+      "title": "머니투데이, 결혼은? 취업은? 연봉은? 추석 잔소리 폭탄",
+      "url": "https://www.mt.co.kr/society/2026/09/23/2026092307540772928"
+    },
+    {
+      "title": "포인트로그, 2027 설날 연휴 2월 6~9일",
+      "url": "https://pointlog.pickittt.co.kr/holidays-2027/"
+    },
+    {
+      "title": "전성기닷컴 매거진, 듣기 싫은 잔소리는 NO 설날 덕담",
+      "url": "https://www.junsungki.com/magazine/post-detail.do?id=1424&group=TRIP"
+    },
+    {
+      "title": "단체 카톡방에 보내기 좋은 2026년 새해 인사말",
+      "url": "https://blog.jcmoney.co.kr/%EB%8B%A8%EC%B2%B4-%EC%B9%B4%ED%86%A1%EB%B0%A9%EC%97%90-%EB%B3%B4%EB%82%B4%EA%B8%B0-%EC%A2%8B%EC%9D%80-%EA%B9%94%EB%81%94%ED%95%9C-2026%EB%85%84-%EC%83%88%ED%95%B4-%EC%9D%B8%EC%82%AC%EB%A7%90/"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "appblog",
+  "instagram": {
+    "framework": "퀴즈형",
+    "ending": "링크",
+    "cover_hooks": [
+      "세배하며 '복 많이 받으세요' 먼저 하면 예의일까, 어긋날까?",
+      "절하는 중에 건넨 새해 인사, 국어원이 짚은 순서 실수",
+      "국어원 덕담 예시에도 있는 '장가 가야지', 설문에선 싫은 말 2위"
+    ],
+    "caption": "세배 끝났는데 어른이 말이 없으시면 어떡하지?\n국립국어원 해설은 절하기 전, 하는 중, 하고 나서 바로 건네는 인사말이 예법에 어긋난다고 봐요. 덕담이 끝나거나 곧 안 나오면 그때 '새해 복 많이 받으십시오'로 말 인사를 해요.\n2027년 설날은 2월 7일 일요일, 연휴는 2월 6~9일이에요.\n상대별 인사말 표와 잔소리 설문 4개 순위는 프로필 링크 글에서 볼 수 있어요.\n\n갈리는 상식 #24\n#설날 #새해덕담 #세배 #신년인사말",
+    "hashtags": [
+      "#설날",
+      "#새해덕담",
+      "#세배",
+      "#신년인사말"
+    ]
+  },
+  "threads": {
+    "style": "자가 진단",
+    "hooks": [
+      "세배하다 말부터 튀어나온 사람 나만 있어?",
+      "절하고 나서 '복 많이 받으십시오', 이거 순서 틀린 거래",
+      "덕담 한마디에 밥상 분위기 얼어붙은 적 있어?"
+    ],
+    "posts": [
+      "세배하다 말부터 튀어나온 사람 나만 있어?\n절하고 나서 '복 많이 받으십시오'가 먼저 나왔다면 체크해 봐.\n① 절하기 전에 인사말부터 함\n② 절 끝나자마자 바로 인사말\n③ 덕담 듣기 전에 일어남\n2개 이상이면 국어원 설명 기준으론 순서가 바뀐 거야.\n너네 집은 덕담 기다려 vs 인사말부터 해?",
+      "집에서 세배 순서야.\n1. 어른이 앉으면 말 없이 절해.\n2. 바로 일어나지 말고 덕담을 기다려.\n3. 덕담이 끝나거나 안 나오면 '새해 복 많이 받으십시오'로 말 인사해.\n어른이 절 받기를 사양하면 그땐 '절 받으세요' 해도 돼.",
+      "상대별 인사말 표랑 잔소리 설문은 여기 정리해놨어. {LINK}"
+    ],
+    "topic_tag": "설날"
+  },
+  "revision": 2,
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 10,
+      "left": []
+    },
+    "sns": {
+      "스레드1": "A",
+      "스레드2": "A",
+      "스레드3": "A",
+      "인스타": "A"
+    }
+  },
+  "factcheck": {
+    "checked": 10,
+    "missing": [],
+    "at": "2026-12-27T20:19+09:00"
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-27T20:19+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-27T20:18+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자) → N자 줄여서 N자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기",
+      "text": "블로그: 글자 수 3308자 (기준 1,500~3,200자) → 258자 줄여서 3,050자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기"
+    },
+    {
+      "at": "2026-12-27T20:18+09:00",
+      "kind": "카드: N장: 제목은 '정답은 ②번(어긋남)'인데, 아래 해설 목록도 ①②③ 번호 원으로 되어 있어요. 목록의 N번 '인사말은 덕담 뒤'가 정답 ②번처럼 읽혀서 헷갈려요. 해설 목록은 번호 대신 점이나 아이콘으로 바",
+      "text": "카드: 2장: 제목은 '정답은 ②번(어긋남)'인데, 아래 해설 목록도 ①②③ 번호 원으로 되어 있어요. 목록의 2번 '인사말은 덕담 뒤'가 정답 ②번처럼 읽혀서 헷갈려요. 해설 목록은 번호 대신 점이나 아이콘으로 바꿔야 해요."
+    },
+    {
+      "at": "2026-12-27T20:19+09:00",
+      "kind": "카드: N장: 잔소리 순위가 N개(취업·결혼·외모)만 있어요. N장은 '잔소리 순위 N개', 캡션과 글은 N위 경제력 N.N%까지 있어서 서로 어긋나요.",
+      "text": "카드: 4장: 잔소리 순위가 3개(취업·결혼·외모)만 있어요. 6장은 '잔소리 순위 4개', 캡션과 글은 4위 경제력 5.3%까지 있어서 서로 어긋나요."
+    },
+    {
+      "at": "2026-12-27T20:19+09:00",
+      "kind": "카드: N장: '설문 표 – 잔소리 순위 N개'라고 안내했는데 N장 카드에는 N위(경제력 N.N%)가 빠져 있어요.",
+      "text": "카드: 6장: '설문 표 – 잔소리 순위 4개'라고 안내했는데 4장 카드에는 4위(경제력 5.3%)가 빠져 있어요."
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 13039,
+        "output_tokens": 8264,
+        "web_searches": 0,
+        "calls": 3,
+        "usd": 0.0054
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 507479,
+        "output_tokens": 89337,
+        "web_searches": 12,
+        "calls": 10,
+        "usd": 2.0283
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 2,
+        "usd": 0.134
+      }
+    },
+    "usd": 2.1678,
+    "claude_usd": 1.6515,
+    "google_usd": 0.134,
+    "other_usd": 0,
+    "google_krw": 188,
+    "total_usd": 2.1678,
+    "total_krw": 3030,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
