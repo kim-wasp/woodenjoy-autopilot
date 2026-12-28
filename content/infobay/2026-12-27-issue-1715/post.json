@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 21살 하사 월 51만원 종신보험, 금감원 공개 사례로 보는 권유 거절법",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -58,5 +58,12 @@
       "스레드3": "A"
     }
   },
-  "approved_at": "2026-12-28T10:35+09:00"
+  "approved_at": "2026-12-28T10:35+09:00",
+  "published": {
+    "threads": [
+      "18145729441627846",
+      "18140681336490189"
+    ],
+    "threads_at": "2026-12-28T10:41:09+09:00"
+  }
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:37+09:00",
+  "updated": "2026-12-28T10:41+09:00",
   "items": [
     {
       "site": "sisibibi",
@@ -1772,15 +1772,6 @@
       "url": null
     },
     {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-27-issue-1715",
-      "title": "⚡ 21살 하사 월 51만원 종신보험, 금감원 공개 사례로 보는 권유 거절법",
-      "platform": "threads",
-      "at": "2026-12-28T10:37+09:00",
-      "state": "planned"
-    },
-    {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
       "dir": "content/sisibibi/2026-12-27-issue-0701",
@@ -1797,6 +1788,16 @@
       "title": "⚡ 보일러 외출 버튼, 짧은 외출엔 2~3도 낮추기 (세계일보 12/27, JTBC 팩트체크)",
       "platform": "threads",
       "at": "2026-12-28T10:37:49+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-27-issue-1715",
+      "title": "⚡ 21살 하사 월 51만원 종신보험, 금감원 공개 사례로 보는 권유 거절법",
+      "platform": "threads",
+      "at": "2026-12-28T10:41:09+09:00",
       "state": "done",
       "url": null
     },
