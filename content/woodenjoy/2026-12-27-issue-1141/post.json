@@ -1,7 +1,7 @@
 {
   "site": "woodenjoy",
   "title": "⚡ 보일러 외출 버튼, 짧은 외출엔 2~3도 낮추기 (세계일보 12/27, JTBC 팩트체크)",
-  "status": "draft",
+  "status": "ready",
   "rush": true,
   "platforms": [
     "threads"
