@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T12:02+09:00",
+  "updated": "2026-12-28T12:32+09:00",
   "items": [
     {
       "site": "woodenjoy",
@@ -1794,6 +1794,16 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-20-decibel-meter-app-noise-evidence-2026",
+      "title": "데시벨 측정기 앱, 야간 34dB 넘겨도 증거로 약한 이유",
+      "platform": "threads",
+      "at": "2026-12-28T12:32:55+09:00",
+      "state": "done",
+      "url": null
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-24-baby-mat-recommend-floor-noise-kca-test-2026",
       "title": "아기매트 추천, 값은 2배 넘게 달라도 뛰는 소리는 4~5dB만 줄어요",
       "platform": "instagram",
@@ -1875,8 +1885,8 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-20-decibel-meter-app-noise-evidence-2026",
-      "title": "데시벨 측정기 앱, 야간 34dB 넘겨도 증거로 약한 이유",
+      "dir": "content/infobay/2026-12-22-lent-money-recovery-no-promissory-note-2026",
+      "title": "빌려준 돈 받는법, 차용증 없어도 되는데 내용증명은 6개월 함정",
       "platform": "threads",
       "at": "2026-12-30T12:30+09:00",
       "state": "planned"
@@ -1929,8 +1939,8 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-22-lent-money-recovery-no-promissory-note-2026",
-      "title": "빌려준 돈 받는법, 차용증 없어도 되는데 내용증명은 6개월 함정",
+      "dir": "content/infobay/2026-12-24-baby-mat-recommend-floor-noise-kca-test-2026",
+      "title": "아기매트 추천, 값은 2배 넘게 달라도 뛰는 소리는 4~5dB만 줄어요",
       "platform": "threads",
       "at": "2027-01-01T12:30+09:00",
       "state": "planned"
@@ -1947,8 +1957,8 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-24-baby-mat-recommend-floor-noise-kca-test-2026",
-      "title": "아기매트 추천, 값은 2배 넘게 달라도 뛰는 소리는 4~5dB만 줄어요",
+      "dir": "content/infobay/2026-12-27-new-year-deokdam-sebae-greeting-order-2027",
+      "title": "새해덕담 '건강하세요', 어른께 하면 결례? 국어원 안내도 갈려요",
       "platform": "threads",
       "at": "2027-01-04T12:30+09:00",
       "state": "planned"
@@ -1969,15 +1979,6 @@
       "title": "임팩드릴 추천, 싸게 산 베어툴은 배터리 0개… 12V면 충분한 집",
       "platform": "threads",
       "at": "2027-01-05T12:30+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-27-new-year-deokdam-sebae-greeting-order-2027",
-      "title": "새해덕담 '건강하세요', 어른께 하면 결례? 국어원 안내도 갈려요",
-      "platform": "threads",
-      "at": "2027-01-06T12:30+09:00",
       "state": "planned"
     }
   ]
