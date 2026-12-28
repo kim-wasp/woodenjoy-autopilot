@@ -1,7 +1,7 @@
 {
   "site": "sisibibi",
   "title": "⚡ 정유사 최고가격 손실보전, 이의신청 말고 행정소송 직행 거론 (27일 보도)",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -57,5 +57,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-28T10:35+09:00",
+  "published": {
+    "threads": [
+      "18108791660416327",
+      "18226321510351041"
+    ],
+    "threads_at": "2026-12-28T10:37:11+09:00"
   }
 }

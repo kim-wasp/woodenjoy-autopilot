@@ -1,7 +1,7 @@
 {
   "site": "infobay",
   "title": "⚡ 버거 빠진 1.3만원 세트, 사장 '고객 실수' 답글 논란",
-  "status": "ready",
+  "status": "published",
   "rush": true,
   "platforms": [
     "threads"
@@ -49,5 +49,13 @@
       "스레드2": "A",
       "스레드3": "A"
     }
+  },
+  "approved_at": "2026-12-28T10:35+09:00",
+  "published": {
+    "threads": [
+      "18119534161862422",
+      "18479061700190552"
+    ],
+    "threads_at": "2026-12-28T10:36:44+09:00"
   }
 }
