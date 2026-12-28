@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T01:41+09:00",
+  "updated": "2026-12-28T17:54+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -23,7 +23,7 @@
           "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
           "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
           "position": 8.9,
-          "impressions": 17,
+          "impressions": 16,
           "clicks": 0,
           "top_query": "장관 임명 절차"
         },
@@ -44,20 +44,20 @@
           "top_query": "2027년 기초연금 금액"
         },
         {
+          "url": "https://sisibibinote.kr/posts/gihwansong-meaning-im-seong-geun-perjury-supreme-c/",
+          "title": "파기환송 뜻, 임성근 '무죄 취지'인데 무죄 확정은 아닌 이유",
+          "position": 17.2,
+          "impressions": 4,
+          "clicks": 0,
+          "top_query": "무죄 취지 파기환송"
+        },
+        {
           "url": "https://sisibibinote.kr/posts/national-assembly-salary-2027-allowance-3-9-percen/",
           "title": "국회의원 연봉 1억6540만 원, 3.9% 인상은 수당만이고 확정도 아직",
           "position": 30.7,
           "impressions": 3,
           "clicks": 0,
           "top_query": "국회의원 월급 인상"
-        },
-        {
-          "url": "https://sisibibinote.kr/posts/ppp-rally-impeachment-after-special-counsel-bill/",
-          "title": "국민의힘 ‘이재명 탄핵’ 외쳤지만 필요한 건 200표…왜 거리로?",
-          "position": 5,
-          "impressions": 3,
-          "clicks": 0,
-          "top_query": ""
         },
         {
           "url": "https://sisibibinote.kr/posts/yoon-election-law-appeal-397-refund-timeline/",
@@ -84,14 +84,6 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/gihwansong-meaning-im-seong-geun-perjury-supreme-c/",
-          "title": "파기환송 뜻, 임성근 '무죄 취지'인데 무죄 확정은 아닌 이유",
-          "position": 10,
-          "impressions": 2,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://sisibibinote.kr/posts/impeachment-meaning-cho-hee-dae-169-votes-constitu/",
           "title": "탄핵소추 뜻, 169표 가결돼도 파면은 아직: 헌재 6명 찬성 필요",
           "position": 29.5,
@@ -111,6 +103,14 @@
           "url": "https://sisibibinote.kr/posts/livelihood-benefit-35-percent-2030-emergency-300k/",
           "title": "생계급여 35%? 2027년엔 32% 그대로…30만원은 선지급",
           "position": 8,
+          "impressions": 2,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/ppp-rally-impeachment-after-special-counsel-bill/",
+          "title": "국민의힘 ‘이재명 탄핵’ 외쳤지만 필요한 건 200표…왜 거리로?",
+          "position": 4,
           "impressions": 2,
           "clicks": 0,
           "top_query": ""
@@ -166,6 +166,20 @@
           "impressions": 1,
           "clicks": 0,
           "position": 55
+        },
+        {
+          "query": "무죄 취지 파기환송",
+          "url": "https://sisibibinote.kr/posts/gihwansong-meaning-im-seong-geun-perjury-supreme-c/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 40
+        },
+        {
+          "query": "무죄 취지 파기환송 뜻",
+          "url": "https://sisibibinote.kr/posts/gihwansong-meaning-im-seong-geun-perjury-supreme-c/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 9
         },
         {
           "query": "청문회",
@@ -241,6 +255,16 @@
           "clicks": 0,
           "ctr": 0,
           "top_query": "대법원장 탄핵 소추 뜻"
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/gihwansong-meaning-im-seong-geun-perjury-supreme-c/",
+          "title": "파기환송 뜻, 임성근 '무죄 취지'인데 무죄 확정은 아닌 이유",
+          "dir": "content/sisibibi/2026-12-18-gihwansong-meaning-im-seong-geun-perjury-supreme-c",
+          "position": 17.2,
+          "impressions": 4,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": "무죄 취지 파기환송"
         }
       ],
       "low_ctr": [
@@ -249,7 +273,7 @@
           "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
           "dir": "content/sisibibi/2026-11-24-confirmation-hearing-process-kang-geum-sil-hong-ik",
           "position": 8.9,
-          "impressions": 17,
+          "impressions": 16,
           "clicks": 0,
           "ctr": 0,
           "top_query": "장관 임명 절차"
@@ -259,13 +283,13 @@
         "clicks": 0,
         "impressions": 33,
         "prev_clicks": 0,
-        "prev_impressions": 18,
-        "from": "2026-12-19",
-        "to": "2026-12-25"
+        "prev_impressions": 16,
+        "from": "2026-12-20",
+        "to": "2026-12-26"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
-        "'인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일' 노출 17회인데 클릭 0회 → 제목을 '장관 임명 절차' 찾는 사람에 맞게",
+        "'인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일' 노출 16회인데 클릭 0회 → 제목을 '장관 임명 절차' 찾는 사람에 맞게",
         "'탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지' 18.4위 (검색어 '대법원장 탄핵 소추 뜻') → 본문 보강하면 1페이지 가능"
       ],
       "losers": [],
@@ -350,6 +374,20 @@
           "position": 55
         },
         {
+          "query": "무죄 취지 파기환송",
+          "url": "https://sisibibinote.kr/posts/gihwansong-meaning-im-seong-geun-perjury-supreme-c/",
+          "title": "파기환송 뜻, 임성근 '무죄 취지'인데 무죄 확정은 아닌 이유",
+          "impressions": 1,
+          "position": 40
+        },
+        {
+          "query": "무죄 취지 파기환송 뜻",
+          "url": "https://sisibibinote.kr/posts/gihwansong-meaning-im-seong-geun-perjury-supreme-c/",
+          "title": "파기환송 뜻, 임성근 '무죄 취지'인데 무죄 확정은 아닌 이유",
+          "impressions": 1,
+          "position": 9
+        },
+        {
           "query": "청문회",
           "url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
           "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
@@ -423,15 +461,15 @@
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
           "position": 7.6,
-          "impressions": 188,
+          "impressions": 191,
           "clicks": 3,
           "top_query": "석류 씨 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "position": 10.4,
-          "impressions": 126,
+          "position": 10.3,
+          "impressions": 128,
           "clicks": 3,
           "top_query": "대봉감 하루 섭취량"
         },
@@ -444,20 +482,20 @@
           "top_query": "운동안하고 크레아틴"
         },
         {
-          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
-          "title": "",
-          "position": 67.9,
-          "impressions": 12,
-          "clicks": 0,
-          "top_query": "역삼역 신경과 오른쪽 눈떨림 원인"
-        },
-        {
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "title": "",
-          "position": 61,
-          "impressions": 12,
+          "position": 57.2,
+          "impressions": 13,
           "clicks": 0,
           "top_query": "독감 출근"
+        },
+        {
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "title": "",
+          "position": 68.1,
+          "impressions": 11,
+          "clicks": 0,
+          "top_query": "역삼역 신경과 오른쪽 눈떨림 원인"
         },
         {
           "url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
@@ -516,6 +554,14 @@
           "top_query": ""
         },
         {
+          "url": "https://forsmartlife.com/norovirus-dishes-family-habits/",
+          "title": "",
+          "position": 8.6,
+          "impressions": 5,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
           "url": "https://forsmartlife.com/biumhwan-med-interaction-check/",
           "title": "",
           "position": 3.2,
@@ -530,14 +576,6 @@
           "impressions": 4,
           "clicks": 0,
           "top_query": "당뇨 소변 횟수 디시"
-        },
-        {
-          "url": "https://forsmartlife.com/editorial-policy/",
-          "title": "",
-          "position": 3,
-          "impressions": 4,
-          "clicks": 0,
-          "top_query": ""
         }
       ],
       "queries": [
@@ -734,6 +772,16 @@
           "top_query": ""
         },
         {
+          "url": "https://forsmartlife.com/cortisol-morning-routine-stress-hormone/",
+          "title": "",
+          "dir": "",
+          "position": 17,
+          "impressions": 3,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": ""
+        },
+        {
           "url": "https://forsmartlife.com/insomnia-symptoms-10-minute-rule-when-to-see-docto/",
           "title": "불면증 증상, 잠 안 올 때 10분 넘게 뒤척이면 일어나세요",
           "dir": "content/forsmartlife/2026-11-27-insomnia-symptoms-10-minute-rule-when-to-see-docto",
@@ -746,12 +794,12 @@
       ],
       "low_ctr": [],
       "week": {
-        "clicks": 2,
-        "impressions": 136,
+        "clicks": 1,
+        "impressions": 133,
         "prev_clicks": 2,
-        "prev_impressions": 97,
-        "from": "2026-12-19",
-        "to": "2026-12-25"
+        "prev_impressions": 102,
+        "from": "2026-12-20",
+        "to": "2026-12-26"
       },
       "fix": [
         "구글 색인 안 된 글 5편 → 관리화면 검색 색인에서 요청",
@@ -1088,13 +1136,6 @@
           "position": 64
         },
         {
-          "query": "눈꺼풀 떨림",
-          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
-          "title": "",
-          "impressions": 1,
-          "position": 66
-        },
-        {
           "query": "눈떨림 마그네슘 음식",
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
           "title": "",
@@ -1172,9 +1213,9 @@
           "position": 41
         }
       ],
-      "pages": 61,
+      "pages": 62,
       "clicks28": 7,
-      "impressions28": 495
+      "impressions28": 506
     },
     "infobay": {
       "top": [
@@ -1203,8 +1244,8 @@
         "impressions": 1,
         "prev_clicks": 0,
         "prev_impressions": 4,
-        "from": "2026-12-19",
-        "to": "2026-12-25"
+        "from": "2026-12-20",
+        "to": "2026-12-26"
       },
       "fix": [
         "구글 색인 안 된 글 23편 → 관리화면 검색 색인에서 요청"
@@ -1221,5 +1262,5 @@
       "impressions28": 7
     }
   },
-  "sent": "2026-12-21"
+  "sent": "2026-12-28"
 }

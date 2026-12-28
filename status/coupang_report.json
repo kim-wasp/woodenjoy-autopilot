@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27",
- "period": "2026-11-27 ~ 2026-12-26",
+ "updated": "2026-12-28",
+ "period": "2026-11-28 ~ 2026-12-27",
  "total_30d": {
-  "click": 32,
-  "order": 8,
+  "click": 34,
+  "order": 11,
   "cancel": 0,
-  "commission": 8533.0,
-  "gmv": 284130.0
+  "commission": 11825.0,
+  "gmv": 393800.0
  },
  "daily": [
   {
@@ -144,6 +144,14 @@
    "cancel": 0,
    "commission": 1756.0,
    "gmv": 58450.0
+  },
+  {
+   "date": "20261227",
+   "click": 2,
+   "order": 3,
+   "cancel": 0,
+   "commission": 3292.0,
+   "gmv": 109670.0
   }
  ],
  "orders": [
@@ -314,6 +322,76 @@
    "qty": 2,
    "commission": 124.0,
    "ours": false
+  },
+  {
+   "date": "20261227",
+   "product": "월드크린 겸용 페인트 붓",
+   "qty": 1,
+   "commission": 147.0,
+   "ours": false
+  },
+  {
+   "date": "20261227",
+   "product": "아이오페 바이오 컨디셔닝 에센스 하이드로 인핸싱 마스크팩 23g",
+   "qty": 1,
+   "commission": 225.0,
+   "ours": false
+  },
+  {
+   "date": "20261227",
+   "product": "이니스프리 레티놀 그린티 PDRN 스킨부스터 앰플 겔 마스크 25ml",
+   "qty": 1,
+   "commission": 225.0,
+   "ours": false
+  },
+  {
+   "date": "20261227",
+   "product": "더클래식 고추기름 500ml 2개",
+   "qty": 1,
+   "commission": 375.0,
+   "ours": false
+  },
+  {
+   "date": "20261227",
+   "product": "아토팜 키즈 프로기 마스크팩",
+   "qty": 1,
+   "commission": 266.0,
+   "ours": false
+  },
+  {
+   "date": "20261227",
+   "product": "자연초 분리대두단백",
+   "qty": 1,
+   "commission": 385.0,
+   "ours": false
+  },
+  {
+   "date": "20261227",
+   "product": "대한웰빙 은박접시 18cm",
+   "qty": 1,
+   "commission": 106.0,
+   "ours": false
+  },
+  {
+   "date": "20261227",
+   "product": "Turner 냄새 없는 목공 우드 목재 가구 장식품 천연 소재 감물 스테인 페인트 1L",
+   "qty": 1,
+   "commission": 1194.0,
+   "ours": false
+  },
+  {
+   "date": "20261227",
+   "product": "조이라이프 글리세린",
+   "qty": 1,
+   "commission": 165.0,
+   "ours": false
+  },
+  {
+   "date": "20261227",
+   "product": "빈티지 크라프트지 A4 80g 100매 / 선물포장 메뉴판인쇄",
+   "qty": 1,
+   "commission": 204.0,
+   "ours": false
   }
  ],
  "by_post": {
@@ -333,7 +411,7 @@
    "commission": 0
   },
   "욕실 실리콘 곰팡이, 젤 두 번 발라도 회색이면 돈 버리는 중": {
-   "clicks": 3,
+   "clicks": 4,
    "orders": 0,
    "commission": 0
   },
