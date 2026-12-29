@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:21+09:00",
+  "updated": "2026-12-29T17:55+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -22,10 +22,18 @@
         {
           "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
           "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
-          "position": 8.9,
-          "impressions": 16,
+          "position": 10.1,
+          "impressions": 14,
           "clicks": 0,
           "top_query": "장관 임명 절차"
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/national-assembly-salary-2027-allowance-3-9-percen/",
+          "title": "국회의원 연봉 1억6540만 원, 3.9% 인상은 수당만이고 확정도 아직",
+          "position": 35.3,
+          "impressions": 6,
+          "clicks": 0,
+          "top_query": "국회의원 월급 인상"
         },
         {
           "url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
@@ -44,20 +52,20 @@
           "top_query": "2027년 기초연금 금액"
         },
         {
+          "url": "https://sisibibinote.kr/posts/separation-of-powers-meaning-students-8500-impeach/",
+          "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
+          "position": 19,
+          "impressions": 5,
+          "clicks": 0,
+          "top_query": "삼권분립"
+        },
+        {
           "url": "https://sisibibinote.kr/posts/gihwansong-meaning-im-seong-geun-perjury-supreme-c/",
           "title": "파기환송 뜻, 임성근 '무죄 취지'인데 무죄 확정은 아닌 이유",
           "position": 17.2,
           "impressions": 4,
           "clicks": 0,
           "top_query": "무죄 취지 파기환송"
-        },
-        {
-          "url": "https://sisibibinote.kr/posts/national-assembly-salary-2027-allowance-3-9-percen/",
-          "title": "국회의원 연봉 1억6540만 원, 3.9% 인상은 수당만이고 확정도 아직",
-          "position": 30.7,
-          "impressions": 3,
-          "clicks": 0,
-          "top_query": "국회의원 월급 인상"
         },
         {
           "url": "https://sisibibinote.kr/posts/yoon-election-law-appeal-397-refund-timeline/",
@@ -100,14 +108,6 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/livelihood-benefit-35-percent-2030-emergency-300k/",
-          "title": "생계급여 35%? 2027년엔 32% 그대로…30만원은 선지급",
-          "position": 8,
-          "impressions": 2,
-          "clicks": 0,
-          "top_query": ""
-        },
-        {
           "url": "https://sisibibinote.kr/posts/ppp-rally-impeachment-after-special-counsel-bill/",
           "title": "국민의힘 ‘이재명 탄핵’ 외쳤지만 필요한 건 200표…왜 거리로?",
           "position": 4,
@@ -138,6 +138,13 @@
           "impressions": 4,
           "clicks": 0,
           "position": 8.2
+        },
+        {
+          "query": "삼권분립",
+          "url": "https://sisibibinote.kr/posts/separation-of-powers-meaning-students-8500-impeach/",
+          "impressions": 4,
+          "clicks": 0,
+          "position": 3.5
         },
         {
           "query": "당원권정지란",
@@ -243,6 +250,13 @@
           "impressions": 1,
           "clicks": 0,
           "position": 47
+        },
+        {
+          "query": "삼권 분립",
+          "url": "https://sisibibinote.kr/posts/separation-of-powers-meaning-students-8500-impeach/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 81
         }
       ],
       "page2": [
@@ -255,6 +269,16 @@
           "clicks": 0,
           "ctr": 0,
           "top_query": "대법원장 탄핵 소추 뜻"
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/separation-of-powers-meaning-students-8500-impeach/",
+          "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
+          "dir": "content/sisibibi/2026-12-23-separation-of-powers-meaning-students-8500-impeach",
+          "position": 19,
+          "impressions": 5,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": "삼권분립"
         },
         {
           "url": "https://sisibibinote.kr/posts/gihwansong-meaning-im-seong-geun-perjury-supreme-c/",
@@ -272,8 +296,8 @@
           "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
           "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
           "dir": "content/sisibibi/2026-11-24-confirmation-hearing-process-kang-geum-sil-hong-ik",
-          "position": 8.9,
-          "impressions": 16,
+          "position": 10.1,
+          "impressions": 14,
           "clicks": 0,
           "ctr": 0,
           "top_query": "장관 임명 절차"
@@ -281,15 +305,15 @@
       ],
       "week": {
         "clicks": 0,
-        "impressions": 33,
+        "impressions": 40,
         "prev_clicks": 0,
-        "prev_impressions": 16,
-        "from": "2026-12-20",
-        "to": "2026-12-26"
+        "prev_impressions": 15,
+        "from": "2026-12-21",
+        "to": "2026-12-27"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
-        "'인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일' 노출 16회인데 클릭 0회 → 제목을 '장관 임명 절차' 찾는 사람에 맞게",
+        "'인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일' 노출 14회인데 클릭 0회 → 제목을 '장관 임명 절차' 찾는 사람에 맞게",
         "'탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지' 18.4위 (검색어 '대법원장 탄핵 소추 뜻') → 본문 보강하면 1페이지 가능"
       ],
       "losers": [],
@@ -304,6 +328,12 @@
         {
           "query": "당원권 정지 뜻",
           "position": 8.2,
+          "impressions": 4,
+          "clicks": 0
+        },
+        {
+          "query": "삼권분립",
+          "position": 3.5,
           "impressions": 4,
           "clicks": 0
         },
@@ -344,6 +374,13 @@
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
           "impressions": 4,
           "position": 8.2
+        },
+        {
+          "query": "삼권분립",
+          "url": "https://sisibibinote.kr/posts/separation-of-powers-meaning-students-8500-impeach/",
+          "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
+          "impressions": 4,
+          "position": 3.5
         },
         {
           "query": "당원권정지란",
@@ -449,19 +486,26 @@
           "title": "정년 연장 법안, 68년생은 재고용 1년·73년생부터 65세",
           "impressions": 1,
           "position": 47
+        },
+        {
+          "query": "삼권 분립",
+          "url": "https://sisibibinote.kr/posts/separation-of-powers-meaning-students-8500-impeach/",
+          "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
+          "impressions": 1,
+          "position": 81
         }
       ],
-      "pages": 24,
+      "pages": 25,
       "clicks28": 3,
-      "impressions28": 121
+      "impressions28": 126
     },
     "forsmartlife": {
       "top": [
         {
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
-          "position": 7.6,
-          "impressions": 191,
+          "position": 7.7,
+          "impressions": 192,
           "clicks": 3,
           "top_query": "석류 씨 먹어도 되나요"
         },
@@ -469,7 +513,7 @@
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
           "position": 10.3,
-          "impressions": 128,
+          "impressions": 130,
           "clicks": 3,
           "top_query": "대봉감 하루 섭취량"
         },
@@ -490,14 +534,6 @@
           "top_query": "독감 출근"
         },
         {
-          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
-          "title": "",
-          "position": 68.1,
-          "impressions": 11,
-          "clicks": 0,
-          "top_query": "역삼역 신경과 오른쪽 눈떨림 원인"
-        },
-        {
           "url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
           "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
           "position": 17.1,
@@ -512,6 +548,14 @@
           "impressions": 6,
           "clicks": 1,
           "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "title": "",
+          "position": 68.7,
+          "impressions": 6,
+          "clicks": 0,
+          "top_query": "역삼역 신경과 오른쪽 눈떨림 원인"
         },
         {
           "url": "https://forsmartlife.com/category/health-routine/",
@@ -615,6 +659,13 @@
           "position": 11.3
         },
         {
+          "query": "석류씨 부작용",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 7.3
+        },
+        {
           "query": "운동안하고 크레아틴",
           "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
           "impressions": 2,
@@ -629,25 +680,11 @@
           "position": 9.5
         },
         {
-          "query": "눈밑 떨림 마그네슘",
-          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 76.5
-        },
-        {
           "query": "독감 출근",
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "impressions": 2,
           "clicks": 0,
           "position": 100.5
-        },
-        {
-          "query": "석류씨 부작용",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "impressions": 2,
-          "clicks": 0,
-          "position": 8
         },
         {
           "query": "수면안대 부작용",
@@ -718,6 +755,13 @@
           "impressions": 1,
           "clicks": 0,
           "position": 25
+        },
+        {
+          "query": "대봉감",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 2
         }
       ],
       "page2": [
@@ -795,11 +839,11 @@
       "low_ctr": [],
       "week": {
         "clicks": 1,
-        "impressions": 133,
+        "impressions": 126,
         "prev_clicks": 2,
-        "prev_impressions": 102,
-        "from": "2026-12-20",
-        "to": "2026-12-26"
+        "prev_impressions": 106,
+        "from": "2026-12-21",
+        "to": "2026-12-27"
       },
       "fix": [
         "구글 색인 안 된 글 5편 → 관리화면 검색 색인에서 요청",
@@ -854,6 +898,12 @@
           "position": 15.5,
           "impressions": 4,
           "clicks": 0
+        },
+        {
+          "query": "석류씨 부작용",
+          "position": 7.3,
+          "impressions": 3,
+          "clicks": 0
         }
       ],
       "lost_queries": [],
@@ -864,7 +914,7 @@
           "dir": "",
           "clicks_before": 5,
           "clicks_after": 3,
-          "position": 7.6
+          "position": 7.7
         }
       ],
       "cannibal": [],
@@ -905,6 +955,13 @@
           "position": 11.3
         },
         {
+          "query": "석류씨 부작용",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 3,
+          "position": 7.3
+        },
+        {
           "query": "운동안하고 크레아틴",
           "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
           "title": "",
@@ -919,25 +976,11 @@
           "position": 9.5
         },
         {
-          "query": "눈밑 떨림 마그네슘",
-          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
-          "title": "",
-          "impressions": 2,
-          "position": 76.5
-        },
-        {
           "query": "독감 출근",
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
           "title": "",
           "impressions": 2,
           "position": 100.5
-        },
-        {
-          "query": "석류씨 부작용",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "title": "",
-          "impressions": 2,
-          "position": 8
         },
         {
           "query": "수면안대 부작용",
@@ -1038,6 +1081,13 @@
           "position": 47
         },
         {
+          "query": "대봉시",
+          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
+          "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
+          "impressions": 1,
+          "position": 3
+        },
+        {
           "query": "대봉홍시효능",
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
@@ -1122,25 +1172,11 @@
           "position": 8
         },
         {
-          "query": "식도염 기침",
-          "url": "https://forsmartlife.com/dry-cough-gerd-symptoms/",
-          "title": "",
-          "impressions": 1,
-          "position": 57
-        },
-        {
-          "query": "눈 떨림 마그네슘 음식",
+          "query": "눈밑 떨림 마그네슘",
           "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
           "title": "",
           "impressions": 1,
-          "position": 64
-        },
-        {
-          "query": "눈떨림 마그네슘 음식",
-          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
-          "title": "",
-          "impressions": 1,
-          "position": 63
+          "position": 91
         },
         {
           "query": "석류 씨앗",
@@ -1199,13 +1235,6 @@
           "position": 36
         },
         {
-          "query": "춘곤증",
-          "url": "https://forsmartlife.com/spring-fatigue-causes/",
-          "title": "",
-          "impressions": 1,
-          "position": 57
-        },
-        {
           "query": "익힌 토마토 효능",
           "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
           "title": "",
@@ -1213,9 +1242,9 @@
           "position": 41
         }
       ],
-      "pages": 62,
+      "pages": 63,
       "clicks28": 7,
-      "impressions28": 506
+      "impressions28": 504
     },
     "infobay": {
       "top": [
@@ -1243,9 +1272,9 @@
         "clicks": 0,
         "impressions": 1,
         "prev_clicks": 0,
-        "prev_impressions": 4,
-        "from": "2026-12-20",
-        "to": "2026-12-26"
+        "prev_impressions": 3,
+        "from": "2026-12-21",
+        "to": "2026-12-27"
       },
       "fix": [
         "구글 색인 안 된 글 23편 → 관리화면 검색 색인에서 요청"
