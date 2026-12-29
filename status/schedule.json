@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T04:53+09:00",
+  "updated": "2026-12-30T07:02+09:00",
   "items": [
     {
       "site": "woodenjoy",
@@ -1847,8 +1847,9 @@
       "dir": "content/forsmartlife/2026-12-28-norovirus-hand-sanitizer-vs-soap-handwashing",
       "title": "노로바이러스 손소독제 바르고 끝? 질병청 기준은 비누 30초",
       "platform": "blog",
-      "at": "2026-12-30T07:00+09:00",
-      "state": "planned"
+      "at": "2026-12-30T07:02:24+09:00",
+      "state": "done",
+      "url": "https://forsmartlife.com/norovirus-hand-sanitizer-vs-soap-handwashing/"
     },
     {
       "site": "infobay",
@@ -1856,8 +1857,9 @@
       "dir": "content/infobay/2026-12-27-new-year-deokdam-sebae-greeting-order-2027",
       "title": "새해덕담 '건강하세요', 어른께 하면 결례? 국어원 안내도 갈려요",
       "platform": "blog",
-      "at": "2026-12-30T07:00+09:00",
-      "state": "planned"
+      "at": "2026-12-30T07:02:28+09:00",
+      "state": "done",
+      "url": "https://myinfobay.com/blog/new-year-deokdam-sebae-greeting-order-2027"
     },
     {
       "site": "woodenjoy",
