@@ -971,13 +971,13 @@
       "site": "infobay",
       "title": "축의금 얼마? 평균 11만7천원인데 제일 많이 낸 금액은 5만원",
       "at": "2026-10-31T20:59:50+09:00",
-      "age": 58,
+      "age": 59,
       "google": {
         "ok": false,
         "state": "크롤링됨 - 현재 색인이 생성되지 않음",
         "raw": "크롤링됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "2026-12-17T11:14:46Z",
-        "checked": "2026-12-28T01:38+09:00"
+        "checked": "2026-12-30T02:32+09:00"
       },
       "naver": {
         "ok": false,
@@ -996,8 +996,8 @@
         "ok": false,
         "state": "크롤링됨 - 현재 색인이 생성되지 않음",
         "raw": "크롤링됨 - 현재 색인이 생성되지 않음",
-        "last_crawl": "2026-12-16T09:44:21Z",
-        "checked": "2026-12-28T01:38+09:00"
+        "last_crawl": "2026-12-28T18:27:49Z",
+        "checked": "2026-12-30T02:32+09:00"
       },
       "naver": {
         "ok": false,
@@ -1017,7 +1017,7 @@
         "state": "크롤링됨 - 현재 색인이 생성되지 않음",
         "raw": "크롤링됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "2026-12-06T08:46:21Z",
-        "checked": "2026-12-28T01:38+09:00"
+        "checked": "2026-12-30T02:32+09:00"
       },
       "naver": {
         "ok": false,
@@ -1037,7 +1037,7 @@
         "state": "크롤링됨 - 현재 색인이 생성되지 않음",
         "raw": "크롤링됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "2026-12-07T12:56:51Z",
-        "checked": "2026-12-28T01:38+09:00"
+        "checked": "2026-12-30T02:32+09:00"
       },
       "naver": {
         "ok": false,
@@ -1100,7 +1100,7 @@
         "state": "크롤링됨 - 현재 색인이 생성되지 않음",
         "raw": "크롤링됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "2026-12-08T13:37:23Z",
-        "checked": "2026-12-28T01:38+09:00"
+        "checked": "2026-12-30T02:32+09:00"
       },
       "g_requested": "2026-12-08 22:36"
     },
@@ -1114,7 +1114,7 @@
         "state": "크롤링됨 - 현재 색인이 생성되지 않음",
         "raw": "크롤링됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "2026-12-08T13:39:33Z",
-        "checked": "2026-12-28T01:38+09:00"
+        "checked": "2026-12-30T02:32+09:00"
       },
       "g_requested": "2026-12-08 22:38"
     },
@@ -1306,7 +1306,7 @@
         "state": "크롤링됨 - 현재 색인이 생성되지 않음",
         "raw": "크롤링됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "2026-12-16T15:06:49Z",
-        "checked": "2026-12-28T01:38+09:00"
+        "checked": "2026-12-30T02:32+09:00"
       },
       "g_requested": "2026-12-16 23:44"
     },
@@ -1518,10 +1518,10 @@
       "age": 8,
       "google": {
         "ok": false,
-        "state": "Google에는 아직 알려지지 않은 URL입니다.",
-        "raw": "Google에는 아직 알려지지 않은 URL입니다.",
+        "state": "발견됨 - 현재 색인이 생성되지 않음",
+        "raw": "발견됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "",
-        "checked": "2026-12-28T01:38+09:00"
+        "checked": "2026-12-30T02:32+09:00"
       }
     },
     "https://myinfobay.com/blog/floor-noise-mat-installation-effect-2026": {
@@ -1534,7 +1534,7 @@
         "state": "Google에는 아직 알려지지 않은 URL입니다.",
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
-        "checked": "2026-12-28T01:38+09:00"
+        "checked": "2026-12-30T02:32+09:00"
       }
     },
     "https://sisibibinote.kr/posts/jongbuse-standard-2027-14-billion-5-2-trillion-est/": {
@@ -1585,7 +1585,7 @@
         "state": "발견됨 - 현재 색인이 생성되지 않음",
         "raw": "발견됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "",
-        "checked": "2026-12-28T01:38+09:00"
+        "checked": "2026-12-30T02:32+09:00"
       }
     },
     "https://myinfobay.com/blog/decibel-meter-app-noise-evidence-2026": {
@@ -1598,7 +1598,7 @@
         "state": "Google에는 아직 알려지지 않은 URL입니다.",
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
-        "checked": "2026-12-28T01:38+09:00"
+        "checked": "2026-12-30T02:32+09:00"
       }
     },
     "https://sisibibinote.kr/posts/weekend-part-time-weekly-holiday-pay-7-vs-8-hours/": {
@@ -1737,7 +1737,7 @@
       "engine": "google",
       "site": "forsmartlife",
       "title": "변비 증상, 채소·물 늘렸는데 그대로인 사람이 놓친 것",
-      "state": "Google에는 아직 알려지지 않은 URL입니다."
+      "state": "발견됨 - 현재 색인이 생성되지 않음"
     },
     {
       "url": "https://myinfobay.com/blog/floor-noise-mat-installation-effect-2026",
@@ -1748,7 +1748,7 @@
     }
   ],
   "blog_missing": [],
-  "updated": "2026-12-29T17:52+09:00",
+  "updated": "2026-12-30T02:32+09:00",
   "google_on": true,
   "sitemap_missing": {},
   "ads_mismatch": {}
