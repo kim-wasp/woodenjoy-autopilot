@@ -240,6 +240,57 @@
       "did": [
         "like"
       ]
+    },
+    "ggulrak": {
+      "at": "2026-12-29T22:42:00+09:00",
+      "did": [
+        "follow",
+        "like"
+      ]
+    },
+    "miya_zipsuri": {
+      "at": "2026-12-29T22:45:00+09:00",
+      "did": [
+        "follow"
+      ]
+    },
+    "suan.daily": {
+      "at": "2026-12-29T22:50:00+09:00",
+      "did": [
+        "like"
+      ]
+    },
+    "cbnkss": {
+      "at": "2026-12-29T22:53:00+09:00",
+      "did": [
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@cbnkss/post/Dhe46jDn01G"
+    },
+    "hi.beambeam": {
+      "at": "2026-12-29T22:57:00+09:00",
+      "did": [
+        "like"
+      ]
+    },
+    "jaekyung_log": {
+      "at": "2026-12-29T23:01:00+09:00",
+      "did": [
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@jaekyung_log/post/DhiFd2diJEu"
+    },
+    "u_can_d0": {
+      "at": "2026-12-29T23:04:00+09:00",
+      "did": [
+        "like"
+      ]
+    },
+    "beautyblossom_clinic": {
+      "at": "2026-12-29T23:06:00+09:00",
+      "did": [
+        "like"
+      ]
     }
   },
   "runs": [
@@ -384,6 +435,17 @@
       "followers": 710,
       "stopped": null,
       "note": "반하리 명단 2명(ezvia.official, theduckgames_doltan) 모두 이미 팔로잉, 최근 팔로워 약 100명 중 맞팔로우 버튼은 이전에 뺀 핫딜 계정 half.awake.mm 뿐. 하트와 리포스트 돌려주기 6명(ingyemyeonok_, theduckgames_doltan, math_analyst2027 하트와 리포스트, bio_by.e 리포스트, hongdev_, eve_korea 하트). navigator.mike.lee 는 이미 하트 돌려줌. 리포스트 묶음(외 N명)은 명단을 펼칠 수 없어 개별 확인 못 함. 참여 글 hi.beambeam 댓글 단 사람 중 판매나 광고(farmer_n_fisherman, taenigoods_kim, soopgyeol.moolgyeol, salaja4310)와 이미 팔로잉(jiyun1269, chul.____.e) 건너뜀. 인원이 모자라 댓글 없이 sophiayoga_official 모집 글 댓글 단 사람에서 2명 더 팔로우, 쿠팡 제휴(nineninekkk, dobooameom), 철거 광고(choi.jeoga), 사주(saju.yeonu), 이미 팔로잉(99x05_, dear_my_day_s2, cbnkss) 건너뜀. 광고 계정이 많아 하루 인원(19명 목표)에 못 미침"
+    },
+    {
+      "date": "2026-12-29",
+      "comment": 1,
+      "follow": 14,
+      "like": 15,
+      "repost": 2,
+      "back": 6,
+      "followers": 729,
+      "stopped": null,
+      "note": "반하리 명단 13명 모두 이미 팔로잉이라 명단에서만 정리. 최근 팔로워 중 맞팔로우 2명(ggulrak 맞팔과 하트, miya_zipsuri 맞팔). 리포스트 돌려주기 2명(cbnkss, jaekyung_log), suan.daily 는 특정 아이들 사정을 다룬 글뿐이라 하트만, hi.beambeam u_can_d0 beautyblossom_clinic 은 홍보나 제휴 글뿐이라 하트만. 리포스트 묶음(외 N명)과 하트 묶음은 명단을 펼칠 수 없어 개별 확인 못 함. 참여 글 _nnit__ 댓글 단 사람 중 판매나 광고(hyundai__soo, gogogo828211, joonyoung_0728, page9.5_, goodman_pk7, ggogi_young, eunsungapple, run_to__youn, the_luxkelly, brilliantpage0410, firewing_sangbong, yogin.pick), 정치 계정(gooseylucy4393), 이성 친목 계정(vru_8902) 건너뜀. 광고 계정이 많아 목표 19명에 못 미침"
     }
   ],
   "shari": {
@@ -451,6 +513,10 @@
       "https://www.threads.com/@hi.beambeam/post/DhcseHilrV3": {
         "at": "2026-12-27T20:07:10+09:00",
         "text": "축의금 회식 같은 애매한 거 투표하는 계정이야ㅎ 스하리 남길게 반하리 와줘"
+      },
+      "https://www.threads.com/@_nnit__/post/DhheWt1FJDW": {
+        "at": "2026-12-29T23:17:00+09:00",
+        "text": "맞팔하다 현타 오는 마음 뭔지 알지ㅠ 스하리 두고 갈게"
       }
     },
     "followed": {
@@ -732,7 +798,7 @@
       "searry3377": {
         "at": "2026-12-18T20:55:00+09:00",
         "from": "https://www.threads.com/@4panel_stock/post/DhFSgYQGIs9",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-29T23:55:00+09:00"
       },
       "hyundai_pyo": {
         "at": "2026-12-18T20:55:00+09:00",
@@ -777,7 +843,7 @@
       "son_glass__": {
         "at": "2026-12-18T20:35:00+09:00",
         "from": "https://www.threads.com/@sophiayoga_official/post/DhFfR8zExIS",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-29T23:55:00+09:00"
       },
       "gomsoba": {
         "at": "2026-12-18T20:35:00+09:00",
@@ -1242,7 +1308,7 @@
       "suan.daily": {
         "at": "2026-12-25T20:24:05+09:00",
         "from": "https://www.threads.com/@ddaesan/post/DhWVZxNAZwi",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-29T23:55:00+09:00"
       },
       "reich.1702": {
         "at": "2026-12-25T20:25:31+09:00",
@@ -1312,12 +1378,12 @@
       "soniatour": {
         "at": "2026-12-27T20:07:52+09:00",
         "from": "https://www.threads.com/@hi.beambeam/post/DhcseHilrV3",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-29T23:55:00+09:00"
       },
       "dmoke_official": {
         "at": "2026-12-27T20:09:43+09:00",
         "from": "https://www.threads.com/@hi.beambeam/post/DhcseHilrV3",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-29T23:55:00+09:00"
       },
       "a_farmers_table": {
         "at": "2026-12-27T20:11:30+09:00",
@@ -1327,7 +1393,7 @@
       "visual_jeojang": {
         "at": "2026-12-27T20:12:49+09:00",
         "from": "https://www.threads.com/@hi.beambeam/post/DhcseHilrV3",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-29T23:55:00+09:00"
       },
       "ice_latto_": {
         "at": "2026-12-27T20:19:46+09:00",
@@ -1337,6 +1403,66 @@
       "yjh_100_": {
         "at": "2026-12-27T20:21:27+09:00",
         "from": "https://www.threads.com/@sophiayoga_official/post/DhcsKDYm5Zx",
+        "followed_back_at": null
+      },
+      "_nnit__": {
+        "at": "2026-12-29T23:18:00+09:00",
+        "from": "https://www.threads.com/@_nnit__/post/DhheWt1FJDW",
+        "followed_back_at": null
+      },
+      "chahy1237": {
+        "at": "2026-12-29T23:21:00+09:00",
+        "from": "https://www.threads.com/@_nnit__/post/DhheWt1FJDW",
+        "followed_back_at": null
+      },
+      "gyeong2log": {
+        "at": "2026-12-29T23:23:00+09:00",
+        "from": "https://www.threads.com/@_nnit__/post/DhheWt1FJDW",
+        "followed_back_at": null
+      },
+      "aimami_mi": {
+        "at": "2026-12-29T23:25:00+09:00",
+        "from": "https://www.threads.com/@_nnit__/post/DhheWt1FJDW",
+        "followed_back_at": null
+      },
+      "chun.kang": {
+        "at": "2026-12-29T23:27:00+09:00",
+        "from": "https://www.threads.com/@_nnit__/post/DhheWt1FJDW",
+        "followed_back_at": null
+      },
+      "sangsanghama": {
+        "at": "2026-12-29T23:33:00+09:00",
+        "from": "https://www.threads.com/@_nnit__/post/DhheWt1FJDW",
+        "followed_back_at": null
+      },
+      "mjk_619": {
+        "at": "2026-12-29T23:35:00+09:00",
+        "from": "https://www.threads.com/@_nnit__/post/DhheWt1FJDW",
+        "followed_back_at": null
+      },
+      "pkmpkm0558": {
+        "at": "2026-12-29T23:37:00+09:00",
+        "from": "https://www.threads.com/@_nnit__/post/DhheWt1FJDW",
+        "followed_back_at": null
+      },
+      "cjstk318": {
+        "at": "2026-12-29T23:38:00+09:00",
+        "from": "https://www.threads.com/@_nnit__/post/DhheWt1FJDW",
+        "followed_back_at": null
+      },
+      "elegance.zin": {
+        "at": "2026-12-29T23:40:00+09:00",
+        "from": "https://www.threads.com/@_nnit__/post/DhheWt1FJDW",
+        "followed_back_at": null
+      },
+      "itzy_write": {
+        "at": "2026-12-29T23:46:00+09:00",
+        "from": "https://www.threads.com/@_nnit__/post/DhheWt1FJDW",
+        "followed_back_at": null
+      },
+      "ggomi_250416": {
+        "at": "2026-12-29T23:50:00+09:00",
+        "from": "https://www.threads.com/@_nnit__/post/DhheWt1FJDW",
         "followed_back_at": null
       }
     }
