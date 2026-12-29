@@ -1,0 +1,293 @@
+{
+  "id": "infobay/2026-12-29-parents-first-greeting-gift-budget-2026",
+  "site": "infobay",
+  "title": "부모님 인사 선물 15만원, 결혼 얘기 전엔 과할 수 있어요",
+  "status": "draft",
+  "rewrite_of": null,
+  "created_at": "2026-12-29T20:19+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "부모님인사선물",
+    "sub": [
+      "여자친구부모님첫인사선물",
+      "시부모님첫인사선물",
+      "떡선물",
+      "상견례선물추천"
+    ]
+  },
+  "brief": {
+    "reader": "여자친구·남자친구 부모님께 처음 인사드리러 가는데 선물 금액과 품목이 막막한 20~30대",
+    "question": "부모님 첫인사 선물은 얼마짜리가 적당하고, 결혼 얘기 전에 15만 원은 과한가?",
+    "answer": "안내글 기준으로 결혼 확정 전 첫인사는 5만~10만 원대 먹거리가 무난하고, 15만 원 이상은 확정 뒤 정식 인사 쪽이에요. 다만 공식 기준은 없어요.",
+    "out_of_scope": "어버이날·생신 선물, 명품·가전 추천, 상견례 식사 예절과 복장",
+    "next_action": "주문 전에 여자친구(남자친구)에게 부모님이 못 드시는 음식과 복용 약이 있는지 한 줄 물어보기"
+  },
+  "why_this_topic": "메인 키워드 '부모님인사선물' 월 검색 770회, 최근 2주 +9%(데이터랩). 후보 중 가장 위에 있고 오르는 중이에요. 같은 목록의 '여자친구부모님첫인사선물'(월 1,270회, -7%)·'시부모님첫인사선물'(월 270회, +34%)·'떡선물'(월 1,620회, +3%)·'상견례선물추천'(월 2,010회, -22%)은 소제목에 녹였어요. 연말 연관 검색이 7일 전보다 +30%, 설날 연관 검색이 월 107,900회라 새해 인사 시즌에 맞아요. 이웃·주거는 막힌 갈래라 피했고, 최근 11편에 없던 가족·연애 갈래예요. 승인 대기 중인 축의금·하객 블라우스 글과도 다른 주제예요.",
+  "reader_research": {
+    "questions": [
+      "여자친구 부모님 첫인사 선물 뭐가 좋을까요? (결혼 전제로 만나는 경우)",
+      "부모님이 집에서 밥을 준비해 주신다는데 빈손으로 가도 되나요?",
+      "첫인사 선물 예산은 얼마가 적당한가요?"
+    ],
+    "reviews": [
+      "잘 된 점: 한 Q&A 답변자는 첫 만남이라 떡이 제일 무난하다고 생각해서 팥떡을 해 갔다고 적었어요 (a-ha 질문 답변)",
+      "실패한 점: 부피 큰 안마기를 선물했다가 사용법이 어렵고 자리만 차지한다는 말을 듣고 처분했다는 후기가 있어요. 취향·사용법에서 걸린 사례예요 (어버이날 선물 후기 블로그 ragarora)"
+    ],
+    "issue": "연말에 새해 설 연휴가 가까워지는 시기라 첫인사·상견례 선물 검색이 이어져요 (설날 연관 검색 월 107,900회, '연말' 연관 검색 7일 전 대비 +30%)"
+  },
+  "title_candidates": [
+    {
+      "title": "부모님 인사 선물 15만원, 결혼 얘기 전엔 과할 수 있어요",
+      "pattern": "반전",
+      "score": 9
+    },
+    {
+      "title": "부모님 인사 선물, 안내글마다 3만원부터 15만원까지 갈려요",
+      "pattern": "숫자·기준",
+      "score": 8
+    },
+    {
+      "title": "부모님 인사 선물 한쪽만 비싸면, 양가 오해로 번질 수 있어요",
+      "pattern": "실수·손해",
+      "score": 7
+    },
+    {
+      "title": "부모님 인사 선물, 한우 한 상자가 과일 바구니와 비교될 때",
+      "pattern": "짜증 장면",
+      "score": 7
+    },
+    {
+      "title": "부모님 인사 선물 한우 vs 과일, 확정 전엔 어느 쪽이 맞나",
+      "pattern": "비교",
+      "score": 7
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "부모님 인사 선물 15만원, 결혼 얘기 전엔 과할 수 있어요",
+      "before_score": 8,
+      "best": "부모님 인사 선물, 안내글마다 3만원부터 15만원까지 갈려요",
+      "best_score": 9,
+      "scores": [
+        {
+          "title": "부모님 인사 선물 15만원, 결혼 얘기 전엔 과할 수 있어요",
+          "score": 8
+        },
+        {
+          "title": "부모님 인사 선물, 안내글마다 3만원부터 15만원까지 갈려요",
+          "score": 9
+        },
+        {
+          "title": "부모님 인사 선물 한쪽만 비싸면, 양가 오해로 번질 수 있어요",
+          "score": 7
+        },
+        {
+          "title": "부모님 인사 선물, 한우 한 상자가 과일 바구니와 비교될 때",
+          "score": 8
+        },
+        {
+          "title": "부모님 인사 선물 한우 vs 과일, 확정 전엔 어느 쪽이 맞나",
+          "score": 8
+        }
+      ]
+    },
+    "hook": {
+      "before": "첫인사 선물 15만원, 과한 거야 성의야?",
+      "before_score": 8,
+      "best": "여친 부모님 현관 앞에서 한우냐 과일이냐 고민해 봤어?",
+      "best_score": 9
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 제목은 '추천 7가지·고르는 방법·총정리'처럼 품목 나열형이 공통이에요 / 우리는 '결혼 확정 전 15만원' 같은 단계별 금액 갈림과 양가 균형 손해 장면, 글마다 다른 기준을 한 표로 비교해서 가요.",
+  "meta_description": "첫인사 선물 안내글을 비교했더니 확정 전 5만~10만 원대, 확정 뒤 15만 원 이상으로 갈렸어요. 품목별 가격대, 양가 균형, 알레르기·복용 약 체크까지 담았어요.",
+  "hero_prompt": "Candid smartphone snapshot of a young man in a winter coat seen from behind, holding a wrapped fruit gift box in an apartment hallway in front of a door in Korea, slightly off-center framing, mixed real lighting, ordinary clutter like shoes and a stroller nearby, face not visible, not a stock photo, no glossy CGI look, no text",
+  "thumb_text": "",
+  "category": "가정/가족",
+  "kind": "",
+  "summary": [],
+  "conclusion": "",
+  "term_def": "",
+  "poll_statement": "",
+  "opinion": "",
+  "photos": [
+    {
+      "file": "photo1.jpg",
+      "alt": "아파트 현관 신발장 위에 놓인 과일 선물 상자와 보자기로 싼 떡 상자",
+      "prompt": "Candid smartphone snapshot of a boxed fruit gift set and a rice cake box wrapped in cloth sitting on a shoe cabinet near an apartment entrance in Korea, slightly off-center framing, mixed indoor lighting, ordinary clutter like slippers and an umbrella, not a stock photo, no glossy CGI look, no text"
+    },
+    {
+      "file": "photo2.jpg",
+      "alt": "백화점 선물 코너에 진열된 한과와 차 선물 세트",
+      "prompt": "Candid smartphone snapshot of boxed traditional Korean sweets and tea gift sets on a department store gift counter in Korea, shoppers blurred in the background, taken casually from a few steps away, slightly off-center framing, mixed real lighting, faces not in close-up, not a stock photo, no glossy CGI look, no text"
+    }
+  ],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "여자친구 부모님 첫인사, 선물·복장·대화 준비 : 결혼준비 가이드",
+      "url": "https://gongysd.com/wedding-notion/?bmode=view&idx=174527726"
+    },
+    {
+      "title": "결혼 전 양가 부모님 첫인사 선물 센스있는 대화 예절 : 결혼준비 가이드",
+      "url": "https://gongysd.com/wedding-notion/?bmode=view&idx=167990236"
+    },
+    {
+      "title": "부모님 명절 선물 가격대별 고르는 법 완벽 정리",
+      "url": "https://www.sano.co.kr/%EB%B6%80%EB%AA%A8%EB%8B%98-%EB%AA%85%EC%A0%88-%EC%84%A0%EB%AC%BC-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EB%B2%95-%EC%99%84%EB%B2%BD-%EC%A0%95%EB%A6%AC"
+    },
+    {
+      "title": "상견례선물 고르는 방법, 부담 없이 예의 갖추려면 이렇게 준비하세요",
+      "url": "https://glpage.com/2595"
+    },
+    {
+      "title": "상견례선물 고르는 방법, 부담 없이 예의 갖추려면 이렇게",
+      "url": "https://mintcare.kr/1326"
+    },
+    {
+      "title": "상견례선물 고르는 방법, 부담 없이 예의 지키려면 이렇게 준비하세요",
+      "url": "https://mintcare.kr/622"
+    },
+    {
+      "title": "상견례선물 고르는 방법, 부담 없이 센스 챙기려면 이렇게",
+      "url": "http://nantena.net/2321"
+    },
+    {
+      "title": "한과선물세트 가격대별 추천과 사전예약 할인 비교",
+      "url": "https://mimmi.co.kr/%ED%95%9C%EA%B3%BC%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8-%EA%B0%80%EA%B2%A9%EB%8C%80%EB%B3%84-%EC%B6%94%EC%B2%9C/"
+    },
+    {
+      "title": "여자친구 부모님 첫인사 꽃, 장소와 예산별 추천과 카드 문구",
+      "url": "https://bluhen.kr/blog/partners-parents-flower-gift"
+    },
+    {
+      "title": "결혼전제로 만나는 여친 부모님 첫인사 선물 뭐가 좋을까요??? (a-ha Q&A)",
+      "url": "https://www.a-ha.io/questions/476f70b27238197bbf22a0edb9858f28"
+    },
+    {
+      "title": "상견례 선물 온라인 구매법｜7가지 후보와 배송 전 체크리스트",
+      "url": "https://ktrend.co.kr/%EC%83%81%EA%B2%AC%EB%A1%80-%EC%84%A0%EB%AC%BC-7%EA%B3%B3-%EC%B6%94%EC%B2%9C-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EB%A7%A4%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC/"
+    },
+    {
+      "title": "상견례 선물 추천, 처음 만나는 자리에서 센스 있게 준비하는 법",
+      "url": "https://avodoliving.com/57"
+    },
+    {
+      "title": "시부모님 선물 추천 5가지, 실패하는 3가지부터",
+      "url": "https://sakamaka.kr/articles/parents-in-law-gift-daughter-in-law-real-picks-2026"
+    },
+    {
+      "title": "어버이날 선물 고민 끝, 부모님 속마음 통계와 예산별 추천 리스트",
+      "url": "https://www.ragarora.com/2026/04/blog-post_27.html"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "appblog",
+  "instagram": {
+    "framework": "순서형",
+    "ending": "저장",
+    "cover_hooks": [
+      "부모님 인사 선물\n확정 전 15만원?",
+      "첫인사 선물 한쪽만 비싸면\n양가 오해 생겨요",
+      "빈손은 민망하고\n한우는 부담이면?"
+    ],
+    "caption": "빈손은 어색하고 한우는 부담스러울 때, 뭘 들고 가요?\n\n공개된 안내글을 비교해 보니 결혼 얘기 확정 전 첫인사는 5~10만 원대, 확정 뒤 정식 인사는 15만 원 이상이 많았어요. 모두 안내글에서 가져온 숫자라 공식 기준은 없어요.\n견과·밀·대두 같은 알레르기 원재료와 복용 약은 사기 전에 확인하고, 양가에 드릴 땐 품목·가격·포장을 비슷하게 맞추라는 안내가 많았어요.\n\n주문 버튼 누르기 전에 이 카드부터 다시 열어 보게 저장해 둬요.\n갈리는 상식 #25\n#생활상식 #부모님인사선물 #첫인사선물 #상견례선물"
+  },
+  "threads": {
+    "style": "편 가르기",
+    "hooks": [
+      "첫인사 선물 15만원, 과한 거야 성의야?",
+      "여친 부모님 현관 앞에서 한우냐 과일이냐 고민해 봤어?",
+      "첫인사 선물, 한우 15만원 vs 과일 5만원"
+    ],
+    "posts": [
+      "첫인사 선물 15만원, 과한 거야 성의야?\n결혼 얘기도 안 나왔는데 한우 세트 들고 가는 사람 vs 5만원 과일 상자 들고 가는 사람.\n난 과일 쪽이 마음 편할 것 같아.\nA파 한우 15만원, B파 과일 5만원. 너는 어느 쪽 들고 가?",
+      "안내글 기준으로 보면 이래.\n1. 결혼 얘기 확정 전 첫인사는 5~10만 원대, 확정 뒤 정식 인사는 15만 원 이상이 많대\n2. 집에서 밥 차려 주시면 5~7만 원대 과일 상자나 떡 세트면 충분하다는 글도 있어\n3. 양가에 드릴 땐 한쪽만 비싸면 오해 생길 수 있대\n공식 기준은 아니고 블로그 안내글이야.",
+      "복용 약이랑 알레르기는 사기 전에 물어보는 게 안전하대. 품목별 가격표랑 체크리스트는 여기 정리했어 {LINK}"
+    ],
+    "topic_tag": "결혼준비"
+  },
+  "revision": 2,
+  "korean_check": {
+    "blog": {
+      "grade": "A",
+      "score": 10.0,
+      "left": []
+    },
+    "sns": {
+      "스레드1": "A",
+      "스레드2": "A",
+      "스레드3": "A",
+      "인스타": "A"
+    }
+  },
+  "factcheck": {
+    "checked": 16,
+    "missing": [],
+    "at": "2026-12-29T20:19+09:00"
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-29T20:19+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-29T20:17+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자) → N자 줄여서 N자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기",
+      "text": "블로그: 글자 수 3745자 (기준 1,500~3,200자) → 695자 줄여서 3,050자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기"
+    },
+    {
+      "at": "2026-12-29T20:17+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 1장: 아래 빈 공간 큼 (488px)"
+    },
+    {
+      "at": "2026-12-29T20:17+09:00",
+      "kind": "카드: N장: 아래 빈 공간 큼 (Npx)",
+      "text": "카드: 7장: 아래 빈 공간 큼 (517px)"
+    },
+    {
+      "at": "2026-12-29T20:18+09:00",
+      "kind": "카드: N장과 N장: N단계 목록(확정 전 N~N만 원대 / 확정 뒤 N만 원 이상 / 연애 초반 N만 원 안팎)이 같은 내용과 같은 형태로 반복돼요. N장에서 새로 알려 주는 정보가 없어요.",
+      "text": "카드: 1장과 3장: 3단계 목록(확정 전 5~10만 원대 / 확정 뒤 15만 원 이상 / 연애 초반 3만 원 안팎)이 같은 내용과 같은 형태로 반복돼요. 3장에서 새로 알려 주는 정보가 없어요."
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 18354,
+        "output_tokens": 9089,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.0064
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 492852,
+        "output_tokens": 90177,
+        "web_searches": 12,
+        "calls": 11,
+        "usd": 2.0075
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 3,
+        "usd": 0.201
+      }
+    },
+    "usd": 2.2149,
+    "claude_usd": 1.6086,
+    "google_usd": 0.201,
+    "other_usd": 0.0,
+    "google_krw": 281,
+    "total_usd": 2.2149,
+    "total_krw": 3100,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
