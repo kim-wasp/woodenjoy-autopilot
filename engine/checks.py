@@ -148,8 +148,9 @@ def check(site, post, article_md=None):
             tgt = f"{n - hi + 150:,}자 줄여서 {hi - 150:,}자 안팎으로" if n > hi else f"{lo - n + 150:,}자 늘려서 {lo + 150:,}자 안팎으로"
             issues.append(f"블로그: 글자 수 {n}자 (기준 {lo:,}~{hi:,}자) → {tgt}. 표와 목록은 그대로 두고 문단 문장만 고치기")
         h2 = len(re.findall(r"^## ", md, re.M))
-        if h2 < 3:
-            issues.append(f"블로그: 소제목(##)이 {h2}개 (3개 이상)")
+        need_h2 = rules.get("min_h2", 3)  # 12/30: 품질 규칙(quality) 사이트는 1개만 있으면 돼요
+        if h2 < need_h2:
+            issues.append(f"블로그: 소제목(##)이 {h2}개 ({need_h2}개 이상)")
         if rules.get("require_table", True) and not re.search(r"^\|.*\|$", md, re.M):
             issues.append("블로그: 표가 없어요")
         static = site["blog"]["platform"] == "static"
@@ -157,7 +158,7 @@ def check(site, post, article_md=None):
             # 짧은 글 형식: 한 줄 결론, 핵심은 짧게, 나머지는 '더 자세히'로
             if not post.get("conclusion"):
                 issues.append("블로그: 한 줄 결론(conclusion)이 없어요")
-            if not re.search(r"^## 더 자세히", md, re.M):
+            if rules.get("require_detail", True) and not re.search(r"^## 더 자세히", md, re.M):
                 issues.append("블로그: '## 더 자세히' 칸이 없어요")
             core = plain(re.split(r"^## (?:편집자 생각|더 자세히)", md, maxsplit=1, flags=re.M)[0])
             core_n = len(re.sub(r"\s+", " ", core).strip())

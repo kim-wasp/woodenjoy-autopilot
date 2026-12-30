@@ -69,6 +69,9 @@ def due_slots(site, st):
     done = set((st.get(site["id"]) or {}).get("slots_done", []))
     out = []
     mine_t = cfg.get("mine_times", []) if pending_topic(site["id"]) else []  # 글감이 있을 때만 도는 차례
+    import quality
+    if mine_t and quality.sns_full(site, now):
+        mine_t = []  # 12/30 사장님: SNS 주 2회. 이번 주를 다 썼으면 글감은 남겨 두고 다음 주에
     for t in cfg.get("times", ["21:30"]) + cfg.get("cp_times", []) + mine_t:
         hh, mm = map(int, t.split(":"))
         if (now.hour, now.minute) >= (hh, mm) and f"{today} {t}" not in done and now.hour - hh < 3:
@@ -78,6 +81,7 @@ def due_slots(site, st):
 
 def make(site, st):
     from generate import THREADS_GUIDE, site_profile, th_problems, threads_hook_block, published_posts
+    import quality
     rec = st.get(site["id"]) or {}
     hist = rec.get("history", [])[-12:]
     used = [h.get("kind") for h in hist[-3:]]
@@ -98,7 +102,7 @@ def make(site, st):
     titles = [x["title"] for x in published_posts(site["id"])][-15:]
     prompt = "\n\n".join([
         f"[사이트]\n{site_profile(site)}", f"[지금] {now_kst():%Y-%m-%d %H:%M}",
-        THREADS_GUIDE, skills.block("threads-kr"), threads_hook_block(site),
+        *([quality.threads_block(site)] if quality.on(site) else [THREADS_GUIDE, skills.block("threads-kr"), threads_hook_block(site)]),
         f"[이번 글 종류: {kind}]\n{KINDS[kind]}", HUMAN,
         (f"[사장님 글감 — 사장님이 직접 적은 말]\n{mine['text']}" if mine else ""),
         "[사장님 실제 이야기 — 1인칭으로 쓸 수 있는 건 이것뿐]\n" + (exp.strip() or "(없음)"),
