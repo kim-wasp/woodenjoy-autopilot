@@ -290,5 +290,10 @@
     "total_krw": 2690,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-28T10:32+09:00"
+  "approved_at": "2026-12-28T10:32+09:00",
+  "published": {
+    "blog": "post_e7e7d2c77f17b6af",
+    "blog_url": null,
+    "blog_at": "2026-12-31T08:33:39+09:00"
+  }
 }
