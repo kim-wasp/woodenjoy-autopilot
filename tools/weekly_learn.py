@@ -133,6 +133,9 @@ def main(force=False):
         except Exception as e:  # noqa: BLE001
             log(f"[{sid}] 스레드 성적 못 읽음: {str(e)[:100]}")
             th = []
+        if site.get("quality"):  # 12/30: 스하리 품앗이 글은 글이 좋아서 숫자가 나온 게 아니라서 배울 거리에서 빼요
+            import quality
+            th = [x for x in th if not quality.SHARI.search(x["first"])]
         gs = gsc_stats(sid)
         fol = followers(site) if (site.get("threads") or {}).get("enabled") else None
         res = learn(site, th, gs, fol)

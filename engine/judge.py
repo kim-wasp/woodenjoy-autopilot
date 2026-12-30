@@ -32,6 +32,23 @@ RUBRIC = """[제목 채점표, 10점]
 4. 사람이 폰으로 쓴 말투인가, AI 티(꿀팁, 정리, ~하는 법, 대구 뒤집기)가 없나 (0~2)"""
 
 
+# 12/30 사장님 확정: 숫자를 많이 넣을수록 점수가 올라 뜻이 안 통하는 제목이 뽑혔어요(12월 7편) → 새 품질 규칙 사이트는 이 표로
+_A, _B = RUBRIC.split("[스레드 첫 줄 채점표, 10점]")
+RUBRIC_Q = """[제목 채점표, 10점]
+먼저: 소리 내 한 번 읽고 무슨 글인지 바로 알 수 있나. 못 알아듣겠으면 다른 점수와 상관없이 0점이고 탈락
+1. 사람들이 검색창에 치는 말이 맨 앞에 그대로 있나 (0~2)
+2. 뒤에 긴장감이 하나만 있나: 손해, 반전, 갈등, 진짜 궁금한 질문 중 하나 (0~3). 사건, 이름, 숫자를 여러 개 이어 붙였으면 0
+3. 답을 다 말하지 않아 누를 이유가 남나 (0~2)
+4. 친구에게 말하듯 자연스러운 한국어인가. 조사가 빠지거나 명사만 늘어놓지 않았나 (0~1)
+5. 본문이 실제로 답하는 내용인가, 과장이나 공포 조장이 없나 (0~2). 본문에 없는 약속이면 0점이고 탈락
+숫자는 많아야 하나, 길이는 25~40자. 숫자가 둘 이상이거나 길이를 벗어나면 6점을 넘기지 않아요
+[스레드 첫 줄 채점표, 10점]""" + _B
+
+
+def rubric(site):
+    return RUBRIC_Q if site.get("quality") else RUBRIC
+
+
 def _ask(prompt):
     return llm.ask_json("너는 한국 블로그·스레드 글의 제목만 냉정하게 채점하는 편집장이야. 쓴 사람 편을 들지 마. JSON만 출력해.",
                         prompt, model=JUDGE_MODEL, web_search=False, max_tokens=3000, mock_name="judge")
@@ -46,8 +63,9 @@ def judge(site, res):
     first = ((th.get("posts") or [""])[0] or "").split("\n")[0]
     hooks = ([first] if first else []) + [h for h in th.get("hooks") or [] if h and h != first]
     body = (res.get("article_md") or "")[:2500]
-    limit = "30~40자(네이버 블로그)" if (site.get("blog") or {}).get("platform") == "naver" else "25~45자(웹사이트)"
-    prompt = f"""{RUBRIC}
+    q2 = bool(site.get("quality"))
+    limit = "25~40자" if q2 else "30~40자(네이버 블로그)" if (site.get("blog") or {}).get("platform") == "naver" else "25~45자(웹사이트)"
+    prompt = f"""{rubric(site)}
 
 [사이트] {site.get('name')} / 제목 길이 기준 {limit}
 [본문 앞부분 — 사실은 여기 있는 것만]
@@ -70,10 +88,14 @@ def judge(site, res):
     pool = [(titles[x["i"]], x.get("score", 0)) for x in j.get("titles") or [] if isinstance(x.get("i"), int) and 0 <= x["i"] < len(titles)]
     pool += [(x["title"], x.get("score", 0)) for x in j.get("title_rewrites") or [] if x.get("title")]
     cur = next((s for t, s in pool if t == res["title"]), 0)
+    if q2 and pool:  # 코드로 잴 수 있는 기준(길이, 숫자, 찾는 말)을 어긴 후보로는 바꾸지 않아요
+        import quality
+        ok = [x for x in pool if not [i for i in quality.rule_issues(site, {"title": x[0], "keywords": res.get("keywords")}, None) if i.startswith("제목")]]
+        pool = ok or pool
     best = max(pool, key=lambda x: x[1]) if pool else (res["title"], cur)
     rec["title"] = {"before": res["title"], "before_score": cur, "best": best[0], "best_score": best[1],
                     "scores": [{"title": t, "score": s} for t, s in pool]}
-    if (site.get("_experiment") or {}).get("title"):
+    if (site.get("_experiment") or {}).get("title") and not (q2 and cur < 5):
         log(f"  채점관: 실험 글이라 제목은 그대로 둬요 ({cur}점)")  # 실험을 채점관이 지우면 비교가 안 돼요
     elif best[1] >= 7 and best[1] > cur + 1 and best[0] != res["title"]:
         log(f"  채점관: 제목 바꿈 ({cur}점 → {best[1]}점) {res['title']} → {best[0]}")
@@ -101,9 +123,12 @@ def judge_hook(site, posts, hooks, context=""):
     """수다 글(threads_extra)용: 본문 첫 줄만 채점해서 필요하면 바꿔요. (posts, 기록)"""
     if os.environ.get("MOCK_LLM") or not posts:
         return posts, None
+    import checks
+    posts = [checks.drop_score(posts[0])] + list(posts[1:])
+    hooks = [checks.drop_score(h) for h in hooks or [] if h]
     first = posts[0].split("\n")[0]
     cands = [first] + [h for h in hooks or [] if h and h != first]
-    prompt = f"""{RUBRIC}
+    prompt = f"""{rubric(site)}
 
 [사이트] {site.get('name')}
 [글 전체]

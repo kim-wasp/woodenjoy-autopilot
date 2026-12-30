@@ -72,6 +72,25 @@ def recent_titles(site_id, n=20):
     return [t for t in out if t]
 
 
+def waiting_titles(site_id):
+    """승인 대기 중인 글(PR 가지)의 제목. 12/31: 승인 전 글은 main 에 없어서 겹침 확인이 못 봤고, 같은 한파 속보가 두 번 만들어졌어요"""
+    import subprocess
+    run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, timeout=90).stdout  # noqa: E731
+    out = []
+    try:
+        run("fetch", "-q", "origin", f"+refs/heads/studio/{site_id}/*:refs/remotes/origin/studio/{site_id}/*")
+        for ref in run("for-each-ref", "--format=%(refname)", f"refs/remotes/origin/studio/{site_id}").split():
+            folder = ref.split("/studio/", 1)[1]
+            if folder.split("/")[-1][:10] < (now_kst() - timedelta(days=7)).strftime("%Y-%m-%d"):
+                continue
+            raw = run("show", f"{ref}:content/{folder}/post.json")
+            if raw:
+                out.append(json.loads(raw).get("title", ""))
+    except Exception as e:  # noqa: BLE001
+        log(f"  승인 대기 글 확인 실패: {e}")
+    return [t for t in out if t]
+
+
 def published_links(site_id, n=25):
     out = []
     for d in post_dirs(site_id)[-n:]:
@@ -82,7 +101,7 @@ def published_links(site_id, n=25):
     return out
 
 
-def pick(site, rows, seen):
+def pick(site, rows, seen, done=()):
     rows = [r for r in rows if _key(r["key"]) not in seen]
     if not rows:
         return None
@@ -90,7 +109,7 @@ def pick(site, rows, seen):
     prompt = "\n\n".join([x for x in [
         f"[사이트]\n{site_profile(site)}",
         f"[지금] {now_kst():%Y-%m-%d %H:%M}",
-        "[최근에 쓴 글 제목 (같은 이슈는 다시 고르지 않아요)]\n" + "\n".join(recent_titles(site["id"])),
+        "[최근에 쓴 글 제목 (같은 이슈는 다시 고르지 않아요)]\n" + "\n".join(done or recent_titles(site["id"])),
         topic_balance_block(site["id"]),
         "[지금 뜨는 것들]\n" + "\n".join(f"{r['id']} [{r['kind']}] {r['text']}" for r in rows[:80]),
         "이 사이트의 스레드 계정이 지금 바로 올리면 사람들이 멈춰서 한마디 하고 싶어질 이슈 하나를 골라요.\n"
@@ -164,7 +183,10 @@ def watch(only=None):
         if tl is None:
             tl = trends.google_trends()
         rows = candidates(site, tl)
-        res = pick(site, rows, s["seen"])
+        # 이미 올렸거나, 승인을 기다리거나, 최근에 만든 이야기 (버린 것도 다시 만들지 않게 기록으로도 봐요)
+        s["topics"] = [t for t in s.get("topics", []) if t.get("at", "") > cut]
+        done = recent_titles(sid) + waiting_titles(sid) + [t["title"] for t in s["topics"]]
+        res = pick(site, rows, s["seen"], done)
         if not res:
             log(f"[{sid}] 새 이슈 없음")
             continue
@@ -186,6 +208,14 @@ def watch(only=None):
             log(f"[{sid}] 사실 확인이 안 돼서 버려요: {w.get('title')}")
             save_json(STATE, st)
             continue
+        title = w.get("title") or p.get("keyword") or ""
+        dup = next((t for t in done if __import__("checks").same_story(title, t)), None)
+        if dup:
+            log(f"[{sid}] 같은 이야기라서 버려요: {title} ↔ {dup}")
+            save_json(STATE, st)
+            continue
+        w["posts"][0] = __import__("checks").drop_score(w["posts"][0])
+        s["topics"].append({"at": now.isoformat(timespec="minutes"), "title": title})
         d = ROOT / "content" / sid / f"{now:%Y-%m-%d}-issue-{now:%H%M}"
         d.mkdir(parents=True, exist_ok=True)
         post = {"site": sid, "title": "⚡ " + (w.get("title") or p.get("keyword")), "status": "draft", "rush": True,
