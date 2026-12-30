@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-29T20:03+09:00",
+  "updated": "2026-12-31T07:38+09:00",
   "items": [
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-01-wedding-guest-blouse-white-etiquette-2026",
+      "title": "하객블라우스 흰색 괜찮을까? 민폐 1위는 흰 원피스 25.5%",
+      "platform": "instagram",
+      "at": "2026-12-02T21:02:59+09:00",
+      "state": "done",
+      "url": null
+    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1837,8 +1847,9 @@
       "dir": "content/woodenjoy/2026-12-23-home-electric-screwdriver-3-6v-vs-12v",
       "title": "가정용 전동드라이버 3.6V vs 12V, 5Nm는 선반에서 멈춰요",
       "platform": "instagram",
-      "at": "2026-12-29T21:00+09:00",
-      "state": "planned"
+      "at": "2026-12-29T21:04:23+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "forsmartlife",
@@ -1846,8 +1857,9 @@
       "dir": "content/forsmartlife/2026-12-28-norovirus-hand-sanitizer-vs-soap-handwashing",
       "title": "노로바이러스 손소독제 바르고 끝? 질병청 기준은 비누 30초",
       "platform": "blog",
-      "at": "2026-12-30T07:00+09:00",
-      "state": "planned"
+      "at": "2026-12-30T07:02:24+09:00",
+      "state": "done",
+      "url": "https://forsmartlife.com/norovirus-hand-sanitizer-vs-soap-handwashing/"
     },
     {
       "site": "infobay",
@@ -1855,8 +1867,9 @@
       "dir": "content/infobay/2026-12-27-new-year-deokdam-sebae-greeting-order-2027",
       "title": "새해덕담 '건강하세요', 어른께 하면 결례? 국어원 안내도 갈려요",
       "platform": "blog",
-      "at": "2026-12-30T07:00+09:00",
-      "state": "planned"
+      "at": "2026-12-30T07:02:28+09:00",
+      "state": "done",
+      "url": "https://myinfobay.com/blog/new-year-deokdam-sebae-greeting-order-2027"
     },
     {
       "site": "woodenjoy",
@@ -1864,35 +1877,9 @@
       "dir": "content/woodenjoy/2026-12-24-closet-moisture-absorber-buying-guide",
       "title": "옷장 습기제거제, 다 찬 통 하나 쏟으면 가죽 가방이 굳어요",
       "platform": "blog",
-      "at": "2026-12-30T08:00+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-22-lent-money-recovery-no-promissory-note-2026",
-      "title": "빌려준 돈 받는법, 차용증 없어도 되는데 내용증명은 6개월 함정",
-      "platform": "threads",
-      "at": "2026-12-30T12:30+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-15-door-noise-gap-seal-buying-guide",
-      "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
-      "platform": "threads",
-      "at": "2026-12-30T12:30+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-27-new-year-deokdam-sebae-greeting-order-2027",
-      "title": "새해덕담 '건강하세요', 어른께 하면 결례? 국어원 안내도 갈려요",
-      "platform": "instagram",
-      "at": "2026-12-30T21:00+09:00",
-      "state": "planned"
+      "at": "2026-12-30T10:19:44+09:00",
+      "state": "done",
+      "url": "https://blog.naver.com/cafe_peanut/224536361501"
     },
     {
       "site": "woodenjoy",
@@ -1900,8 +1887,9 @@
       "dir": "content/woodenjoy/2026-12-24-closet-moisture-absorber-buying-guide",
       "title": "옷장 습기제거제, 다 찬 통 하나 쏟으면 가죽 가방이 굳어요",
       "platform": "instagram",
-      "at": "2026-12-30T21:00+09:00",
-      "state": "planned"
+      "at": "2026-12-30T21:03:59+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "woodenjoy",
@@ -1915,8 +1903,8 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-17-wallpaper-mold-prevention-spray-vs-paint",
-      "title": "벽지 곰팡이 방지제, 닦자마자 뿌리면 3천원도 아까운 이유",
+      "dir": "content/woodenjoy/2026-12-15-door-noise-gap-seal-buying-guide",
+      "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
       "platform": "threads",
       "at": "2026-12-31T12:30+09:00",
       "state": "planned"
@@ -1933,8 +1921,17 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-24-baby-mat-recommend-floor-noise-kca-test-2026",
-      "title": "아기매트 추천, 값은 2배 넘게 달라도 뛰는 소리는 4~5dB만 줄어요",
+      "dir": "content/infobay/2026-12-27-new-year-deokdam-sebae-greeting-order-2027",
+      "title": "새해덕담 '건강하세요', 어른께 하면 결례? 국어원 안내도 갈려요",
+      "platform": "threads",
+      "at": "2027-01-01T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-17-wallpaper-mold-prevention-spray-vs-paint",
+      "title": "벽지 곰팡이 방지제, 닦자마자 뿌리면 3천원도 아까운 이유",
       "platform": "threads",
       "at": "2027-01-01T12:30+09:00",
       "state": "planned"
@@ -1945,16 +1942,16 @@
       "dir": "content/woodenjoy/2026-12-20-laundry-room-mold-removal-citric-acid-gel",
       "title": "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요",
       "platform": "threads",
-      "at": "2027-01-01T12:30+09:00",
+      "at": "2027-01-04T12:30+09:00",
       "state": "planned"
     },
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-27-new-year-deokdam-sebae-greeting-order-2027",
-      "title": "새해덕담 '건강하세요', 어른께 하면 결례? 국어원 안내도 갈려요",
+      "dir": "content/infobay/2026-12-22-lent-money-recovery-no-promissory-note-2026",
+      "title": "빌려준 돈 받는법, 차용증 없어도 되는데 내용증명은 6개월 함정",
       "platform": "threads",
-      "at": "2027-01-04T12:30+09:00",
+      "at": "2027-01-05T12:30+09:00",
       "state": "planned"
     },
     {
@@ -1963,7 +1960,7 @@
       "dir": "content/woodenjoy/2026-12-22-bathroom-silicone-mold-gel-vs-reseal",
       "title": "욕실 실리콘 곰팡이, 젤 두 번 발라도 회색이면 돈 버리는 중",
       "platform": "threads",
-      "at": "2027-01-04T12:30+09:00",
+      "at": "2027-01-05T12:30+09:00",
       "state": "planned"
     },
     {
@@ -1972,7 +1969,7 @@
       "dir": "content/woodenjoy/2026-12-24-closet-moisture-absorber-buying-guide",
       "title": "옷장 습기제거제, 다 찬 통 하나 쏟으면 가죽 가방이 굳어요",
       "platform": "threads",
-      "at": "2027-01-05T12:30+09:00",
+      "at": "2027-01-06T12:30+09:00",
       "state": "planned"
     },
     {
@@ -1981,7 +1978,16 @@
       "dir": "content/woodenjoy/2026-12-27-impact-driver-bare-tool-12v-18v-buying-guide",
       "title": "임팩드릴 추천, 싸게 산 베어툴은 배터리 0개… 12V면 충분한 집",
       "platform": "threads",
-      "at": "2027-01-06T12:30+09:00",
+      "at": "2027-01-07T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-24-baby-mat-recommend-floor-noise-kca-test-2026",
+      "title": "아기매트 추천, 값은 2배 넘게 달라도 뛰는 소리는 4~5dB만 줄어요",
+      "platform": "threads",
+      "at": "2027-01-08T12:30+09:00",
       "state": "planned"
     }
   ]

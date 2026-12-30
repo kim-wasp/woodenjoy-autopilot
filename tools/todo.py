@@ -68,10 +68,10 @@ def items():
     if wait:
         out.append({"id": "experience", "title": f"경험 기록 확인 {len(wait)}건: " + ", ".join(w.strip() for w in wait[:3]), "how": "Claude 에게 맞는지만 알려 주세요"})
     runs = (j("status/woodenjoy_banhari.json", {}) or {}).get("runs") or []
-    if runs and runs[-1].get("stopped"):
+    if runs and runs[-1].get("stopped") and False:  # 12/30 중단
         out.append({"id": "banhari-stopped", "title": f"우드엔조이 자동 반하리가 멈춤: {runs[-1]['stopped']}", "how": "Claude 앱 브라우저에서 threads.com 에 woodenjoy00 로그인 확인 후 Claude 에게 알려 주세요", "urgent": True})
     sr = ((j("status/sisibibi_banhari.json", {}) or {}).get("shari") or {}).get("runs") or []
-    if sr and sr[-1].get("stopped"):
+    if sr and sr[-1].get("stopped") and False:  # 12/30 중단
         out.append({"id": "shari-stopped", "title": f"시시비비 스하리 참여가 멈춤: {sr[-1]['stopped']}", "how": "크롬에 sisibibi.note 로그인된 창이 있는지 확인 후 Claude 에게 알려 주세요", "urgent": True})
     for m in (j("config/todo_manual.json", {}) or {}).get("items", []):
         if not m.get("done"):
@@ -85,10 +85,7 @@ WP_SITES = {p.parent.name for p in (ROOT / "sites").glob("*/site.json") if not p
             and ((j(f"sites/{p.parent.name}/site.json", {}) or {}).get("blog") or {}).get("platform") == "wordpress"}
 WP_SITEMAP_HOW = "워드프레스 관리자 → Rank Math → 사이트맵 설정 → 사이트당 링크 수를 1 바꿔 저장, 설정 → 고유주소 저장. 그래도 남으면 Claude 에게 알려 주세요"
 
-DAILY = [
-    {"time": "20:40~22:30", "title": "컴퓨터, 크롬, Claude 데스크톱 앱 켜 두기 (서이추 20:43, 우드엔조이 반하리 21:43, 시시비비 스하리 22:13)",
-     "how": "꺼져 있으면 그날은 건너뛰고 다음 날 다시 해요"},
-]
+DAILY = []  # 12/30 품앗이와 서로이웃 중단: 밤에 컴퓨터를 켜 둘 일이 없어요
 
 
 def facts():
@@ -135,10 +132,6 @@ def main():
         if now.hour >= 8 and sent.get("morning") != today and todo:
             ntfy(f"오늘 할 일 {len(todo)}개", "\n".join(f"{i + 1}. {x['title']}" for i, x in enumerate(todo[:8])))
             sent["morning"] = today
-        if now.hour >= 20 and sent.get("evening") != today:
-            rest = f"\n남은 할 일 {len(todo)}개 (관리화면 홈)" if todo else ""
-            ntfy("밤 10시 반까지 컴퓨터 켜 두기", "크롬과 Claude 데스크톱 앱도 켜 두세요. 20:43 서이추, 21:43 우드엔조이 반하리, 22:13 시시비비 스하리가 돌아요." + rest, prio=4)
-            sent["evening"] = today
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"할 일 {len(todo)}개")
 

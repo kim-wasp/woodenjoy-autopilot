@@ -2,7 +2,7 @@
   "id": "forsmartlife/2026-12-28-norovirus-hand-sanitizer-vs-soap-handwashing",
   "site": "forsmartlife",
   "title": "노로바이러스 손소독제 바르고 끝? 질병청 기준은 비누 30초",
-  "status": "ready",
+  "status": "published",
   "rewrite_of": null,
   "created_at": "2026-12-28T01:40+09:00",
   "requested_topic": "노로바이러스 손소독제로 막을 수 있나? 손 씻기가 먼저인 이유\n카테고리: 계절 건강\n이 글이 답할 질문: 알코올 손소독제만으로 노로바이러스를 막을 수 있는지, 손 씻기와 무엇이 다른지\n고른 근거(why_this_topic 에 그대로 적기): 네이버 월간 검색 15회, 12월 시기 주제",
@@ -231,5 +231,10 @@
     "total_krw": 2280,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
   },
-  "approved_at": "2026-12-28T10:34+09:00"
+  "approved_at": "2026-12-28T10:34+09:00",
+  "published": {
+    "blog": 2015,
+    "blog_url": "https://forsmartlife.com/norovirus-hand-sanitizer-vs-soap-handwashing/",
+    "blog_at": "2026-12-30T07:02:24+09:00"
+  }
 }

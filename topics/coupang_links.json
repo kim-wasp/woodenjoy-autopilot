@@ -785,11 +785,14 @@
       "key": "post-26",
       "name": "실크벽지 얼룩제거제 (중성)",
       "search": "벽지 얼룩제거제 실크벽지 중성",
-      "url": "",
-      "status": "맞는 상품 없음 (12/28) 직접 넣어 주세요",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9706176603&itemId=29038121207&vendorItemId=95965372362&traceid=V0-153-dd9036cbf0e05222&clickBeacon=68293090-037a-11f2-9ea4-16d709499978%7E3&requestid=20261229202426962147290663&token=31850C%7CMIXED&pt=1&slot=3",
+      "status": "API 자동 (12/29) 확인 전",
       "post_dir": "content/woodenjoy/2026-12-28-wallpaper-stain-remover-silk-vs-paper",
       "after": "세 가지 중 우리 집 얼룩에 맞는 것 하나만 고르면 돼요.",
-      "site": "woodenjoy"
+      "site": "woodenjoy",
+      "picked": "코드니처 딥클렌징 벽지 얼룩제거제 낙서 지우기 오염 발자국 클리너, 2개, 250ml",
+      "price": 32900,
+      "rocket": false
     },
     {
       "key": "post-27",
@@ -808,11 +811,66 @@
       "key": "post-28",
       "name": "실크벽지 부분 보수 스티커",
       "search": "실크벽지 부분 보수 스티커 화이트",
-      "url": "",
-      "status": "맞는 상품 없음 (12/28) 직접 넣어 주세요",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9440540029&itemId=27300175134&vendorItemId=95337714560&traceid=V0-153-d2cd5cd7b16c63ce&clickBeacon=685f82d0-037a-11f2-b8ec-476d4685086e%7E3&requestid=20261229202427313122838579&token=31850C%7CMIXED&pt=1&slot=4",
+      "status": "API 자동 (12/29) 확인 전",
       "post_dir": "content/woodenjoy/2026-12-28-wallpaper-stain-remover-silk-vs-paper",
       "after": "세 가지 중 우리 집 얼룩에 맞는 것 하나만 고르면 돼요.",
-      "site": "woodenjoy"
+      "site": "woodenjoy",
+      "picked": "벽지나라 스티커처럼 붙이는 실크벽지, 01 퓨어화이트",
+      "price": 6240,
+      "rocket": true
+    },
+    {
+      "key": "3m-4m",
+      "name": "3M 스카치 투명 문풍지 좁은폭",
+      "search": "3M 스카치 투명 문풍지 좁은폭 4m",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9089354279&itemId=29206430628&vendorItemId=70013771380&traceid=V0-153-c95cc59f98a6e91a&requestid=20261229202427671290993362&token=31850C%7CMIXED&pt=0&slot=1",
+      "status": "API 자동 (12/29) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-29-3m-clear-weatherstrip-gap-5mm",
+      "after": "틈 폭을 잰 뒤 맞는 종류 하나만 고르면 돼요.",
+      "site": "woodenjoy",
+      "picked": "3M 스카치 투명 문풍지 좁은 폭 25mm x 4m",
+      "price": 10200,
+      "rocket": false
+    },
+    {
+      "key": "post-29",
+      "name": "지퍼형 방풍비닐",
+      "search": "방풍비닐 지퍼형 베란다 대형",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8515413840&itemId=24651627039&vendorItemId=91662401421&traceid=V0-153-8f5ab98fa4b4e470&clickBeacon=f82d4b50-0441-11f2-8153-8de0440fba8c%7E3&requestid=20261230201258444056144427&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (12/30) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-30-balcony-windproof-vinyl-thickness-zipper-velcro",
+      "after": "여는 횟수로 고정 방식을 고르면 돼요",
+      "site": "woodenjoy",
+      "picked": "고리아 맞춤 외풍차단 지퍼형 자석 대형 방풍막 현관 베란다 벨크로 두꺼운 방풍비닐 커튼, 1개",
+      "price": 59880,
+      "rocket": true
+    },
+    {
+      "key": "post-30",
+      "name": "벨크로 방풍비닐 커튼",
+      "search": "방풍비닐커튼 벨크로 창문",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=2310470056&itemId=29219159120&vendorItemId=96138871055&traceid=V0-153-a3915ccd976f0fd8&clickBeacon=f87acf10-0441-11f2-bf75-aaff2880f9bf%7E3&requestid=20261230201258913236634477&token=31850C%7CMIXED&pt=1&slot=1",
+      "status": "API 자동 (12/30) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-30-balcony-windproof-vinyl-thickness-zipper-velcro",
+      "after": "여는 횟수로 고정 방식을 고르면 돼요",
+      "site": "woodenjoy",
+      "picked": "뽀마 벨크로 창문 방풍비닐, 단일색상, 4개",
+      "price": 46400,
+      "rocket": true
+    },
+    {
+      "key": "post-31",
+      "name": "창문 방풍비닐 (테이프 부착)",
+      "search": "창문 방풍비닐 테이프 부착",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8610527704&itemId=24973846730&vendorItemId=91979394981&traceid=V0-153-992cc479f4c1b7ca&requestid=20261230201259644265738131&token=31850C%7CGM&pt=0&slot=4",
+      "status": "API 자동 (12/30) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-30-balcony-windproof-vinyl-thickness-zipper-velcro",
+      "after": "여는 횟수로 고정 방식을 고르면 돼요",
+      "site": "woodenjoy",
+      "picked": "쿠말 접착 초강력 벨크로 테이프 갈고리면 20mm x 10m + 부착면 20mm x 10m 세트",
+      "price": 5920,
+      "rocket": true
     }
   ]
 }

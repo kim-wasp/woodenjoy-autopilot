@@ -21,6 +21,7 @@ import sys
 import tempfile
 import random
 import time
+from datetime import timedelta
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -30,6 +31,7 @@ import checks  # noqa: E402
 import imagegen  # noqa: E402
 import llm  # noqa: E402
 import mdhtml  # noqa: E402
+import quality  # noqa: E402
 
 SYSTEM = """당신은 한국어 블로그·SNS 콘텐츠로 수익을 내는 편집장입니다. 목표는 검색 유입·클릭·체류시간, 그리고 '거짓말 안 하는 곳'이라는 신뢰입니다.
 
@@ -118,6 +120,9 @@ def learned_block(site, key):
     """12/12 매주 성적표(tools/weekly_learn.py)에서 나온 이 사이트의 이긴 패턴 → 다음 글 규칙"""
     w = ((load_json(ROOT / "status/winning_patterns.json", {}) or {}).get("sites") or {}).get(site.get("id")) or {}
     rules = w.get(key) or []
+    if quality.on(site):
+        rules = quality.drop_shari(rules)
+        w = {**w, "wins": quality.drop_shari(w.get("wins")), "loses": quality.drop_shari(w.get("loses"))}
     if not rules or (key == "title_rules" and (w.get("gsc_n") or 0) < 4) or (key == "threads_rules" and (w.get("threads_n") or 0) < 4):
         return ""  # 표본이 없으면 규칙도 안 넣어요
     ex = ("\n이긴 예: " + " / ".join(w.get("wins", [])[:3]) + "\n진 예: " + " / ".join(w.get("loses", [])[:3])) if key == "threads_rules" else ""
@@ -134,7 +139,7 @@ CARD_GUIDE = """카드(인스타 캐러셀, 1080x1350) 규칙:
 - body 종류(다른 종류를 섞어 쓰세요):
   {"kind":"steps","items":[{"d":"한 줄 14자 이내","s":"보충 20자 이내(선택)"}] 2~4개,"tip":"선택, 40자 이내"}
   {"kind":"chips","label":"예시 설명","example":["표기1","표기2","표기3"],"legend":[["표기1","뜻 16자 이내"],...]}  (3~4개)
-  {"kind":"grid","items":[{"label":"8자 이내"}] 4개}
+  {"kind":"grid","items":[{"label":"8자 이내","value":"그 칸의 기준이나 할 일 20자 이내(이름만 있는 빈 칸은 점검에서 떨어져요)"}] 4개}
   {"kind":"image","src":"hero.jpg","height":560}  ← 대표 사진을 카드 안에 넣을 때(표지에만)
 - 같은 body 종류는 최대 2번, 연달아 쓰지 마세요(비슷한 장은 점검에서 떨어져요). image 를 쓰는 표지는 title 2줄.
 - 숫자·단계·비교처럼 정확해야 하는 정보는 카드 글자로 씁니다.
@@ -217,15 +222,29 @@ def schema(site):
         cats = ((site.get("blog") or {}).get("app") or {}).get("categories") or ((site.get("blog") or {}).get("static") or {}).get("categories") or (site.get("blog") or {}).get("categories")
         if cats:
             parts.append(f'"category": "글 분류 — 다음 중 하나만: {" / ".join(cats)}"')
+        if quality.on(site):
+            parts.append('"own_thing": "이 글에만 있는 것 한 줄 (무엇이고 본문 어디에 있는지)"')
         if blog_kind(site) == "static":
             if site.get("poll"):
                 parts.append('"poll_statement": "독자 찬반 투표에 올릴 한 문장 주장 25~45자 (12/20 사장님: 더 세게). 이 글의 핵심 쟁점에서 사람들이 실제로 반반으로 확 갈리는 것을, 밋밋한 절차 문장 말고 단정적인 주장으로. 득 보는 쪽과 손해 보는 쪽이 보이게, \'…해야 한다\' \'…는 잘못이다\' \'…가 맞다\' 꼴. 양쪽 다 할 말이 있는 것만(정답이 정해진 사실 문장 금지), 특정인 비방·혐오 금지, 찬성/반대로 바로 답할 수 있게"')
             if r.get("detail_guide"):
                 parts.append('"term_def": "이 글이 설명하는 중심 용어(제목의 OO 뜻, OO 절차)의 일반 정의 한 줄 60~100자. 이번 뉴스 얘기 없이 사전처럼, 해요체. 법·제도 기준이 확실한 것만. 중심 용어가 없으면 빈 문자열 (사이트 정치 용어 사전에 올라가요)"')
-            parts += ['"meta_description": "검색 결과 설명 80~110자. 앞 40자 안에 결론과 숫자(표결 수, 날짜, 금액, 기한 중 하나)를 넣어 검색 결과만 봐도 답의 절반이 보이고 나머지가 궁금하게. 제목 반복 금지, 정리했어요 같은 말로 끝내지 않기"',
+            if quality.on(site):
+                parts += ['"meta_description": "검색 결과 설명 80~110자. 앞 40자 안에 결론. 제목 반복 금지"',
+                          f'"article_md": "글 마크다운, {r.get("max_chars", 4000):,}자 이내(짧아도 돼요). 첫 줄부터 ## 소제목으로 시작하고, 첫 소제목은 제목이 던진 질문에 답해요. '
+                          '한 줄 결론은 conclusion 칸에 따로 있으니 본문에서 같은 문장을 되풀이하지 않아요. 소제목 수와 순서는 내용에 맞게 정해요. '
+                          '(편집자 견해가 주어졌을 때만) ## 편집자 생각. 몇 달 뒤에 와도 쓸모 있는 참고 자료(절차표, 과거 사례, 조문 풀이)가 있을 때만 맨 뒤에 ## 더 자세히(접혀 보여요). '
+                          '[[hero]] 와 참고 자료 목록은 쓰지 않아요(프로그램이 넣어요)"']
+            else:
+              parts += ['"meta_description": "검색 결과 설명 80~110자. 앞 40자 안에 결론과 숫자(표결 수, 날짜, 금액, 기한 중 하나)를 넣어 검색 결과만 봐도 답의 절반이 보이고 나머지가 궁금하게. 제목 반복 금지, 정리했어요 같은 말로 끝내지 않기"',
                       '"article_md": "짧고 쉬운 글 마크다운. 구조: ## 소제목(질문형, 아주 짧게) 3~4개, 각 2~4문장(쉬운 말, 중학생도 알게, 문장 짧게) → '
                       '(편집자 견해가 주어졌을 때만) ## 편집자 생각 → ## 더 자세히. 더 자세히는 서술형 문단 없이 자료 나열식으로 ' + (r.get("detail_guide") or '1,000~1,600자: 표 1~2개(숫자 비교·쟁점 비교), ### 작은 제목 아래 짧은 항목 목록(핵심 사실, 쟁점별 양쪽 근거, 관련 법·제도, 일정, 용어 풀이 중 이슈에 맞는 것), 항목마다 한 줄. ') +
                       '## 더 자세히 위쪽(핵심) 합계 600~1000자 (1,200자를 넘으면 점검 실패 — 자주 넘쳐요. 쓰고 나서 세어 보고, 넘치면 숫자·표·배경은 더 자세히로 옮기세요). 첫 소제목 앞 도입 문단 없이 바로 시작. 대표 사진은 프로그램이 넣으니 [[hero]] 쓰지 말 것. 참고 자료 목록은 쓰지 말고 sources 에만"']
+        elif quality.on(site):
+            parts += ['"meta_description": "검색 결과 설명 80~150자. 앞부분에 결론. 제목 반복 금지"',
+                      f'"article_md": "글 마크다운, {r.get("max_chars", 3000):,}자 이내(짧아도 돼요). 첫 줄부터 결론 문단으로 시작해 3~4줄 안에서 답하고, 소제목(##) 수와 순서는 내용에 맞게 정해요. '
+                      '표, 목록, 질문 칸은 필요할 때만. 마지막은 ## 참고 자료(출처 링크 목록). '
+                      f'이미지 자리: 첫 문단 뒤에 [[hero]]. 그림으로 봐야 쉬운 곳에만 {inline}. 분위기만 내는 그림은 넣지 않아요"']
         else:
             parts += ['"meta_description": "검색 결과 설명 80~150자"',
                   f'"article_md": "짧고 알아보기 쉬운 글 마크다운 {r.get("min_chars", 1500)}~{r.get("max_chars", 3000)}자. 서술형 긴 문단 금지, 문장은 짧게, 쉬운 말. 구조: '
@@ -340,6 +359,8 @@ def rank_feedback(site_id, days=7, last=12):
         if v.get("site") != site_id:
             continue
         cs = [c for c in v.get("checks") or [] if (c.get("day") or 0) >= days]
+        if quality.on(load_site(site_id)):  # 12/30: 순위 확인이 11/29 에 멈췄는데 계속 그 숫자로 검색어 크기를 정했어요 → 3주 안의 기록만
+            cs = [c for c in cs if (c.get("at") or "")[:10] >= f"{now_kst() - timedelta(days=21):%Y-%m-%d}"]
         if not cs:
             continue
         r = [c.get("rank") for c in cs if c.get("rank")]
@@ -553,6 +574,8 @@ def check_lessons(site_id, days=45, top=8):
         for r in load_json(d / "post.json", {}).get("check_history") or []:
             if r.get("at", "") >= since:
                 cnt[r["kind"]] += 1
+    if quality.on(load_site(site_id)):  # 12/30 없앤 규칙에 걸렸던 기록은 다시 가르치지 않아요
+        cnt = Counter({k: n for k, n in cnt.items() if not re.search(r"글자 수|표가 없|더 자세히|소제목|핵심 부분", k)})
     common = [(k, n) for k, n in cnt.most_common(top) if n >= 2]
     if not common:
         return ""
@@ -574,12 +597,14 @@ def search_query_block(site, topic):
             + (f"이 글의 설명형 검색어: '{sq}'" + (f" (네이버 월 {idea['metrics'].get('search_naver_month', 0):,}회)" if idea.get("metrics") else "") + "\n" if sq else
                "이 이슈를 보고 사람들이 구글에 직접 칠 설명형 검색어(예: '생계급여 조건', '특검법 뜻')를 먼저 하나 정하세요.\n")
             + ("구글 자동완성(사람들이 이어 치는 말): " + ", ".join(sug[:8]) + "\n" if sug else "")
-            + "규칙: 1) 제목은 이 검색어로 시작하고, 뒤에 이번 소식의 핵심 숫자·결론을 붙여요(예: '생계급여 조건, 2027년 기준 중위소득 32%… 누가 새로 받나'). "
+            + ("규칙: 제목은 이 검색어로 시작해요. 첫 문단은 이 검색어로 찾아온 사람의 질문에 바로 답하고, 이번 소식은 그 제도가 지금 쓰이는 사례로 붙여요. "
+               "몇 달 뒤에 와도 쓸모 있게, 바뀔 수 있는 값에는 기준 날짜. keywords.main 에 이 검색어를 그대로 적어요." if quality.on(site) else
+              "규칙: 1) 제목은 이 검색어로 시작하고, 뒤에 이번 소식의 핵심 숫자·결론을 붙여요(예: '생계급여 조건, 2027년 기준 중위소득 32%… 누가 새로 받나'). "
               "기사 제목처럼 '누가 뭐라고 했다'로 시작하지 않아요. "
               "2) 첫 문단은 이 검색어로 찾아온 사람의 질문에 바로 답해요(무엇인지, 누구에게 해당하는지, 언제부터, 얼마). 그다음에 이번 소식. "
               "3) 소제목 3~4개는 자동완성에 나온 궁금증(조건, 금액, 신청, 언제부터, 뜻, 찬반)에 하나씩 답하게 질문형으로. "
               "4) 한 번 쓰고 끝나는 속보가 아니라 몇 달 뒤 검색해도 쓸모 있게, 바뀔 수 있는 값에는 '2026년 11월 기준'. "
-              "5) keywords.main 에 이 검색어를 그대로 적어요.")
+              "5) keywords.main 에 이 검색어를 그대로 적어요."))
 
 
 GSC_SITE = {"sisibibi": "sisibibi", "forsmartlife": "forsmartlife", "infobay": "infobay"}
@@ -613,7 +638,10 @@ EXPERIMENTS = {
 def pick_experiment(site):
     if random.random() >= float((site.get("explore") or {}).get("rate", 0.3)):
         return {}
-    return {k: random.choice(v) for k, v in EXPERIMENTS.items() if random.random() < 0.6} or {"title": random.choice(EXPERIMENTS["title"])}
+    ex = EXPERIMENTS
+    if quality.on(site):  # 12/30 새 규칙과 부딪히는 실험은 빼요
+        ex = {"title": [x for x in ex["title"] if not x.startswith("숫자로")], "threads": [x for x in ex["threads"] if x not in ("둘 중 하나 고르게", "짧은 리스트 3줄", "반대 의견 일부러 던지기")]}
+    return {k: random.choice(v) for k, v in ex.items() if random.random() < 0.6} or {"title": random.choice(ex["title"])}
 
 
 def build_prompt(site, topic, notes, view=None):
@@ -624,13 +652,17 @@ def build_prompt(site, topic, notes, view=None):
          f"[오늘] {now_kst():%Y-%m-%d (%a)}",
          "[최근에 쓴 제목 — 겹치지 않게]\n" + "\n".join([x["title"] for x in posts][-30:] or ["(없음)"]),
          "[승인 대기 중인 글 주제(영문 요약) — 이 주제들과도 겹치지 않게, 다른 주제로]\n" + "\n".join(pending_topics(site["id"]) or ["(없음)"])]
+    q2 = quality.on(site)
     if blog:
-        p.append(STAGE_GUIDE.get(m.get("stage", "pre_adsense" if blog_kind(site) == "wordpress" else "adpost"), ""))
-        p.append(READER_GUIDE)
-        p.append(SEARCH_GUIDE)
-        p.append(TITLE_GUIDE)
-        if TITLE_EDGE.get(site.get("title_edge", "")):
-            p.append(TITLE_EDGE[site["title_edge"]])
+        if q2:  # 12/30 사장님 확정: 겹치고 부딪히던 다섯 묶음 대신 한 벌
+            p.append(quality.blog_block(site))
+        else:
+            p.append(STAGE_GUIDE.get(m.get("stage", "pre_adsense" if blog_kind(site) == "wordpress" else "adpost"), ""))
+            p.append(READER_GUIDE)
+            p.append(SEARCH_GUIDE)
+            p.append(TITLE_GUIDE)
+            if TITLE_EDGE.get(site.get("title_edge", "")):
+                p.append(TITLE_EDGE[site["title_edge"]])
         links = [x for x in posts if x["url"]][-40:]
         if m.get("internal_links", True) and links:
             p.append("[내부 링크 후보 — 관련 있는 글만 본문에 2~3개 자연스럽게 [제목](주소)로]\n" + "\n".join(f"- {x['title']}: {x['url']}" for x in links))
@@ -671,7 +703,8 @@ def build_prompt(site, topic, notes, view=None):
         p.append("[네이버 월간 검색량 (검색광고 키워드 도구, 실제 조회값)]\n" + kd)
     import trends as _tr
     p.append(_tr.naver_trends_block(site["id"]))
-    p.append(_tr.ranks_block(site["id"]))
+    if not quality.on(site):  # 12/30: 순위 확인이 11/29 에 멈춘 뒤에도 그 숫자로 방향을 정하고 있었어요
+        p.append(_tr.ranks_block(site["id"]))
     p.append(check_lessons(site["id"]))
     if topic:
         p.append(f"[주제/제목 지정]\n{topic}\n(이 주제로 쓰되 제목은 검색 키워드와 후킹을 살려 다듬어도 됩니다)")
@@ -742,10 +775,13 @@ def build_prompt(site, topic, notes, view=None):
         if sb:
             p.append(sb)
     if site.get("threads", {}).get("enabled"):
-        p.append(THREADS_GUIDE)
-        p.append(THREADS_REACT)
-        p.append(skills.block("threads-kr"))
-        p.append(threads_hook_block(site))
+        if q2:
+            p.append(quality.threads_block(site) + learned_block(site, "threads_rules"))
+        else:
+            p.append(THREADS_GUIDE)
+            p.append(THREADS_REACT)
+            p.append(skills.block("threads-kr"))
+            p.append(threads_hook_block(site))
     if img_cfg(site)["instagram"] == "photo_cards":
         p.append(PHOTO_CARD_GUIDE)
     p.append("[한국어 AI 티 줄이기 — 블로그·카드·캡션·스레드 모두]\n" + skills.text("korean-natural", 4500))
@@ -883,7 +919,7 @@ def add_opinion(site_id, dir_, notes):
                            '[출력 JSON]\n{"opinion_md": "다듬은 편집자 생각 2~6문단 마크다운(소제목 없이)", "notes": "바꾼 점·뺀 점(없으면 빈 문자열)"}',
                            model=site.get("llm", {}).get("model"), web_search=False, mock_name=f"{site_id}_opinion")
         op = (res.get("opinion_md") or "").strip()
-        block = f"## 편집자 생각\n\n> 아래는 시시비비노트 편집자의 개인 의견이에요. 위 사실 정리와 구분해서 읽어 주세요.\n\n{op}\n"
+        block = f"## 편집자 생각\n\n{op}\n"  # 12/30: 글마다 똑같이 붙던 안내 문장 뺌 (소제목으로 구분돼요)
         m = re.search(r"\n## (참고 자료|출처|참고)\b", md)
         md = (md[:m.start()] + "\n" + block + md[m.start():]) if m else md.rstrip() + "\n\n" + block
         post["opinion"] = notes
@@ -950,7 +986,7 @@ def write_post(site, res, d, topic):
         "rewrite_of": (re.search(r"rewrite_of: (\S+)", topic or "") or [None, None])[1] or old.get("rewrite_of"),
         "created_at": now_kst().isoformat(timespec="minutes"), "requested_topic": topic or "",
         "keywords": res.get("keywords", {}), "brief": res.get("brief", {}), "why_this_topic": res.get("why_this_topic", ""), "reader_research": res.get("reader_research") or {},
-        "title_candidates": res.get("title_candidates") or old.get("title_candidates") or [], "title_judge": res.get("title_judge") or old.get("title_judge"), "experiment": site.get("_experiment") or old.get("experiment") or {}, "title_research": res.get("title_research") or old.get("title_research", ""),
+        "title_candidates": res.get("title_candidates") or old.get("title_candidates") or [], "title_judge": res.get("title_judge") or old.get("title_judge"), "experiment": site.get("_experiment") or old.get("experiment") or {}, "title_research": res.get("title_research") or old.get("title_research", ""), "own_thing": res.get("own_thing") or old.get("own_thing", ""),
         "meta_description": res.get("meta_description", ""), "hero_prompt": res.get("hero_prompt", ""), "thumb_text": res.get("thumb_text", ""),
         "category": res.get("category", ""), "kind": res.get("kind", ""), "summary": res.get("summary") or old.get("summary") or [],
         "conclusion": res.get("conclusion") or old.get("conclusion", ""),
@@ -1305,7 +1341,8 @@ def pick_sns_styles(site):
     def pick(options, used):
         free = [k for k in options if k not in used] or list(options)
         return free[seed % len(free)]
-    return {"threads": pick(THREADS_STYLES, [r["style"] for r in rec[-4:]]),
+    styles = [k for k in THREADS_STYLES if k not in (("퀴즈", "편 가르기", "자가 진단", "혼잣말 팁") if quality.on(site) else ())]
+    return {"threads": pick(styles, [r["style"] for r in rec[-4:]]),
             "cards": pick(CARD_STYLES, [r["framework"] for r in rec[-3:]]),
             "ending": pick(ENDINGS, [r["ending"] or ("링크" if "링크" in "".join(r["cap_close"]) else "저장" if "저장" in "".join(r["cap_close"]) else "")
                                      for r in rec[-3:]]), "recent": rec}
@@ -1518,11 +1555,15 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
                 log(f"  이번 글은 '{v.get('label', k)}' 차례")
                 break
     if not topic and not out and not user_photos:
-        rt = rewrite_topic(site_id)  # 12/24 사장님: 지운 옛 글 주제를 지금 규칙으로 새로 써요
+        rt = None if quality.plan_only(site) else rewrite_topic(site_id)  # 12/24 사장님: 지운 옛 글 주제를 지금 규칙으로 새로 써요
         if rt:
             topic = rt
-    if not topic and not out and site.get("topic_picker") == "season_trend" and not os.environ.get("MOCK_LLM"):
+    if not topic and not out and site.get("topic_picker") == "season_trend" and not quality.plan_only(site) and not os.environ.get("MOCK_LLM"):
         topic = pick_topic(site)
+    if quality.plan_only(site) and not topic and not out and not user_photos and not os.environ.get("MOCK_LLM"):
+        log(f"[{site['name']}] 사장님이 고른 주제가 없어서 이번 차례는 쉬어요 (일주일 표에서 고른 것만 써요)")
+        print("::no-topic::", flush=True)
+        return None, []
     site["_experiment"] = pick_experiment(site)
     if site["_experiment"]:
         log(f"  이번 글 실험: {site['_experiment']}")
@@ -1552,7 +1593,7 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
     for attempt in range(3):
         th = (res.get("threads") or {}).get("posts") if isinstance(res.get("threads"), dict) else None
         if th and isinstance(th[0], str):
-            th[0] = checks.split_first_line(th[0])  # 12/24 첫 줄이 길면 줄만 나눠요
+            th[0] = checks.split_first_line(checks.drop_score(th[0]))  # 12/24 첫 줄이 길면 줄만 나눠요
         make_images(site, res, d)
         post = write_post(site, res, d, topic)
         card_issues = render_cards(site, d) if needs_cards(site) else []
@@ -1589,6 +1630,11 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
             _FACTCHECK.update(fc)
             for w in fc["missing"]:
                 issues.append(f"블로그: 출처에서 못 찾은 숫자 '{w}' → 출처에 적힌 숫자로 고치거나, 그 숫자가 나온 출처를 sources 에 넣거나, 문장에서 빼기")
+        if quality.on(site):
+            issues += quality.rule_issues(site, post, res.get("article_md"))
+            if not issues:  # 다른 점검을 다 넘은 글만 처음 읽는 사람 점검 (비용 절약)
+                res["_id"] = post.get("id")
+                issues += quality.reader_check(site, res, res.get("article_md"))
         if not issues:
             break
         log("  점검에 걸림 → 고치기:\n   - " + "\n   - ".join(issues))
@@ -1598,6 +1644,12 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
         # 비용 절약: 걸린 항목(최상위 키)만 다시 받아서 합쳐요 (전체를 다시 쓰지 않음)
         need = sorted({"cards" if x.startswith("카드") else "instagram" if x.startswith("인스타") else
                        "threads" if x.startswith("스레드") else "article_md" for x in issues})
+        if quality.on(site) and any(x.startswith("제목") for x in issues):
+            need = sorted(set(need) | {"title"})
+            if all(x.startswith(("제목", "스레드", "인스타", "카드", "겹침")) for x in issues):
+                need = [k for k in need if k != "article_md"]
+        if quality.on(site) and any(x.startswith("겹침") for x in issues):
+            break  # 이미 답한 질문은 고쳐 쓰는 것으로 풀리지 않아요 → 점검 실패로 남겨요
         if any("결론" in x for x in issues):
             need.append("conclusion")
         if any("출처(sources)" in x or "출처에서 못 찾은 숫자" in x for x in issues):
@@ -1879,7 +1931,8 @@ def rewrite_threads(site_id, dir_):
     post = load_json(d / "post.json")
     md = (d / "article.md").read_text(encoding="utf-8") if (d / "article.md").exists() else ""
     exp = experiences(site) if "experiences" in globals() else ""
-    res = llm.ask_json(SYSTEM, THREADS_GUIDE + "\n" + THREADS_REACT + "\n" + skills.block("threads-kr") + "\n" + threads_hook_block(site) + "\n[글 제목] " + post["title"] + "\n[운영자 경험]\n" + (exp or "(없음)")
+    guide = quality.threads_block(site) if quality.on(site) else THREADS_GUIDE + "\n" + THREADS_REACT + "\n" + skills.block("threads-kr") + "\n" + threads_hook_block(site)
+    res = llm.ask_json(SYSTEM, guide + "\n[글 제목] " + post["title"] + "\n[운영자 경험]\n" + (exp or "(없음)")
                        + "\n[블로그 글]\n" + md[:9000] + '\n\n출력: {"hooks": ["첫 줄 후보1", "후보2", "후보3"], "posts": ["본문", "댓글", "대댓글 + {LINK}"], "topic_tag": "주제 태그 1개"}',
                        model=(site.get("llm") or {}).get("model"), web_search=False, mock_name="threads")
     posts = [x for x in (res.get("posts") or []) if x]

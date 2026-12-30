@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:55+09:00",
+  "updated": "2026-12-31T02:21+09:00",
   "sites": {
     "sisibibi": {
       "top": [
@@ -7,7 +7,7 @@
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
           "position": 6.1,
-          "impressions": 43,
+          "impressions": 35,
           "clicks": 1,
           "top_query": "당원권 정지 의미"
         },
@@ -22,8 +22,8 @@
         {
           "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
           "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
-          "position": 10.1,
-          "impressions": 14,
+          "position": 11.7,
+          "impressions": 9,
           "clicks": 0,
           "top_query": "장관 임명 절차"
         },
@@ -36,6 +36,14 @@
           "top_query": "국회의원 월급 인상"
         },
         {
+          "url": "https://sisibibinote.kr/posts/separation-of-powers-meaning-students-8500-impeach/",
+          "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
+          "position": 17.2,
+          "impressions": 6,
+          "clicks": 0,
+          "top_query": "삼권분립"
+        },
+        {
           "url": "https://sisibibinote.kr/posts/hearing-meaning-jensen-huang-senate-vs-korea-assem/",
           "title": "청문회 뜻, 젠슨 황이 선서하고 3시간 넘게 답한 이유와 한국 차이",
           "position": 48.8,
@@ -44,28 +52,20 @@
           "top_query": "청문회"
         },
         {
-          "url": "https://sisibibinote.kr/posts/basic-pension-amount-2027-three-tiers-subcommittee/",
-          "title": "기초연금 금액 2027년 4월부터 3단계…38만·35.9만·35만원",
-          "position": 36.6,
-          "impressions": 5,
-          "clicks": 0,
-          "top_query": "2027년 기초연금 금액"
-        },
-        {
-          "url": "https://sisibibinote.kr/posts/separation-of-powers-meaning-students-8500-impeach/",
-          "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
-          "position": 19,
-          "impressions": 5,
-          "clicks": 0,
-          "top_query": "삼권분립"
-        },
-        {
           "url": "https://sisibibinote.kr/posts/gihwansong-meaning-im-seong-geun-perjury-supreme-c/",
           "title": "파기환송 뜻, 임성근 '무죄 취지'인데 무죄 확정은 아닌 이유",
-          "position": 17.2,
-          "impressions": 4,
+          "position": 15.8,
+          "impressions": 5,
           "clicks": 0,
           "top_query": "무죄 취지 파기환송"
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/basic-pension-amount-2027-three-tiers-subcommittee/",
+          "title": "기초연금 금액 2027년 4월부터 3단계…38만·35.9만·35만원",
+          "position": 39.5,
+          "impressions": 4,
+          "clicks": 0,
+          "top_query": "2027년 기초연금 금액"
         },
         {
           "url": "https://sisibibinote.kr/posts/yoon-election-law-appeal-397-refund-timeline/",
@@ -116,10 +116,10 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/",
-          "title": "",
-          "position": 51,
-          "impressions": 1,
+          "url": "https://sisibibinote.kr/posts/sunset-law-meaning-8-bills-filibuster-year-end-ple/",
+          "title": "일몰법 뜻, 필리버스터 땐 연내 처리 많아야 2건…넘기면?",
+          "position": 9.5,
+          "impressions": 2,
           "clicks": 0,
           "top_query": ""
         }
@@ -128,16 +128,9 @@
         {
           "query": "당원권 정지 의미",
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
-          "impressions": 9,
+          "impressions": 6,
           "clicks": 0,
-          "position": 6
-        },
-        {
-          "query": "당원권 정지 뜻",
-          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
-          "impressions": 4,
-          "clicks": 0,
-          "position": 8.2
+          "position": 5.7
         },
         {
           "query": "삼권분립",
@@ -147,11 +140,11 @@
           "position": 3.5
         },
         {
-          "query": "당원권정지란",
+          "query": "당원권 정지 뜻",
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "impressions": 3,
           "clicks": 0,
-          "position": 7.3
+          "position": 8.7
         },
         {
           "query": "국회의원 월급 인상",
@@ -159,6 +152,13 @@
           "impressions": 2,
           "clicks": 0,
           "position": 42
+        },
+        {
+          "query": "당원권정지란",
+          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 10
         },
         {
           "query": "2027년 기초연금 금액",
@@ -257,6 +257,13 @@
           "impressions": 1,
           "clicks": 0,
           "position": 81
+        },
+        {
+          "query": "상권분립",
+          "url": "https://sisibibinote.kr/posts/separation-of-powers-meaning-students-8500-impeach/",
+          "impressions": 1,
+          "clicks": 0,
+          "position": 8
         }
       ],
       "page2": [
@@ -271,11 +278,21 @@
           "top_query": "대법원장 탄핵 소추 뜻"
         },
         {
+          "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
+          "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
+          "dir": "content/sisibibi/2026-11-24-confirmation-hearing-process-kang-geum-sil-hong-ik",
+          "position": 11.7,
+          "impressions": 9,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": "장관 임명 절차"
+        },
+        {
           "url": "https://sisibibinote.kr/posts/separation-of-powers-meaning-students-8500-impeach/",
           "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
           "dir": "content/sisibibi/2026-12-23-separation-of-powers-meaning-students-8500-impeach",
-          "position": 19,
-          "impressions": 5,
+          "position": 17.2,
+          "impressions": 6,
           "clicks": 0,
           "ctr": 0,
           "top_query": "삼권분립"
@@ -284,63 +301,33 @@
           "url": "https://sisibibinote.kr/posts/gihwansong-meaning-im-seong-geun-perjury-supreme-c/",
           "title": "파기환송 뜻, 임성근 '무죄 취지'인데 무죄 확정은 아닌 이유",
           "dir": "content/sisibibi/2026-12-18-gihwansong-meaning-im-seong-geun-perjury-supreme-c",
-          "position": 17.2,
-          "impressions": 4,
+          "position": 15.8,
+          "impressions": 5,
           "clicks": 0,
           "ctr": 0,
           "top_query": "무죄 취지 파기환송"
         }
       ],
-      "low_ctr": [
-        {
-          "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
-          "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
-          "dir": "content/sisibibi/2026-11-24-confirmation-hearing-process-kang-geum-sil-hong-ik",
-          "position": 10.1,
-          "impressions": 14,
-          "clicks": 0,
-          "ctr": 0,
-          "top_query": "장관 임명 절차"
-        }
-      ],
+      "low_ctr": [],
       "week": {
         "clicks": 0,
-        "impressions": 40,
+        "impressions": 30,
         "prev_clicks": 0,
-        "prev_impressions": 15,
-        "from": "2026-12-21",
-        "to": "2026-12-27"
+        "prev_impressions": 28,
+        "from": "2026-12-22",
+        "to": "2026-12-28"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
-        "'인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일' 노출 14회인데 클릭 0회 → 제목을 '장관 임명 절차' 찾는 사람에 맞게",
         "'탄핵소추 뜻, 대법원장 15일 표결설…가결되면 직무 바로 정지' 18.4위 (검색어 '대법원장 탄핵 소추 뜻') → 본문 보강하면 1페이지 가능"
       ],
       "losers": [],
       "winners": [],
       "new_queries": [
         {
-          "query": "당원권 정지 의미",
-          "position": 6,
-          "impressions": 9,
-          "clicks": 0
-        },
-        {
-          "query": "당원권 정지 뜻",
-          "position": 8.2,
-          "impressions": 4,
-          "clicks": 0
-        },
-        {
           "query": "삼권분립",
           "position": 3.5,
           "impressions": 4,
-          "clicks": 0
-        },
-        {
-          "query": "당원권정지란",
-          "position": 7.3,
-          "impressions": 3,
           "clicks": 0
         }
       ],
@@ -365,15 +352,8 @@
           "query": "당원권 정지 의미",
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
-          "impressions": 9,
-          "position": 6
-        },
-        {
-          "query": "당원권 정지 뜻",
-          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
-          "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
-          "impressions": 4,
-          "position": 8.2
+          "impressions": 6,
+          "position": 5.7
         },
         {
           "query": "삼권분립",
@@ -383,11 +363,11 @@
           "position": 3.5
         },
         {
-          "query": "당원권정지란",
+          "query": "당원권 정지 뜻",
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
           "impressions": 3,
-          "position": 7.3
+          "position": 8.7
         },
         {
           "query": "국회의원 월급 인상",
@@ -395,6 +375,13 @@
           "title": "국회의원 연봉 1억6540만 원, 3.9% 인상은 수당만이고 확정도 아직",
           "impressions": 2,
           "position": 42
+        },
+        {
+          "query": "당원권정지란",
+          "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
+          "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
+          "impressions": 2,
+          "position": 10
         },
         {
           "query": "2027년 기초연금 금액",
@@ -493,37 +480,36 @@
           "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
           "impressions": 1,
           "position": 81
+        },
+        {
+          "query": "상권분립",
+          "url": "https://sisibibinote.kr/posts/separation-of-powers-meaning-students-8500-impeach/",
+          "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
+          "impressions": 1,
+          "position": 8
         }
       ],
-      "pages": 25,
+      "pages": 27,
       "clicks28": 3,
-      "impressions28": 126
+      "impressions28": 117
     },
     "forsmartlife": {
       "top": [
         {
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
-          "position": 7.7,
-          "impressions": 192,
+          "position": 7.6,
+          "impressions": 197,
           "clicks": 3,
           "top_query": "석류 씨 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "position": 10.3,
-          "impressions": 130,
+          "position": 10.1,
+          "impressions": 134,
           "clicks": 3,
           "top_query": "대봉감 하루 섭취량"
-        },
-        {
-          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
-          "title": "",
-          "position": 42.6,
-          "impressions": 13,
-          "clicks": 0,
-          "top_query": "운동안하고 크레아틴"
         },
         {
           "url": "https://forsmartlife.com/flu-isolation-return-work/",
@@ -532,6 +518,14 @@
           "impressions": 13,
           "clicks": 0,
           "top_query": "독감 출근"
+        },
+        {
+          "url": "https://forsmartlife.com/creatine-brain-muscle-guide-over-40/",
+          "title": "",
+          "position": 41.1,
+          "impressions": 12,
+          "clicks": 0,
+          "top_query": "운동안하고 크레아틴"
         },
         {
           "url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
@@ -606,20 +600,20 @@
           "top_query": ""
         },
         {
+          "url": "https://forsmartlife.com/pollen-food-allergy-cross-reaction/",
+          "title": "",
+          "position": 5.6,
+          "impressions": 5,
+          "clicks": 0,
+          "top_query": ""
+        },
+        {
           "url": "https://forsmartlife.com/biumhwan-med-interaction-check/",
           "title": "",
           "position": 3.2,
           "impressions": 4,
           "clicks": 0,
           "top_query": ""
-        },
-        {
-          "url": "https://forsmartlife.com/diabetes-symptoms-thirst-urination/",
-          "title": "",
-          "position": 10.5,
-          "impressions": 4,
-          "clicks": 0,
-          "top_query": "당뇨 소변 횟수 디시"
         }
       ],
       "queries": [
@@ -643,13 +637,6 @@
           "impressions": 4,
           "clicks": 0,
           "position": 15.5
-        },
-        {
-          "query": "석류 씨앗 먹어도 되나요",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "impressions": 3,
-          "clicks": 0,
-          "position": 10
         },
         {
           "query": "석류씨 먹어도 되나요",
@@ -685,6 +672,13 @@
           "impressions": 2,
           "clicks": 0,
           "position": 100.5
+        },
+        {
+          "query": "석류 씨앗 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "impressions": 2,
+          "clicks": 0,
+          "position": 9.5
         },
         {
           "query": "수면안대 부작용",
@@ -826,10 +820,30 @@
           "top_query": ""
         },
         {
+          "url": "https://forsmartlife.com/flu-symptoms-vs-cold-when-to-see-doctor-48-hours/",
+          "title": "독감증상, 열 내렸다 다시 오르면 따로 봐야 하는 이유",
+          "dir": "content/forsmartlife/2026-12-23-flu-symptoms-vs-cold-when-to-see-doctor-48-hours",
+          "position": 14.7,
+          "impressions": 3,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": ""
+        },
+        {
           "url": "https://forsmartlife.com/insomnia-symptoms-10-minute-rule-when-to-see-docto/",
           "title": "불면증 증상, 잠 안 올 때 10분 넘게 뒤척이면 일어나세요",
           "dir": "content/forsmartlife/2026-11-27-insomnia-symptoms-10-minute-rule-when-to-see-docto",
           "position": 12.3,
+          "impressions": 3,
+          "clicks": 0,
+          "ctr": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/pneumococcal-vaccine-history-check/",
+          "title": "",
+          "dir": "",
+          "position": 13.3,
           "impressions": 3,
           "clicks": 0,
           "ctr": 0,
@@ -839,14 +853,14 @@
       "low_ctr": [],
       "week": {
         "clicks": 1,
-        "impressions": 126,
+        "impressions": 124,
         "prev_clicks": 2,
-        "prev_impressions": 106,
-        "from": "2026-12-21",
-        "to": "2026-12-27"
+        "prev_impressions": 112,
+        "from": "2026-12-22",
+        "to": "2026-12-28"
       },
       "fix": [
-        "구글 색인 안 된 글 5편 → 관리화면 검색 색인에서 요청",
+        "구글 색인 안 된 글 6편 → 관리화면 검색 색인에서 요청",
         "'수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요' 17.1위 (검색어 '수면안대 부작용') → 본문 보강하면 1페이지 가능",
         "'https://forsmartlife.com/pomegranate-seeds-eating-guide/' 클릭 5 → 3 → 최신 내용으로 보강"
       ],
@@ -869,14 +883,6 @@
         }
       ],
       "winners": [
-        {
-          "query": "석류 씨앗 먹어도 되나요",
-          "before": 13,
-          "after": 10,
-          "clicks_before": 0,
-          "clicks_after": 0,
-          "impressions": 3
-        },
         {
           "query": "석류씨 먹어도 되나요",
           "before": 14.7,
@@ -914,7 +920,7 @@
           "dir": "",
           "clicks_before": 5,
           "clicks_after": 3,
-          "position": 7.7
+          "position": 7.6
         }
       ],
       "cannibal": [],
@@ -939,13 +945,6 @@
           "title": "",
           "impressions": 4,
           "position": 15.5
-        },
-        {
-          "query": "석류 씨앗 먹어도 되나요",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "title": "",
-          "impressions": 3,
-          "position": 10
         },
         {
           "query": "석류씨 먹어도 되나요",
@@ -981,6 +980,13 @@
           "title": "",
           "impressions": 2,
           "position": 100.5
+        },
+        {
+          "query": "석류 씨앗 먹어도 되나요",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
+          "title": "",
+          "impressions": 2,
+          "position": 9.5
         },
         {
           "query": "수면안대 부작용",
@@ -1244,7 +1250,7 @@
       ],
       "pages": 63,
       "clicks28": 7,
-      "impressions28": 504
+      "impressions28": 516
     },
     "infobay": {
       "top": [
@@ -1252,7 +1258,7 @@
           "url": "https://myinfobay.com/",
           "title": "",
           "position": 3,
-          "impressions": 6,
+          "impressions": 7,
           "clicks": 0,
           "top_query": ""
         },
@@ -1273,11 +1279,11 @@
         "impressions": 1,
         "prev_clicks": 0,
         "prev_impressions": 3,
-        "from": "2026-12-21",
-        "to": "2026-12-27"
+        "from": "2026-12-22",
+        "to": "2026-12-28"
       },
       "fix": [
-        "구글 색인 안 된 글 23편 → 관리화면 검색 색인에서 요청"
+        "구글 색인 안 된 글 24편 → 관리화면 검색 색인에서 요청"
       ],
       "losers": [],
       "winners": [],
@@ -1288,7 +1294,7 @@
       "all_queries": [],
       "pages": 2,
       "clicks28": 0,
-      "impressions28": 7
+      "impressions28": 8
     }
   },
   "sent": "2026-12-28"
