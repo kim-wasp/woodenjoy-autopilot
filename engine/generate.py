@@ -139,7 +139,7 @@ CARD_GUIDE = """카드(인스타 캐러셀, 1080x1350) 규칙:
 - body 종류(다른 종류를 섞어 쓰세요):
   {"kind":"steps","items":[{"d":"한 줄 14자 이내","s":"보충 20자 이내(선택)"}] 2~4개,"tip":"선택, 40자 이내"}
   {"kind":"chips","label":"예시 설명","example":["표기1","표기2","표기3"],"legend":[["표기1","뜻 16자 이내"],...]}  (3~4개)
-  {"kind":"grid","items":[{"label":"8자 이내"}] 4개}
+  {"kind":"grid","items":[{"label":"8자 이내","value":"그 칸의 기준이나 할 일 20자 이내(이름만 있는 빈 칸은 점검에서 떨어져요)"}] 4개}
   {"kind":"image","src":"hero.jpg","height":560}  ← 대표 사진을 카드 안에 넣을 때(표지에만)
 - 같은 body 종류는 최대 2번, 연달아 쓰지 마세요(비슷한 장은 점검에서 떨어져요). image 를 쓰는 표지는 title 2줄.
 - 숫자·단계·비교처럼 정확해야 하는 정보는 카드 글자로 씁니다.
@@ -1593,7 +1593,7 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
     for attempt in range(3):
         th = (res.get("threads") or {}).get("posts") if isinstance(res.get("threads"), dict) else None
         if th and isinstance(th[0], str):
-            th[0] = checks.split_first_line(th[0])  # 12/24 첫 줄이 길면 줄만 나눠요
+            th[0] = checks.split_first_line(checks.drop_score(th[0]))  # 12/24 첫 줄이 길면 줄만 나눠요
         make_images(site, res, d)
         post = write_post(site, res, d, topic)
         card_issues = render_cards(site, d) if needs_cards(site) else []

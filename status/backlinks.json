@@ -81,8 +81,9 @@
       "buy_url": "https://blog.naver.com/cafe_peanut/224536361501",
       "line": "뭘 사야 할지 고민되면 여기 비교해 뒀어요 👉 [옷장 습기제거제, 다 찬 통 하나 쏟으면 가죽 가방이 굳어요](https://blog.naver.com/cafe_peanut/224536361501)",
       "match": 1,
-      "status": "승인",
-      "created": "2026-12-30T17:45+09:00"
+      "status": "완료",
+      "created": "2026-12-30T17:45+09:00",
+      "done_at": "2026-12-30T20:46+09:00"
     }
   ]
 }
