@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-30T13:29+09:00",
+  "updated": "2026-12-30T17:36+09:00",
   "items": [
+    {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-01-wedding-guest-blouse-white-etiquette-2026",
+      "title": "하객블라우스 흰색 괜찮을까? 민폐 1위는 흰 원피스 25.5%",
+      "platform": "instagram",
+      "at": "2026-12-02T21:02:59+09:00",
+      "state": "done",
+      "url": null
+    },
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
@@ -1923,15 +1933,6 @@
       "title": "벽지 곰팡이 방지제, 닦자마자 뿌리면 3천원도 아까운 이유",
       "platform": "threads",
       "at": "2027-01-01T12:30+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-27-new-year-deokdam-sebae-greeting-order-2027",
-      "title": "새해덕담 '건강하세요', 어른께 하면 결례? 국어원 안내도 갈려요",
-      "platform": "instagram",
-      "at": "2027-01-01T21:00+09:00",
       "state": "planned"
     },
     {
