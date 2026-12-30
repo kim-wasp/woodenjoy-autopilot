@@ -30,10 +30,11 @@
     }
   },
   "instagram": {
-    "enabled": true,
+    "enabled": false,
     "handle": "infobay_kr",
     "token_secret": "IG_TOKEN_INFOBAY",
-    "series": "갈리는 상식"
+    "series": "갈리는 상식",
+    "_note": "2026-12-30 사장님: 1~3월 휴식"
   },
   "threads": {
     "enabled": true,
@@ -57,13 +58,6 @@
         ],
         "time": "12:30"
       },
-      "instagram": {
-        "days": [
-          "tue",
-          "fri"
-        ],
-        "time": "21:00"
-      },
       "blog": {
         "days": [
           "tue",
@@ -73,7 +67,7 @@
       }
     },
     "grace_hours": 3,
-    "_note": "2026-12-30 사장님: 횟수를 줄이는 대신 한 편의 품질과 검색되는 주제, 제목에 힘쓰기. 블로그, 스레드, 인스타 주 2회. 매일 밤 8시 투표는 따로 계속"
+    "_note": "2026-12-30 사장님: 횟수를 줄이는 대신 한 편의 품질과 검색되는 주제, 제목에 힘쓰기. 블로그, 스레드 주 2회, 인스타는 1~3월 휴식. 매일 밤 8시 투표는 따로 계속"
   },
   "approval": true,
   "llm": {
@@ -192,7 +186,7 @@
     "_note3": "2026-12-30 사장님: 속보 중단"
   },
   "threads_shari": {
-    "enabled": true,
+    "enabled": false,
     "weekdays": [
       0,
       2,
@@ -201,7 +195,8 @@
     ],
     "time": "20:17",
     "until_followers": 1000,
-    "_note": "2026-11-30 스하리 모집 글. 12/12 사장님: 팔로워 1000 목표 → 월·수·금·일로 늘림"
+    "_note": "2026-11-30 스하리 모집 글. 12/12 사장님: 팔로워 1000 목표 → 월·수·금·일로 늘림",
+    "_note2": "2026-12-30 사장님: 품앗이(스하리, 반하리)와 네이버 서로이웃 신청 우선 중단. 우드엔조이 성장 추이를 보고 다시 정함"
   },
   "topic_categories": {
     "경조사(결혼,장례)": [
@@ -360,7 +355,8 @@
     "plan_from": "2027-01-02",
     "sns_per_week": 2,
     "pick_ending_per_month": 2,
-    "_note": "2026-12-30 사장님 확정 '최종 규칙 한 장'. engine/quality.py 가 읽어요. plan_from 뒤에는 고른 주제(ideas.json mine)가 있을 때만 정기 글을 만들어요. 되돌리기: 이 칸을 지우고 rules, schedule 을 git 에서 되돌리기"
+    "_note": "2026-12-30 사장님 확정 '최종 규칙 한 장'. engine/quality.py 가 읽어요. plan_from 뒤에는 고른 주제(ideas.json mine)가 있을 때만 정기 글을 만들어요. 되돌리기: 이 칸을 지우고 rules, schedule 을 git 에서 되돌리기",
+    "review": "2027-03-31 블로그 재검토 (구글 색인 여부)"
   },
   "keyword_band": [
     100,

@@ -56,6 +56,7 @@ def parse_trends(xml):
 
 
 def has_naver():
+    return False  # 12/30: 네이버 검색 API 결과는 AI 에 넣을 수 없어요(약관, 2026-09-07 시행). 헤드라인이 AI 로 가서 구글 뉴스만 써요
     return False  # 약관상 쓰지 않아요 (위 설명)
 
 

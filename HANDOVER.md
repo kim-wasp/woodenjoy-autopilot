@@ -490,3 +490,10 @@
 - 순위 기록이 21일보다 오래되면 검색어 크기 정하는 데 쓰지 않음. 매주 성적 배우기에서 스하리 글 제외
 - infobay 본문 분위기 사진(photos)을 끄고 카드(도표)만. 대표 사진은 그대로
 - 되돌리기: site.json 의 quality 칸을 지우고 rules, schedule, images, issue_track 을 이 커밋 전으로
+
+## 2026-12-30 오후 사장님 결정 4가지 (델꼬 방)
+- 대기 속보 7건 닫기 / infobay 인스타 1~3월 휴식(instagram.enabled false, 시간표에서 뺌) / infobay 블로그 3월 말 재검토 / 품앗이(스하리, 반하리)와 네이버 서로이웃 우선 중단, 우드엔조이 성장 추이를 보고 재검토
+- threads_shari.enabled false(세 계정), neighbors.enabled false. 예전 모집 글에 달린 댓글에 '반하리 갈게'라고 답하지 않음. 우드엔조이 쿠팡 수다 글의 스하리 유도 줄도 뺌
+- Claude 예약 작업: 세 계정 스하리 반하리 끔, 네이버 키우기는 서로이웃을 빼고 구매 가이드 링크만
+- trends.has_naver False: 네이버 뉴스 검색 결과(검색 API)가 시시비비 글감 고르기 AI 로 들어가던 길을 막고 구글 뉴스만 씀
+- 되돌리기: site.json 의 enabled 를 true 로, 예약 작업 다시 켜기
