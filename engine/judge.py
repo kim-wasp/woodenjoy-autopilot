@@ -123,6 +123,9 @@ def judge_hook(site, posts, hooks, context=""):
     """수다 글(threads_extra)용: 본문 첫 줄만 채점해서 필요하면 바꿔요. (posts, 기록)"""
     if os.environ.get("MOCK_LLM") or not posts:
         return posts, None
+    import checks
+    posts = [checks.drop_score(posts[0])] + list(posts[1:])
+    hooks = [checks.drop_score(h) for h in hooks or [] if h]
     first = posts[0].split("\n")[0]
     cands = [first] + [h for h in hooks or [] if h and h != first]
     prompt = f"""{rubric(site)}

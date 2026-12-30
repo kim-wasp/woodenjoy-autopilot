@@ -19,7 +19,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from common import ROOT, load_json, load_site, log, now_kst, save_json, secret  # noqa: E402
-from threads_extra import _publish  # noqa: E402
+from threads_extra import _publish, already_posted  # noqa: E402
 from threads_shari import followers  # noqa: E402
 
 STATE = ROOT / "status" / "threads_milestone.json"
@@ -65,9 +65,10 @@ def due(dry=False):
                 log(f"[{sid}] [시험] 팔로워 {n}명이라 약속 글을 올릴 차례: {m['text'][:40]!r}")
                 continue
             try:
-                pid = _publish(tok, m["text"], tag=m.get("tag"))
+                pid = already_posted(tok, m["text"]) or _publish(tok, m["text"], tag=m.get("tag"))
                 m["posted_id"], m["posted_at"], m["posted_followers"] = pid, now_kst().strftime("%Y-%m-%dT%H:%M+09:00"), n
                 changed = True
+                save_json(STATE, st)  # 댓글에서 멈춰도 본문을 또 올리지 않게 바로 기록해요
                 log(f"[{sid}] 약속 글 올림 {pid} (팔로워 {n})")
                 last = pid
                 for c in m.get("comments", []):

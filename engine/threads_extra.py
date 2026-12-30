@@ -110,7 +110,7 @@ def make(site, st):
         "[이 글은 블로그 링크가 없는 수다 글이에요]\n- posts 는 2개만: 본문(200자 이내), 정보 댓글(반말 2~3줄). 대댓글·링크·{LINK}·해시태그 없음.\n"
         + ("" if mine else "- 우리 블로그 최근 글 주제 안에서 고르되, 글을 요약하지 말고 그 주제를 겪는 사람의 한 장면으로."),
         "[최근 블로그 글 제목]\n" + "\n".join(titles or ["(없음)"]),
-        "[최근 수다 글 첫 줄 — 겹치지 않게]\n" + "\n".join(h.get("first", "") for h in hist) if hist else "",
+        "[최근 일주일 수다 글 — 같은 물건, 같은 고장, 같은 이야기는 첫 줄만 바꿔도 안 돼요. 다른 소재로]\n" + "\n".join(h.get("first", "") for h in rec.get("history", [])[-28:]) if hist else "",
         '출력 JSON: {"hooks": ["첫 줄 후보 3개"], "hook_scores": [8, 7, 9], "posts": ["본문", "정보 댓글"], "topic_tag": "주제 태그 1개"}'])
     model = (site.get("llm") or {}).get("model")
     res = llm.ask_json("너는 이 스레드 계정을 운영하는 사람이야. JSON만 출력해.", prompt, model=model, web_search=False, max_tokens=2000,
@@ -190,7 +190,25 @@ def make_cp(site, st):
     return "쿠팡 수다", posts, res.get("topic_tag", ""), probs, (item or {}).get("key")
 
 
+def already_posted(tok, text):
+    """올리기 직전 계정의 최근 글을 읽어, 같은 첫 줄이 이미 있으면 그 글 번호를 돌려줘요.
+    12/31: 기록 저장(git)이 실패하면 다음 차례에 같은 글을 또 올릴 수 있는 구조였어요 → 계정을 직접 보고 막아요"""
+    norm = lambda t: re.sub(r"\W", "", (t or "").split("\n")[0])  # noqa: E731
+    try:
+        r = requests.get(f"{TH}/me/threads", params={"fields": "id,text", "limit": 25, "access_token": tok}, timeout=30)
+        for x in r.json().get("data", []) if r.status_code < 400 else []:
+            if norm(text) and norm(x.get("text")) == norm(text):
+                return x["id"]
+    except Exception as e:  # noqa: BLE001
+        log(f"  최근 글 확인 실패(그대로 진행): {str(e)[:80]}")
+    return None
+
+
 def _publish(tok, text, reply_to=None, tag=None, card=None):
+    if not reply_to:
+        old = already_posted(tok, text)
+        if old:
+            raise RuntimeError(f"같은 글이 이미 올라가 있어요({old}) → 다시 올리지 않아요")
     data = {"media_type": "TEXT", "text": text, "access_token": tok}
     if card:
         data["link_attachment"] = card
@@ -235,6 +253,10 @@ def due(dry=False):
                 rec0["slots_done"].append(slot)
                 continue
         rec = st.setdefault(sid, {"slots_done": [], "history": []})
+        import checks
+        week = [h.get("text") or h.get("first", "") for h in rec.get("history", [])[-28:]]  # 일주일쯤
+        if posts and not topic_id and any(checks.same_story(posts[0], t, need=6) for t in week):
+            probs = list(probs) + ["최근 일주일 글과 같은 이야기"]
         if probs or len(posts) < 1:
             log(f"  점검을 못 넘어서 이번 차례는 건너뛰어요: {probs}")
             rec["slots_done"].append(slot)
