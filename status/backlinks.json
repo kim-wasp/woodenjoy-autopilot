@@ -68,6 +68,21 @@
       "created": "2026-12-26T16:55+09:00",
       "note": "2026-12-26 20:58 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지 / 2026-12-27 get_post로 원본과 sourceVersion 받아 본문 마지막 문단 뒤에 한 줄 추가, update_post 성공(태그 유지)",
       "done_at": "2026-12-27T20:51:00+09:00"
+    },
+    {
+      "id": "2026-12-21-built-in-closet-mold-back-wall__2026-12-24-closet-moisture-absorber-buying-guide",
+      "site": "woodenjoy",
+      "from_dir": "content/woodenjoy/2026-12-21-built-in-closet-mold-back-wall",
+      "from_title": "붙박이장 곰팡이, 장 안만 닦나요? 뒤 벽 0.93㎡ 넘으면 셀프 무리",
+      "from_url": "https://blog.naver.com/cafe_peanut/224529036624",
+      "from_post_id": "post_4736e631fedc6eba",
+      "buy_dir": "content/woodenjoy/2026-12-24-closet-moisture-absorber-buying-guide",
+      "buy_title": "옷장 습기제거제, 다 찬 통 하나 쏟으면 가죽 가방이 굳어요",
+      "buy_url": "https://blog.naver.com/cafe_peanut/224536361501",
+      "line": "뭘 사야 할지 고민되면 여기 비교해 뒀어요 👉 [옷장 습기제거제, 다 찬 통 하나 쏟으면 가죽 가방이 굳어요](https://blog.naver.com/cafe_peanut/224536361501)",
+      "match": 1,
+      "status": "승인",
+      "created": "2026-12-30T17:45+09:00"
     }
   ]
 }
