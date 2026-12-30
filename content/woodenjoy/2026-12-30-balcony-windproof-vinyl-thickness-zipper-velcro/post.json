@@ -1,0 +1,281 @@
+{
+  "id": "woodenjoy/2026-12-30-balcony-windproof-vinyl-thickness-zipper-velcro",
+  "site": "woodenjoy",
+  "title": "방풍비닐 베란다 창 전부 덮으면 손해, 지퍼형 1장 남기는 이유",
+  "status": "draft",
+  "rewrite_of": null,
+  "created_at": "2026-12-30T20:14+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "방풍비닐베란다",
+    "sub": [
+      "방풍비닐롤",
+      "현관방풍",
+      "베란다문풍지"
+    ]
+  },
+  "brief": {
+    "reader": "한파에 베란다 외풍을 막으려고 방풍비닐을 사려는 사람, 또는 붙였는데 비닐이 흘러내린 사람",
+    "question": "베란다 방풍비닐은 몇 mm짜리를 어떤 방식으로 사서 어떻게 붙여야 안 떨어지나?",
+    "answer": "베란다용은 0.3~0.5mm가 무난하고, 자주 여는 창은 지퍼형, 안 여는 창은 벨크로형이에요. 두꺼울수록 무거우니 양면테이프 위에 박스테이프로 테두리를 한 번 더 둘러야 해요.",
+    "out_of_scope": "샤시 교체·단열 시공 업체 견적, 곰팡이 제거 방법",
+    "next_action": "붙이기 전에 베란다 벽에 경량칸막이 안내판이 있는지 확인하고 창 크기를 재요"
+  },
+  "why_this_topic": "메인 키워드 '방풍비닐베란다' 월 320회, 데이터랩 최근 2주 검색 +12%, 쇼핑 클릭 +58%, 12월이 최고치(100%). 연관 '방풍비닐' 월 44,410회, '방풍비닐베란다' 7일 전 160회에서 320회(+100%), '방풍비닐롤' +92%, '현관방풍' +35%로 지금 오르는 중. 곰팡이·결로·습기 갈래는 막혀 있고 문·창문·외풍 갈래는 최근 12편 중 1편뿐. 3M투명문풍지는 승인 대기 주제(3m clear weatherstrip)와 겹쳐서 뺐어요.",
+  "reader_research": {
+    "questions": [
+      "베란다 방풍비닐 몇 mm 두께로 사야 하나요?",
+      "방풍비닐 양면테이프로 붙였는데 자꾸 흘러내려요",
+      "방풍비닐 붙이면 결로 생기나요? 창문 다 막아도 되나요?"
+    ],
+    "reviews": [
+      "클리앙 지퍼형 방풍비닐 설치기: 효과는 좋았지만 아침에 비닐이 흘러내렸고, 찬 면이라 양면테이프 부착력이 떨어져 박스테이프로 테두리를 보강했다는 후기",
+      "다이소몰 창문 방풍비닐 리뷰: 비닐이 얇아서 혼자 붙이기 어렵고 이거 하나만으로는 방풍이 안 된다는 불만"
+    ],
+    "issue": "한파로 베란다 외풍을 막으려는 수요가 몰리는 12월. 연관 검색어 '방풍비닐베란다'가 7일 새 2배로 오름"
+  },
+  "title_candidates": [
+    {
+      "title": "방풍비닐 베란다용, 0.3mm 두꺼운 걸 양면테이프로만 붙이면 흘러내려요",
+      "pattern": "반전",
+      "score": 9
+    },
+    {
+      "title": "방풍비닐 베란다 붙인 다음 날 아침, 모서리가 축 처지는 이유",
+      "pattern": "짜증 장면",
+      "score": 8
+    },
+    {
+      "title": "방풍비닐 베란다 창 전부 덮으면 손해, 지퍼형 1장 남기는 이유",
+      "pattern": "실수·손해",
+      "score": 8
+    },
+    {
+      "title": "방풍비닐 베란다 지퍼형 vs 벨크로형, 여는 횟수로 갈려요",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "방풍비닐 베란다용, 경량칸막이 앞 1m까지 덮은 집이 많아요",
+      "pattern": "대상·상황",
+      "score": 7
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "방풍비닐 베란다용, 0.3mm 두꺼운 걸 양면테이프로만 붙이면 흘러내려요",
+      "before_score": 8,
+      "best": "방풍비닐 베란다 창 전부 덮으면 손해, 지퍼형 1장 남기는 이유",
+      "best_score": 10,
+      "scores": [
+        {
+          "title": "방풍비닐 베란다용, 0.3mm 두꺼운 걸 양면테이프로만 붙이면 흘러내려요",
+          "score": 8
+        },
+        {
+          "title": "방풍비닐 베란다 붙인 다음 날 아침, 모서리가 축 처지는 이유",
+          "score": 8
+        },
+        {
+          "title": "방풍비닐 베란다 창 전부 덮으면 손해, 지퍼형 1장 남기는 이유",
+          "score": 10
+        },
+        {
+          "title": "방풍비닐 베란다 지퍼형 vs 벨크로형, 여는 횟수로 갈려요",
+          "score": 6
+        },
+        {
+          "title": "방풍비닐 베란다용, 경량칸막이 앞 1m까지 덮은 집이 많아요",
+          "score": 0
+        }
+      ],
+      "changed": true
+    },
+    "hook": {
+      "before": "베란다 방풍비닐, 이거 2개면 다시 붙여야 해",
+      "before_score": 5,
+      "best": "방풍비닐 붙인 다음 날 아침에 축 처짐 (8점)",
+      "best_score": 8,
+      "changed": true
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 제목은 '난방비 30% 절감·추천 TOP3·초간단 설치'처럼 효과와 추천에 몰려 있어요 / 우리는 두께 숫자(0.3~0.5mm), 아침에 흘러내리는 실패 장면, 경량칸막이 앞은 덮지 않는다는 한계로 차별화해요",
+  "own_thing": "",
+  "meta_description": "베란다 방풍비닐은 0.3~0.5mm가 무난하지만 두꺼울수록 무거워서 양면테이프만으론 처져요. 지퍼형·벨크로형 고르는 기준, 흘러내림 막는 4단계, 경량칸막이 앞 1m 비우기까지 정리했어요.",
+  "hero_prompt": "A clear plastic windproof vinyl sheet taped over a large sliding window on a Korean apartment balcony, the top corner has peeled off and the sheet sags diagonally, a strip of double-sided tape hanging loose, cold grey winter morning light mixed with warm indoor light, laundry rack and a cardboard box partly visible at the edges, slightly tilted casual smartphone photo, center of the frame relatively plain, no text, no people",
+  "thumb_text": "두꺼운 방풍비닐\n아침에 흘러내려요",
+  "category": "",
+  "kind": "buy",
+  "summary": [],
+  "conclusion": "",
+  "term_def": "",
+  "poll_statement": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "우레탄비닐 방풍 효과와 두께 선택 TPU와 PVC 차이까지 (sano)",
+      "url": "https://www.sano.co.kr/%EC%9A%B0%EB%A0%88%ED%83%84%EB%B9%84%EB%8B%90-%EB%B0%A9%ED%92%8D-%ED%9A%A8%EA%B3%BC%EC%99%80-%EB%91%90%EA%BB%98-%EC%84%A0%ED%83%9D-tpu%EC%99%80-pvc-%EC%B0%A8%EC%9D%B4%EA%B9%8C%EC%A7%80"
+    },
+    {
+      "title": "창문방풍 비닐커튼 고르는 법 뽁뽁이와 비교해 알려드려요 (sano)",
+      "url": "https://www.sano.co.kr/%EC%B0%BD%EB%AC%B8%EB%B0%A9%ED%92%8D-%EB%B9%84%EB%8B%90%EC%BB%A4%ED%8A%BC-%EA%B3%A0%EB%A5%B4%EB%8A%94-%EB%B2%95-%EB%BD%81%EB%BD%81%EC%9D%B4%EC%99%80-%EB%B9%84%EA%B5%90%ED%95%B4-%EC%95%8C%EB%A0%A4"
+    },
+    {
+      "title": "지퍼형 방풍비닐 설치~ 효과 좋네요~ (클리앙)",
+      "url": "https://www.clien.net/service/board/use/10004830"
+    },
+    {
+      "title": "방풍 비닐 붙이기 셀프 해결, 창 전체를 막으면 안 되는 이유 (miso)",
+      "url": "https://miso.kr/blog/thread/%EB%B0%A9%ED%92%8D-%EB%B9%84%EB%8B%90-%EB%B6%99%EC%9D%B4%EA%B8%B0-%EC%85%80%ED%94%84-%ED%95%B4%EA%B2%B0"
+    },
+    {
+      "title": "공동주택 '경량칸막이' 막으면 위험해요 (한국아파트신문)",
+      "url": "https://www.hapt.co.kr/news/articleView.html?idxno=42958"
+    },
+    {
+      "title": "고층 아파트 대피 공간의 경량칸막이 앞 물건 적치 금지 구역 점검법",
+      "url": "https://bokduckbbang.com/blog/%EA%B3%A0%EC%B8%B5-%EC%95%84%ED%8C%8C%ED%8A%B8-%EB%8C%80%ED%94%BC-%EA%B3%B5%EA%B0%84%EC%9D%98-%EA%B2%BD%EB%9F%89%EC%B9%B8%EB%A7%89%EC%9D%B4-%EC%95%9E-%EB%AC%BC%EA%B1%B4-%EC%A0%81%EC%B9%98-%EA%B8%88%EC%A7%80-%EA%B5%AC%EC%97%AD%EC%9D%84-%ED%99%95%EC%9D%B8%ED%95%98%EA%B3%A0-%ED%94%BC%EB%82%9C-%EC%9A%94%EB%A0%B9%EC%9D%84-%EC%88%99%EC%A7%80%ED%95%98%EB%8A%94-%EC%9A%B0%EB%A6%AC-%EC%A7%91-%EC%95%88%EC%A0%84-%EC%A0%90%EA%B2%80%EB%B2%95/"
+    },
+    {
+      "title": "다이소몰 창문 방풍비닐 상품 리뷰",
+      "url": "https://prdm.daisomall.co.kr/pd/pdp/SCR_PDP_0001?pdNo=56732"
+    },
+    {
+      "title": "공동주택 경량칸막이 대피공간 막지 마세요 (안전신문)",
+      "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=135189"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "자가진단형",
+    "ending": "링크",
+    "cover_hooks": [
+      "베란다 방풍비닐 이거 해당되면",
+      "0.3mm 비닐, 테이프만 붙였죠?",
+      "붙인 다음 날 축 처진 방풍비닐"
+    ],
+    "caption": "방풍비닐 붙인 다음 날 아침, 모서리가 축 내려와 있었다면.\n\n베란다용은 0.3~0.5mm가 무난한데, 두꺼울수록 무거워서 양면테이프만으로는 잘 못 버텨요. 박스테이프로 테두리를 한 번 더 두르는 게 후기에서 가장 많이 나온 해결법이에요.\n매일 여는 창은 지퍼형으로 남기고, 옆집 쪽 경량칸막이 앞은 덮지 마세요.\n\n지퍼형·벨크로형·얇은 비닐 비교표와 흘러내림 막는 4단계는 프로필 링크 블로그 글에 표로 정리했어요.\n\n집수리 노트 #34\n#셀프인테리어 #방풍비닐 #베란다방풍 #외풍차단"
+  },
+  "threads": {
+    "style": "자가 진단",
+    "hooks": [
+      "베란다 방풍비닐, 이거 2개면 다시 붙여 (9점)",
+      "방풍비닐 붙인 다음 날 아침에 축 처짐 (8점)",
+      "두꺼운 비닐 샀는데 테이프만 붙였어? (7점)"
+    ],
+    "posts": [
+      "방풍비닐 붙인 다음 날 아침에 축 처짐 (8점)\n\n두꺼운 비닐을 양면테이프로만 붙임\n매일 여는 창까지 다 덮음\n보일러 옆 창도 덮음\n\n아침에 모서리 처진 거 보고 테이프 또 사러 가는 거 은근 짜증나거든. 너는 몇 개 해당돼?",
+      "0~1개면 그 항목만 고치면 되고, 2개 이상이면 덮을 범위부터 다시 잡아.\n1) 베란다용은 0.3~0.5mm가 무난한데 두꺼울수록 무거워. 양면테이프 위에 박스테이프로 테두리 한 번 더\n2) 매일 여는 창은 지퍼형으로 남겨. 다 막으면 습기랑 결로가 쌓여\n3) 보일러·난로 급기·배기 막으면 일산화탄소 위험이야\n그리고 옆집 쪽 경량칸막이(불나면 부수고 나가는 9mm 석고벽) 앞은 하나만 해당돼도 바로 비워",
+      "지퍼형·벨크로형 비교표랑 붙이는 순서는 블로그에 정리해 놨어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "coupang_wish": [
+    {
+      "name": "지퍼형 방풍비닐",
+      "search": "방풍비닐 지퍼형 베란다 대형",
+      "why": "베란다 출입문이나 매일 환기하는 창을 덮을 집",
+      "after": "여는 횟수로 고정 방식을 고르면 돼요"
+    },
+    {
+      "name": "벨크로 방풍비닐 커튼",
+      "search": "방풍비닐커튼 벨크로 창문",
+      "why": "겨울 내내 거의 안 여는 큰 창을 덮을 집",
+      "after": "여는 횟수로 고정 방식을 고르면 돼요"
+    },
+    {
+      "name": "창문 방풍비닐 (테이프 부착)",
+      "search": "창문 방풍비닐 테이프 부착",
+      "why": "뒷베란다 작은 창이나 뽁뽁이 위에 덧붙일 집",
+      "after": "여는 횟수로 고정 방식을 고르면 돼요"
+    }
+  ],
+  "factcheck": {
+    "checked": 7,
+    "missing": [],
+    "at": "2026-12-30T20:15+09:00"
+  },
+  "checks": {
+    "ok": false,
+    "issues": [
+      "블로그: 글자 수 3804자 (기준 1,200~2,800자) → 1,154자 줄여서 2,650자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기"
+    ],
+    "at": "2026-12-30T20:15+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-30T20:13+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자) → N자 줄여서 N자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기",
+      "text": "블로그: 글자 수 5392자 (기준 1,200~2,800자) → 2,742자 줄여서 2,650자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기"
+    },
+    {
+      "at": "2026-12-30T20:13+09:00",
+      "kind": "카드: N장: 제목은 '비교표·순서 블로그에'인데 목록은 '비교표'와 '체크 N개'뿐이고 '순서'가 없습니다. 캡션도 블로그에 '흘러내림 막는 N단계'가 있다고 안내합니다. 체크 N개와 개수별 처방은 N·N장에 이미",
+      "text": "카드: 6장: 제목은 '비교표·순서 블로그에'인데 목록은 '비교표'와 '체크 4개'뿐이고 '순서'가 없습니다. 캡션도 블로그에 '흘러내림 막는 4단계'가 있다고 안내합니다. 체크 4개와 개수별 처방은 2·3장에 이미 나온 내용이라 새 정보 없이 반복됩니다."
+    },
+    {
+      "at": "2026-12-30T20:13+09:00",
+      "kind": "카드: N장: '두께·방식 표는 프로필 링크에'라고 했지만 블로그 표에는 두께 칸이 없습니다. 두께는 본문 글로만 설명돼 있어 어긋납니다. '팔로우하면 #N 이어서 봐요'는 블로그 안내와 섞여 뜻이 모호합니다.",
+      "text": "카드: 6장: '두께·방식 표는 프로필 링크에'라고 했지만 블로그 표에는 두께 칸이 없습니다. 두께는 본문 글로만 설명돼 있어 어긋납니다. '팔로우하면 #35 이어서 봐요'는 블로그 안내와 섞여 뜻이 모호합니다."
+    },
+    {
+      "at": "2026-12-30T20:14+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자) → N자 줄여서 N자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기",
+      "text": "블로그: 글자 수 3901자 (기준 1,200~2,800자) → 1,251자 줄여서 2,650자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기"
+    },
+    {
+      "at": "2026-12-30T20:14+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자) → N자 줄여서 N자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기",
+      "text": "블로그: 글자 수 3804자 (기준 1,200~2,800자) → 1,154자 줄여서 2,650자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 19952,
+        "output_tokens": 10513,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.0073
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 249181,
+        "output_tokens": 39753,
+        "web_searches": 5,
+        "calls": 3,
+        "usd": 1.8418
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 34548,
+        "output_tokens": 4392,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.113
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 2.0291,
+    "claude_usd": 1.5827,
+    "google_usd": 0.067,
+    "other_usd": 0.0,
+    "google_krw": 94,
+    "total_usd": 2.0291,
+    "total_krw": 2840,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
