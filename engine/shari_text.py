@@ -173,7 +173,7 @@ import re as _re
 KINDS = {
     "season": "오늘 날짜, 요일, 계절, 연말연시 같은 지금 이 순간에서 출발하는 한 줄 (예: 연말, 한파, 월요일 밤, 새해 계획)",
     "topic": "이 계정이 최근 실제로 올린 글 주제 하나를 골라, 그 주제를 겪는 사람이 공감할 질문이나 한 장면으로 (글 요약 금지, 링크 금지)",
-    "milestone": "지금 팔로워 숫자(실제 숫자)를 솔직하게 말하고 다음 목표를 같이 채우자는 말",
+    "milestone": "지금 팔로워 숫자(실제 숫자)를 솔직하게 말하고 다음 목표를 같이 채우자는 말 (목표를 채우면 뭘 해 주겠다는 약속은 붙이지 않아요)",
     "versus": "이 계정 분야에서 사람들이 실제로 갈리는 A vs B 질문 하나를 던지고 댓글로 골라 달라는 말",
 }
 PERSONA = {
@@ -181,6 +181,8 @@ PERSONA = {
     "infobay": "회사, 결혼식, 축의금, 층간소음 같은 일상 상식과 갈리는 생활 고민을 올리는 인포베이 계정",
     "sisibibi": "판결, 법안, 정책 같은 시사 쟁점을 찬반으로 짧게 정리하는 시시비비 계정. 한쪽 편을 들지 않음",
 }
+# 12/30 사장님: '300명 채우면 질문 풀어 볼게' 같은 조건부 약속이 자동으로 들어가 지킬 장치가 없었어요 → 약속 문장은 막아요
+PROMISE = _re.compile(r"(\d[\d,]*\s*명|천\s*명|백\s*명)[^\n]{0,12}(채우면|되면|넘으면|찍으면|달성하면|모이면)|(채우면|되면|넘으면|찍으면|달성하면|모이면)[^\n]{0,20}(풀어|올려|알려|해 줄|해줄|공개|선물|이벤트|나눔)")
 STALE = ["모여", "손 들어", "찾는 중", "자주 올릴게", "오래 보자", "편하게 놀러 와", "같이 달리자", "소통하자", "모으는 중", "정리하는 중"]
 
 
@@ -227,6 +229,7 @@ def fresh_post(sid, date, history, recent_kinds, followers=None, titles=(), mode
         "- 어딘가에 스하리와 반하리가 자연스럽게 들어가요 (예: 스하리 남기면 반하리 갈게). 문장은 매번 새로",
         "- 없는 경험을 지어내지 않아요: 오늘 뭘 고쳤다, 어디 다녀왔다 같은 1인칭 사건 금지. 질문, 관찰, 실제 숫자로만",
         "- 이런 말버릇은 쓰지 않아요: " + ", ".join(STALE),
+        "- 몇 명 채우면, 목표 넘으면 뭘 해 주겠다는 약속(질문 풀어 줄게, 이벤트, 선물, 공개 등)은 절대 쓰지 않아요. 지킬 수 없는 약속이 돼요",
         "- 해시태그, 링크 없음. 시시비비는 특정 정당이나 인물 편을 들지 않아요",
         '출력 JSON: {"text": "모집 글 전체(줄바꿈은 \\n)"}',
     ])
@@ -239,7 +242,7 @@ def fresh_post(sid, date, history, recent_kinds, followers=None, titles=(), mode
             return None, kind
         t = (res.get("text") or "").strip().replace("\\n", "\n")
         ok = t and "스하리" in t and "반하리" in t and len(t) <= 160 and "http" not in t and "#" not in t \
-            and not any(w in t for w in STALE) and not too_similar(t, history)
+            and not any(w in t for w in STALE) and not PROMISE.search(t) and not too_similar(t, history)
         if ok:
             return t, kind
     return None, kind
