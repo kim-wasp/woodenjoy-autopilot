@@ -472,3 +472,28 @@
 - 원인: shari_text 의 계정별 첫 줄 12개를 돌려 써서 2주면 한 바퀴. 지어낸 1인칭 사건(경첩 갈다 손목, 줄눈 새로 함)도 섞여 있었음(경험 지어내기 금지 위반) → 4개 뺌
 - shari_text.fresh_post: 매번 소재 종류(오늘 날짜와 계절 / 그 계정 실제 최근 글 주제 / 실제 팔로워 숫자 / 갈리는 A vs B 질문) 중 최근 3번과 다른 것을 골라 Claude 가 2~3줄로 새로 씀. 지난 모집 글 30개를 보여 주고, 글자 조각 32% 넘게 겹치거나 첫 6글자가 같거나 말버릇(모여, 찾는 중, 자주 올릴게 등)이 있으면 다시 씀(최대 3번). 실패하면 예전 조각 조합
 - threads_shari 기록 history 에 kind 남김
+
+## 12/29 시시비비, forsmartlife 주 1편 (사장님 결정)
+- sisibibi: 블로그 수요일 12:00 한 번. forsmartlife: 화 21:00 만들기, 수 07:00 올리기 한 번. 3월 말에 노출, 클릭 보고 다시 정함
+- 속보, 스레드, 스하리 설정은 그대로 (SNS는 따로 안건으로 올려 정하는 중)
+- 커먼센스(infobay)는 바꾸지 않음. 색인 0 원인 후보: myinfobay.com 이 예전 IT 블로그 주소였고 5/7~11/5 itinfobay 로 주소 이전 신청이 걸려 있었음(11/5 취소). 같은 때 시작한 sisibibinote.kr 은 50편 중 49편 색인
+
+## 2026-12-30 글 품질 새 규칙, 횟수, 속보 중단 (사장님 확정: 노션 '최종 규칙 한 장')
+- 대상: site.json 에 quality 칸이 있는 forsmartlife, sisibibi, infobay 만. 우드엔조이와 itinfobay 는 글쓰기 지시문이 한 글자도 바뀌지 않은 것을 비교해서 확인
+- engine/quality.py: 글, 제목, 스레드 지시문을 한 벌로(예전 STAGE, READER, SEARCH, TITLE, EDGE, THREADS_GUIDE, REACT, HOOK, threads-kr 대신). 정해진 칸, 표, 최소 글자 수, 더 자세히 강제 없음
+- 점검 추가: 제목 길이와 숫자 하나, 찾는 말 맨 앞, 이미 답한 검색어면 탈락, 못 찾았다는 말 1번까지, 문장 속 긴 글 제목 링크, 스레드 번호 요약 댓글, 둘 중 하나 고르기 30일에 2번(매일 투표 제외)
+- reader_check: 다른 점검을 다 넘은 글만 다른 모델(claude-opus-5-5, 환경변수 READER_MODEL)이 처음 읽는 사람으로 확인. 걸리면 고쳐 쓰기
+- judge: 한 번 읽고 뜻이 안 통하면 0점, 숫자 둘 이상이면 6점까지. 길이나 숫자를 어긴 후보로는 바꾸지 않음
+- 횟수: forsmartlife 화 금 07:00 / infobay 블로그 화 금 07:00, 스레드 12:30, 인스타 21:00, 매일 20시 투표 그대로 / sisibibi 블로그 수 금 12:00, 스레드 수 금 19:30. sns_per_week 2 (블로그 연결 + 사장님 글감 합쳐서, 투표와 스하리는 안 셈)
+- 속보: sisibibi, infobay issue_track.enabled false
+- plan_from 2027-01-02: 이때부터 고른 주제(ideas.json 의 mine)가 없으면 정기 글을 만들지 않고 회차만 기록(실패 아님)
+- 순위 기록이 21일보다 오래되면 검색어 크기 정하는 데 쓰지 않음. 매주 성적 배우기에서 스하리 글 제외
+- infobay 본문 분위기 사진(photos)을 끄고 카드(도표)만. 대표 사진은 그대로
+- 되돌리기: site.json 의 quality 칸을 지우고 rules, schedule, images, issue_track 을 이 커밋 전으로
+
+## 2026-12-30 오후 사장님 결정 4가지 (델꼬 방)
+- 대기 속보 7건 닫기 / infobay 인스타 1~3월 휴식(instagram.enabled false, 시간표에서 뺌) / infobay 블로그 3월 말 재검토 / 품앗이(스하리, 반하리)와 네이버 서로이웃 우선 중단, 우드엔조이 성장 추이를 보고 재검토
+- threads_shari.enabled false(세 계정), neighbors.enabled false. 예전 모집 글에 달린 댓글에 '반하리 갈게'라고 답하지 않음. 우드엔조이 쿠팡 수다 글의 스하리 유도 줄도 뺌
+- Claude 예약 작업: 세 계정 스하리 반하리 끔, 네이버 키우기는 서로이웃을 빼고 구매 가이드 링크만
+- trends.has_naver False: 네이버 뉴스 검색 결과(검색 API)가 시시비비 글감 고르기 AI 로 들어가던 길을 막고 구글 뉴스만 씀
+- 되돌리기: site.json 의 enabled 를 true 로, 예약 작업 다시 켜기

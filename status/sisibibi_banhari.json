@@ -151,6 +151,22 @@
       "did": [
         "like"
       ]
+    },
+    "pick.salim.dad": {
+      "at": "2026-12-29T23:25+09:00",
+      "did": [
+        "follow",
+        "like",
+        "repost"
+      ],
+      "repost_url": "https://www.threads.com/@pick.salim.dad/post/DhhFE-MEvRW"
+    },
+    "guess.howmuch_": {
+      "at": "2026-12-29T23:25+09:00",
+      "did": [
+        "like"
+      ],
+      "note": "우리 댓글 하트, 최근 글엔 12/27 이미 하트"
     }
   },
   "runs": [
@@ -299,6 +315,17 @@
       "followers": 66,
       "stopped": null,
       "note": "반하리 hyopaling83, leejongjagija(하트+리포스트 받음) 하트와 리포스트, ju2t_for_me(하트) 하트 돌려줌. 셋 다 이미 팔로잉, 팔로워 66명 모두 이미 팔로잉. 모집 글 댓글러 중 kimkang_re(중개사), edu._.papa(보험), happyjungri251120(정리 업체), tkfkd10024(점집), basicmovement89(운동센터), steve_lee_0066(한의원), elby.diary(아동복 마켓), cloudykim11, zipdoridori(제휴 링크)는 건너뜀"
+    },
+    {
+      "date": "2026-12-29",
+      "comment": 1,
+      "follow": 10,
+      "like": 8,
+      "repost": 1,
+      "back": 1,
+      "followers": 74,
+      "stopped": null,
+      "note": "반하리 pick.salim.dad(팔로우+하트+리포스트 받음) 맞팔, 하트, 리포스트(쿠팡 제휴 글 아닌 살림 글). guess.howmuch_ 는 우리 댓글에 하트, 최근 글엔 이미 하트라 그대로. 팔로워 74명 중 맞팔로우 버튼은 pick.salim.dad 뿐. 12/28 실행 기록 없음. 모집 글 댓글러 중 seolleung.ghost(시술), quokka_eat(홍보), searry3377(에스테틱), vutivity(브랜드), hyundai_hyukjin(차 영업), ouchi_jh(식당), joonyoung_0728, teukgahyung, dotoribori_(제휴 링크), i.hyuna.cheonungak(타로), ssokssok_bohum(보험), forthem_object, langvelypension, np_design_jw, pangpang_super, draper_cnb, medinics_ 는 건너뜀"
     }
   ],
   "shari": {
@@ -354,6 +381,10 @@
       "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1": {
         "at": "2026-12-27T23:05+09:00",
         "text": "스하리 왔다감⛄"
+      },
+      "https://www.threads.com/@m___tile/post/DhiIZDTmINN": {
+        "at": "2026-12-29T22:52+09:00",
+        "text": "시사 이슈 양쪽 얘기 다 들어보는 계정이야 스하리 놓고 가 반하리 기다릴게🙌"
       }
     },
     "followed": {
@@ -630,7 +661,7 @@
       "yuro__papa": {
         "at": "2026-12-22T23:10:00+09:00",
         "from": "https://www.threads.com/@jyp3.511/post/DhQDm4Wmh2P",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-29T23:25+09:00"
       },
       "soxlx4": {
         "at": "2026-12-22T23:10:00+09:00",
@@ -835,7 +866,7 @@
       "donggri.home": {
         "at": "2026-12-26T22:54+09:00",
         "from": "https://www.threads.com/@leejongjagija/post/DhaYnFNmKNJ",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-29T23:25+09:00"
       },
       "ju2t_for_me": {
         "at": "2026-12-26T22:54+09:00",
@@ -855,7 +886,7 @@
       "guess.howmuch_": {
         "at": "2026-12-27T23:05+09:00",
         "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-29T23:25+09:00"
       },
       "weekday.islander": {
         "at": "2026-12-27T23:05+09:00",
@@ -875,12 +906,12 @@
       "plmnkjh": {
         "at": "2026-12-27T23:05+09:00",
         "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-29T23:25+09:00"
       },
       "chahy1237": {
         "at": "2026-12-27T23:05+09:00",
         "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-29T23:25+09:00"
       },
       "little_cosmos2": {
         "at": "2026-12-27T23:05+09:00",
@@ -895,11 +926,56 @@
       "gvx320": {
         "at": "2026-12-27T23:05+09:00",
         "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
-        "followed_back_at": null
+        "followed_back_at": "2026-12-29T23:25+09:00"
       },
       "elinelf_gabriella": {
         "at": "2026-12-27T23:05+09:00",
         "from": "https://www.threads.com/@guess.howmuch_/post/Dhc6KaVkqa1",
+        "followed_back_at": null
+      },
+      "m___tile": {
+        "at": "2026-12-29T23:25+09:00",
+        "from": "https://www.threads.com/@m___tile/post/DhiIZDTmINN",
+        "followed_back_at": "2026-12-29T23:25+09:00"
+      },
+      "artz_b9": {
+        "at": "2026-12-29T23:25+09:00",
+        "from": "https://www.threads.com/@m___tile/post/DhiIZDTmINN",
+        "followed_back_at": null
+      },
+      "small.but.good": {
+        "at": "2026-12-29T23:25+09:00",
+        "from": "https://www.threads.com/@m___tile/post/DhiIZDTmINN",
+        "followed_back_at": null
+      },
+      "dallas_choi_life": {
+        "at": "2026-12-29T23:25+09:00",
+        "from": "https://www.threads.com/@m___tile/post/DhiIZDTmINN",
+        "followed_back_at": null
+      },
+      "luvyoonchan_mom": {
+        "at": "2026-12-29T23:25+09:00",
+        "from": "https://www.threads.com/@m___tile/post/DhiIZDTmINN",
+        "followed_back_at": null
+      },
+      "homecook.tip": {
+        "at": "2026-12-29T23:25+09:00",
+        "from": "https://www.threads.com/@m___tile/post/DhiIZDTmINN",
+        "followed_back_at": null
+      },
+      "jay091214": {
+        "at": "2026-12-29T23:25+09:00",
+        "from": "https://www.threads.com/@m___tile/post/DhiIZDTmINN",
+        "followed_back_at": null
+      },
+      "py.rr_": {
+        "at": "2026-12-29T23:25+09:00",
+        "from": "https://www.threads.com/@m___tile/post/DhiIZDTmINN",
+        "followed_back_at": null
+      },
+      "ahn_kongkong": {
+        "at": "2026-12-29T23:25+09:00",
+        "from": "https://www.threads.com/@m___tile/post/DhiIZDTmINN",
         "followed_back_at": null
       }
     },

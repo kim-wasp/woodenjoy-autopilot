@@ -39,7 +39,7 @@ function body(b) {
     }
     case 'grid':
       b.items = b.items || [];
-      return `<div class="grid">${b.items.map((it) => `<div class="cell">${it.svg || ''}<span class="l">${esc(it.label)}</span></div>`).join('')}</div>`;
+      return `<div class="grid">${b.items.map((it) => `<div class="cell">${it.svg || ''}<span class="l">${esc(it.label)}</span>${it.value ? `<span class="v">${esc(it.value)}</span>` : ''}</div>`).join('')}</div>`;
     default:
       throw new Error('알 수 없는 카드 종류: ' + b.kind);
   }

@@ -162,6 +162,11 @@ def main(dry=False):
         shari_ids = {str(h.get("id")) for h in ((load_json(ROOT / "status" / "threads_shari.json", {}) or {}).get(sid) or {}).get("history", [])}
         sh = [x for x in items if str(x["post_id"]) in shari_ids]
         items = [x for x in items if str(x["post_id"]) not in shari_ids]
+        if sh and not (site.get("threads_shari") or {}).get("enabled"):
+            # 12/30 품앗이 중단: '반하리 갈게'라고 답하고 안 가면 거짓말이라 답하지 않아요
+            for x in sh:
+                rec["skipped"][x["id"]] = {"at": now_kst().isoformat(timespec="minutes"), "why": "품앗이 중단"}
+            sh = []
         for k, x in enumerate(sh):
             # 12/14: 고정 6문구 돌려쓰기 → 조합, 최근 40개 답글과 똑같지 않게
             recent = [v.get("text") for v in list(rec["replied"].values())[-40:] if v.get("shari")]

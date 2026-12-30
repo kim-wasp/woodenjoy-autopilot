@@ -34,7 +34,8 @@ def schema_parts(site):
     if sig == "myth_check":
         return [SCHEMA["myth_check"]]
     if sig == "verdict":
-        return [SCHEMA["verdict"], SCHEMA["bill"]]
+        opt = " 양쪽 주장이 실제로 맞서는 글에만 채우고, 뜻이나 절차를 설명하는 글이면 null" if site.get("quality") else ""  # 12/30: 모든 글에 같은 표가 붙지 않게
+        return [SCHEMA["verdict"] + opt, SCHEMA["bill"]]
     return []
 
 

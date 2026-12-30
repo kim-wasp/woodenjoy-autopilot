@@ -734,7 +734,8 @@ def threads_coupang(site, d, post, texts):
 def threads_texts(site, post):
     """스레드 전용 글(속보)은 블로그 글이 없어요. 우리 글 주소(link)가 확인되면 그대로 올리고,
     없으면 링크가 들어간 댓글만 빼고 올려요. (12/17: 속보 한 편이 블로그 주소를 기다리며 12/10부터 뒤의 글을 전부 막았어요)"""
-    texts = list(post["threads"]["posts"])
+    import checks
+    texts = [checks.drop_score(t) if i == 0 else t for i, t in enumerate(post["threads"]["posts"])]
     if "blog" in (post.get("platforms") or []):
         return texts
     link, home = (post.get("link") or "").strip(), (site.get("url") or "").rstrip("/")
@@ -775,6 +776,16 @@ def publish_threads(site, d, post, dry):
         tag = re.sub(r"[.&#]", "", str((post["threads"].get("topic_tag") or ""))).strip()[:50]
         if i == 0 and tag:
             data["topic_tag"] = tag  # 주제 태그 1개 (본문에만)
+        if i == 0 and not dry:
+            import threads_extra
+            old = threads_extra.already_posted(tok, data["text"])
+            if old:  # 12/31: 기록이 안 남은 채 다시 돌면 본문이 두 번 올라가요 → 있는 글에 이어서 달아요
+                log(f"  같은 본문이 이미 있어요({old}) → 다시 올리지 않고 댓글부터 이어요")
+                ids.append(old)
+                reply_to = old
+                prog["ids"] = ids
+                save_json(d / "post.json", post)
+                continue
         try:
             try:
                 c = _post(dry, f"{TH}/me/threads", data)

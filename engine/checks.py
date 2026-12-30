@@ -122,6 +122,42 @@ def ai_tell(text, genre="blog"):
 FIRST_PERSON = re.compile(r"(?<![가-힣])(저는|제가|저도|저희|제 경험|제 주변)|(해보니|써보니|먹어보니|겪어보니|마셔보니)")
 
 
+SCORE_TAIL = re.compile(r"[ \t]*\((?:[^()\n]{0,20},[ \t]*)?\d{1,2}(?:\.\d)?점\)[ \t]*$")
+
+
+def drop_score(text):
+    """12/31: 첫 줄 후보에 적은 채점 표시 '(8점)', '(장면, 8점)'이 스레드 본문에 그대로 들어간 글이 3편 → 첫 줄 끝의 표시만 떼요"""
+    if not isinstance(text, str) or not text:
+        return text
+    first, *rest = text.split("\n")
+    return "\n".join([SCORE_TAIL.sub("", first)] + rest)
+
+
+def _stems(text):
+    """겹침 비교용: 낱말 앞 두 글자(조사, 어미 무시)"""
+    skip = {"있어", "있는", "그냥", "진짜", "너네", "너는", "우리", "나는", "이거", "그래", "하는", "많더", "많아", "어느", "쪽이", "집은", "집이", "근데", "그게", "이런", "오면", "먼저"}
+    return {w[:2] for w in re.findall(r"[가-힣]{2,}|\d+", text or "")} - skip
+
+
+def same_story(a, b, need=4, ratio=0.4):
+    """12/31: '새해 첫날 체감 영하 20도' 속보가 밤과 아침에 두 번 만들어졌어요 → 낱말이 많이 겹치면 같은 이야기로 봐요"""
+    x, y = _stems(a), _stems(b)
+    both = x & y
+    return len(both) >= need and len(both) / max(1, min(len(x), len(y))) >= ratio
+
+
+def readable(md):
+    """글자 수를 셀 때 쓰는 글: 독자가 읽는 글자만 남겨요.
+    12/31: 링크 주소까지 세는 바람에(쿠팡 주소 하나가 250자쯤, 한글 출처 주소는 300자 넘음) 읽는 글은 1,700자인데
+    3,804자로 나와 '점검 실패'가 이어졌고, 고치기 단계가 멀쩡한 본문을 두 번씩 깎았어요."""
+    t = re.split(r"^## (?:참고 자료|참고|출처|같이 보면)[^\n]*$", md or "", maxsplit=1, flags=re.M)[0]
+    t = re.sub(r"\]\(\s*(?:https?://|cp:)[^)]*\)", "]", t)
+    t = re.sub(r"https?://\S+", "", t)
+    t = re.sub(r"^이 포스팅은 쿠팡 파트너스[^\n]*$", "", t, flags=re.M)
+    t = re.sub(r"^\[(?:구분선|표 서식)[^\]]*\]$", "", t, flags=re.M)
+    return plain(t)
+
+
 def plain(md):
     t = re.sub(r"\[\[[^\]]+\]\]", "", md)
     t = re.sub(r'^<div class="sig-[^\n]*$', "", t, flags=re.M)  # 고정 형식 블록은 글자 수에서 빼요
@@ -141,15 +177,16 @@ def check(site, post, article_md=None):
     if site.get("blog", {}).get("platform") and site["blog"]["platform"] != "none":
         md = article_md or ""
         body = plain(md)
-        n = len(re.sub(r"\s+", " ", body).strip())
+        n = len(re.sub(r"\s+", " ", readable(md)).strip())  # 주소, 참고 자료는 빼고 세요
         lo, hi = rules.get("min_chars", 2500), rules.get("max_chars", 6000)
         # 12/24: 실패의 1위가 3,503자처럼 기준을 몇 자 넘긴 것(14건) → 3% 여유는 통과, 넘으면 줄일 양까지 알려 줘요
         if not lo * 0.97 <= n <= hi * 1.03:
             tgt = f"{n - hi + 150:,}자 줄여서 {hi - 150:,}자 안팎으로" if n > hi else f"{lo - n + 150:,}자 늘려서 {lo + 150:,}자 안팎으로"
             issues.append(f"블로그: 글자 수 {n}자 (기준 {lo:,}~{hi:,}자) → {tgt}. 표와 목록은 그대로 두고 문단 문장만 고치기")
         h2 = len(re.findall(r"^## ", md, re.M))
-        if h2 < 3:
-            issues.append(f"블로그: 소제목(##)이 {h2}개 (3개 이상)")
+        need_h2 = rules.get("min_h2", 3)  # 12/30: 품질 규칙(quality) 사이트는 1개만 있으면 돼요
+        if h2 < need_h2:
+            issues.append(f"블로그: 소제목(##)이 {h2}개 ({need_h2}개 이상)")
         if rules.get("require_table", True) and not re.search(r"^\|.*\|$", md, re.M):
             issues.append("블로그: 표가 없어요")
         static = site["blog"]["platform"] == "static"
@@ -157,9 +194,9 @@ def check(site, post, article_md=None):
             # 짧은 글 형식: 한 줄 결론, 핵심은 짧게, 나머지는 '더 자세히'로
             if not post.get("conclusion"):
                 issues.append("블로그: 한 줄 결론(conclusion)이 없어요")
-            if not re.search(r"^## 더 자세히", md, re.M):
+            if rules.get("require_detail", True) and not re.search(r"^## 더 자세히", md, re.M):
                 issues.append("블로그: '## 더 자세히' 칸이 없어요")
-            core = plain(re.split(r"^## (?:편집자 생각|더 자세히)", md, maxsplit=1, flags=re.M)[0])
+            core = readable(re.split(r"^## (?:편집자 생각|더 자세히)", md, maxsplit=1, flags=re.M)[0])
             core_n = len(re.sub(r"\s+", " ", core).strip())
             if core_n > rules.get("core_max_chars", 1200):
                 issues.append(f"블로그: 핵심 부분이 {core_n}자 (짧고 쉽게 {rules.get('core_max_chars', 1200)}자 이내로)")

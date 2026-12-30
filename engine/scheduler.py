@@ -86,7 +86,7 @@ def threads_order(site, posts):
     """스레드 올릴 순서: 못 올렸던 글은 맨 뒤, threads_fresh_days 사이트는 새 글부터"""
     if site.get("threads_fresh_days"):
         posts = sorted(posts, key=lambda x: x[1].get("approved_at") or "", reverse=True)
-    return sorted(posts, key=lambda x: bool(x[1].get("threads_retry")))
+    return sorted(posts, key=lambda x: (bool(x[1].get("threads_retry")), not x[1].get("threads_first")))  # threads_first: 때가 지나면 안 되는 글 먼저 (새해 인사 등)
 
 
 def plan(site, post, now):
@@ -108,6 +108,12 @@ def threads_week_full(site, now):
         if at and datetime.fromisoformat(at).astimezone(KST) > now - timedelta(days=7):
             n += 1
     return n >= cap
+
+
+def sns_full(site, now):
+    """quality.sns_per_week: 최근 일주일 스레드(블로그 연결 + 사장님 글감)가 이만큼이면 쉬어요 (12/30 사장님: SNS 주 2회)"""
+    import quality
+    return quality.sns_full(site, now)
 
 
 def cmd_due():
@@ -144,7 +150,7 @@ def cmd_due():
                     continue
                 if pub.get(p) or now < t or p in taken or recently(sid, p, now):
                     continue
-                if p == "threads" and (threads_week_full(site, now) or threads_stale(site, post, now)):
+                if p == "threads" and (threads_week_full(site, now) or sns_full(site, now) or threads_stale(site, post, now)):
                     continue
                 if p != "blog" and "blog" in post["platforms"] and not pub.get("blog"):
                     continue

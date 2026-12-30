@@ -69,6 +69,9 @@ def due_slots(site, st):
     done = set((st.get(site["id"]) or {}).get("slots_done", []))
     out = []
     mine_t = cfg.get("mine_times", []) if pending_topic(site["id"]) else []  # 글감이 있을 때만 도는 차례
+    import quality
+    if mine_t and quality.sns_full(site, now):
+        mine_t = []  # 12/30 사장님: SNS 주 2회. 이번 주를 다 썼으면 글감은 남겨 두고 다음 주에
     for t in cfg.get("times", ["21:30"]) + cfg.get("cp_times", []) + mine_t:
         hh, mm = map(int, t.split(":"))
         if (now.hour, now.minute) >= (hh, mm) and f"{today} {t}" not in done and now.hour - hh < 3:
@@ -78,6 +81,7 @@ def due_slots(site, st):
 
 def make(site, st):
     from generate import THREADS_GUIDE, site_profile, th_problems, threads_hook_block, published_posts
+    import quality
     rec = st.get(site["id"]) or {}
     hist = rec.get("history", [])[-12:]
     used = [h.get("kind") for h in hist[-3:]]
@@ -98,7 +102,7 @@ def make(site, st):
     titles = [x["title"] for x in published_posts(site["id"])][-15:]
     prompt = "\n\n".join([
         f"[사이트]\n{site_profile(site)}", f"[지금] {now_kst():%Y-%m-%d %H:%M}",
-        THREADS_GUIDE, skills.block("threads-kr"), threads_hook_block(site),
+        *([quality.threads_block(site)] if quality.on(site) else [THREADS_GUIDE, skills.block("threads-kr"), threads_hook_block(site)]),
         f"[이번 글 종류: {kind}]\n{KINDS[kind]}", HUMAN,
         (f"[사장님 글감 — 사장님이 직접 적은 말]\n{mine['text']}" if mine else ""),
         "[사장님 실제 이야기 — 1인칭으로 쓸 수 있는 건 이것뿐]\n" + (exp.strip() or "(없음)"),
@@ -106,7 +110,7 @@ def make(site, st):
         "[이 글은 블로그 링크가 없는 수다 글이에요]\n- posts 는 2개만: 본문(200자 이내), 정보 댓글(반말 2~3줄). 대댓글·링크·{LINK}·해시태그 없음.\n"
         + ("" if mine else "- 우리 블로그 최근 글 주제 안에서 고르되, 글을 요약하지 말고 그 주제를 겪는 사람의 한 장면으로."),
         "[최근 블로그 글 제목]\n" + "\n".join(titles or ["(없음)"]),
-        "[최근 수다 글 첫 줄 — 겹치지 않게]\n" + "\n".join(h.get("first", "") for h in hist) if hist else "",
+        "[최근 일주일 수다 글 — 같은 물건, 같은 고장, 같은 이야기는 첫 줄만 바꿔도 안 돼요. 다른 소재로]\n" + "\n".join(h.get("first", "") for h in rec.get("history", [])[-28:]) if hist else "",
         '출력 JSON: {"hooks": ["첫 줄 후보 3개"], "hook_scores": [8, 7, 9], "posts": ["본문", "정보 댓글"], "topic_tag": "주제 태그 1개"}'])
     model = (site.get("llm") or {}).get("model")
     res = llm.ask_json("너는 이 스레드 계정을 운영하는 사람이야. JSON만 출력해.", prompt, model=model, web_search=False, max_tokens=2000,
@@ -160,7 +164,8 @@ def make_cp(site, st):
         "1) 아래 상품 목록에서 지금 계절, 우드엔조이 주제(셀프 집수리, 원목, 생활 수리)에 제일 맞는 상품 하나를 고르세요(cp_key).\n"
         "2) 그 상품이 필요해지는 집 안 장면 하나로 수다 글 본문을 써요. 광고 문구, 상품 칭찬, 효과 약속 금지. 상품 종류 이름(예: 틈막이 패드, 탄성줄눈)은 본문에 자연스럽게 한 번.\n"
         "3) 1인칭 사용 경험 지어내기 금지(써 봤어, 샀더니 금지). '이런 집 많더라', '다들 이거 모르고 사더라' 같은 관찰 시점으로.\n"
-        "4) 본문 마지막 줄은 스하리를 부르는 한 줄 + 질문. 예: '스하리 해 주면 반하리 꼭 갈게, 너네 집은 어느 쪽이야?' 같은 식으로 매번 다르게.\n"
+        + ("4) 본문 마지막 줄은 스하리를 부르는 한 줄 + 질문. 예: '스하리 해 주면 반하리 꼭 갈게, 너네 집은 어느 쪽이야?' 같은 식으로 매번 다르게.\n" if (site.get("threads_shari") or {}).get("enabled") else
+           "4) 본문 마지막 줄은 그 장면을 겪는 사람이 답하고 싶은 질문이나 툭 던지는 한마디로 매번 다르게. 스하리, 반하리, 맞팔 얘기는 쓰지 않아요.\n") +
         "5) posts 는 본문 1개만(200자 이내). 링크, 쿠팡, 해시태그는 본문에 쓰지 않아요(링크 댓글은 프로그램이 붙여요).",
         "[쿠팡 상품 목록 — 여기서만 고르기]\n" + lst,
         "[최근 수다 글 첫 줄 — 겹치지 않게]\n" + "\n".join(h.get("first", "") for h in hist) if hist else "",
@@ -185,7 +190,25 @@ def make_cp(site, st):
     return "쿠팡 수다", posts, res.get("topic_tag", ""), probs, (item or {}).get("key")
 
 
+def already_posted(tok, text):
+    """올리기 직전 계정의 최근 글을 읽어, 같은 첫 줄이 이미 있으면 그 글 번호를 돌려줘요.
+    12/31: 기록 저장(git)이 실패하면 다음 차례에 같은 글을 또 올릴 수 있는 구조였어요 → 계정을 직접 보고 막아요"""
+    norm = lambda t: re.sub(r"\W", "", (t or "").split("\n")[0])  # noqa: E731
+    try:
+        r = requests.get(f"{TH}/me/threads", params={"fields": "id,text", "limit": 25, "access_token": tok}, timeout=30)
+        for x in r.json().get("data", []) if r.status_code < 400 else []:
+            if norm(text) and norm(x.get("text")) == norm(text):
+                return x["id"]
+    except Exception as e:  # noqa: BLE001
+        log(f"  최근 글 확인 실패(그대로 진행): {str(e)[:80]}")
+    return None
+
+
 def _publish(tok, text, reply_to=None, tag=None, card=None):
+    if not reply_to:
+        old = already_posted(tok, text)
+        if old:
+            raise RuntimeError(f"같은 글이 이미 올라가 있어요({old}) → 다시 올리지 않아요")
     data = {"media_type": "TEXT", "text": text, "access_token": tok}
     if card:
         data["link_attachment"] = card
@@ -230,6 +253,10 @@ def due(dry=False):
                 rec0["slots_done"].append(slot)
                 continue
         rec = st.setdefault(sid, {"slots_done": [], "history": []})
+        import checks
+        week = [h.get("text") or h.get("first", "") for h in rec.get("history", [])[-28:]]  # 일주일쯤
+        if posts and not topic_id and any(checks.same_story(posts[0], t, need=6) for t in week):
+            probs = list(probs) + ["최근 일주일 글과 같은 이야기"]
         if probs or len(posts) < 1:
             log(f"  점검을 못 넘어서 이번 차례는 건너뛰어요: {probs}")
             rec["slots_done"].append(slot)
