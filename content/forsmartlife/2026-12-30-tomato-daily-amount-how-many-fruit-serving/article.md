@@ -53,7 +53,7 @@
 | 속쓰림·더부룩함이 잦아요 | 한 번에 적은 양부터 | 식사와 함께 먹어 보고, 반복되면 진료를 받아요 |
 | 먹는 약이 있어요 | 약에 따라 달라요 | 칼륨에 영향이 있는지 약사에게 물어요 |
 
-식후 더부룩함이 잦다면 [식후 더부룩함·소화불량, 먼저 바꿀 식사 습관 5가지와 병원 갈 신호](https://forsmartlife.com/postmeal-bloating-indigestion-eating-habits-warnin/)도 함께 확인해 보세요.
+식후 더부룩함이 잦다면 [더부룩할 때 바꿀 식사 습관](https://forsmartlife.com/postmeal-bloating-indigestion-eating-habits-warnin/)도 같이 보세요.
 
 [[card:5]]
 
@@ -61,7 +61,7 @@
 
 양 기준은 같고, 달라지는 건 얻는 성분이에요. 농촌진흥청 자료를 인용한 보도에 따르면 라이코펜은 익혀 기름과 먹을 때 흡수가 높아지고, 비타민 C는 열에 약해 생토마토가 유리해요. 그래서 생과 익힌 토마토를 번갈아 먹는 방법이 소개돼요.
 
-실수하기 쉬운 곳은 소스와 즙이에요. 토마토소스는 나트륨과 당류를 성분표로 확인해야 해요. 익히면 부피가 줄어 한 접시에 더 많이 담기니, 익히기 전 생토마토 무게로 재 두면 위 표를 그대로 쓸 수 있어요. 익혀 먹는 방법은 [토마토 익혀 먹기, 기름 빼면 라이코펜 수치는 제자리였어요](https://forsmartlife.com/tomato-cooked-vs-raw-lycopene-olive-oil-portion/)에서 따로 다뤘어요.
+실수하기 쉬운 곳은 소스와 즙이에요. 토마토소스는 나트륨과 당류를 성분표로 확인해야 해요. 익히면 부피가 줄어 한 접시에 더 많이 담기니, 익히기 전 생토마토 무게로 재 두면 위 표를 그대로 쓸 수 있어요. 익혀 먹는 방법은 [토마토 익혀 먹기](https://forsmartlife.com/tomato-cooked-vs-raw-lycopene-olive-oil-portion/)에서 따로 다뤘어요.
 
 ## 병원에 가야 하는 신호는 뭐예요?
 
@@ -83,7 +83,7 @@
 - [ ] 콩팥이 약하면 개수를 정하기 전에 주치의와 상담해요.
 - [ ] 소스·주스는 성분표를 보고, 익히기 전 무게로 재요.
 
-다음에 할 일은 하나예요. 오늘 먹을 토마토를 저울에 올려 위 환산표에 대 보세요. 과일 양 개념이 낯설다면 [대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배](https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/)도 같은 방식으로 정리했어요.
+다음에 할 일은 하나예요. 오늘 먹을 토마토를 저울에 올려 위 환산표에 대 보세요. 과일 양 개념이 낯설다면 [대봉감 먹는 양](https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/)도 같은 방식으로 정리했어요.
 
 ## 자주 묻는 질문
 

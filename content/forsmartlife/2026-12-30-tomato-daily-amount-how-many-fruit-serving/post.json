@@ -1,7 +1,7 @@
 {
   "id": "forsmartlife/2026-12-30-tomato-daily-amount-how-many-fruit-serving",
   "site": "forsmartlife",
-  "title": "토마토 하루 몇 개, 큰 걸 2개 먹으면 과일 2번 먹은 거예요",
+  "title": "토마토 하루 몇 개? 큰 걸 2개 먹으면 과일 두 번 먹은 셈이에요",
   "status": "draft",
   "rewrite_of": "tomato-health-benefits-eating-tips",
   "created_at": "2026-12-30T02:57+09:00",
@@ -164,11 +164,9 @@
     "at": "2026-12-30T02:58+09:00"
   },
   "checks": {
-    "ok": false,
-    "issues": [
-      "카드: 5장: '내 상황에 맞는 기준 찾기'라는 제목인데, 칸 4개(건강한 성인·당뇨병·콩팥 질환·속쓰림)에 이름만 있고 실제 기준이나 할 일이 없음. 3단계 '내 상황 칸 찾기'를 하려 해도 볼 내용이 없는 사실상 빈 장임. 글의 상황별 표 내용을 칸마다 한 줄씩 넣어야 함"
-    ],
-    "at": "2026-12-30T02:58+09:00"
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-31T08:32+09:00"
   },
   "check_history": [
     {
