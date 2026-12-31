@@ -203,6 +203,12 @@ def needs_cards(site):
     return bool(site.get("instagram", {}).get("enabled")) or (blog_kind(site) != "none" and ic["blog_inline"] in ("cards", "mixed"))
 
 
+INFO_IMAGE = ('"info_image": 대표 그림 하나 (사진 대신 글의 핵심을 보여 주는 표, 순서, 막대). 본문에 있는 사실과 숫자만. 셋 중 이 글에 맞는 것: '
+              '{"kind": "table", "title": "그림 제목 2줄(\\n), 줄마다 12자 이내", "cols": ["", "A", "B"], "rows": [["기준", "값", "값"]] 2~4줄, 칸마다 9자 이내} / '
+              '{"kind": "steps", "title": "…", "items": ["한 단계 16자 이내"] 3~4개} / '
+              '{"kind": "bars", "title": "…", "unit": "단위", "items": [{"label": "8자 이내", "value": 숫자}] 2~5개}')
+
+
 def schema(site):
     blog = blog_kind(site) != "none"
     ic = img_cfg(site)
@@ -223,7 +229,11 @@ def schema(site):
         if cats:
             parts.append(f'"category": "글 분류 — 다음 중 하나만: {" / ".join(cats)}"')
         if quality.on(site):
-            parts.append('"own_thing": "이 글에만 있는 것 한 줄 (무엇이고 본문 어디에 있는지)"')
+            parts.append('"own_thing": "이 글의 무기 한 줄 (무엇을 몇 개 모아 어떻게 정리했고 본문 어디에 있는지)"')
+            parts.append('"top_titles": ["이 검색어로 지금 위에 있는 글 제목 3~5개 그대로"]')
+            parts.append('"serp_small": ["이 검색어로 나온 개인 블로그나 작은 사이트 글 주소 2개 이상"], "serp_gap": "그 글들이 빠뜨린 것 한 줄"')
+            if ic["hero"].get("provider") == "info":
+                parts.append(INFO_IMAGE)
         if blog_kind(site) == "static":
             if site.get("poll"):
                 parts.append('"poll_statement": "독자 찬반 투표에 올릴 한 문장 주장 25~45자 (12/20 사장님: 더 세게). 이 글의 핵심 쟁점에서 사람들이 실제로 반반으로 확 갈리는 것을, 밋밋한 절차 문장 말고 단정적인 주장으로. 득 보는 쪽과 손해 보는 쪽이 보이게, \'…해야 한다\' \'…는 잘못이다\' \'…가 맞다\' 꼴. 양쪽 다 할 말이 있는 것만(정답이 정해진 사실 문장 금지), 특정인 비방·혐오 금지, 찬성/반대로 바로 답할 수 있게"')
@@ -261,6 +271,8 @@ def schema(site):
     if site.get("_user_photos"):
         if ic["hero"].get("thumb_text"):
             parts.append('"thumb_text": "대표사진 위에 크게 넣을 후킹 문구. 2줄(줄바꿈 \\n), 줄마다 4~11자. 사실만, 제목과 똑같이 쓰지 말 것"')
+    elif ic["hero"].get("provider") == "info":
+        pass
     elif ic["hero"].get("thumb_text"):
         parts += ['"hero_prompt": "대표 사진 묘사(영어). 홈피드 썸네일용: 이 글이 해결하는 문제 장면(고장·틈·실수 등 before 상태)을 한국 아파트 실내에서 '
                   '휴대폰으로 대충 찍은 듯한 현실적인 장면 하나. 물건 1~2개에 초점, 화면 가운데는 비교적 단순하게(글자가 올라감), 사진 속 글자 없음"',
@@ -276,7 +288,7 @@ def schema(site):
                      '"caption": "짧고 간결하게. 첫 줄 40자 이내 후킹+핵심어(표지 문구 반복 말고 다른 각도, 최근 캡션 첫 줄과 다른 모양: 장면/질문/숫자/혼잣말 중) → 핵심 2~3줄(카드를 안 넘겨도 얻는 요점, 매번 같은 3줄 나열 말고 내용에 맞게) '
                      '→ 이번 마무리 지시대로 한 줄(최근 캡션 끝 문장과 다른 말) → 맨 끝 해시태그 3~5개(넓은 것 1 + 구체적인 것 2~4). 링크·반응 낚시·대시 금지, 이모지 3개 이하"}')
     if site.get("threads", {}).get("enabled"):
-        parts.append('"threads": {"style": "이번 스레드 형식 이름 그대로", "hooks": ["첫 줄 후보1", "후보2", "후보3"], "posts": ["본문: 친근한 반말, 200자 이내 후킹·에피소드, 링크 없음", "댓글: 반말, 핵심 정보 2~4줄", "대댓글: 반말 1~2줄 + {LINK}"], "topic_tag": "주제 태그 1개"}')
+        parts.append('"threads": {"style": "이번 스레드 형식 이름 그대로", "hooks": ["첫 줄 후보1", "후보2", "후보3"], "posts": ["본문: 친근한 반말, 200자 이내 후킹·에피소드, 링크 없음' + (" (블로그 요약 금지)" if quality.on(site) else "") + '", "댓글: 반말, ' + ("덧붙이고 싶은 말 한두 줄" if quality.on(site) else "핵심 정보 2~4줄") + '", "대댓글: 반말 1~2줄 + {LINK}"], "topic_tag": "주제 태그 1개"}')
     m = site.get("monetization") or {}
     if (m.get("coupang") or {}).get("enabled") and m.get("stage") != "pre_adsense":
         parts.append('"coupang_wish": [{"name": "상품 이름(쇼핑몰에서 쓰는 이름, 비교표의 그 선택지)", "search": "쿠팡 검색어(종류·규격까지, 예: 도어클로저 유압식 대형)", '
@@ -640,7 +652,7 @@ def pick_experiment(site):
         return {}
     ex = EXPERIMENTS
     if quality.on(site):  # 12/30 새 규칙과 부딪히는 실험은 빼요
-        ex = {"title": [x for x in ex["title"] if not x.startswith("숫자로")], "threads": [x for x in ex["threads"] if x not in ("둘 중 하나 고르게", "짧은 리스트 3줄", "반대 의견 일부러 던지기")]}
+        ex = {"title": [x for x in ex["title"] if not x.startswith(("숫자로", "결론 먼저"))], "threads": [x for x in ex["threads"] if x not in ("둘 중 하나 고르게", "짧은 리스트 3줄", "반대 의견 일부러 던지기")]}
     return {k: random.choice(v) for k, v in ex.items() if random.random() < 0.6} or {"title": random.choice(ex["title"])}
 
 
@@ -663,7 +675,7 @@ def build_prompt(site, topic, notes, view=None):
             p.append(TITLE_GUIDE)
             if TITLE_EDGE.get(site.get("title_edge", "")):
                 p.append(TITLE_EDGE[site["title_edge"]])
-        links = [x for x in posts if x["url"]][-40:]
+        links = [x for x in posts if x["url"]][-(15 if q2 else 40):]
         if m.get("internal_links", True) and links:
             p.append("[내부 링크 후보 — 관련 있는 글만 본문에 2~3개 자연스럽게 [제목](주소)로]\n" + "\n".join(f"- {x['title']}: {x['url']}" for x in links))
         gq = gsc_foothold(site["id"])
@@ -679,7 +691,23 @@ def build_prompt(site, topic, notes, view=None):
                      + (f"- 스레드 본문: '{exp_['threads']}' 형식으로\n" if exp_.get("threads") else ""))
         cp = coupang_items(site)
         funnel = (m.get("coupang") or {}).get("funnel") and "buy" in (site.get("topic_mix") or {})
-        if funnel and not topic and site.get("_mix_turn") != "buy":
+        if q2:  # 12/31: 수익 규칙은 quality.MONEY 한 벌. 상품 목록은 이 주제와 닿는 것과 최근 것만(전에는 70개를 다 넣었어요)
+            if m.get("stage") == "pre_adsense" or site.get("_mix_turn") == "order":
+                cp = []
+            else:
+                import checks as _ck
+                near = [i for i in cp if topic and _ck._stems(topic) & _ck._stems(i["name"])]
+                cp = near[:15] + [i for i in cp[-15:] if i not in near]
+                clicks = (load_json(ROOT / "status/coupang_report.json", {}) or {}).get("by_post") or {}
+                clicks = {x["title"]: v for x in posts for t, v in clicks.items() if t[:12] == x["title"][:12]}  # 제목을 고친 글도 같은 글로
+                best = sorted((x for x in posts if x["url"] and (clicks.get(x["title"]) or {}).get("clicks", 0) >= 2), key=lambda x: -clicks[x["title"]]["clicks"])[:4]
+                if best:
+                    p.append("[쿠팡 링크가 실제로 많이 눌린 우리 글 — 이런 주제와 짜임이 통했어요. 관련 있으면 이 글로도 이어 줘요]\n"
+                             + "\n".join(f"- {x['title']} (30일 클릭 {clicks[x['title']]['clicks']}번): {x['url']}" for x in best))
+                g = buy_guides(site)
+                if g:
+                    p.append("[우리 비교 글 — 살 사람은 여기로 이어 줘요]\n" + "\n".join(g[-8:]))
+        elif funnel and not topic and site.get("_mix_turn") != "buy":
             cp = cp[:6]  # 정보형 차례도 쿠팡 목록을 줘요 (12/1: 목록을 비워서 링크 0개인 글이 나왔음). 1~2개만 쓰게 INFO_FUNNEL 로 제한
             p.append(INFO_FUNNEL)
             g = buy_guides(site)
@@ -698,7 +726,7 @@ def build_prompt(site, topic, notes, view=None):
     exp = experiences(site)
     if exp:
         p.append("[운영자 경험 — 사장님이 확인한 것만, 필요할 때 이 범위 안에서]\n" + exp)
-    kd = keyword_data(site)
+    kd = "" if quality.on(site) and blog_kind(site) == "naver" else keyword_data(site)
     if kd:
         p.append("[네이버 월간 검색량 (검색광고 키워드 도구, 실제 조회값)]\n" + kd)
     import trends as _tr
@@ -766,8 +794,10 @@ def build_prompt(site, topic, notes, view=None):
     if notes:
         p.append(f"[사장님이 고쳐 달라고 한 점 — 반드시 반영]\n{notes}")
     p.append(sns_style_block(site, site.get("_sns") or pick_sns_styles(site)))
-    if blog_kind(site) == "naver":
+    if blog_kind(site) == "naver" and not q2:  # 12/31: 글 규칙은 quality 한 벌만 (스킬 원문이 1만 자 넘게 들어가 서로 부딪혔어요)
         p.append(skills.block("naver-woodenjoy-post"))
+    if needs_cards(site) and img_cfg(site)["hero"].get("provider") == "info":
+        p.append("카드에 사진은 없어요. image 종류를 쓰지 말고, 표지에도 chips 나 grid 로 이 글의 비교나 숫자를 보여 줘요.")
     if needs_cards(site):
         p.append(CARD_GUIDE)
         p.append(skills.block("instagram-kr"))
@@ -872,6 +902,9 @@ def remake_thumb(site_id, dir_, text=None):
     d = (ROOT / dir_).resolve()
     post = load_json(d / "post.json", {})
     ic = img_cfg(site)
+    if ic["hero"].get("provider") == "info" and post.get("info_image"):
+        info_image(site, post["info_image"], d)
+        return
     text = (text or post.get("thumb_text") or "").replace("\\n", "\n")
     for f in ("hero.jpg", "hero_raw.jpg"):
         (d / f).unlink(missing_ok=True)
@@ -943,10 +976,23 @@ SHOTS = ["Composition: close-up of hands working on the part, shallow framing.",
          "Composition: evening warm indoor light, subject on the right third."]
 
 
+def info_image(site, info, d):
+    """표, 순서, 막대 그림을 그려 hero.jpg 로 (LLM 안 써요). 네이버는 홈피드에 맞춰 정사각형, 웹사이트는 가로형"""
+    size = "1080x1080" if blog_kind(site) == "naver" else "1200x675"
+    (d / "info.json").write_text(json.dumps(info, ensure_ascii=False), encoding="utf-8")
+    r = subprocess.run(["node", str(ROOT / "tools/render_info.js"), str(d / "info.json"), str(d / "hero.jpg"), size, str(design_no(d))],
+                       capture_output=True, text=True, env={**os.environ, "BRAND_FILE": brand_file(site)})
+    log("  " + (r.stdout.strip() or r.stderr.strip())[:300])
+    return r.returncode == 0
+
+
 def make_images(site, res, d):
     d.mkdir(parents=True, exist_ok=True)
     ic = img_cfg(site)
-    if ic["hero"].get("provider") != "none" and not (d / "hero.jpg").exists() and res.get("hero_prompt"):
+    if ic["hero"].get("provider") == "info":  # 12/31 사장님: 현장처럼 만든 AI 사진 대신 표, 순서, 막대 그림
+        if res.get("info_image") and not res.get("real_photos"):
+            info_image(site, res["info_image"], d)
+    elif ic["hero"].get("provider") != "none" and not (d / "hero.jpg").exists() and res.get("hero_prompt"):
         try:
             size = (1080, 1080) if ic["hero"].get("thumb_text") else (1200, 675)
             imagegen.generate(res["hero_prompt"] + " " + SHOTS[design_no(d) // 9 % len(SHOTS)] + (" " + ic["photo_style"] if ic["photo_style"] else ""), d / "hero.jpg", ic["hero"], size=size)
@@ -987,6 +1033,9 @@ def write_post(site, res, d, topic):
         "created_at": now_kst().isoformat(timespec="minutes"), "requested_topic": topic or "",
         "keywords": res.get("keywords", {}), "brief": res.get("brief", {}), "why_this_topic": res.get("why_this_topic", ""), "reader_research": res.get("reader_research") or {},
         "title_candidates": res.get("title_candidates") or old.get("title_candidates") or [], "title_judge": res.get("title_judge") or old.get("title_judge"), "experiment": site.get("_experiment") or old.get("experiment") or {}, "title_research": res.get("title_research") or old.get("title_research", ""), "own_thing": res.get("own_thing") or old.get("own_thing", ""),
+        **{k: v for k, v in (("shape", site.get("_shape") or old.get("shape")), ("top_titles", res.get("top_titles") or old.get("top_titles")),
+                              ("serp_small", res.get("serp_small") or old.get("serp_small")), ("serp_gap", res.get("serp_gap") or old.get("serp_gap")),
+                              ("info_image", res.get("info_image") or old.get("info_image"))) if v},
         "meta_description": res.get("meta_description", ""), "hero_prompt": res.get("hero_prompt", ""), "thumb_text": res.get("thumb_text", ""),
         "category": res.get("category", ""), "kind": res.get("kind", ""), "summary": res.get("summary") or old.get("summary") or [],
         "conclusion": res.get("conclusion") or old.get("conclusion", ""),
@@ -1549,7 +1598,11 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
             log(f"  사장님 글감으로 만들기: {q['title']}")
     if not topic and not out and site.get("topic_mix"):
         recent = [load_json(d / "post.json", {}).get("kind", "") for d in post_dirs(site_id)][-10:]
+        rest = quality.weak(site, "kind") if quality.on(site) else []
         for k, v in site["topic_mix"].items():
+            if k in rest:
+                log(f"  '{v.get('label', k)}'은 네 편 넘게 성적이 없어 쉬어요")
+                continue
             if k not in recent[-(int(v.get("every", 3)) - 1):]:
                 site["_mix_turn"] = k
                 log(f"  이번 글은 '{v.get('label', k)}' 차례")
@@ -1564,6 +1617,7 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
         log(f"[{site['name']}] 사장님이 고른 주제가 없어서 이번 차례는 쉬어요 (일주일 표에서 고른 것만 써요)")
         print("::no-topic::", flush=True)
         return None, []
+    site["_shape"] = (load_json((ROOT / out).resolve() / "post.json", {}) or {}).get("shape") if out else None
     site["_experiment"] = pick_experiment(site)
     if site["_experiment"]:
         log(f"  이번 글 실험: {site['_experiment']}")
@@ -1600,6 +1654,8 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
         if needs_cards(site) and not card_issues:
             card_issues = review_cards(site, d, res)
         issues = checks.check(site, post, res.get("article_md")) + [f"카드: {x}" for x in card_issues]
+        if img_cfg(site)["hero"].get("provider") == "info" and not (d / "hero.jpg").exists() and not os.environ.get("MOCK_LLM"):
+            issues.append("그림: 대표 그림(info_image)을 못 그렸어요 → kind, title, 칸 수와 글자 수를 형식에 맞게")
         cp_urls = {i["url"] for i in coupang_items(site)}
         for u in re.findall(r"https?://link\.coupang\.com/\S+?(?=[)\s])", res.get("article_md") or ""):
             if u not in cp_urls:
@@ -1635,6 +1691,8 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
             if not issues:  # 다른 점검을 다 넘은 글만 처음 읽는 사람 점검 (비용 절약)
                 res["_id"] = post.get("id")
                 issues += quality.reader_check(site, res, res.get("article_md"))
+        if quality.on(site) and attempt == 0 and not topic and len([u for u in res.get("serp_small") or [] if str(u).startswith("http")]) < 2:
+            log("  ::warning::첫 화면에 작은 블로그가 2개 안 보이는 검색어예요 (기록만 남겨요)")  # 고치기 단계는 웹 검색이 없어 주소를 지어낼 수 있어 막지 않아요
         if not issues:
             break
         log("  점검에 걸림 → 고치기:\n   - " + "\n   - ".join(issues))
@@ -1642,7 +1700,7 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
         if attempt == 2 or os.environ.get("MOCK_LLM"):
             break
         # 비용 절약: 걸린 항목(최상위 키)만 다시 받아서 합쳐요 (전체를 다시 쓰지 않음)
-        need = sorted({"cards" if x.startswith("카드") else "instagram" if x.startswith("인스타") else
+        need = sorted({"info_image" if x.startswith("그림") else "cards" if x.startswith("카드") else "instagram" if x.startswith("인스타") else
                        "threads" if x.startswith("스레드") else "article_md" for x in issues})
         if quality.on(site) and any(x.startswith("제목") for x in issues):
             need = sorted(set(need) | {"title"})
@@ -1650,6 +1708,8 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
                 need = [k for k in need if k != "article_md"]
         if quality.on(site) and any(x.startswith("겹침") for x in issues):
             break  # 이미 답한 질문은 고쳐 쓰는 것으로 풀리지 않아요 → 점검 실패로 남겨요
+        if any("own_thing" in x for x in issues):
+            need.append("own_thing")
         if any("결론" in x for x in issues):
             need.append("conclusion")
         if any("출처(sources)" in x or "출처에서 못 찾은 숫자" in x for x in issues):

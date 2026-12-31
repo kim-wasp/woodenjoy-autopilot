@@ -77,9 +77,9 @@
   },
   "images": {
     "hero": {
-      "provider": "gemini",
+      "provider": "info",
       "model": "gemini-3.1-flash-image",
-      "realism": true
+      "_note": "12/31 사장님 승인 6번: AI 사진 대신 표, 순서, 막대 그림"
     },
     "blog_inline": "cards",
     "photo_style": "Candid smartphone snapshot of an everyday situation in Korea (offices, wedding halls, subways, family gatherings, apartment hallways), taken casually by an ordinary person; slightly off-center framing, mixed real lighting, ordinary clutter, faces not in close-up, not a stock photo, no glossy CGI look, no text",

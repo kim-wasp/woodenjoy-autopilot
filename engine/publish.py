@@ -818,6 +818,7 @@ def publish_threads(site, d, post, dry):
     return {"threads": ids}
 
 
+INFO_NOTE = "※ 이 글의 표와 그림은 공개 자료를 모아 AI로 만든 이미지예요."
 AI_NOTE = "※ 이 글의 사진은 이해를 돕기 위해 AI로 만든 이미지예요. 실제 인물·장소가 아니에요."
 
 
@@ -840,7 +841,7 @@ def with_ai_note(d, post, md):
     used = [f for f in ["hero.jpg"] + [f"photo{n}.jpg" for n in re.findall(r"\[\[photo:(\d+)\]\]", md)] if (d / f).exists() and f not in real]
     if not used or "AI로 만든" in md:
         return md
-    return md.rstrip() + "\n\n" + AI_NOTE + "\n"
+    return md.rstrip() + "\n\n" + (INFO_NOTE if post.get("info_image") else AI_NOTE) + "\n"
 
 
 def missing_images(site, d, post, md=None):

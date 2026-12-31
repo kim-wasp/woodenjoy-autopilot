@@ -39,9 +39,7 @@
     "generate": {
       "days": [
         "sun",
-        "mon",
         "tue",
-        "wed",
         "thu"
       ],
       "time": "20:00"
@@ -50,9 +48,7 @@
       "blog": {
         "days": [
           "mon",
-          "tue",
           "wed",
-          "thu",
           "fri"
         ],
         "time": "08:00"
@@ -70,9 +66,7 @@
       "instagram": {
         "days": [
           "mon",
-          "tue",
           "wed",
-          "thu",
           "fri"
         ],
         "time": "21:00"
@@ -83,7 +77,8 @@
       "blog": "2026-11-04",
       "threads": "2026-11-06",
       "instagram": "2026-11-06"
-    }
+    },
+    "_note": "2026-12-31 사장님 승인 7번: 평일 매일 → 주 3편(월, 수, 금)"
   },
   "approval": true,
   "brand": {
@@ -97,16 +92,17 @@
     }
   },
   "rules": {
-    "min_chars": 1200,
+    "min_chars": 0,
     "max_chars": 2800,
-    "require_table": true,
+    "require_table": false,
     "require_sources": false,
     "banned_words": [
       "일자 경첩",
       "반곡",
       "대곡",
       "반도어"
-    ]
+    ],
+    "min_h2": 1
   },
   "seeds": [],
   "monetization": {
@@ -124,22 +120,21 @@
   },
   "images": {
     "hero": {
-      "provider": "gemini",
+      "provider": "info",
       "model": "gemini-3.1-flash-image",
-      "realism": true,
-      "thumb_text": true
+      "_note": "12/31 사장님 승인 6번: 현장처럼 만든 AI 사진 대신 표, 순서, 막대 그림(tools/render_info.js)"
     },
     "blog_inline": "cards",
     "photo_style": "Candid amateur smartphone snapshot (iPhone, 26mm wide lens), taken by a Korean handyman on site in an ordinary lived-in Korean apartment; slightly tilted framing, uneven indoor mixed lighting (window daylight plus warm ceiling light), real dust, scuffs, fingerprints, everyday clutter at the edges, ordinary materials (white PVC window frames, laminate floor, wallpaper seams); not staged, not a showroom, no perfect symmetry, no glossy CGI or 3D-render look, no heavy background blur, no HDR, natural colors.",
     "instagram": "cards",
-    "photos": 3
+    "photos": 0
   },
   "experience_file": "topics/experience.md",
   "llm": {
     "model": "claude-opus-5-5",
     "web_search": true
   },
-  "writing_guide": "네이버 애드포스트 + 홈피드(홈판) 노출용. 독자는 긴 글을 안 읽어요. 짧고 알아보기 쉽게: 첫 줄 한 줄 결론(독자가 겪는 손해·실수 장면 + 답), 질문형 소제목마다 2~4문장 또는 항목 나열, 서술형 긴 문단 금지. 표 1개와 체크리스트 1개(사기 전·하기 전 확인할 것), 현장 팁은 인용구 한두 줄, 셀프/업체 경계는 표나 한 줄로. 마무리는 3줄 요약 뒤 독자에게 묻는 질문 1개(댓글 유도). 제목: 핵심 키워드를 앞에, 뒤에는 손해·실수·숫자로 궁금하게(사실만, 45자 이내). 소비자 용어(쇼핑몰 상품명)만, 업계 용어는 괄호로 한 번. 경험담은 확인된 기록만.",
+  "writing_guide": "셀프 집수리, 공구, 가구를 고르거나 고치려는 사람이 읽어요. 독자는 긴 글을 안 읽어요. 답을 먼저, 짧은 문장으로. 소비자가 쇼핑몰에서 쓰는 이름을 쓰고 업계 말은 괄호로 한 번만. 경험담은 확인된 기록만. 글 모양과 제목은 글 규칙을 따라요.",
   "legacy_posts_dir": "posts",
   "app": {
     "kind": "",
@@ -168,13 +163,13 @@
   "topic_mix": {
     "buy": {
       "every": 2,
-      "label": "구매 가이드",
-      "guide": "이번 글은 '구매 가이드' 차례예요. 사기 직전 사람이 치는 검색어(○○ 추천, ○○ 비교, ○○ 고르는 법)로, 사람들이 실제로 고민하는 선택지 2~3개를 비교해 쿠팡 상품으로 연결해요. 데이터랩 쇼핑 클릭이 오르는 품목, 지금 계절에 필요한 품목(겨울: 문풍지·단열·동파) 우선. 공구끼리 비교하는 글(예: 해머드릴과 임팩드릴)이 쿠팡 클릭이 가장 많았으니, 최근 구매 가이드 두 편에 공구 비교가 없으면 이번엔 공구나 소모품 비교로 골라요. 이미 구매 가이드를 쓴 품목은 피해요."
+      "label": "비교 글",
+      "guide": "이번 글은 '비교 글' 차례예요. 사기 직전 사람이 치는 말(○○ 차이, ○○ 비교, ○○ 고르는 법, ○○ 추천)로, 사람들이 실제로 고민하는 선택지 2~3개를 규격과 쓰임으로 가려 줘요. 공구 둘의 차이를 가린 글이 쿠팡 클릭이 가장 많았으니, 최근 비교 글 두 편에 공구 비교가 없으면 이번엔 공구나 소모품으로 골라요. 지금 계절에 필요한 품목을 먼저 보고, 이미 비교한 품목은 피해요."
     },
     "tool": {
       "every": 3,
       "label": "공구 사용법",
-      "guide": "이번 글은 '공구 사용법' 차례예요. 셀프 집수리·목공에 쓰는 공구나 소모품 하나를 골라요(예: 타카와 타카핀 규격, 임팩드릴과 비트, 실리콘건, 앙카, 직소, 원형톱, 수평계, 드릴 비트 종류). 이름은 사람들이 실제로 검색하는 말로(검색량 자료와 트렌드 참고). 구성: 이 공구로 뭘 하는지 한 줄 → 고르는 기준(규격, 전압, 호환 여부를 표로) → 쓰는 순서(번호 목록) → 자주 하는 실수와 안전 수칙 → 셀프로 할지 업체에 맡길지 경계. 규격·숫자는 제조사 자료로 확인하고 지어내지 말아요. 참고: 이 블로그에서 예상보다 조회수가 높았던 글이 타카핀을 설명한 글이었어요. 헷갈리는 규격이나 종류를 비교표 하나로 한눈에 정리하는 형식이 잘 통해요. 경험담은 확인된 운영자 경험 범위 안에서만."
+      "guide": "이번 글은 '공구 사용법' 차례예요. 셀프 집수리, 목공에 쓰는 공구나 소모품 하나의 헷갈리는 규격이나 쓰는 법을 풀어 줘요. 이름은 사람들이 실제로 검색하는 말로. 규격과 숫자는 제조사 자료로 확인하고, 다칠 수 있는 자리의 안전 수칙은 빼지 않아요. 타카핀처럼 규격을 가려 준 글이 예상보다 많이 읽혔어요."
     }
   },
   "keyword_gate": true,
@@ -312,5 +307,10 @@
   "topic_caps": {
     "곰팡이, 결로, 습기": 1
   },
-  "topic_mix_note": "2026-12-25: 최근 20편 중 9편이 곰팡이, 결로, 습기로 쏠리고 12/25 확인한 핵심 검색어 10개 모두 네이버 첫 화면에 없음 → 곰팡이 갈래는 최근 4편 중 1편까지, 공구 사용법은 5편에서 3편 간격으로, 구매 가이드(2편에 1편)는 그대로 두고 공구 비교를 늘림. 1/22 에 결과 확인"
+  "topic_mix_note": "2026-12-25: 최근 20편 중 9편이 곰팡이, 결로, 습기로 쏠리고 12/25 확인한 핵심 검색어 10개 모두 네이버 첫 화면에 없음 → 곰팡이 갈래는 최근 4편 중 1편까지, 공구 사용법은 5편에서 3편 간격으로, 구매 가이드(2편에 1편)는 그대로 두고 공구 비교를 늘림. 1/22 에 결과 확인",
+  "quality": {
+    "since": "2026-12-31",
+    "pick_ending_per_month": 4,
+    "_note": "2026-12-31 사장님 승인 '고칠 것 1~9번'. 글 규칙은 engine/quality.py 한 벌만 읽어요. 주제는 검색량 자료로 자동 선택(plan_from 없음). 되돌리기: 이 칸을 지우고 rules, schedule, images, writing_guide 를 git 에서 되돌리기"
+  }
 }

@@ -68,9 +68,9 @@
   },
   "images": {
     "hero": {
-      "provider": "gemini",
+      "provider": "info",
       "model": "gemini-3.1-flash-image",
-      "realism": true
+      "_note": "12/31 사장님 승인 6번: AI 사진 대신 표, 순서, 막대 그림"
     },
     "blog_inline": "none",
     "photo_style": "Editorial news photograph, symbolic scene only (e.g. exterior of the National Assembly building in Yeouido, ballot box, documents on a desk, empty plenary seats, city street in Seoul). No identifiable real people or politicians, no party logos or party colors emphasized, no text, natural light.",
