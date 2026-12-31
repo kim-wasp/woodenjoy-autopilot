@@ -35,7 +35,7 @@ jobs:
         run: python3 tools/buy_backlinks.py
       - run: |
           git config user.name studio-bot; git config user.email bot@users.noreply.github.com
-          for i in 1 2 3; do git add status/ranks.json; [ -f status/coupang_report.json ] && git add status/coupang_report.json; [ -f status/backlinks.json ] && git add status/backlinks.json; [ -f status/index.json ] && git add status/index.json; [ -f status/gsc_report.json ] && git add status/gsc_report.json; git commit -qm "순위 확인 $(date +%F)" || break; git pull -q --rebase && git push -q && break; sleep 5; done
+          for i in 1 2 3; do git add status/ranks.json; git add -u content; [ -f status/coupang_report.json ] && git add status/coupang_report.json; [ -f status/backlinks.json ] && git add status/backlinks.json; [ -f status/index.json ] && git add status/index.json; [ -f status/gsc_report.json ] && git add status/gsc_report.json; git commit -qm "순위 확인 $(date +%F)" || break; git pull -q --rebase && git push -q && break; sleep 5; done
       - name: 실패 알림 (휴대폰)
         if: failure()
         env:

@@ -128,7 +128,32 @@ def targets(data):
     return mixed[:MAX_KEYWORDS]
 
 
+def fill_urls():
+    """12/31: 올릴 때 주소를 못 받은 네이버 글(32편 중 9편)이 순위 확인과 내부 링크에서 계속 빠졌어요 → 매번 다시 받아 채워요"""
+    import re
+    key = os.environ.get("UPLIKA_API_KEY")
+    if not key:
+        return
+    for f in sorted((ROOT / "content").glob("*/*/post.json")):
+        p = json.loads(f.read_text(encoding="utf-8"))
+        pub = p.get("published") or {}
+        if not str(pub.get("blog") or "").startswith("post_") or pub.get("blog_url"):
+            continue
+        try:
+            r = requests.get(f"https://api.uplika.com/v1/posts/{pub['blog']}", headers={"authorization": f"Bearer {key}"}, timeout=30).json()
+            r = r.get("data", r)
+            url = r.get("permalink") or ((r.get("targets") or [{}])[0]).get("permalink") or ""
+        except Exception as e:  # noqa: BLE001
+            print("  주소 다시 받기 실패:", str(e)[:100])
+            continue
+        if re.search(r"blog\.naver\.com/[^/]+/\d+", url):
+            pub["blog_url"] = url
+            f.write_text(json.dumps(p, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            print("  빠진 주소 채움:", p.get("title", "")[:30], url)
+
+
 def main():
+    fill_urls()
     data = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"posts": {}}
     todo = targets(data)
     print(f"확인할 글 {len(todo)}개")

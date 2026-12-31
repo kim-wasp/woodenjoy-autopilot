@@ -24,7 +24,10 @@ def our_products():
     out = {}
     for f in glob.glob(str(ROOT / "content/*/*/article.md")):
         md = Path(f).read_text(encoding="utf-8")
-        title = (json.loads((Path(f).parent / "post.json").read_text(encoding="utf-8")) or {}).get("title", "") if (Path(f).parent / "post.json").exists() else ""
+        p = (json.loads((Path(f).parent / "post.json").read_text(encoding="utf-8")) or {}) if (Path(f).parent / "post.json").exists() else {}
+        if not (p.get("published") or {}).get("blog"):
+            continue  # 12/31: 올리지 않은 글(보류)에 클릭이 붙어 있었어요
+        title = p.get("title", "")
         for pk in re.findall(r"link\.coupang\.com/re/[^)\s]*?pageKey=(\d+)", md):
             out.setdefault(pk, title)
     return out
