@@ -1,0 +1,38 @@
+  이번 글은 '비교 글' 차례
+[가구·인테리어 (우드엔조이)] 글 만들기 시작 · 주제: 자동 선택
+  Claude 인증: WIF (키 없이 단기 토큰)
+  JSON 형식 오류 (stop=max_tokens, 글자수 0): 
+  출력 한도를 3000로 늘려 다시 받아요
+  데이터랩 /search-trend/v1/search 오류 400: {"error":{"errorCode":500,"message":"검색 트렌드 API 호출 오류"}}
+  데이터랩 /search-trend/v1/search 오류 400: {"error":{"errorCode":500,"message":"검색 트렌드 API 호출 오류"}}
+  데이터랩 /shopping/v1/category/keywords 오류 400: {"error":{"errorCode":500,"message":"쇼핑 API 호출 오류"}}
+  데이터랩 /shopping/v1/category/keywords 오류 400: {"error":{"errorCode":500,"message":"쇼핑 API 호출 오류"}}
+  데이터랩 /shopping/v1/category/keywords 오류 400: {"error":{"errorCode":500,"message":"쇼핑 API 호출 오류"}}
+  키워드 후보: 콘센트교체방법(270), 수전교체방법(120), 문풍지붙이는법(490), 도어클로저조절(1160), 그라인더날교체(90), 방문손잡이교체(2610, 쇼핑 +33%), 다이소방풍비닐(4390, 검색 +3%), 현관문바람막이(2020), 베란다방풍비닐(2510), 현관방풍(4360, 검색 +175%), 창문방풍커버(1820), 방문도어스토퍼(3080)
+  JSON 형식 오류 (stop=max_tokens, 글자수 0): 
+  출력 한도를 6000로 늘려 다시 받아요
+  채점관: 제목 9점, 그대로
+  채점관: 스레드 첫 줄 바꿈 (7점 → 9점) 방풍커튼, 결국 비스듬히 달았대 → 현관 커튼 주문 전에 문 위 봤어?
+  정보 그림 완성 (table, 색 4)
+  쿠팡 링크 2개 자동으로 채웠어요 (관리화면 '쿠팡 링크'에서 확인)
+  카드 점검 실패:
+  - 7장: 아래 빈 공간 큼 (472px)
+  점검에 걸림 → 고치기:
+   - 인스타: 'X가 아니라 Y예요' 대구 대신 Y를 바로 말하기
+   - 카드: 7장: 아래 빈 공간 큼 (472px)
+  정보 그림 완성 (table, 색 4)
+  카드 7장 점검 통과 → content/woodenjoy/2026-12-31-hyeongwan-bangpung-curtain-size/cards
+  점검에 걸림 → 고치기:
+   - 스레드: '사이즈 재고 주문하고 박스까지 뜯은 다음에야 그 뭉치가 눈에 들어오는 거지'는 본문 후기에 없는 장면입니다. 후기에는 도어클로저 때문에 사선으로 달았다는 내용만 있습니다. → 이 문장을 빼고 후기 내용(클로저가 튀어나와 사선으로 붙였다)만 남기세요.
+   - 블로그: '날이 추워지면 현관문이 끝까지 안 닫힌다는 이야기를 자주 듣는데, 대부분 도어클로저 속도 조절로 해결돼요'는 운영자가 직접 들었다는 경험과 '대부분'이라는 단정이 근거 없이 들어간 문장입니다. → '떼어도 덜 닫히면 도어클로저 속도 조절부터 보세요'처럼 근거 없는 경험과 비율을 빼고 짧게 줄이세요.
+  정보 그림 완성 (table, 색 4)
+  카드 7장 점검 통과 → content/woodenjoy/2026-12-31-hyeongwan-bangpung-curtain-size/cards
+  점검에 걸림 → 고치기:
+   - 블로그: "두 번째 집이 실수가 가장 많이 나오는 자리예요."는 후기를 세거나 근거를 든 적이 없는 단정이에요 → 문장을 빼거나 "120 폭이 딱 맞아 보여서 헷갈리기 쉬운 경우예요"처럼 근거 없이도 맞는 말로 바꿔요
+   - 블로그: 도입의 "통로가 112cm인 집이면 120 폭은 2cm 모자라서 150 폭을 사야 해요."를 표 아래 "120 폭은 122보다 2cm 작아서 한쪽이 떠요."가 거의 그대로 되풀이해요 → 표 아래 문장은 빼고, 세 번째 집 높이 설명만 남겨요
+   - 블로그: "사이즈 옵션이 계산값보다 큰지는 상품 페이지에서 확인할 수 있어요."는 빼도 뜻이 같은 채움 문장이에요 → 삭제하거나 "옵션 폭이 계산값 이상인지 보고 담아요"처럼 할 일로 줄여요
+  열리지 않는 출처·링크 4개 뺌: http://search.11st.co.kr/MW/search?searchKeyword=%ED%98%84%EA%B4%80%EB%AC%B8%EB%B0%A9%ED%92%8D%EB%A7%89, https://m.toy.interpark.com/product/10874547249/0000100000?mpid1=WEB&mpid2=VT&pay_disp_no=008014012, http://www.11st.co.kr/products/286462258, http://www.11st.co.kr/products/872945858
+  비용 추정(누적): Claude $1.631 · Google AI Studio 0원
+완료: content/woodenjoy/2026-12-31-hyeongwan-bangpung-curtain-size · 점검 실패 3건
+::set-output-dir::content/woodenjoy/2026-12-31-hyeongwan-bangpung-curtain-size
+이번 작업 비용(추정) [woodenjoy / 글 만들기]: Claude $1.631 · Google AI Studio 0원
