@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:37+09:00",
+  "updated": "2027-01-01T08:54+09:00",
   "items": [
     {
       "site": "sisibibi",
@@ -1807,8 +1807,9 @@
       "dir": "content/woodenjoy/2026-12-28-wallpaper-stain-remover-silk-vs-paper",
       "title": "벽지 얼룩제거제, 2번 닦아도 그대로면 한 통 더 사도 헛돈이에요",
       "platform": "blog",
-      "at": "2027-01-01T08:00+09:00",
-      "state": "planned"
+      "at": "2027-01-01T08:54:59+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "infobay",
