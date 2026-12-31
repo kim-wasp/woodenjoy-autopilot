@@ -1,0 +1,288 @@
+{
+  "id": "woodenjoy/2026-12-28-wallpaper-stain-remover-silk-vs-paper",
+  "site": "woodenjoy",
+  "title": "벽지 얼룩제거제, 2번 닦아도 그대로면 한 통 더 사도 헛돈이에요",
+  "status": "ready",
+  "rewrite_of": null,
+  "created_at": "2026-12-28T20:13+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "벽지 얼룩제거제",
+    "sub": [
+      "실크벽지 얼룩",
+      "합지벽지 얼룩",
+      "매직블럭 벽지",
+      "벽지 부분보수"
+    ]
+  },
+  "brief": {
+    "reader": "스위치 옆 손때나 음식 튄 자국을 보고 벽지 얼룩제거제를 사려는 사람",
+    "question": "우리 집 벽지 얼룩에는 뭘 사야 하고, 언제 그만 닦아야 하나?",
+    "answer": "실크벽지는 묽은 중성세제, 합지벽지는 지우개부터 쓰고, 2번 닦아도 그대로면 제거제를 더 사지 말고 부분 보수로 가요.",
+    "out_of_scope": "곰팡이 제거, 전체 도배 시공, 누수 탐지 방법",
+    "next_action": "손톱으로 벽지를 살짝 긁어 실크인지 합지인지부터 확인하기"
+  },
+  "why_this_topic": "'벽지얼룩제거제' 월 검색 510회(네이버 검색광고 2026-12-28). 최근 12편 중 곰팡이·결로·습기가 6편이라 이번엔 막혀 있고, 한 번도 안 쓴 '벽' 갈래에서 골랐어요. 사려는 사람의 검색어라 구매 가이드로 맞고, 기존 곰팡이 글과 겹치지 않는 손때·음식·누수 자국만 다뤄요.",
+  "reader_research": {
+    "questions": [
+      "벽지얼룩 지우는법, 매직블럭이랑 지워진다는 거 다 써 봐도 안 되네요 (cboard 질문)",
+      "실크벽지 묵은때 제거할 수 있는 방법 있을까요? (아하 질문)",
+      "누렇게 변색된 벽지는 어떻게 해야 하나요? (아하 질문)"
+    ],
+    "reviews": [
+      "실패: 매직블럭으로 닦았는데 얼룩은 그대로고 벽지만 상했다는 답변, 부분 도배를 권함 (cboard)",
+      "성공: 디퓨저 얼룩 자리에 남은 실크벽지를 겉지만 떼어 덧댔더니 하루 뒤 티가 거의 안 났다는 셀프 보수 후기 (오늘의집)"
+    ],
+    "issue": "없음"
+  },
+  "title_candidates": [
+    {
+      "title": "벽지 얼룩제거제, 2번 닦아도 그대로면 한 통 더 사도 헛돈이에요",
+      "pattern": "실수·손해",
+      "score": 9
+    },
+    {
+      "title": "벽지 얼룩제거제 대신 매직블럭? 실크벽지는 문지른 자리만 번들",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "벽지 얼룩제거제 vs 매직블럭, 실크·합지 거꾸로 쓰면 번져요",
+      "pattern": "비교",
+      "score": 8
+    },
+    {
+      "title": "벽지 얼룩제거제, 합지벽지엔 물티슈 한 장도 번지는 이유",
+      "pattern": "반전",
+      "score": 8
+    },
+    {
+      "title": "벽지 얼룩제거제 사기 전, 손톱으로 긁어 보면 반은 끝나요",
+      "pattern": "결론 먼저",
+      "score": 7
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "벽지 얼룩제거제, 2번 닦아도 그대로면 한 통 더 사도 헛돈이에요",
+      "before_score": 8,
+      "best": "벽지 얼룩제거제, 2번 닦아도 그대로면 한 통 더 사도 헛돈이에요",
+      "best_score": 8,
+      "scores": [
+        {
+          "title": "벽지 얼룩제거제, 2번 닦아도 그대로면 한 통 더 사도 헛돈이에요",
+          "score": 8
+        },
+        {
+          "title": "벽지 얼룩제거제 대신 매직블럭? 실크벽지는 문지른 자리만 번들",
+          "score": 8
+        },
+        {
+          "title": "벽지 얼룩제거제 vs 매직블럭, 실크·합지 거꾸로 쓰면 번져요",
+          "score": 6
+        },
+        {
+          "title": "벽지 얼룩제거제, 합지벽지엔 물티슈 한 장도 번지는 이유",
+          "score": 8
+        },
+        {
+          "title": "벽지 얼룩제거제 사기 전, 손톱으로 긁어 보면 반은 끝나요",
+          "score": 7
+        }
+      ]
+    },
+    "hook": {
+      "before": "스위치 옆 누런 손때, 뭘로 닦아?",
+      "before_score": 9,
+      "best": "스위치 옆 누런 손때, 뭘로 닦아?",
+      "best_score": 9
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 제목은 '벽지 얼룩 제거 방법·재질별 정리·이것 하나면 해결'처럼 방법 나열형이 많아요. / 우리는 얼룩제거제를 사기 직전인 사람에게 맞춰 '몇 번 닦아도 안 지워지면 제거제를 그만 사야 하는지(2회)'와 실크·합지별로 뭘 사야 하는지를 비교표로 보여 줘요.",
+  "meta_description": "실크벽지는 물 한 컵에 세제 한두 방울, 합지벽지는 지우개부터 써요. 매직블럭을 쓰면 안 되는 경우, 2번 닦아도 안 지워질 때 보수로 넘어가는 기준, 누수 자국 구분법까지 비교표 하나로 정리했어요.",
+  "hero_prompt": "Casual smartphone photo inside a Korean apartment: a light switch on a white silk-finish wallpaper wall with a faint yellowish hand-grime stain around it, and next to it a small rubbed patch that looks slightly shinier than the surrounding wallpaper. A used white melamine sponge rests on the edge of a nearby shelf. Slightly tilted framing, mixed warm ceiling light and cool daylight, a bit of clutter at the frame edges (a charging cable, part of a door frame). Center of the frame kept fairly plain wall area. No text, no people, not a showroom, no HDR, no heavy background blur.",
+  "thumb_text": "매직블럭 문지른 자리\n그것만 번들거려요",
+  "category": "",
+  "kind": "buy",
+  "summary": [],
+  "conclusion": "",
+  "term_def": "",
+  "poll_statement": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "벽지 얼룩 제거, 재질별로 번짐 없이 지우는 안전한 방법 - 리빙하우랩",
+      "url": "https://livinghowlab.com/wallpaper-stain-removal/"
+    },
+    {
+      "title": "벽지에 김치·커피 얼룩 생겼다…소재에 따라 달라지는 얼룩 제거 포인트 - 파이낸셜뉴스 라이프태그",
+      "url": "https://lifetag.fnnews.com/post/2728"
+    },
+    {
+      "title": "실크 벽지 셀프 보수! 간단하지만 티 안 나게 하는 법 - 오늘의집",
+      "url": "https://ohou.se/advices/8932"
+    },
+    {
+      "title": "벽지 얼룩 지우는 방법, 자국 종류별로 다르게 써야 하는 이유 - 인생꿀팁",
+      "url": "https://cretl.com/7249"
+    },
+    {
+      "title": "가구와 벽지의 생활 얼룩을 지우는 상황별 가이드 - marketsplanner",
+      "url": "https://www.marketsplanner.com/2026/07/11.html"
+    },
+    {
+      "title": "벽지 오염 지우는 법, 종류별로 다르게 해야 하는 이유 5가지 - 꿀팁모음",
+      "url": "https://crevl.com/10432"
+    },
+    {
+      "title": "벽지 얼룩 제거 4가지 좋은 방법 - sptip",
+      "url": "https://sptip.com/how-to-clean-wallpaper-stains/"
+    },
+    {
+      "title": "비전1동 누수탐지 베란다누수페인트 숨겨진 페인트 처리, 결과가 다른 이유 - 누수패스",
+      "url": "https://nusupath.kr/blog/%EB%B9%84%EC%A0%841%EB%8F%99-%EB%88%84%EC%88%98%ED%83%90%EC%A7%80-%EB%B2%A0%EB%9E%80%EB%8B%A4%EB%88%84%EC%88%98%ED%8E%98%EC%9D%B8%ED%8A%B8-%EC%88%A8%EA%B2%A8%EC%A7%84-%ED%8E%98%EC%9D%B8%ED%8A%B8-%EC%B2%98%EB%A6%AC%2C-%EA%B2%B0%EA%B3%BC%EA%B0%80-%EB%8B%A4%EB%A5%B8-%EC%9D%B4%EC%9C%A0"
+    },
+    {
+      "title": "벽지얼룩 지우는법 (질문·답변) - cboard",
+      "url": "https://cboard.net/q/%EB%B2%BD%EC%A7%80%EC%96%BC%EB%A3%A9-%EC%A7%80%EC%9A%B0%EB%8A%94%EB%B2%95-OF84"
+    },
+    {
+      "title": "실크벽지 묵은때 제거할 수 있는 방법있을까요? - 아하",
+      "url": "https://www.a-ha.io/questions/40828fc2ac95f91ca18b53b22fe2bf17"
+    },
+    {
+      "title": "누렇게 변색된 벽지는 어떻게 해야하나요? - 아하",
+      "url": "https://www.a-ha.io/questions/4dcaa7c0f24a119c9e3c661f64391435"
+    },
+    {
+      "title": "G마켓 - 벽지갈라짐 찢어진벽지 실크 벽지 부분 보수 복구 셀프도배",
+      "url": "https://item.gmarket.co.kr/Item?goodsCode=3598103063"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "퀴즈형",
+    "ending": "저장",
+    "cover_hooks": [
+      "벽지 손때, 뭘로 닦아요?",
+      "매직블럭 문지른 자리만 반짝",
+      "2번 닦아도 그대로면 멈춰요"
+    ],
+    "caption": "어제 매직블럭으로 스위치 옆 벽 닦으셨나요?\n\n실크벽지는 물 한 컵에 주방세제 한두 방울 탄 물로 짧게 닦고, 마른 천으로 눌러 물기를 빼면 돼요.\n합지벽지는 물을 먹으면 불어나서 지우개부터 쓰는 게 맞아요.\n2번쯤 닦아도 그대로인 얼룩은 그만 문지르고 보수 쪽으로 넘어가세요.\n\n다음에 벽 닦을 때 이 순서대로 하려면 저장 칸에 넣어 두세요.\n집수리 노트 #32\n#셀프인테리어 #벽지얼룩제거 #실크벽지 #벽지청소"
+  },
+  "threads": {
+    "style": "퀴즈",
+    "hooks": [
+      "스위치 옆 누런 손때, 뭘로 닦아? (9점)",
+      "매직블럭으로 닦았더니 벽만 반짝 (8점)",
+      "실크벽지 얼룩, 락스 원액 vs 주방세제 (7점)"
+    ],
+    "posts": [
+      "스위치 옆 누런 손때, 뭘로 닦아?\n실크벽지 기준으로 보기 넷 줄게.\n① 매직블럭 ② 물티슈 ③ 물 한 컵에 주방세제 한두 방울 ④ 락스 원액\n이거 하나 잘못 고르면 그 자리만 번들거리더라.\n너는 몇 번 골랐어? 너네 집 벽지는 실크야 합지야?",
+      "정답은 ③이야. 실크벽지는 코팅이 돼 있어서 묽은 중성세제물로 짧게 닦고, 마른 천으로 꾹 눌러서 물기 빼면 돼.\n①번 매직블럭은 갈아내면서 지우는 거라 세게 문지르면 코팅이랑 무늬까지 같이 벗겨져. 그래서 그 자리만 반짝거리는 거야.\n합지벽지(종이 벽지)면 물은 거의 쓰지 말고 지우개부터 써.\n두 번쯤 닦아도 그대로면 그만 닦아. 안까지 스며든 얼룩은 보수 스티커나 남은 벽지로 덧대는 게 맞아.",
+      "실크인지 합지인지 구분하는 법이랑 얼룩별로 뭘 사야 하는지 표로 정리해 놨어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "coupang_wish": [
+    {
+      "name": "실크벽지 얼룩제거제 (중성)",
+      "search": "벽지 얼룩제거제 실크벽지 중성",
+      "why": "실크벽지에 묻은 손때·기름 튐을 닦으려는 집",
+      "after": "세 가지 중 우리 집 얼룩에 맞는 것 하나만 고르면 돼요."
+    },
+    {
+      "name": "멜라민폼 매직블럭",
+      "search": "매직블럭 멜라민폼 스펀지",
+      "why": "합지벽지 손때나 흰 실크벽지의 연필 자국을 살살 지울 집",
+      "after": "세 가지 중 우리 집 얼룩에 맞는 것 하나만 고르면 돼요."
+    },
+    {
+      "name": "실크벽지 부분 보수 스티커",
+      "search": "실크벽지 부분 보수 스티커 화이트",
+      "why": "2번 닦아도 그대로인, 안까지 스며든 얼룩이 있는 집",
+      "after": "세 가지 중 우리 집 얼룩에 맞는 것 하나만 고르면 돼요."
+    }
+  ],
+  "factcheck": {
+    "checked": 8,
+    "missing": [],
+    "at": "2026-12-28T20:13+09:00"
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-31T08:31+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-28T20:11+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자) → N자 줄여서 N자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기",
+      "text": "블로그: 글자 수 3566자 (기준 1,200~2,800자) → 916자 줄여서 2,650자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기"
+    },
+    {
+      "at": "2026-12-28T20:11+09:00",
+      "kind": "카드: N장: '가구 배치'가 블로그 글·캡션에 없는 내용입니다. 글은 작은 얼룩은 남은 벽지나 보수, 축축하면 누수 점검, 곰팡이는 별도 글로 안내하고, 가구 배치는 다루지 않습니다.",
+      "text": "카드: 6장: '가구 배치'가 블로그 글·캡션에 없는 내용입니다. 글은 작은 얼룩은 남은 벽지나 보수, 축축하면 누수 점검, 곰팡이는 별도 글로 안내하고, 가구 배치는 다루지 않습니다."
+    },
+    {
+      "at": "2026-12-28T20:12+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자) → N자 줄여서 N자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기",
+      "text": "블로그: 글자 수 3198자 (기준 1,200~2,800자) → 548자 줄여서 2,650자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기"
+    },
+    {
+      "at": "2026-12-28T20:13+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자) → N자 줄여서 N자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기",
+      "text": "블로그: 글자 수 3074자 (기준 1,200~2,800자) → 424자 줄여서 2,650자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 20112,
+        "output_tokens": 10245,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.0071
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 379946,
+        "output_tokens": 32354,
+        "web_searches": 6,
+        "calls": 3,
+        "usd": 2.2269
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 34002,
+        "output_tokens": 5300,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.121
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 2.422,
+    "claude_usd": 1.5852,
+    "google_usd": 0.067,
+    "other_usd": 0,
+    "google_krw": 94,
+    "total_usd": 2.422,
+    "total_krw": 3390,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
