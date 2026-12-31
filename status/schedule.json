@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:14+09:00",
+  "updated": "2027-01-01T07:02+09:00",
   "items": [
     {
       "site": "sisibibi",
@@ -1787,8 +1787,9 @@
       "dir": "content/forsmartlife/2026-12-30-tomato-daily-amount-how-many-fruit-serving",
       "title": "토마토 하루 몇 개? 큰 걸 2개 먹으면 과일 두 번 먹은 셈이에요",
       "platform": "blog",
-      "at": "2027-01-01T07:00+09:00",
-      "state": "planned"
+      "at": "2027-01-01T07:02:24+09:00",
+      "state": "done",
+      "url": "https://forsmartlife.com/tomato-daily-amount-how-many-fruit-serving/"
     },
     {
       "site": "infobay",
@@ -1796,8 +1797,9 @@
       "dir": "content/infobay/2026-12-29-parents-first-greeting-gift-budget-2026",
       "title": "부모님 인사 선물 15만원, 결혼 얘기 전엔 과할 수 있어요",
       "platform": "blog",
-      "at": "2027-01-01T07:00+09:00",
-      "state": "planned"
+      "at": "2027-01-01T07:02:29+09:00",
+      "state": "done",
+      "url": "https://myinfobay.com/blog/parents-first-greeting-gift-budget-2026"
     },
     {
       "site": "woodenjoy",
