@@ -67,12 +67,14 @@ def main():
                 except ValueError:
                     continue
                 n = len(bt & tokens(p))
-                if n:
+                if n >= cfg.get("min_match", 2):  # 12/31: 한 단어만 겹치면 엉뚱한 글끼리 이어졌어요 (문고리 → 욕실 실리콘)
                     scored.append((n, d, p))
             for n, d, p in sorted(scored, key=lambda x: -x[0])[: cfg.get("per_guide", 3)]:
                 iid = f"{d.name}__{bd.name}"
                 if iid in seen:
                     continue
+                if sum(1 for it in items if it.get("from_dir") == str(d.relative_to(ROOT))) >= cfg.get("per_post", 2):
+                    continue  # 한 글에 링크가 몰리면 광고 글처럼 보여요
                 items.append({
                     "id": iid, "site": sid,
                     "from_dir": str(d.relative_to(ROOT)), "from_title": p.get("title", ""),
