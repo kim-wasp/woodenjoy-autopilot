@@ -971,7 +971,7 @@
       "site": "infobay",
       "title": "축의금 얼마? 평균 11만7천원인데 제일 많이 낸 금액은 5만원",
       "at": "2026-10-31T20:59:50+09:00",
-      "age": 60,
+      "age": 61,
       "google": {
         "ok": false,
         "state": "크롤링됨 - 현재 색인이 생성되지 않음",
@@ -1481,7 +1481,7 @@
         "state": "크롤링됨 - 현재 색인이 생성되지 않음",
         "raw": "크롤링됨 - 현재 색인이 생성되지 않음",
         "last_crawl": "2026-12-23T06:55:13Z",
-        "checked": "2026-12-29T17:52+09:00"
+        "checked": "2027-01-01T02:30+09:00"
       },
       "g_requested": "2026-12-23 16:02"
     },
@@ -1662,7 +1662,7 @@
         "state": "Google에는 아직 알려지지 않은 URL입니다.",
         "raw": "Google에는 아직 알려지지 않은 URL입니다.",
         "last_crawl": "",
-        "checked": "2026-12-29T17:52+09:00"
+        "checked": "2027-01-01T02:30+09:00"
       }
     },
     "https://sisibibinote.kr/posts/public-institution-relocation-targets-gyeongnam-6-/": {
@@ -1777,7 +1777,7 @@
       "site": "woodenjoy",
       "title": "창틀 곰팡이 제거, 락스 덮어도 검은 줄 남으면 실리콘 속이에요",
       "at": "2026-11-26T23:24:37+09:00",
-      "age": 34
+      "age": 35
     },
     "https://blog.naver.com/cafe_peanut/224499235334": {
       "site": "woodenjoy",
@@ -1847,7 +1847,7 @@
     }
   ],
   "blog_missing": [],
-  "updated": "2026-12-31T17:36+09:00",
+  "updated": "2027-01-01T02:30+09:00",
   "google_on": true,
   "sitemap_missing": {},
   "ads_mismatch": {}
