@@ -1,0 +1,260 @@
+{
+  "id": "woodenjoy/2026-12-29-3m-clear-weatherstrip-gap-5mm",
+  "site": "woodenjoy",
+  "title": "3M 투명문풍지 붙였더니 현관문이 안 닫혀요, 두 번 겹친 탓",
+  "status": "ready",
+  "rewrite_of": null,
+  "created_at": "2026-12-29T20:26+09:00",
+  "requested_topic": "",
+  "keywords": {
+    "main": "3M 투명문풍지",
+    "sub": [
+      "문풍지 붙이는법",
+      "샤시 문풍지",
+      "모헤어 문풍지",
+      "현관방풍"
+    ]
+  },
+  "brief": {
+    "reader": "한파에 창이나 현관 외풍을 막으려고 3M 투명문풍지를 장바구니에 담아 둔 사람",
+    "question": "3M 투명문풍지가 우리 집 틈에 맞을까, 아니면 모헤어나 고무형을 사야 할까?",
+    "answer": "틈 3mm 안팎이면 투명형, 5mm 넘으면 D형 같은 고무형, 미닫이 샤시 겹침에는 모헤어가 맞아요.",
+    "out_of_scope": "샤시 교체·창호 공사, 층간소음 대책, 방풍비닐 시공",
+    "next_action": "오늘 밤 창과 현관문 틈 폭을 줄자로 재고 종류를 하나 고르기"
+  },
+  "why_this_topic": "메인 후보 1순위 '3M투명문풍지' 월 검색 440회(7일 전 180회, +144%), 데이터랩 최근 2주 검색 +137%, 쇼핑 클릭 +321%, 가장 많이 찾는 달 12월(지금 최고치의 100%). 곰팡이·결로·습기 갈래는 막혀 있고 후보 중 나머지는 곰팡이나 방풍비닐이라, 최근 1편밖에 안 쓴 '문·창문·외풍' 갈래의 구매 가이드로 골랐다. 연관 급등어 '현관방풍'(+32%), '모헤어문풍지'(+33%), '문풍지붙이는법'(+87%)을 소제목에 넣는다. 이미 쓴 모헤어·샤시 틈막이 글과 겹치지 않게 '투명형 한 제품이 맞는 틈과 안 맞는 틈'에 초점.",
+  "reader_research": {
+    "questions": [
+      "3M 투명문풍지 좁은폭 넓은폭 중에 뭐 사야 돼요?",
+      "투명 문풍지 붙였더니 문이 안 닫혀요, 잘못 붙인 건가요?",
+      "문풍지 나중에 뗄 때 자국 남나요?"
+    ],
+    "reviews": [
+      "82cook 후기: 현관문 아래에 두 번 붙였다가 문이 안 닫혀서 떼고 위쪽에 둘렀음. 뗄 때는 잘 떨어졌고 포장에 일 년 안에 떼라고 적혀 있었다고 함",
+      "Daum 블로그 후기: 비닐 투명 문풍지는 깔끔하고 붙이기 쉽지만, 바람이 조금만 불어도 떨리며 소리가 남(욕실문은 환풍기 때문에 더 심함)"
+    ],
+    "issue": "12월 한파로 문풍지 검색이 1년 중 가장 많은 때. 3M 투명문풍지는 마트·오픈마켓에서 좁은 폭 4m 5,000원 행사가부터 팔리고 있음"
+  },
+  "title_candidates": [
+    {
+      "title": "3M 투명문풍지, 틈 5mm 넘는 창에 붙이면 바람 그대로",
+      "pattern": "숫자·기준",
+      "score": 9
+    },
+    {
+      "title": "3M 투명문풍지 붙였더니 현관문이 안 닫혀요, 두 번 겹친 탓",
+      "pattern": "짜증 장면",
+      "score": 9
+    },
+    {
+      "title": "3M 투명문풍지 vs 모헤어, 미닫이 샤시엔 다들 반대로 사요",
+      "pattern": "비교",
+      "score": 7
+    },
+    {
+      "title": "3M 투명문풍지 5천원, 바람 불면 부르르 떠는 집이 있어요",
+      "pattern": "반전",
+      "score": 7
+    },
+    {
+      "title": "3M 투명문풍지 좁은폭 넓은폭, 폭보다 틈 3mm가 먼저예요",
+      "pattern": "결론 먼저",
+      "score": 7
+    }
+  ],
+  "title_judge": {
+    "model": "claude-haiku-5-5",
+    "title": {
+      "before": "3M 투명문풍지, 틈 5mm 넘는 창에 붙이면 바람 그대로",
+      "before_score": 6,
+      "best": "3M 투명문풍지 붙였더니 현관문이 안 닫혀요, 두 번 겹친 탓",
+      "best_score": 8,
+      "scores": [
+        {
+          "title": "3M 투명문풍지, 틈 5mm 넘는 창에 붙이면 바람 그대로",
+          "score": 6
+        },
+        {
+          "title": "3M 투명문풍지 붙였더니 현관문이 안 닫혀요, 두 번 겹친 탓",
+          "score": 8
+        },
+        {
+          "title": "3M 투명문풍지 vs 모헤어, 미닫이 샤시엔 다들 반대로 사요",
+          "score": 0
+        },
+        {
+          "title": "3M 투명문풍지 5천원, 바람 불면 부르르 떠는 집이 있어요",
+          "score": 7
+        },
+        {
+          "title": "3M 투명문풍지 좁은폭 넓은폭, 폭보다 틈 3mm가 먼저예요",
+          "score": 6
+        }
+      ],
+      "changed": true
+    },
+    "hook": {
+      "before": "문풍지 두 겹 붙였다가 현관문 안 닫혀",
+      "before_score": 8,
+      "best": "문풍지 두 겹 붙였다가 현관문 안 닫혀",
+      "best_score": 8
+    }
+  },
+  "experiment": {},
+  "title_research": "상위 제목들은 '문풍지 고르는 법·종류별 비교·붙이는 위치'처럼 설명형이고, 3M 투명문풍지 한 제품을 틈 폭 숫자(3mm/5mm)와 실패 후기(두 겹 붙였다 문이 안 닫힘)로 잡은 제목은 없음 / 우리는 메인 키워드 바로 뒤에 '틈 5mm 넘는 창에서 바람이 그대로 들어오는 장면'을 붙이고, 해결법(고무형·모헤어)은 본문에 둔다",
+  "meta_description": "투명 문풍지는 틈 3mm 안팎용이에요. 5mm 넘는 틈, 미닫이 샤시 겹침, 굳은 현관 패킹에는 다른 걸 사야 해요. 종류별 비교표, 붙이는 순서 5단계, 두 겹 붙였다 문이 안 닫힌 후기까지 정리했어요.",
+  "hero_prompt": "Casual smartphone photo inside an older Korean apartment entryway in winter: the bottom edge of a gray steel front door with a thin visible gap to the floor, a half-peeled strip of clear plastic weatherstrip tape curling off the door edge, a partly used roll of clear weatherstrip lying on the tile floor next to a pair of slippers. Slightly tilted frame, mixed warm ceiling light and cool daylight, a little dust and scuffs on the threshold, shoes at the edge of the frame. Center of the image kept fairly plain. No text, no people, no logos, not staged, no HDR, no heavy blur.",
+  "thumb_text": "투명문풍지 두 겹\n문이 안 닫혀요",
+  "category": "",
+  "kind": "buy",
+  "summary": [],
+  "conclusion": "",
+  "term_def": "",
+  "poll_statement": "",
+  "opinion": "",
+  "photos": [],
+  "real_photos": [],
+  "sources": [
+    {
+      "title": "3M 투명문풍지 사계절용 좁은폭 8m #2361 (넓은폭 4m 9,500원)",
+      "url": "https://7bang.kr/product/3m-%ED%88%AC%EB%AA%85%EB%AC%B8%ED%92%8D%EC%A7%80-%EC%82%AC%EA%B3%84%EC%A0%88%EC%9A%A9-%EC%A2%81%EC%9D%80%ED%8F%AD-8m-2361/2133/"
+    },
+    {
+      "title": "82cook 3M 문풍지 사용 후기",
+      "url": "https://www.82cook.com/entiz/read.php?num=6721"
+    },
+    {
+      "title": "문풍지 붙이는 위치, 현관문과 창틀 바람 차단 종류별 고르는 법",
+      "url": "https://daylifemove.minsinfo.com/entry/door-window-weatherstrip-guide"
+    },
+    {
+      "title": "문풍지 붙이는 법 5단계, 종류별 고르는 법과 막으면 안 되는 곳",
+      "url": "https://miraclespeaking.com/%EB%AC%B8%ED%92%8D%EC%A7%80-%EB%B6%99%EC%9D%B4%EB%8A%94-%EB%B2%95/"
+    },
+    {
+      "title": "문풍지 고르는 법, 창틀 틈 폭 따라 고무패킹·실리콘·투명형",
+      "url": "https://tilnote.io/en/pages/6ad2a09b1bc5b55a941144dd"
+    },
+    {
+      "title": "문풍지, 가을 찬바람 새기 전 붙이는 집안 준비법 (실리콘형 들뜸)",
+      "url": "http://d-mart.co.kr/free/221"
+    },
+    {
+      "title": "샷시바람막이 겨울 외풍 차단하는 방법 (모헤어 털 높이)",
+      "url": "https://www.sano.co.kr/%EC%83%B7%EC%8B%9C%EB%B0%94%EB%9E%8C%EB%A7%89%EC%9D%B4-%EA%B2%A8%EC%9A%B8-%EC%99%B8%ED%92%8D-%EC%99%84%EB%B2%BD-%EC%B0%A8%EB%8B%A8%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95"
+    },
+    {
+      "title": "문풍지 붙인 뒤 문 닫힘과 잠금까지 확인 (TILNOTE 소음 글 포함 참고)",
+      "url": "https://tilnote.io/en/pages/6ade73d4053520860afd9161"
+    }
+  ],
+  "platforms": [
+    "blog",
+    "threads",
+    "instagram"
+  ],
+  "blog_platform": "naver",
+  "instagram": {
+    "framework": "오해와 진실형",
+    "ending": "보내기",
+    "cover_hooks": [
+      "3M 투명문풍지, 아무 틈에나? (질문)",
+      "두 겹 붙였더니 현관문이 안 닫혀요 (장면)",
+      "틈 5mm면 투명형은 바람 그대로 (숫자)"
+    ],
+    "caption": "현관문 아래 문풍지 두 겹, 붙이고 나니 문이 안 닫혀요.\n\n투명 문풍지는 틈 3mm 안팎용이에요. 5mm 넘게 벌어진 틈은 D형 같은 고무 문풍지, 미닫이 샤시 겹치는 곳은 모헤어가 맞아요.\n현관 고무패킹이 딱딱하게 굳었다면 덧대지 말고 같은 규격으로 교체하는 쪽이에요.\n\n현관 바람 때문에 양말 두 켤레 신고 자는 자취 친구한테 이 카드 보내 주세요.\n\n집수리 노트 #33\n#셀프인테리어 #문풍지 #3M투명문풍지 #외풍차단"
+  },
+  "threads": {
+    "style": "손해 경고",
+    "hooks": [
+      "문풍지 두 겹 붙였다가 현관문 안 닫혀 (9점)",
+      "5천원 문풍지 붙였는데 바람 그대로 (8점)",
+      "투명 문풍지, 틈 5mm면 그냥 장식이야 (7점)"
+    ],
+    "posts": [
+      "문풍지 두 겹 붙였다가 현관문 안 닫혀\n더 따뜻하라고 문 아래에 투명 문풍지를 두 번 겹친 후기가 있더라. 결국 다 떼고 위쪽에 다시 붙였대.\n5천원짜리라도 두 번 사면 은근 아깝지 ㅋㅋ\n너네 집은 바람이 문 아래로 들어와, 옆 틈으로 들어와?",
+      "1. 틈 3mm 안팎이면 얇은 투명 문풍지, 5mm 넘으면 D형 같은 고무형이 맞아\n2. 미닫이 샤시 겹치는 세로 틈은 모헤어가 맞고\n3. 붙이기 전엔 알코올로 닦고 완전히 말려\n4. 붙이고 나면 문 닫힘이랑 도어락 잠금까지 꼭 확인해. 현관 패킹이 딱딱하게 굳었으면 덧대지 말고 같은 규격으로 갈아",
+      "종류별 비교표랑 붙이는 순서는 블로그에 정리해 놨어 {LINK}"
+    ],
+    "topic_tag": "셀프인테리어"
+  },
+  "revision": 2,
+  "coupang_wish": [
+    {
+      "name": "3M 스카치 투명 문풍지 좁은폭",
+      "search": "3M 스카치 투명 문풍지 좁은폭 4m",
+      "why": "틈이 3mm 안팎이고 거실 창이나 방문처럼 눈에 띄는 자리를 깔끔하게 막고 싶은 집",
+      "after": "틈 폭을 잰 뒤 맞는 종류 하나만 고르면 돼요."
+    }
+  ],
+  "dead_links_removed": [
+    "https://mfront.homeplus.co.kr/item?itemNo=128868402&storeType=HYPER",
+    "http://m.blog.daum.net/dewylilies/578"
+  ],
+  "factcheck": {
+    "checked": 7,
+    "missing": [],
+    "at": "2026-12-29T20:26+09:00"
+  },
+  "checks": {
+    "ok": true,
+    "issues": [],
+    "at": "2026-12-31T08:31+09:00"
+  },
+  "check_history": [
+    {
+      "at": "2026-12-29T20:24+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자) → N자 줄여서 N자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기",
+      "text": "블로그: 글자 수 3847자 (기준 1,200~2,800자) → 1,197자 줄여서 2,650자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기"
+    },
+    {
+      "at": "2026-12-29T20:25+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자) → N자 줄여서 N자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기",
+      "text": "블로그: 글자 수 3331자 (기준 1,200~2,800자) → 681자 줄여서 2,650자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기"
+    },
+    {
+      "at": "2026-12-29T20:26+09:00",
+      "kind": "블로그: 글자 수 N자 (기준 N~N자) → N자 줄여서 N자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기",
+      "text": "블로그: 글자 수 3105자 (기준 1,200~2,800자) → 455자 줄여서 2,650자 안팎으로. 표와 목록은 그대로 두고 문단 문장만 고치기"
+    }
+  ],
+  "cost": {
+    "claude": {
+      "claude-haiku-5-5": {
+        "input_tokens": 19768,
+        "output_tokens": 10277,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.0071
+      },
+      "claude-opus-5-5": {
+        "input_tokens": 363678,
+        "output_tokens": 34998,
+        "web_searches": 6,
+        "calls": 3,
+        "usd": 2.2147
+      },
+      "claude-sonnet-5-5": {
+        "input_tokens": 31949,
+        "output_tokens": 4164,
+        "web_searches": 0,
+        "calls": 4,
+        "usd": 0.1055
+      }
+    },
+    "images": {
+      "gemini-3.1-flash-image": {
+        "count": 1,
+        "usd": 0.067
+      }
+    },
+    "usd": 2.3943,
+    "claude_usd": 1.5817,
+    "google_usd": 0.067,
+    "other_usd": 0,
+    "google_krw": 94,
+    "total_usd": 2.3943,
+    "total_krw": 3350,
+    "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
+  }
+}
