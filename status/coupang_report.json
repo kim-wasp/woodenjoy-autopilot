@@ -2,11 +2,11 @@
  "updated": "2026-12-31",
  "period": "2026-12-01 ~ 2026-12-30",
  "total_30d": {
-  "click": 35,
-  "order": 14,
+  "click": 36,
+  "order": 15,
   "cancel": 1,
-  "commission": 13213.0,
-  "gmv": 440020.0
+  "commission": 13737.0,
+  "gmv": 457460.0
  },
  "daily": [
   {
@@ -160,6 +160,14 @@
    "cancel": 1,
    "commission": 1388.0,
    "gmv": 46220.0
+  },
+  {
+   "date": "20261230",
+   "click": 1,
+   "order": 1,
+   "cancel": 0,
+   "commission": 524.0,
+   "gmv": 17440.0
   }
  ],
  "orders": [
@@ -434,6 +442,13 @@
    "product": "웅진빅토리아 더 빅토리아 초록매실 탄산음료",
    "qty": 1,
    "commission": 268.0,
+   "ours": false
+  },
+  {
+   "date": "20261230",
+   "product": "비타할로 볼륨매직 스트레이트 1제 200g+ 2제 200g",
+   "qty": 2,
+   "commission": 524.0,
    "ours": false
   }
  ],
