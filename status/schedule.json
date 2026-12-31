@@ -1,86 +1,6 @@
 {
-  "updated": "2026-12-31T09:04+09:00",
+  "updated": "2026-12-31T09:05+09:00",
   "items": [
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-02-retirement-age-65-bill-labor-talks-fail-national-a",
-      "title": "정년 연장 법안, 68년생은 재고용 1년·73년생부터 65세",
-      "platform": "blog",
-      "at": "2026-12-03T12:02:11+09:00",
-      "state": "done",
-      "url": "https://sisibibinote.kr/posts/retirement-age-65-bill-labor-talks-fail-national-a/"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-03-issue-1153",
-      "title": "⚡ 청첩장 1위 바른컴퍼니, 모바일 청첩장 페이지 자동 접속으로 개인정보 수집 확인",
-      "platform": "threads",
-      "at": "2026-12-03T12:18:49+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-01-front-door-gasket-gap-check",
-      "title": "현관문 패킹 새로 끼워도 바람 새는 집, 양쪽 문틈 폭부터 확인",
-      "platform": "threads",
-      "at": "2026-12-03T12:32:48+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "sisibibi",
-      "site_name": "정치 (시시비비노트)",
-      "dir": "content/sisibibi/2026-12-02-retirement-age-65-bill-labor-talks-fail-national-a",
-      "title": "정년 연장 법안, 68년생은 재고용 1년·73년생부터 65세",
-      "platform": "threads",
-      "at": "2026-12-03T20:02:57+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-11-30-veranda-condensation-paint-foamblock-guide",
-      "title": "베란다 결로방지, 페인트 칠했는데 또 곰팡이? 흡습형·단열형부터",
-      "platform": "instagram",
-      "at": "2026-12-03T21:03:35+09:00",
-      "state": "done",
-      "url": null
-    },
-    {
-      "site": "forsmartlife",
-      "site_name": "건강 (forsmartlife.com)",
-      "dir": "content/forsmartlife/2026-12-02-fine-dust-bad-day-outing-kf80-kf94-mask",
-      "title": "미세먼지 나쁨 외출에 방한 마스크? 평균 40%만 걸렀어요",
-      "platform": "blog",
-      "at": "2026-12-04T07:01:54+09:00",
-      "state": "done",
-      "url": "https://forsmartlife.com/fine-dust-bad-day-outing-kf80-kf94-mask/"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-03-ex-boyfriend-wedding-gift-money-2026",
-      "title": "전남친 축의금 300만원, 쓰고 숨겼다가 이혼 요구까지",
-      "platform": "blog",
-      "at": "2026-12-04T07:01:58+09:00",
-      "state": "done",
-      "url": "https://myinfobay.com/blog/ex-boyfriend-wedding-gift-money-2026"
-    },
-    {
-      "site": "woodenjoy",
-      "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-03-sofa-sagging-hand-stapler-band-repair",
-      "title": "소파꺼짐 셀프 수리, 스펀지만 넣으면 또 꺼져요… 타카로 밴드부터",
-      "platform": "blog",
-      "at": "2026-12-04T08:35:10+09:00",
-      "state": "done",
-      "url": "https://blog.naver.com/cafe_peanut/224503544410"
-    },
     {
       "site": "sisibibi",
       "site_name": "정치 (시시비비노트)",
@@ -1854,11 +1774,12 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-15-door-noise-gap-seal-buying-guide",
-      "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
+      "dir": "content/woodenjoy/2026-12-31-issue-0822",
+      "title": "⚡ 새해 첫날 체감 영하 20도, 창틀·문틈 외풍 3가지 체크",
       "platform": "threads",
-      "at": "2026-12-31T12:30+09:00",
-      "state": "planned"
+      "at": "2026-12-31T09:05:37+09:00",
+      "state": "done",
+      "url": null
     },
     {
       "site": "woodenjoy",
@@ -1867,6 +1788,15 @@
       "title": "임팩드릴 추천, 싸게 산 베어툴은 배터리 0개… 12V면 충분한 집",
       "platform": "instagram",
       "at": "2026-12-31T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "forsmartlife",
+      "site_name": "건강 (forsmartlife.com)",
+      "dir": "content/forsmartlife/2026-12-30-tomato-daily-amount-how-many-fruit-serving",
+      "title": "토마토 하루 몇 개? 큰 걸 2개 먹으면 과일 두 번 먹은 셈이에요",
+      "platform": "blog",
+      "at": "2027-01-01T07:00+09:00",
       "state": "planned"
     },
     {
@@ -1899,8 +1829,8 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-17-wallpaper-mold-prevention-spray-vs-paint",
-      "title": "벽지 곰팡이 방지제, 닦자마자 뿌리면 3천원도 아까운 이유",
+      "dir": "content/woodenjoy/2026-12-15-door-noise-gap-seal-buying-guide",
+      "title": "방문 소음차단, 문틈막이 문 밑만 붙이면 말소리 그대로인 이유",
       "platform": "threads",
       "at": "2027-01-01T12:30+09:00",
       "state": "planned"
@@ -1917,10 +1847,37 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-20-laundry-room-mold-removal-citric-acid-gel",
-      "title": "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요",
+      "dir": "content/woodenjoy/2026-12-29-3m-clear-weatherstrip-gap-5mm",
+      "title": "3M 투명문풍지 붙였더니 현관문이 안 닫혀요, 두 번 겹친 탓",
+      "platform": "blog",
+      "at": "2027-01-04T08:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-17-wallpaper-mold-prevention-spray-vs-paint",
+      "title": "벽지 곰팡이 방지제, 닦자마자 뿌리면 3천원도 아까운 이유",
       "platform": "threads",
       "at": "2027-01-04T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-29-3m-clear-weatherstrip-gap-5mm",
+      "title": "3M 투명문풍지 붙였더니 현관문이 안 닫혀요, 두 번 겹친 탓",
+      "platform": "instagram",
+      "at": "2027-01-04T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-30-balcony-windproof-vinyl-thickness-zipper-velcro",
+      "title": "방풍비닐 베란다 창 전부 덮으면 손해, 지퍼형 1장 남기는 이유",
+      "platform": "blog",
+      "at": "2027-01-05T08:00+09:00",
       "state": "planned"
     },
     {
@@ -1935,8 +1892,8 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-22-bathroom-silicone-mold-gel-vs-reseal",
-      "title": "욕실 실리콘 곰팡이, 젤 두 번 발라도 회색이면 돈 버리는 중",
+      "dir": "content/woodenjoy/2026-12-20-laundry-room-mold-removal-citric-acid-gel",
+      "title": "세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요",
       "platform": "threads",
       "at": "2027-01-05T12:30+09:00",
       "state": "planned"
@@ -1944,8 +1901,17 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-24-closet-moisture-absorber-buying-guide",
-      "title": "옷장 습기제거제, 다 찬 통 하나 쏟으면 가죽 가방이 굳어요",
+      "dir": "content/woodenjoy/2026-12-30-balcony-windproof-vinyl-thickness-zipper-velcro",
+      "title": "방풍비닐 베란다 창 전부 덮으면 손해, 지퍼형 1장 남기는 이유",
+      "platform": "instagram",
+      "at": "2027-01-05T21:00+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-22-bathroom-silicone-mold-gel-vs-reseal",
+      "title": "욕실 실리콘 곰팡이, 젤 두 번 발라도 회색이면 돈 버리는 중",
       "platform": "threads",
       "at": "2027-01-06T12:30+09:00",
       "state": "planned"
@@ -1953,8 +1919,8 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
-      "dir": "content/woodenjoy/2026-12-27-impact-driver-bare-tool-12v-18v-buying-guide",
-      "title": "임팩드릴 추천, 싸게 산 베어툴은 배터리 0개… 12V면 충분한 집",
+      "dir": "content/woodenjoy/2026-12-24-closet-moisture-absorber-buying-guide",
+      "title": "옷장 습기제거제, 다 찬 통 하나 쏟으면 가죽 가방이 굳어요",
       "platform": "threads",
       "at": "2027-01-07T12:30+09:00",
       "state": "planned"
@@ -1971,10 +1937,19 @@
     {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-27-impact-driver-bare-tool-12v-18v-buying-guide",
+      "title": "임팩드릴 추천, 싸게 산 베어툴은 배터리 0개… 12V면 충분한 집",
+      "platform": "threads",
+      "at": "2027-01-08T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-28-wallpaper-stain-remover-silk-vs-paper",
       "title": "벽지 얼룩제거제, 2번 닦아도 그대로면 한 통 더 사도 헛돈이에요",
       "platform": "threads",
-      "at": "2027-01-08T12:30+09:00",
+      "at": "2027-01-11T12:30+09:00",
       "state": "planned"
     },
     {
@@ -1984,6 +1959,24 @@
       "title": "부모님 인사 선물 15만원, 결혼 얘기 전엔 과할 수 있어요",
       "platform": "threads",
       "at": "2027-01-12T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-29-3m-clear-weatherstrip-gap-5mm",
+      "title": "3M 투명문풍지 붙였더니 현관문이 안 닫혀요, 두 번 겹친 탓",
+      "platform": "threads",
+      "at": "2027-01-12T12:30+09:00",
+      "state": "planned"
+    },
+    {
+      "site": "woodenjoy",
+      "site_name": "가구·인테리어 (우드엔조이)",
+      "dir": "content/woodenjoy/2026-12-30-balcony-windproof-vinyl-thickness-zipper-velcro",
+      "title": "방풍비닐 베란다 창 전부 덮으면 손해, 지퍼형 1장 남기는 이유",
+      "platform": "threads",
+      "at": "2027-01-13T12:30+09:00",
       "state": "planned"
     }
   ]
