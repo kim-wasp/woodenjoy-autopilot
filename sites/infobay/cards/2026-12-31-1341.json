@@ -1,0 +1,217 @@
+{
+  "created": "2026-12-31T13:41+09:00",
+  "table": "cards",
+  "fields": [
+    "statement",
+    "track",
+    "category",
+    "region_scope",
+    "locale",
+    "source",
+    "correct_answer",
+    "is_event",
+    "status"
+  ],
+  "items": [
+    {
+      "row": {
+        "statement": "AI가 써 준 연말 인사말은 안 보내느니만 못하다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "직장인 열에 일곱은 연말 인사를 송년회 대신 메신저나 문자로 전하겠다고 했는데, AI가 쓴 인사는 절반 가까이가 성의 없다고 답했다.",
+      "source": {
+        "title": "\"빠지면 눈치 보여\"…'근무 중 송년회' 직장인에 묻자 : 네이트 뉴스",
+        "url": "https://news.nate.com/view/20261223n35758"
+      },
+      "why": "받는 사람은 마음이 안 느껴진다고 하고, 보내는 사람은 바쁜데 안 보내는 것보다 낫다고 봐요. 손해 보는 쪽은 형식적인 문구를 받은 쪽이냐, 인사를 아예 못 받은 쪽이냐로 갈려요.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "크리스마스를 혼자 보낸다는 사람에게 '외롭겠다'고 하는 건 실례다",
+        "track": "NORM",
+        "category": "연애",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "최근 SNS에서 '솔크'(솔로 크리스마스)를 바라보는 사회적 시선에 불만을 드러내는 글이 이어졌다.",
+      "source": {
+        "title": "\"혼자 보내면 어때서요?\"…크리스마스에도 따라붙는 '정상성'의 굴레 : 네이트 뉴스",
+        "url": "https://m.news.nate.com/view/20261225n01262"
+      },
+      "why": "한쪽은 '애인 없이 보낸다고 해서 외롭겠다, 불쌍하다' 같은 뉘앙스가 싫다고 해요. 다른 쪽은 걱정해서 한 말인데 그것까지 실례냐고 느껴요.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "노래 들으러 간 콘서트가 토크쇼가 됐다면 사전 공지가 있어도 환불해 줘야 한다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "크리스마스 스페셜 콘서트가 코너·관객 참여 이벤트 중심이었고 사전에 공지했다는 기획사 해명이 나왔다.",
+      "source": {
+        "title": "플라이투더스카이, '날먹' 공연 '갑론을박'에…\"사전 공지된 기획\" 해명[전문]",
+        "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027834"
+      },
+      "why": "'토크 들으러 간 게 아니라 노래 들으러 간 거였다'는 실망 후기가 나왔어요. 반대로 '크리스마스 선물 같은 공연이었다'는 후기도 있어요. 공지를 믿는 쪽과 기대를 믿는 쪽이 부딪혀요.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "행사가 취소된 한파 속 해돋이 명소에 굳이 가는 건 민폐다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "포항시는 추위와 강풍 예보로 호미곶 해맞이축전을 전면 취소했다. 마포 하늘공원 해맞이 행사도 눈·한파 예보로 취소됐다.",
+      "source": {
+        "title": "새해 첫 일출 보러 가려 했는데…'해맞이 명소' 무슨 일 : 네이트 뉴스",
+        "url": "https://news.nate.com/view/20261228n24053"
+      },
+      "why": "행사가 취소돼도 일출을 보려는 관광객이 올 것으로 보고 관리 요원을 배치한다고 해요. 관리 인력과 사고 위험 부담을 두고 개인 자유냐 민폐냐가 갈려요.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "공휴일인 새해 첫날 거래처·상사에게 새해 인사 문자를 보내는 건 실례다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "한 새해 인사 가이드는 1월 1일이 공휴일이라 업무 연락은 피하는 편이 좋다고 안내한다. 보내는 시점으로는 연말 인사는 12월 28~30일, 새해 인사는 첫 출근일인 1월 4일 오전을 제시한다.",
+      "source": {
+        "title": "2027 정미년 새해 인사말 모음: 거래처 · 상사 · 부모님 · 친구별 신년 문자와 카톡",
+        "url": "https://www.chungrimi.com/guide/new-year-greeting-messages"
+      },
+      "why": "쉬는 날 받는 연락이 부담스럽다는 쪽과, 새해 인사는 첫날 받아야 반갑다는 쪽이 갈려요. 이 가이드는 한 사이트의 안내일 뿐이고 공식 예절 기준은 아니에요.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "송년회가 줄어 식당이 힘들어도 직장인이 일부러 회식으로 도울 일은 아니다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "광화문 근처 식당 상인은 젊은 사람들이 회식 자체를 많이 꺼린다고 했다. 조사에서는 직장인 4명 중 1명이 올해 연말 모임 횟수가 줄었다고 답했다.",
+      "source": {
+        "title": "줄어들고 짧아진 송년회…직장인들 속마음은? : 네이트 뉴스",
+        "url": "https://news.nate.com/view/20261224n00301"
+      },
+      "why": "개인 시간과 돈을 쓰는 직장인과 매출이 줄어든 자영업자의 입장이 부딪혀요. 회식은 내 몫이 아니라는 쪽과 연말 대목은 같이 챙겨야 한다는 쪽이 갈려요.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "안 듣는 곳에서 내뱉은 거친 혼잣말도 그 사람의 인성이다",
+        "track": "NORM",
+        "category": "공공·매너",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "연애 예능에서 상대에게 직접 한 말은 아니지만 폭력성을 띤 과격한 혼잣말이 방송을 타 논란이 됐다.",
+      "source": {
+        "title": "연프서 女출연자 향해 \"줘패버리고 싶다\"라니…충격 발언에 누리꾼들 '갑론을박'[이슈S]",
+        "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027196"
+      },
+      "why": "'말이 너무 심했다'는 비판과 '혼잣말일 뿐'이라는 옹호로 나뉘었어요. 특정인이 아니라 '혼잣말 기준'만 묻는 카드예요.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "되팔이를 막으려고 예약을 당일에 일부러 취소하는 건 정당한 대응이다",
+        "track": "NORM",
+        "category": "돈",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "한 유명 셰프는 크리스마스 예약권을 되판 사람을 또 적발하자, 당황하도록 예약 당일까지 기다렸다가 취소하겠다고 밝혔다.",
+      "source": {
+        "title": "\"주인도 안 하는 수익 창출\"…크리스마스 '악질 되팔이' : 네이트 뉴스",
+        "url": "https://m.news.nate.com/view/20261225n02430"
+      },
+      "why": "예약권을 선점해 비싸게 되팔면 정작 식당을 이용하려는 손님이 예약하기 어려워지고 웃돈까지 내야 한다는 문제가 있어요. 그런데 당일 취소는 웃돈을 주고 산 사람도 다치게 해요.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "항공권이 8만 원 더 비싸도 대형 항공사를 타는 게 맞다",
+        "track": "NORM",
+        "category": "돈",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "12/15 커뮤니티 인기 글이에요. 저가항공 42만 원과 대한항공 50만 원 중 무엇을 탈지 묻는 글에 댓글 309개가 붙었다. 최근 2주 범위에서 2일 벗어나는 글이라 편집 때 확인이 필요해요.",
+      "source": {
+        "title": "2026년 12월 15일 이슈 총정리 - 연예·드라마·야구·일상",
+        "url": "https://www.instiz.net/issue/2026-12-15"
+      },
+      "why": "'8만 원이면 무조건 대형 항공사'파와 '그 돈이면 맛집 한 번 더'파가 팽팽했어요. 편안함과 안전감을 아끼는 쪽과 여행에서 쓸 돈을 아끼는 쪽이 갈려요.",
+      "status": "pending"
+    },
+    {
+      "row": {
+        "statement": "회식에 빠지려고 가짜 핑계를 대는 건 거짓말이라 안 된다",
+        "track": "NORM",
+        "category": "직장",
+        "region_scope": "KR",
+        "locale": "ko-KR",
+        "source": null,
+        "correct_answer": null,
+        "is_event": false,
+        "status": "draft"
+      },
+      "issue": "송년회에 대놓고 빠지기엔 눈치가 보여 핑계가 있으면 좋겠다는 응답이 절반을 넘었다. 또 회사 송년회에 '내키지 않지만 가겠다'는 응답은 41%였다.",
+      "source": {
+        "title": "\"빠지면 눈치 보여\"…'근무 중 송년회' 직장인에 묻자 : 네이트 뉴스",
+        "url": "https://news.nate.com/view/20261223n35758"
+      },
+      "why": "정직이 먼저라는 쪽과, 불참을 솔직히 말하기 어려운 조직이라면 핑계는 방어라는 쪽이 갈려요. 눈치 보는 막내와 핑계를 듣는 상사의 입장도 서로 달라요.",
+      "status": "pending"
+    }
+  ]
+}
