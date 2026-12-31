@@ -871,6 +871,32 @@
       "picked": "쿠말 접착 초강력 벨크로 테이프 갈고리면 20mm x 10m + 부착면 20mm x 10m 세트",
       "price": 5920,
       "rocket": true
+    },
+    {
+      "key": "120x210",
+      "name": "자석 일체형 현관 방풍커튼 120x210",
+      "search": "현관 방풍비닐 자석 일체형 120x210",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9857355069&itemId=29524423648&vendorItemId=96534339156&traceid=V0-153-15159fa0167d91e3&requestid=20261231202612067204055890&token=31850C%7CMIXED&pt=0&slot=2",
+      "status": "API 자동 (12/31) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-31-hyeongwan-bangpung-curtain-size",
+      "after": "가운데로 드나드는 현관이면 양문형",
+      "site": "woodenjoy",
+      "picked": "방풍비닐커튼 현관문 자석 레이스 일체형 120x210cm 외풍차단",
+      "price": 18990.0,
+      "rocket": false
+    },
+    {
+      "key": "150x230",
+      "name": "자석 일체형 현관 방풍커튼 150x230",
+      "search": "현관 방풍비닐 자석 특대형 150x230",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9779477852&itemId=29610540603&vendorItemId=94184298730&traceid=V0-153-92b3c5aa768c5eff&clickBeacon=fbe82c30-050c-11f2-87f7-5927f98d3157%7E3&requestid=20261231202612518270082792&token=31850C%7CMIXED&pt=1&slot=5",
+      "status": "API 자동 (12/31) 확인 전",
+      "post_dir": "content/woodenjoy/2026-12-31-hyeongwan-bangpung-curtain-size",
+      "after": "가운데로 드나드는 현관이면 양문형",
+      "site": "woodenjoy",
+      "picked": "션베이 자석 무타공 두껀운 방한 현관 외풍차단 겨울 보온 방풍 비닐 커튼, 1개",
+      "price": 19490,
+      "rocket": true
     }
   ]
 }
