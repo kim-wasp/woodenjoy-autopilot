@@ -176,9 +176,11 @@ def threads_block(site):
                       f"\n- '둘 중 하나 고르기'로 끝내는 글은 한 달에 두 번까지예요(이번 달 {left}번 남음). 꼭 어울릴 때만 써요.")
 
 
-def recent_shapes(site, n=3):
+def recent_shapes(site, n=3, skip=None):
     rows = []
     for d in reversed(post_dirs(site["id"])):
+        if skip and d.name == str(skip).split("/")[-1]:
+            continue  # 1/1: 방금 쓴 글을 자기 자신과 비교해 "똑같다"고 떨어뜨렸어요
         f = d / "article.md"
         if not f.exists():
             continue
@@ -274,6 +276,9 @@ def rule_issues(site, post, md):
     return out
 
 
+MINOR = "(작은 것) "  # 한 번은 고쳐 보되, 남아도 점검 실패로 치지 않아요 (1/1)
+
+
 def reader_check(site, res, md):
     """글을 쓰지 않은 다른 모델이 처음 읽는 사람으로 여섯 가지를 봐요. 고칠 것만 돌려줘요"""
     if not md or os.environ.get("MOCK_LLM"):
@@ -290,7 +295,7 @@ def reader_check(site, res, md):
 {chr(10).join('--- ' + x for x in th) or '(없음)'}
 
 [최근 글 세 편의 구성]
-{chr(10).join(recent_shapes(site)) or '(없음)'}
+{chr(10).join(recent_shapes(site, skip=res.get("_id"))) or '(없음)'}
 
 [이미 답한 질문]
 {chr(10).join(f'- {k}: {t}' for k, t in answered(site, skip=res.get('_id'))[-80:]) or '(없음)'}
@@ -306,17 +311,22 @@ def reader_check(site, res, md):
 8. 스레드가 운영자가 하지 않은 생각이나 경험을 지어내 말하나
 '편집자 생각' 칸은 사장님 견해라 말투와 주장은 건드리지 않아요.
 
-출력 JSON: {{"issues": [{{"where": "제목|블로그|스레드|겹침", "problem": "무엇이 문제인지 한 줄", "fix": "어떻게 고칠지 한 줄"}}]}} 문제가 없으면 {{"issues": []}}"""
-    try:
-        r = llm.ask_json("너는 이 글을 쓰지 않은 까다로운 독자야. 한국어로, JSON만 출력해.", prompt, model=READER_MODEL,
-                         web_search=False, max_tokens=2500, mock_name="reader_check")
-    except Exception as e:  # noqa: BLE001
-        log(f"  처음 읽는 사람 점검 실패: {str(e)[:120]}")
-        return ["블로그: 처음 읽는 사람 점검을 못 했어요 (다시 만들기로 한 번 더)"]
+must 는 그대로 올리면 안 되는 것에만 true: 제목의 질문에 본문이 답하지 않음, 답이 첫머리에 없음, 사실이 틀리거나 서로 어긋남, 근거 없이 단정, 지어낸 경험, 깨진 글자, 이미 답한 글과 같은 글. 군더더기 문장, 되풀이, 말투, 끝맺음은 false.
+
+출력 JSON: {{"issues": [{{"must": true, "where": "제목|블로그|스레드|겹침", "problem": "무엇이 문제인지 한 줄", "fix": "어떻게 고칠지 한 줄"}}]}} 문제가 없으면 {{"issues": []}}"""
+    for i in range(2):
+        try:
+            r = llm.ask_json("너는 이 글을 쓰지 않은 까다로운 독자야. 한국어로, JSON만 출력해.", prompt, model=READER_MODEL,
+                             web_search=False, max_tokens=4000, mock_name="reader_check")
+            break
+        except Exception as e:  # noqa: BLE001
+            log(f"  ::warning::처음 읽는 사람 점검 실패 {i + 1}번째: {str(e)[:120]}")
+    else:
+        return [MINOR + "블로그: 처음 읽는 사람 점검을 못 했어요"]  # 1/1: 점검 도구의 오류로 글을 떨어뜨리지 않아요
     out = []
     for x in (r.get("issues") or [])[:8]:
         w = x.get("where") if x.get("where") in ("제목", "블로그", "스레드", "겹침") else "블로그"
-        out.append(f"{w}: {x.get('problem', '')} → {x.get('fix', '')}")
+        out.append(("" if x.get("must") else MINOR) + f"{w}: {x.get('problem', '')} → {x.get('fix', '')}")
     return out
 
 

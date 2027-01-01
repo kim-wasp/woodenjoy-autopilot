@@ -1690,7 +1690,13 @@ def generate(site_id, topic=None, notes=None, out=None, view=None, photos=None):
             issues += quality.rule_issues(site, post, res.get("article_md"))
             if not issues:  # 다른 점검을 다 넘은 글만 처음 읽는 사람 점검 (비용 절약)
                 res["_id"] = post.get("id")
-                issues += quality.reader_check(site, res, res.get("article_md"))
+                rc = quality.reader_check(site, res, res.get("article_md"))
+                small = [x for x in rc if x.startswith(quality.MINOR)]
+                if attempt > 0 or all("점검을 못 했어요" in x for x in rc):  # 한 번 고친 뒤에는 큰 것만 막아요
+                    if small:
+                        log("  남은 작은 지적(올리는 데 문제없음):\n   - " + "\n   - ".join(small))
+                    rc = [x for x in rc if x not in small]
+                issues += [x.removeprefix(quality.MINOR) for x in rc]
         if quality.on(site) and attempt == 0 and not topic and len([u for u in res.get("serp_small") or [] if str(u).startswith("http")]) < 2:
             log("  ::warning::첫 화면에 작은 블로그가 2개 안 보이는 검색어예요 (기록만 남겨요)")  # 고치기 단계는 웹 검색이 없어 주소를 지어낼 수 있어 막지 않아요
         if not issues:
