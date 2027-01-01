@@ -279,7 +279,13 @@
   "published": {
     "blog": "new-year-deokdam-sebae-greeting-order-2027",
     "blog_url": "https://myinfobay.com/blog/new-year-deokdam-sebae-greeting-order-2027",
-    "blog_at": "2026-12-30T07:02:28+09:00"
+    "blog_at": "2026-12-30T07:02:28+09:00",
+    "threads": [
+      "18051708473835487",
+      "18118040588270943",
+      "18672408556046988"
+    ],
+    "threads_at": "2027-01-01T12:33:00+09:00"
   },
   "threads_first": true
 }
