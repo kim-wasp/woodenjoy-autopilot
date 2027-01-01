@@ -23,7 +23,7 @@
 | 신발장 끝~벽 | 폭 112, 높이 220 | 122 × 225 | 150x230 |
 | 천장까지 막기 | 폭 112, 높이 230 | 122 × 235 | 폭 150·높이 240 맞춤, 또는 200x240 |
 
-두 번째 집이 실수가 가장 많이 나오는 자리예요. 120 폭은 122보다 2cm 작아서 한쪽이 떠요. 세 번째 집은 150x230을 사면 높이가 5cm 모자라요. 길게 와서 245cm 비닐을 5cm 잘라 썼다는 11번가 후기도 있지만, 자를 수 있는 제품인지는 상품 설명부터 봐야 해요.
+세 번째 집은 150x230을 사면 높이가 5cm 모자라요. 길게 와서 245cm 비닐을 5cm 잘라 썼다는 11번가 후기도 있지만, 자를 수 있는 제품인지는 상품 설명부터 봐야 해요.
 
 [[card:4]]
 
@@ -44,7 +44,7 @@
 | 벨크로 | 테이프에 붙였다 뗌 | 탈부착이 쉬워요 |
 | 지퍼형 | 지퍼로 열고 닫음 | 자주 여는 곳용이에요. 3곳 붙이는 데 4시간 걸렸다는 사용기가 있어요 |
 
-겨울에만 붙였다 뗄 거면 [벨크로 방풍비닐 커튼](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=2310470056&itemId=29219159120&vendorItemId=96138871055&traceid=V0-153-a3915ccd976f0fd8&clickBeacon=f87acf10-0441-11f2-bf75-aaff2880f9bf%7E3&requestid=20261230201258913236634477&token=31850C%7CMIXED&pt=1&slot=1)(12/31 조회 기준 4만 원대, 로켓배송), 드나들 때마다 여닫을 거면 [지퍼형 방풍비닐](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8515413840&itemId=24651627039&vendorItemId=91662401421&traceid=V0-153-8f5ab98fa4b4e470&clickBeacon=f82d4b50-0441-11f2-8153-8de0440fba8c%7E3&requestid=20261230201258444056144427&token=31850C%7CMIXED&pt=1&slot=1)(같은 날 5만 원대, 로켓배송)이 맞아요. 사이즈 옵션이 계산값보다 큰지는 상품 페이지에서 확인할 수 있어요.
+겨울에만 붙였다 뗄 거면 [벨크로 방풍비닐 커튼](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=2310470056&itemId=29219159120&vendorItemId=96138871055&traceid=V0-153-a3915ccd976f0fd8&clickBeacon=f87acf10-0441-11f2-bf75-aaff2880f9bf%7E3&requestid=20261230201258913236634477&token=31850C%7CMIXED&pt=1&slot=1)(12/31 조회 기준 4만 원대, 로켓배송), 드나들 때마다 여닫을 거면 [지퍼형 방풍비닐](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=8515413840&itemId=24651627039&vendorItemId=91662401421&traceid=V0-153-8f5ab98fa4b4e470&clickBeacon=f82d4b50-0441-11f2-8153-8de0440fba8c%7E3&requestid=20261230201258444056144427&token=31850C%7CMIXED&pt=1&slot=1)(같은 날 5만 원대, 로켓배송)이 맞아요. 담기 전에 옵션 폭이 계산값 이상인지 보세요.
 
 가운데로 드나드는 현관이면 양문형, 한쪽 벽을 따라 드나들면 사이드형도 있어요. 현관 전체가 아니라 문 옆 가는 틈으로 바람이 든다면 커튼보다 [3M 스카치 투명 문풍지 좁은폭](https://link.coupang.com/re/AFFSDP?lptag=AF7870770&pageKey=9089354279&itemId=29206430628&vendorItemId=70013771380&traceid=V0-153-c95cc59f98a6e91a&requestid=20261229202427671290993362&token=31850C%7CMIXED&pt=0&slot=1)(같은 날 1만 원대) 같은 문틈막이 쪽이에요. 문 아래 틈은 [문틈막이 효과](https://blog.naver.com/cafe_peanut/224521167685)에서, 커튼 길이 문제는 [방풍커튼 길이](https://blog.naver.com/cafe_peanut/224508098784)에서 따로 다뤘어요.
 
