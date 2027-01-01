@@ -314,5 +314,6 @@
     "total_usd": 2.4736,
     "total_krw": 3460,
     "note": "추정치 (engine/prices.json 단가 기준). 실제 청구액은 Anthropic 콘솔·Google 결제 화면 기준"
-  }
+  },
+  "approved_at": "2027-01-01T16:27+09:00"
 }
