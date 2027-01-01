@@ -97,9 +97,10 @@
       "buy_url": "https://blog.naver.com/cafe_peanut/224527589423",
       "line": "뭘 사야 할지 고민되면 여기 비교해 뒀어요 👉 [세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요](https://blog.naver.com/cafe_peanut/224527589423)",
       "match": 2,
-      "status": "승인",
+      "status": "완료",
       "created": "2026-12-31T10:55+09:00",
-      "note": "2026-12-31 20:46 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지"
+      "note": "2027-01-01 20:47 update_post 성공(published) 응답. 다만 바로 뒤 네이버 원본 읽기에서 붙인 줄이 따로 안 보임(마지막 @keep 블록에 합쳐졌을 수 있음). 글 맨 아래 실제 표시 확인 필요",
+      "done_at": "2027-01-01T20:46+09:00"
     },
     {
       "id": "2026-11-25-window-frame-mold-removal-silicone-bleach-vinegar__2026-12-20-laundry-room-mold-removal-citric-acid-gel",
@@ -113,9 +114,10 @@
       "buy_url": "https://blog.naver.com/cafe_peanut/224527589423",
       "line": "뭘 사야 할지 고민되면 여기 비교해 뒀어요 👉 [세탁실 곰팡이 제거, 구연산 닦고 곰팡이젤 바로 바르면 가스 나와요](https://blog.naver.com/cafe_peanut/224527589423)",
       "match": 2,
-      "status": "승인",
+      "status": "완료",
       "created": "2026-12-31T10:55+09:00",
-      "note": "2026-12-31 20:46 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지"
+      "note": "2027-01-01 20:47 update_post 성공(published) 응답. 다만 바로 뒤 네이버 원본 읽기에서 붙인 줄이 따로 안 보임(마지막 @keep 블록에 합쳐졌을 수 있음). 글 맨 아래 실제 표시 확인 필요",
+      "done_at": "2027-01-01T20:47+09:00"
     },
     {
       "id": "2026-11-25-window-frame-mold-removal-silicone-bleach-vinegar__2026-12-22-bathroom-silicone-mold-gel-vs-reseal",
@@ -131,7 +133,7 @@
       "match": 3,
       "status": "승인",
       "created": "2026-12-31T10:55+09:00",
-      "note": "2026-12-31 20:46 get_post에 본문 원본(@keep)과 sourceVersion이 없고 update_post(content 없이)는 nothing_to_change라 원본을 못 얻어 본문을 보내지 않음. 승인 유지"
+      "note": "2027-01-01 20:50 같은 글에 앞 링크를 넣은 직후 네이버 원본에 그 줄이 안 보여, 확인 전까지 본문을 보내지 않음. 승인 유지"
     }
   ]
 }
