@@ -59,7 +59,7 @@ jobs:
           echo "완료: $TARGET 저장 (계정 @$who, 60일). 이후 연장은 '토큰 연장'이 자동으로 해요"
       - name: 로그인 주소 파일 내려받기용
         if: env.LOGIN_URL_FILE == '1'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: threads-login-url
           path: out/
