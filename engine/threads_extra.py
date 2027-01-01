@@ -152,6 +152,7 @@ def cp_candidates(site, st, n=40):
 
 
 def make_cp(site, st):
+    import quality
     from generate import THREADS_GUIDE, site_profile, th_problems, threads_hook_block
     cands = cp_candidates(site, st)
     if not cands:
@@ -160,7 +161,7 @@ def make_cp(site, st):
     lst = "\n".join(f"- {c['key']}: {c.get('name')} (실제 상품: {c['picked'][:40]}){' / ' + c['note'] if c.get('note') else ''}" for c in cands)
     prompt = "\n\n".join([
         f"[사이트]\n{site_profile(site)}", f"[지금] {now_kst():%Y-%m-%d %H:%M} (계절, 요즘 날씨에 맞는 상품을 고르세요)",
-        THREADS_GUIDE, skills.block("threads-kr"), threads_hook_block(site), HUMAN,
+        *([quality.threads_block(site)] if quality.on(site) else [THREADS_GUIDE, skills.block("threads-kr"), threads_hook_block(site)]), HUMAN,
         "[이번 글 종류: 쿠팡 수다 — 12/16 사장님]\n"
         "1) 아래 상품 목록에서 지금 계절, 우드엔조이 주제(셀프 집수리, 원목, 생활 수리)에 제일 맞는 상품 하나를 고르세요(cp_key).\n"
         "2) 그 상품이 필요해지는 집 안 장면 하나로 수다 글 본문을 써요. 광고 문구, 상품 칭찬, 효과 약속 금지. 상품 종류 이름(예: 틈막이 패드, 탄성줄눈)은 본문에 자연스럽게 한 번.\n"
