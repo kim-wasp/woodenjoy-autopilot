@@ -20,3 +20,6 @@
 - instagram-kr (Claude 수정 2026-12-02): 줄 +4 / -0
 - threads-kr (Claude 수정 2026-12-02): 줄 +3 / -0
 - humanize-korean (Claude 수정 2026-12-01): 줄 +1 / -1
+
+## 2027-01-01
+- humanize-korean (Claude 수정 2026-12-15): 줄 +5 / -5
