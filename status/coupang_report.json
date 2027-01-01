@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31",
- "period": "2026-12-01 ~ 2026-12-30",
+ "updated": "2027-01-01",
+ "period": "2026-12-02 ~ 2026-12-31",
  "total_30d": {
-  "click": 36,
-  "order": 15,
-  "cancel": 1,
-  "commission": 13737.0,
-  "gmv": 457460.0
+  "click": 37,
+  "order": 16,
+  "cancel": 2,
+  "commission": 14507.0,
+  "gmv": 483030.0
  },
  "daily": [
   {
@@ -168,72 +168,17 @@
    "cancel": 0,
    "commission": 524.0,
    "gmv": 17440.0
+  },
+  {
+   "date": "20261231",
+   "click": 1,
+   "order": 1,
+   "cancel": 1,
+   "commission": 770.0,
+   "gmv": 25570.0
   }
  ],
  "orders": [
-  {
-   "date": "20261204",
-   "product": "제피드 마이크로 SD카드 블랙박스 메모리카드 UHS-I",
-   "qty": 1,
-   "commission": 413.0,
-   "ours": false
-  },
-  {
-   "date": "20261208",
-   "product": "프리메라 쓰리씨-히알루론산 세럼 메가 샷 겔마스크 36g",
-   "qty": 1,
-   "commission": 170.0,
-   "ours": false
-  },
-  {
-   "date": "20261208",
-   "product": "프리메라 피디알엔 나이아10 세럼 메가 샷 겔 마스크 34g",
-   "qty": 1,
-   "commission": 170.0,
-   "ours": false
-  },
-  {
-   "date": "20261208",
-   "product": "라네즈 립 슬리핑 마스크 베리 20g + 미니 3g x 2p 세트",
-   "qty": 1,
-   "commission": 396.0,
-   "ours": false
-  },
-  {
-   "date": "20261208",
-   "product": "리브온 대나무 효자손 2개 등긁개 등긁기 부모님 선물템",
-   "qty": 1,
-   "commission": 129.0,
-   "ours": false
-  },
-  {
-   "date": "20261209",
-   "product": "설화수 퍼펙팅 쿠션 파운데이션 에어리 본품 15g + 리필 15g 세트",
-   "qty": 1,
-   "commission": 1971.0,
-   "ours": false
-  },
-  {
-   "date": "20261214",
-   "product": "깨끗한아이 렌즈 식염수",
-   "qty": 10,
-   "commission": 567.0,
-   "ours": false
-  },
-  {
-   "date": "20261216",
-   "product": "[로켓프레시] 레커컷 미국산 대패 우삼겹 (냉동)",
-   "qty": 1,
-   "commission": 390.0,
-   "ours": false
-  },
-  {
-   "date": "20261216",
-   "product": "국내산 백오이",
-   "qty": 1,
-   "commission": 180.0,
-   "ours": false
-  },
   {
    "date": "20261216",
    "product": "[로켓프레시] 서울우유 파머스 그릭 블루베리",
@@ -450,6 +395,69 @@
    "qty": 2,
    "commission": 524.0,
    "ours": false
+  },
+  {
+   "date": "20261231",
+   "product": "[로켓프레시] 풀무원 쌀 떡국떡",
+   "qty": 1,
+   "commission": 75.0,
+   "ours": false
+  },
+  {
+   "date": "20261231",
+   "product": "[로켓프레시] 삼립 잘 익은 쑥 이야기",
+   "qty": 2,
+   "commission": 106.0,
+   "ours": false
+  },
+  {
+   "date": "20261231",
+   "product": "라이트앤조이 가벼운백도",
+   "qty": 1,
+   "commission": 72.0,
+   "ours": false
+  },
+  {
+   "date": "20261231",
+   "product": "라이트앤조이 가벼운황도",
+   "qty": 1,
+   "commission": 72.0,
+   "ours": false
+  },
+  {
+   "date": "20261231",
+   "product": "[로켓프레시] 농협안심한우 1등급 다짐육 (냉장)",
+   "qty": 1,
+   "commission": 468.0,
+   "ours": false
+  },
+  {
+   "date": "20261231",
+   "product": "[로켓프레시] 바리스타룰스 로어슈거 에스프레소 라떼",
+   "qty": 1,
+   "commission": 75.0,
+   "ours": false
+  },
+  {
+   "date": "20261231",
+   "product": "매일바이오 드링킹 요거트 딸기",
+   "qty": 1,
+   "commission": 158.0,
+   "ours": false
+  },
+  {
+   "date": "20261231",
+   "product": "[로켓프레시] 삼립 잘익은 옥수수 이야기",
+   "qty": 1,
+   "commission": 60.0,
+   "ours": false
+  },
+  {
+   "date": "20261231",
+   "product": "비비고 한우사골곰탕",
+   "qty": 3,
+   "commission": 152.0,
+   "ours": false
   }
  ],
  "by_post": {
@@ -514,6 +522,11 @@
    "commission": 0
   },
   "가정용 전동드라이버 3.6V vs 12V, 5Nm는 선반에서 멈춰요": {
+   "clicks": 1,
+   "orders": 0,
+   "commission": 0
+  },
+  "붙박이장 곰팡이, 장 안만 닦나요? 뒤 벽 0.93㎡ 넘으면 셀프 무리": {
    "clicks": 1,
    "orders": 0,
    "commission": 0

@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-01T02:32+09:00",
+  "updated": "2027-01-01T18:01+09:00",
   "sites": {
     "sisibibi": {
       "top": [
         {
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
-          "position": 6.2,
-          "impressions": 28,
+          "position": 6.3,
+          "impressions": 26,
           "clicks": 1,
           "top_query": "당원권 정지 의미"
         },
@@ -20,20 +20,28 @@
           "top_query": "대법원장 탄핵 소추 뜻"
         },
         {
-          "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
-          "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
-          "position": 13,
-          "impressions": 7,
-          "clicks": 0,
-          "top_query": "장관 임명 절차"
-        },
-        {
           "url": "https://sisibibinote.kr/posts/national-assembly-salary-2027-allowance-3-9-percen/",
           "title": "국회의원 연봉 1억6540만 원, 3.9% 인상은 수당만이고 확정도 아직",
-          "position": 35.3,
-          "impressions": 6,
+          "position": 31,
+          "impressions": 7,
           "clicks": 0,
           "top_query": "국회의원 월급 인상"
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/sunset-law-meaning-8-bills-filibuster-year-end-ple/",
+          "title": "일몰법 뜻, 필리버스터 땐 연내 처리 많아야 2건…넘기면?",
+          "position": 8.7,
+          "impressions": 7,
+          "clicks": 0,
+          "top_query": "일몰법이란"
+        },
+        {
+          "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
+          "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
+          "position": 14.2,
+          "impressions": 6,
+          "clicks": 0,
+          "top_query": "장관 임명 절차"
         },
         {
           "url": "https://sisibibinote.kr/posts/separation-of-powers-meaning-students-8500-impeach/",
@@ -66,14 +74,6 @@
           "impressions": 4,
           "clicks": 0,
           "top_query": "2027년 기초연금 금액"
-        },
-        {
-          "url": "https://sisibibinote.kr/posts/sunset-law-meaning-8-bills-filibuster-year-end-ple/",
-          "title": "일몰법 뜻, 필리버스터 땐 연내 처리 많아야 2건…넘기면?",
-          "position": 8,
-          "impressions": 4,
-          "clicks": 0,
-          "top_query": ""
         },
         {
           "url": "https://sisibibinote.kr/posts/ppp-rally-impeachment-after-special-counsel-bill/",
@@ -116,21 +116,21 @@
           "top_query": ""
         },
         {
-          "url": "https://sisibibinote.kr/posts/impeachment-meaning-cho-hee-dae-169-votes-constitu/",
-          "title": "탄핵소추 뜻, 169표 가결돼도 파면은 아직: 헌재 6명 찬성 필요",
-          "position": 29.5,
+          "url": "https://sisibibinote.kr/posts/filibuster-meaning-last-day-regular-session-10-bil/",
+          "title": "필리버스터 뜻, '모든 법안' 걸어도 자정에 끝나는데 10건은 왜 밀렸나",
+          "position": 7.5,
           "impressions": 2,
           "clicks": 0,
-          "top_query": "탄핵소추"
+          "top_query": ""
         }
       ],
       "queries": [
         {
           "query": "당원권 정지 의미",
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
-          "impressions": 5,
+          "impressions": 4,
           "clicks": 0,
-          "position": 6.6
+          "position": 7
         },
         {
           "query": "삼권분립",
@@ -281,8 +281,8 @@
           "url": "https://sisibibinote.kr/posts/confirmation-hearing-process-kang-geum-sil-hong-ik/",
           "title": "인사청문회 절차, 국회가 반대해도 장관 임명? 강금실·홍익표 20일+10일",
           "dir": "content/sisibibi/2026-11-24-confirmation-hearing-process-kang-geum-sil-hong-ik",
-          "position": 13,
-          "impressions": 7,
+          "position": 14.2,
+          "impressions": 6,
           "clicks": 0,
           "ctr": 0,
           "top_query": "장관 임명 절차"
@@ -311,11 +311,11 @@
       "low_ctr": [],
       "week": {
         "clicks": 0,
-        "impressions": 34,
+        "impressions": 37,
         "prev_clicks": 0,
-        "prev_impressions": 28,
-        "from": "2026-12-23",
-        "to": "2026-12-29"
+        "prev_impressions": 29,
+        "from": "2026-12-24",
+        "to": "2026-12-30"
       },
       "fix": [
         "구글 색인 안 된 글 1편 → 관리화면 검색 색인에서 요청",
@@ -352,8 +352,8 @@
           "query": "당원권 정지 의미",
           "url": "https://sisibibinote.kr/posts/party-membership-suspension-meaning-choi-min-hee-1/",
           "title": "당원권 정지 뜻: 의원직은 유지, 2년 확정 땐 2028 총선 공천 불가",
-          "impressions": 5,
-          "position": 6.6
+          "impressions": 4,
+          "position": 7
         },
         {
           "query": "삼권분립",
@@ -487,27 +487,34 @@
           "title": "삼권분립 뜻, 탄핵은 '견제' vs '압박'…대학생 8500명이 국회로 갔다",
           "impressions": 1,
           "position": 8
+        },
+        {
+          "query": "일몰법이란",
+          "url": "https://sisibibinote.kr/posts/sunset-law-meaning-8-bills-filibuster-year-end-ple/",
+          "title": "일몰법 뜻, 필리버스터 땐 연내 처리 많아야 2건…넘기면?",
+          "impressions": 1,
+          "position": 4
         }
       ],
-      "pages": 27,
+      "pages": 26,
       "clicks28": 3,
-      "impressions28": 113
+      "impressions28": 114
     },
     "forsmartlife": {
       "top": [
         {
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
-          "position": 7.7,
-          "impressions": 193,
+          "position": 7.9,
+          "impressions": 194,
           "clicks": 3,
           "top_query": "석류 씨 먹어도 되나요"
         },
         {
           "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
           "title": "대봉감 효능보다 양이 먼저: 홍시 1개면 과일 1회분 3~5배",
-          "position": 10.0,
-          "impressions": 142,
+          "position": 9.9,
+          "impressions": 144,
           "clicks": 3,
           "top_query": "대봉감 하루 섭취량"
         },
@@ -522,8 +529,8 @@
         {
           "url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
           "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
-          "position": 15.6,
-          "impressions": 11,
+          "position": 14.5,
+          "impressions": 12,
           "clicks": 0,
           "top_query": "수면안대 부작용"
         },
@@ -584,14 +591,6 @@
           "top_query": "치매 안 걸리는 방법"
         },
         {
-          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
-          "title": "",
-          "position": 69.8,
-          "impressions": 5,
-          "clicks": 0,
-          "top_query": "역삼역 신경과 오른쪽 눈떨림 원인"
-        },
-        {
           "url": "https://forsmartlife.com/medical-disclaimer/",
           "title": "",
           "position": 4.4,
@@ -605,6 +604,14 @@
           "position": 8.6,
           "impressions": 5,
           "clicks": 0,
+          "top_query": ""
+        },
+        {
+          "url": "https://forsmartlife.com/health-checkup-abnormal-findings-what-to-check/",
+          "title": "건강검진 이상 소견, 걱정부터 하면 놓치는 3월 31일 기한",
+          "position": 12,
+          "impressions": 4,
+          "clicks": 1,
           "top_query": ""
         },
         {
@@ -625,11 +632,11 @@
           "position": 24
         },
         {
-          "query": "역삼역 신경과 오른쪽 눈떨림 원인",
-          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "query": "석류 씨",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "impressions": 4,
           "clicks": 0,
-          "position": 64.5
+          "position": 40.8
         },
         {
           "query": "석류씨 부작용",
@@ -644,6 +651,13 @@
           "impressions": 4,
           "clicks": 0,
           "position": 15.5
+        },
+        {
+          "query": "역삼역 신경과 오른쪽 눈떨림 원인",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "impressions": 3,
+          "clicks": 0,
+          "position": 65.3
         },
         {
           "query": "석류씨 먹어도 되나요",
@@ -749,13 +763,6 @@
           "impressions": 1,
           "clicks": 0,
           "position": 2
-        },
-        {
-          "query": "대봉감 홍시 효능",
-          "url": "https://forsmartlife.com/daebong-persimmon-sugar-portion-diabetes-stomach/",
-          "impressions": 1,
-          "clicks": 0,
-          "position": 24
         }
       ],
       "page2": [
@@ -763,11 +770,21 @@
           "url": "https://forsmartlife.com/sleep-mask-bedroom-light-checklist-caution/",
           "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
           "dir": "content/forsmartlife/2026-12-04-sleep-mask-bedroom-light-checklist-caution",
-          "position": 15.6,
-          "impressions": 11,
+          "position": 14.5,
+          "impressions": 12,
           "clicks": 0,
           "ctr": 0,
           "top_query": "수면안대 부작용"
+        },
+        {
+          "url": "https://forsmartlife.com/health-checkup-abnormal-findings-what-to-check/",
+          "title": "건강검진 이상 소견, 걱정부터 하면 놓치는 3월 31일 기한",
+          "dir": "content/forsmartlife/2026-12-11-health-checkup-abnormal-findings-what-to-check",
+          "position": 12,
+          "impressions": 4,
+          "clicks": 1,
+          "ctr": 25.0,
+          "top_query": ""
         },
         {
           "url": "https://forsmartlife.com/diabetes-symptoms-thirst-urination/",
@@ -854,14 +871,14 @@
       "week": {
         "clicks": 1,
         "impressions": 117,
-        "prev_clicks": 2,
-        "prev_impressions": 121,
-        "from": "2026-12-23",
-        "to": "2026-12-29"
+        "prev_clicks": 3,
+        "prev_impressions": 118,
+        "from": "2026-12-24",
+        "to": "2026-12-30"
       },
       "fix": [
-        "구글 색인 안 된 글 6편 → 관리화면 검색 색인에서 요청",
-        "'수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요' 15.6위 (검색어 '수면안대 부작용') → 본문 보강하면 1페이지 가능",
+        "구글 색인 안 된 글 7편 → 관리화면 검색 색인에서 요청",
+        "'수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요' 14.5위 (검색어 '수면안대 부작용') → 본문 보강하면 1페이지 가능",
         "'https://forsmartlife.com/pomegranate-seeds-eating-guide/' 클릭 5 → 3 → 최신 내용으로 보강"
       ],
       "losers": [
@@ -883,6 +900,14 @@
         }
       ],
       "winners": [
+        {
+          "query": "석류 씨",
+          "before": 45,
+          "after": 40.8,
+          "clicks_before": 0,
+          "clicks_after": 0,
+          "impressions": 4
+        },
         {
           "query": "석류씨 먹어도 되나요",
           "before": 14.7,
@@ -914,7 +939,7 @@
           "dir": "",
           "clicks_before": 5,
           "clicks_after": 3,
-          "position": 7.7
+          "position": 7.9
         }
       ],
       "cannibal": [],
@@ -927,11 +952,11 @@
           "position": 24
         },
         {
-          "query": "역삼역 신경과 오른쪽 눈떨림 원인",
-          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "query": "석류 씨",
+          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
           "impressions": 4,
-          "position": 64.5
+          "position": 40.8
         },
         {
           "query": "석류씨 부작용",
@@ -946,6 +971,13 @@
           "title": "",
           "impressions": 4,
           "position": 15.5
+        },
+        {
+          "query": "역삼역 신경과 오른쪽 눈떨림 원인",
+          "url": "https://forsmartlife.com/eyelid-twitching-magnesium-vs-brain/",
+          "title": "",
+          "impressions": 3,
+          "position": 65.3
         },
         {
           "query": "석류씨 먹어도 되나요",
@@ -1172,20 +1204,6 @@
           "position": 91
         },
         {
-          "query": "석류 씨앗",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "title": "",
-          "impressions": 1,
-          "position": 53
-        },
-        {
-          "query": "석류씨앗",
-          "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
-          "title": "",
-          "impressions": 1,
-          "position": 55
-        },
-        {
           "query": "씨 없는 석류",
           "url": "https://forsmartlife.com/pomegranate-seeds-eating-guide/",
           "title": "",
@@ -1226,26 +1244,19 @@
           "title": "수면안대 쓰기 전 방 불빛 5곳 점검, 눈 눌리면 중단하세요",
           "impressions": 1,
           "position": 36
-        },
-        {
-          "query": "익힌 토마토 효능",
-          "url": "https://forsmartlife.com/tomato-health-benefits-eating-tips/",
-          "title": "",
-          "impressions": 1,
-          "position": 41
         }
       ],
-      "pages": 62,
-      "clicks28": 7,
-      "impressions28": 517
+      "pages": 63,
+      "clicks28": 8,
+      "impressions28": 520
     },
     "infobay": {
       "top": [
         {
           "url": "https://myinfobay.com/",
           "title": "",
-          "position": 3,
-          "impressions": 7,
+          "position": 3.2,
+          "impressions": 8,
           "clicks": 0,
           "top_query": ""
         },
@@ -1263,14 +1274,14 @@
       "low_ctr": [],
       "week": {
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 2,
         "prev_clicks": 0,
-        "prev_impressions": 3,
-        "from": "2026-12-23",
-        "to": "2026-12-29"
+        "prev_impressions": 2,
+        "from": "2026-12-24",
+        "to": "2026-12-30"
       },
       "fix": [
-        "구글 색인 안 된 글 24편 → 관리화면 검색 색인에서 요청"
+        "구글 색인 안 된 글 25편 → 관리화면 검색 색인에서 요청"
       ],
       "losers": [],
       "winners": [],
@@ -1281,7 +1292,7 @@
       "all_queries": [],
       "pages": 2,
       "clicks28": 0,
-      "impressions28": 8
+      "impressions28": 9
     }
   },
   "sent": "2026-12-28"
