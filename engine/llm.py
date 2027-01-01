@@ -21,6 +21,26 @@ API = "https://api.anthropic.com/v1/messages"
 USAGE = {}
 
 
+CREDIT_TITLE = "Claude API 크레딧이 떨어졌어요"
+
+
+def credit_alert():
+    """1/2: 1월 1일 새벽부터 크레딧이 비어 스레드 글이 하루 종일 안 나갔는데 알림이 없었어요 → 휴대폰으로 20시간에 한 번만"""
+    topic = (os.environ.get("NTFY_TOPIC") or "").strip()
+    if not topic:
+        return
+    try:
+        old = requests.get(f"https://ntfy.sh/{topic}/json?poll=1&since=20h", timeout=15).content.decode("utf-8", "replace")
+        if CREDIT_TITLE in old or CREDIT_TITLE in old.encode().decode("unicode_escape", "ignore"):
+            return
+        requests.post("https://ntfy.sh/", timeout=15, data=json.dumps({
+            "topic": topic, "title": CREDIT_TITLE, "priority": 4, "tags": ["warning"],
+            "message": "새 글 만들기, 스레드 수다와 쿠팡 글, 자동 답글이 멈췄어요. 이미 승인한 글은 그대로 올라가요. 잔액과 다음 크레딧 날짜를 확인해 주세요.",
+            "click": "https://platform.claude.com/settings/billing"}, ensure_ascii=False).encode("utf-8"))
+    except Exception as e:  # noqa: BLE001
+        log(f"  크레딧 알림 실패: {str(e)[:80]}")
+
+
 def _add_usage(model, inp=0, out=0, searches=0):
     u = USAGE.setdefault(model, {"input_tokens": 0, "output_tokens": 0, "web_searches": 0, "calls": 0})
     u["input_tokens"] += inp
@@ -198,7 +218,8 @@ def ask_json(system, prompt, model=None, web_search=False, max_tokens=32000, moc
             continue
         if code >= 400:
             if "credit balance" in errtext:
-                raise RuntimeError("Claude API 크레딧이 다 떨어졌어요 → console.anthropic.com → Billing 에서 충전해 주세요")
+                credit_alert()
+                raise RuntimeError("Claude API 크레딧이 다 떨어졌어요 → platform.claude.com 의 Billing 에서 잔액을 확인해 주세요")
             raise RuntimeError(f"Claude API 오류 {code}: {errtext[:500]}")
         if data.get("stop_reason") == "pause_turn":  # 웹 검색이 길어지면 잠시 멈춰요 → 이어서 받기
             log("  웹 검색 이어서 진행")
