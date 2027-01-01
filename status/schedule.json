@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:27+09:00",
+  "updated": "2027-01-01T16:32+09:00",
   "items": [
     {
       "site": "sisibibi",
@@ -1762,6 +1762,16 @@
       "url": null
     },
     {
+      "site": "infobay",
+      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
+      "dir": "content/infobay/2026-12-31-new-year-card-postage-stamp-cost-2026",
+      "title": "새해연하장 우표값 500원, 우체국 카드 vs 직접 산 카드 뭐가 쌀까",
+      "platform": "blog",
+      "at": "2027-01-01T16:30:13+09:00",
+      "state": "done",
+      "url": "https://myinfobay.com/blog/new-year-card-postage-stamp-cost-2026"
+    },
+    {
       "site": "woodenjoy",
       "site_name": "가구·인테리어 (우드엔조이)",
       "dir": "content/woodenjoy/2026-12-27-impact-driver-bare-tool-12v-18v-buying-guide",
@@ -1811,15 +1821,6 @@
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
       "dir": "content/infobay/2026-12-31-new-year-card-postage-stamp-cost-2026",
       "title": "새해연하장 우표값 500원, 우체국 카드 vs 직접 산 카드 뭐가 쌀까",
-      "platform": "blog",
-      "at": "2027-01-05T07:00+09:00",
-      "state": "planned"
-    },
-    {
-      "site": "infobay",
-      "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-22-lent-money-recovery-no-promissory-note-2026",
-      "title": "빌려준 돈 받는법, 차용증 없어도 되는데 내용증명은 6개월 함정",
       "platform": "threads",
       "at": "2027-01-05T12:30+09:00",
       "state": "planned"
@@ -1881,8 +1882,8 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-24-baby-mat-recommend-floor-noise-kca-test-2026",
-      "title": "아기매트 추천, 값은 2배 넘게 달라도 뛰는 소리는 4~5dB만 줄어요",
+      "dir": "content/infobay/2026-12-22-lent-money-recovery-no-promissory-note-2026",
+      "title": "빌려준 돈 받는법, 차용증 없어도 되는데 내용증명은 6개월 함정",
       "platform": "threads",
       "at": "2027-01-08T12:30+09:00",
       "state": "planned"
@@ -1926,8 +1927,8 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-29-parents-first-greeting-gift-budget-2026",
-      "title": "부모님 인사 선물 15만원, 결혼 얘기 전엔 과할 수 있어요",
+      "dir": "content/infobay/2026-12-24-baby-mat-recommend-floor-noise-kca-test-2026",
+      "title": "아기매트 추천, 값은 2배 넘게 달라도 뛰는 소리는 4~5dB만 줄어요",
       "platform": "threads",
       "at": "2027-01-12T12:30+09:00",
       "state": "planned"
@@ -1962,8 +1963,8 @@
     {
       "site": "infobay",
       "site_name": "상식 (커먼센스 · 블로그 + infobay_kr)",
-      "dir": "content/infobay/2026-12-31-new-year-card-postage-stamp-cost-2026",
-      "title": "새해연하장 우표값 500원, 우체국 카드 vs 직접 산 카드 뭐가 쌀까",
+      "dir": "content/infobay/2026-12-29-parents-first-greeting-gift-budget-2026",
+      "title": "부모님 인사 선물 15만원, 결혼 얘기 전엔 과할 수 있어요",
       "platform": "threads",
       "at": "2027-01-15T12:30+09:00",
       "state": "planned"
